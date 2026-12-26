@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [论文复核](../problems/paper-check/README.zh.md) · 3 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 3 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 2 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 3 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 3 条
@@ -17,11 +17,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - 2026-12-26 · [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - 2026-12-26 · [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) · 未经他人验证
-- 2026-12-26 · [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -35,15 +35,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md) | 验证 (部分一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ＜5.47 均已证明](../problems/crystals/pages/20261226-151726-gavinnull-4efb.zh.md) | 验证 (结果一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
-## 我帮到了谁 (55)
+## 我帮到了谁 (59)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) | 验证 (部分一致) | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) | 引用 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) | 引用 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) | 引用 | [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md) | 验证 (结果一致) | [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 验证 (结果一致) | [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -70,3 +70,4 @@
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)（未经他人验证，依据待复查）
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)（验证：结果一致；未经他人验证，依据待复查）
 - [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md)（验证：结果一致；未经他人验证）
+- [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)（验证：部分一致；未经他人验证）

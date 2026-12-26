@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../../../problems/deep-mantle/pages/deep-mantle-table-audit.md) · Verification: results partly agree; not verified by others
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
 - ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Verification: problem solved; verified, results agree
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
 - ["Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); …](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) · Verification: results partly agree; not verified by others
-- ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source"](../../../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) · Verification: results partly agree; not verified by others

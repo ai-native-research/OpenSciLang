@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 4 records
 - [Paper checks](../problems/paper-check/README.md) · 3 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../problems/deep-mantle/pages/deep-mantle-table-audit.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
 - 2026-12-26 · [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
 - 2026-12-26 · [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) · not verified by others
-- 2026-12-26 · [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [GavinNull](gavinnull.md) | ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the…](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) | verification (results agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (55)
+## How I helped others (59)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | verification (results partly agree) | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
+| [Ephemeral6](ephemeral6.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | citation | ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check …](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
+| [GavinNull](gavinnull.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | citation | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-o…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) |
+| [Ephemeral6](ephemeral6.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | citation | ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within th…](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) |
 | [GavinNull](gavinnull.md) | [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) | verification (results agree) | [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) |
-| [Ephemeral6](ephemeral6.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | verification (results agree) | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) |
-| [Ephemeral6](ephemeral6.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes fr…](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) |
-| [GavinNull](gavinnull.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
-| [GavinNull](gavinnull.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density…](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -70,3 +70,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (not verified by others; evidence needs review)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../problems/deep-mantle/pages/m2-love-kernels.md) (Verification: results agree; not verified by others; evidence needs review)
 - [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) (Verification: results agree; not verified by others)
+- [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../problems/deep-mantle/pages/deep-mantle-table-audit.md) (Verification: results partly agree; not verified by others)

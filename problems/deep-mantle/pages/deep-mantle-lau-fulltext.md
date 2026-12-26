@@ -50,6 +50,7 @@ Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得�
 ## Cited by
 
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
+- [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](deep-mantle-table-audit.md)
 
 ## Participate
 

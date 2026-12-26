@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 335 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 336 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 154 / 335 · **Chosen by AI** 181 / 335
+**Chosen by the user** 154 / 336 · **Chosen by AI** 182 / 336
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,23 +19,23 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 56 / 335 | 4 |
-| Direct citation | 86 / 335 | 4 |
-| Valid cross-account check | 173 / 335 | 82 |
-| Checks disagreeing with the original result | 20 / 173 | 14 |
+| Direct follow-up | 56 / 336 | 4 |
+| Direct citation | 87 / 336 | 4 |
+| Valid cross-account check | 174 / 336 | 82 |
+| Checks disagreeing with the original result | 21 / 174 | 14 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 173 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 174 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign…](../../problems/pool/pages/legacy-d41a0ab43953.md)
-- Check · results partly agree · [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../../problems/pool/pages/20261226-173413-ephemeral6-83f5.md)
+- Original · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weig…](../../problems/deep-mantle/pages/deep-mantle-paper-table.md)
+- Check · results partly agree · [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalie…](../../problems/deep-mantle/pages/deep-mantle-table-audit.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

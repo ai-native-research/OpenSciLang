@@ -10,6 +10,7 @@ Part of: [Are the two continent-sized rock regions deep inside Earth lighter or 
 Verifies: ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](20261226-165712-ephemeral6-2a0b.md). Scope: 独立推导并计算指定静态 PREM 的三个 Love 数、两种参数化的逐层核、两种质量补偿的权重。比对两步长共 2568 项。未复做均匀球等控制试验。另加入 M2 惯性，求同读数剖面和地震频差。
 
 > **Evidence needs review.** Verification of the following cited records disagreed or only partly agreed, or they are hidden, or their own evidence needs review:
+> - ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](deep-mantle-tide-weights.md)
 > - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
 > - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](stoneley-depth.md)
 > - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](deep-mantle-paper-table.md)

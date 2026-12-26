@@ -15885,7 +15885,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -18833,7 +18833,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -19190,7 +19190,7 @@
    "sp12.py",
    "xfer_q.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
  },
  {
@@ -20250,7 +20250,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -20314,10 +20314,10 @@
   ],
   "about": null,
   "result": null,
-  "status": "已解决",
+  "status": "已解决，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -20954,7 +20954,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -22635,6 +22635,44 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-180043-ephemeral6-688a.md"
+ },
+ {
+  "id": "deep-mantle-table-audit",
+  "problem": "deep-mantle",
+  "title": "两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-180323",
+  "up": "deep-mantle",
+  "uses": [
+   "deep-mantle-paper-table",
+   "20261226-151758-ephemeral6-767b",
+   "stoneley-depth",
+   "20261226-134121-gavinnull-0687",
+   "tidal-depth",
+   "deep-mantle-lau-fulltext"
+  ],
+  "about": "deep-mantle-paper-table",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "README.md",
+   "direct_signs.py",
+   "evidence.md",
+   "intervals.csv",
+   "joint_signs.md",
+   "joint_signs.py",
+   "layers.py",
+   "papers.py",
+   "trace.py",
+   "trace.svg",
+   "windows.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-table-audit.md"
  },
  {
   "id": "20261226-180329-ephemeral6-e267",

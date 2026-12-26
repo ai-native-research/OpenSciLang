@@ -111,6 +111,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](20261226-151758-ephemeral6-767b.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
+| [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](deep-mantle-table-audit.zh.md) | 验证：部分一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 
 ## 后续研究
 
