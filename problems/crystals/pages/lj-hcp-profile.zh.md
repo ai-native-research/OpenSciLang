@@ -341,6 +341,12 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 |---|---|---|---|---|
 | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](20261226-115921-gavinnull-7203.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](20261226-162313-ephemeral6-696b.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:23 |
+
 ## 被引用
 
 - [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](lj-four.zh.md)

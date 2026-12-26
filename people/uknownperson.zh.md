@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (120)
+## 别人如何回应我的工作 (121)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) | 接续、引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) | 引用 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) | 验证 (结果一致) | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) | 接续、引用 | [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) | 引用 | [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md) | 引用 | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -325,7 +325,7 @@
 - [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../problems/pool/pages/kmec-bottom-balance.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md)、[复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md)
 - [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md)（未经他人验证）
-- [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)（已验证，结果一致）；他人的后续研究：[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)、[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)、[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)
+- [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)（已验证，结果一致）；他人的后续研究：[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)、[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)、[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)、[截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md)
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)（已验证，结果一致）；他人的后续研究：[九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md)
 - [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md)（已验证，结果一致）；他人的后续研究：[难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)
 - [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md)（未经他人验证）

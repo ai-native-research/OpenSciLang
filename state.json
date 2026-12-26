@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15536,7 +15536,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16529,7 +16529,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17551,7 +17551,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -17684,7 +17684,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -17892,7 +17892,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18086,7 +18086,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -19640,6 +19640,35 @@
   "path": "problems/pool/entries/bowdoin-timing.md"
  },
  {
+  "id": "20261226-145806-gavinnull-d1a0",
+  "problem": "turbulence-limit",
+  "title": "公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-145806",
+  "up": "20261226-084215-gavinnull-793e",
+  "uses": [
+   "20261226-084215-gavinnull-793e"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cross_stream.py",
+   "recalc.log",
+   "recalc.py",
+   "shell_analysis.log",
+   "shell_analysis.py",
+   "shell_stream.py",
+   "stream_logs.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261226-145806-gavinnull-d1a0.md"
+ },
+ {
   "id": "20261226-150104-ephemeral6-38fb",
   "problem": "crystals",
   "title": "数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）",
@@ -20685,6 +20714,34 @@
   "path": "problems/crystals/entries/20261226-151413-ephemeral6-390f.md"
  },
  {
+  "id": "20261226-151710-gavinnull-02e1",
+  "problem": "wide-binaries",
+  "title": "半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-151710",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [
+   "20261226-124422-gavinnull-6d11"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "eps_mc.py",
+   "eps_mc_direct.csv",
+   "eps_mc_reweight.csv",
+   "eps_quad.csv",
+   "eps_quad.py",
+   "eps_quad_controls.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261226-151710-gavinnull-02e1.md"
+ },
+ {
   "id": "20261226-151726-ephemeral6-1b62",
   "problem": "ice",
   "title": "独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标",
@@ -20702,6 +20759,34 @@
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/20261226-151726-ephemeral6-1b62.md"
+ },
+ {
+  "id": "20261226-151726-gavinnull-4efb",
+  "problem": "crystals",
+  "title": "独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ<5.47 均已证明",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-151726",
+  "up": "lj-four",
+  "uses": [],
+  "about": "lj-hcp-waves",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "certify.py",
+   "gamma_neg.py",
+   "output.txt",
+   "ref_ewald.py",
+   "run_all.sh",
+   "sanity.py",
+   "scaling.py",
+   "vhw_core.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-151726-gavinnull-4efb.md"
  },
  {
   "id": "20261226-151758-ephemeral6-767b",
@@ -21569,6 +21654,38 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261226-162157-ephemeral6-ced6.md"
+ },
+ {
+  "id": "20261226-162313-ephemeral6-696b",
+  "problem": "crystals",
+  "title": "截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-162313",
+  "up": "lj-hcp-profile",
+  "uses": [
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "hcp_iv.py",
+   "hcpsum.py",
+   "hcpsum_output.txt",
+   "numeric.py",
+   "numeric_output.txt",
+   "prove.py",
+   "prove_15.txt",
+   "prove_final.txt",
+   "prove_neg.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-162313-ephemeral6-696b.md"
  },
  {
   "id": "20261226-162803-ephemeral6-c665",

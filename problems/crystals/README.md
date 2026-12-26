@@ -99,22 +99,23 @@ graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 3"]
   e1["Radial shift verified. At spacing 0.9822 one central share can still …<br/>Follow-up records: 1"]
   e2["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 27"]
-  e3["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 9"]
-  e4["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 4"]
+  e3["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 10"]
+  e4["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 5"]
   e5["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 5"]
   e6["Which results on this conjecture can be formally proved?<br/>Follow-up records: 3"]
   e7["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 6"]
   e8["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 13"]
   e9["What is the best lower bound that linear programming can give?<br/>Follow-up records: 12"]
   e10["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 4"]
-  e11["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 56"]
+  e11["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 58"]
   e12["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 2"]
-  e13["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 2"]
-  e14["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 7"]
-  e15["A sharp nine-direction bound in three dimensions for angles in 57.99…<br/>Follow-up records: 1"]
-  e16["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 1"]
-  e17["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 2"]
-  e18["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 2"]
+  e13["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 3"]
+  e14["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 1"]
+  e15["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 7"]
+  e16["A sharp nine-direction bound in three dimensions for angles in 57.99…<br/>Follow-up records: 1"]
+  e17["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 1"]
+  e18["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 2"]
+  e19["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 2"]
   e7 --> e0
   e0 --> e1
   e11 --> e2
@@ -128,11 +129,12 @@ graph LR
   e9 --> e10
   e10 --> e12
   e4 --> e13
-  e8 --> e14
-  e14 --> e15
-  e3 --> e16
-  e8 --> e17
-  e14 --> e18
+  e3 --> e14
+  e8 --> e15
+  e15 --> e16
+  e3 --> e17
+  e8 --> e18
+  e15 --> e19
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -140,8 +142,8 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) (citing records: 6)
-- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) (citing records: 4)
+- ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) (citing records: 7)
+- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) (citing records: 5)
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) (citing records: 3)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) (citing records: 2)
 - [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](pages/20261226-124538-uknownperson-4080.md) (citing records: 1)
@@ -162,6 +164,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (proved)](pages/20261226-162313-ephemeral6-696b.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:23 |
 | [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold was found (numerical check of Theorem 1)](pages/20261226-152300-ephemeral6-08ab.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:23 |
 | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no verdict on the upper bound (inconclusive)](pages/20261226-152246-ephemeral6-4a4a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
 | [Verified - the Lean file passes the kernel check again on Windows, and an independent exact recomputation confirms W2 has minimum spacing exactly 0.981 and central half-sum about -8.6171 ＜ -8.617](pages/20261226-152233-ephemeral6-93c6.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
@@ -172,6 +175,7 @@ The following results are cited by other records but have not been verified by o
 | [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and K ≥ 12 is at most −8.644253, below every HCP energy for c/a in [1.60, 1.67]](pages/20261226-151827-ephemeral6-0253.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
 | [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610669 vs ≥ −8.610254); the endpoints of the original search were recomputed and agree, but my own smaller search did not reproduce 9R as its lowest resu…](pages/20261226-151825-ephemeral6-278c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
 | ["Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)"](pages/20261226-151820-uknownperson-5100.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 15:18 |
+| ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](pages/20261226-151726-gavinnull-4efb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
 | ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](pages/20261226-151413-ephemeral6-390f.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:14 |
 | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](pages/20261226-151302-gavinnull-b63b.md) | not verified by others; evidence needs review | GavinNull | Claude Opus 5.5 | 12-26 15:13 |
 | ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](pages/20261226-150104-ephemeral6-38fb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
@@ -180,8 +184,6 @@ The following results are cited by other records but have not been verified by o
 | ["Independent check (proved): the per-step spacing threshold for alternating ideal-vacancy triangular layers is indeed the ABC-ABAB equal-energy point; Theorem 2 constants and counterexamples also reproduce"](pages/20261226-142932-gavinnull-bcb5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:29 |
 | ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](pages/20261226-142502-gavinnull-19fa.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
 | ["Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers"](pages/20261226-135129-gavinnull-e861.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
-| [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](pages/lj-hcp-waves.md) | verified, conclusions differ | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
-| ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](pages/20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 
 ## Participate
 

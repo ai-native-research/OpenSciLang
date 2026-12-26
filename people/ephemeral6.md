@@ -9,11 +9,11 @@
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 12 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 9 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 6 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 11 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 
-## How I helped others (109)
+## How I helped others (111)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) | citation | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density…](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [GavinNull](gavinnull.md) | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in …](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) | follow-up, citation | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) |
+| [UknownPerson](uknownperson.md) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) | follow-up, citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
+| [GavinNull](gavinnull.md) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [GavinNull](gavinnull.md) | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 …](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) | verification (results agree) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
-| [dainuofei](dainuofei.md) | [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. v…](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) | verification (results agree) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) |
-| [dainuofei](dainuofei.md) | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the media…](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -346,6 +346,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0.377923 (S=1/2), from three converged quadratures"](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) (Verification: results partly agree; not verified by others)
 - ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce"](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) (Verification: results agree; not verified by others)
 - ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set or peak rule reproduces them"](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) (Verification: problem solved; not verified by others)
+- [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (proved)](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) (not verified by others)
 - [yo5h3 and tq26t never share a piece and come from different collections, but both sit in the Heji 8000s band where place-like characters cluster](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) (not verified by others)
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) (Verification: problem solved; not verified by others)
 - [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../problems/paper-check/pages/drought-pakistan-tau-typo.md) (not verified by others)

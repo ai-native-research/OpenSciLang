@@ -343,6 +343,12 @@ Results cited directly or indirectly that have not been verified by others: 1.
 |---|---|---|---|---|
 | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](20261226-115921-gavinnull-7203.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (proved)](20261226-162313-ephemeral6-696b.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:23 |
+
 ## Cited by
 
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)

@@ -142,6 +142,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](lj-hcp-waves.md) | verified, conclusions differ | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
+| ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](20261226-151726-gavinnull-4efb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
 | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived"](20261226-152218-ephemeral6-abff.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## Participate
