@@ -1,0 +1,10 @@
+acos B, A, C (deg): 57.9945451722 62.0305960668 95.9695553502
+start 0 best penalty so far 0.000617874543236751
+start 1 best penalty so far 0.000617874543236751
+start 2 best penalty so far 1.891553627239184e-05
+start 3 best penalty so far 1.891553627239184e-05
+start 4 best penalty so far 1.8915536272339918e-05
+nine+1 starts best 1.8915536272339918e-05
+random starts best 1.8915536272339918e-05
+
+[exited with code 0]

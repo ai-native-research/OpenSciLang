@@ -1,0 +1,18 @@
+cos 58 strict bracket in millionths 529919 529920
+cos 62 strict bracket in millionths 469471 469472
+cos 96 strict bracket in millionths -104529 -104528
+azimuth: near in (66.5,75), far >114.5; no chordless C4
+inner closed angle window [57.994546,62.030596] U [95.969556,180]
+nine exact: near [(0, 1), (0, 2), (0, 8), (2, 6), (2, 8), (3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (4, 7), (5, 8), (6, 7)] far 23 invalid 0
+ten FCC subset: passes at 90, fails at 96, orthogonal pairs 8
+pole, antipode, equator and closed near threshold checks passed
+two-star endpoint bounds -642383/6250000 77653/2000000 both > -13/125
+graph counts (2 to 10 vertices) 2 4 9 17 41 85 178 296 366
+size 17 148 ambiguous pairs 10
+nine-point ordered anchors 26 full refinements per anchor 18
+south pole, seam, corner multiplicities [4, 4, 3]
+two-star graph 145 masks 192 48 928 848 554 534 393 325 716 316
+max degree counts [(2, 6), (3, 231), (4, 107), (5, 22)]
+totals {'empty': 507469, 'enter': 1014573, 'generic': 365, 'lemma': 1, 'max': 48, 'split': 1260394}
+all 366 graphs excluded
+
