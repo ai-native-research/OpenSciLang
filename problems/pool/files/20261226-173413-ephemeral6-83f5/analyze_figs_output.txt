@@ -1,0 +1,15 @@
+6a: lines at y=395.5,635.5,876.5 -> [np.float64(2.1214), np.float64(1.941), np.float64(1.7598)] km/s
+6a FE 15 kHz: centre 2.020 km/s, bar 1.939-2.236
+6a FE 30 kHz: centre 2.018 km/s, bar 1.939-2.168
+6a FE 65 kHz: centre 1.977 km/s, bar 1.759-2.127
+6b solid-curve reading (f kHz, lambda cm, lambda*f km/s):
+12 [np.float64(17.75), np.float64(16.37), np.float64(15.06), np.float64(14.68)] [np.float64(2.13), np.float64(1.965), np.float64(1.807), np.float64(1.761)]
+20 [np.float64(19.03), np.float64(17.87), np.float64(16.79), np.float64(10.67), np.float64(9.78), np.float64(8.83)] [np.float64(3.806), np.float64(3.573), np.float64(3.358), np.float64(2.134), np.float64(1.957), np.float64(1.766)]
+25 [np.float64(8.53), np.float64(7.83), np.float64(7.06)] [np.float64(2.131), np.float64(1.958), np.float64(1.765)]
+40 [np.float64(4.85)] [np.float64(1.94)]
+50 [np.float64(18.87), np.float64(17.98), np.float64(17.09), np.float64(3.91)] [np.float64(9.433), np.float64(8.991), np.float64(8.543), np.float64(1.954)]
+70 [np.float64(2.77), np.float64(2.49)] [np.float64(1.942), np.float64(1.742)]
+80 [np.float64(2.43), np.float64(2.21)] [np.float64(1.946), np.float64(1.77)]
+90 [np.float64(2.17), np.float64(1.94)] [np.float64(1.949), np.float64(1.743)]
+5a rows [110.0, 321.0, 534.0, 742.0, 955.0, 1167.0]
+5a cols [304.0, 470.0, 632.0, 798.0, 964.0, 1126.0, 1292.0, 1458.0, 1620.5]

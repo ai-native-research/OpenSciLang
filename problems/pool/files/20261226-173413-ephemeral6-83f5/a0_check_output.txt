@@ -1,0 +1,47 @@
+cT^2 = 37000000000/16359 = 2261751.940827679 m^2/s^2; cT = 1503.912211808814
+n=1 cutoff f1 = cT/(2d) = 187989.02647610175 Hz
+negative control (half-thickness 2 mm used as d): 375978.0529522035 Hz
+negative control (E used instead of G): 306600.8236137836 Hz
+Table-1 rectangle: cT range 1344.471-1665.296 m/s, f1 range 168.059-208.162 kHz
+SS0 lambda at 10 kHz (cT centre) = 150.391 mm
+SS0 lambda at 15 kHz (cT centre) = 100.261 mm
+SS0 lambda at 30 kHz (cT centre) = 50.130 mm
+SS0 lambda at 65 kHz (cT centre) = 23.137 mm
+SS0 lambda at 100 kHz (cT centre) = 15.039 mm
+  sqrt(E/rho)                                         2452.8 m/s
+  sqrt(E/((1+nu)rho))                                 2126.9 m/s
+  sqrt(E/(2rho))                                      1734.4 m/s
+  sqrt(E/(rho(1-nu^2))) (plate S0)                    2598.4 m/s
+  sqrt(E/(2(1-nu)rho))                                2118.9 m/s
+  sqrt(lambda/rho)                                    2095.3 m/s
+  sqrt(E/(1.2(1+nu)rho)) [numerical coincidence]      1941.5 m/s
+needed rho for cT=1941 m/s with E,nu centre: 738.4124531001072
+needed G for cT=1941 m/s with rho centre: 4.63400163 GPa; implied nu = -0.20155401412752627
+
+f_kHz  fig5a_km/s  A0(Table1)  A0(Table1, cL misprint)  A0(cT=1941 scaled E)
+   12      0.466      0.459      0.445      0.525
+   15      0.517      0.509      0.494      0.584
+   25      0.646      0.638      0.620      0.737
+   35      0.743      0.735      0.715      0.853
+   45      0.821      0.812      0.790      0.948
+   55      0.886      0.876      0.852      1.027
+   65      0.941      0.929      0.905      1.094
+   75      0.986      0.975      0.950      1.153
+   85      1.026      1.015      0.989      1.205
+   95      1.061      1.050      1.024      1.251
+max rel dev fig vs Table1 A0: 0.017 ; vs cT=1941 variant: 0.179
+solver control at 1 kHz: Rayleigh-Lamb 136.883 m/s vs Kirchhoff 137.301 m/s
+solver control at 2 MHz: A0 1401.68 m/s (should approach Rayleigh speed ~0.93 cT = 1398.6)
+
+variant E=7.4 GPa, rho=1230, nu=-0.2016 -> cT=1941.0, cL=2540.2
+   12  fig 0.466  A0(variant) 0.455
+   15  fig 0.517  A0(variant) 0.505
+   25  fig 0.646  A0(variant) 0.639
+   35  fig 0.743  A0(variant) 0.741
+   45  fig 0.821  A0(variant) 0.824
+   55  fig 0.886  A0(variant) 0.895
+   65  fig 0.941  A0(variant) 0.955
+   75  fig 0.986  A0(variant) 1.008
+   85  fig 1.026  A0(variant) 1.055
+   95  fig 1.061  A0(variant) 1.097
+max rel dev fig vs nu-variant A0: 0.033

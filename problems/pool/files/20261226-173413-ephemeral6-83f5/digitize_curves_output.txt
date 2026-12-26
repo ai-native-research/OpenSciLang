@@ -1,0 +1,7 @@
+Fig5a grid rows: [108.5, 1326.0]
+Fig5a grid cols: [221.0, 1786.5]
+(assign manually below if counts differ)
+Fig6b grid rows: [28.0, 291.0, 553.5, 816.5, 1078.5]
+Fig6b grid cols: [2187.0, 2559.5, 2929.5, 3299.5, 3672.0]
+Fig6a grid rows: [25.0, 291.0, 557.0, 823.0]
+Fig6a grid cols: [424.5, 752.0, 1076.0, 1403.5, 1731.0]
