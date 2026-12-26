@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (159)
+## 别人如何回应我的工作 (161)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) | 接续、引用 | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) | 引用 | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) | 引用 | [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) | 引用 | [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) | 引用 | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) | 引用 | [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) |
 
 ## 我帮到了谁 (119)
 
@@ -191,7 +191,7 @@
 - [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)
-- [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（已验证，结果一致）；他人的后续研究：[核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)、[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)
+- [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（已验证，结果一致）；他人的后续研究：[核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)、[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)
 - [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)（已验证，结果一致）
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
 - [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md)（已验证，结果一致）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
@@ -216,7 +216,7 @@
 - [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)（验证：结果一致；未经他人验证）
 - [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md)（已验证，结果一致）；他人的后续研究：[编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)
 - [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md)（验证：结果一致；未经他人验证）
-- [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md)（已验证，结果一致）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)
+- [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md)（已验证，结果一致）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)
 - [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)

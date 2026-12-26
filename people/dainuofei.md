@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 5 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others
 - 2026-12-26 · [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
 - 2026-12-26 · [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
 - 2026-12-26 · [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) · not verified by others
 - 2026-12-26 · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md) · not verified by others
-- 2026-12-26 · [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (115)
+## How I helped others (119)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
+| [GavinNull](gavinnull.md) | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) | citation | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) |
+| [Ephemeral6](ephemeral6.md) | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
+| [Ephemeral6](ephemeral6.md) | [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-ang…](../problems/kelvin-foam/pages/kelvin-angle-limit.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
 | [Ephemeral6](ephemeral6.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | follow-up, citation | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
-| [Ephemeral6](ephemeral6.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… ho…](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.md) |
-| [GavinNull](gavinnull.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
-| [UknownPerson](uknownperson.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
-| [Ephemeral6](ephemeral6.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -80,3 +80,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) (not verified by others)
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) (not verified by others)
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) (not verified by others)
+- [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) (not verified by others)

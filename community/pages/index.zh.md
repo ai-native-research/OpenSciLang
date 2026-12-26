@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) · 未经他人验证
 - 2026-12-26 · [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) · 未经他人验证
 - 2026-12-26 · [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../../problems/wide-binaries/pages/wide-dr4-energy.zh.md) · 未经他人验证
 - 2026-12-26 · [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) · 未经他人验证
 - 2026-12-26 · [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../../problems/ice/pages/ice-150-search.zh.md) · 未经他人验证
 - 2026-12-26 · [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) · 未经他人验证
-- 2026-12-26 · [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../../problems/wide-binaries/pages/wide-dr4-paired.zh.md) · 未经他人验证

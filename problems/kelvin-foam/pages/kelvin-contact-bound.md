@@ -123,6 +123,7 @@ Results cited directly or indirectly that have not been verified by others: 4.
 ## Cited by
 
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](kelvin-a15-local.md)
+- [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](kelvin-angle-limit.md)
 
 ## Participate
 
