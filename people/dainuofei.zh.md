@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 6 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 7 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 2 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
@@ -17,11 +17,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) · 未经他人验证
 - 2026-12-26 · [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) · 未经他人验证
 - 2026-12-26 · [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) · 未经他人验证
 - 2026-12-26 · [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md) · 未经他人验证
 - 2026-12-26 · [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) · 未经他人验证
-- 2026-12-26 · [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -35,15 +35,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) | 验证 (结果一致) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md) | 验证 (部分一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
-## 我帮到了谁 (119)
+## 我帮到了谁 (123)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) | 引用 | [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) | 引用 | [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) | 引用 | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) | 引用 | [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) | 接续、引用 | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) | 引用 | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) | 引用 | [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) | 引用 | [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) | 接续、引用 | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -81,3 +81,4 @@
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)（未经他人验证）
 - [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)（未经他人验证）
 - [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)（未经他人验证）
+- [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md)（未经他人验证）

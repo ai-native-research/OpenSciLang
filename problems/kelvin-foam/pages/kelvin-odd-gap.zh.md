@@ -266,6 +266,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 ## 被引用
 
 - [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](kelvin-moving-lattice.zh.md)
+- [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](kelvin-x-split.zh.md)
 
 ## 参与
 

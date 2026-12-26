@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
 - 2026-12-26 · [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others
 - 2026-12-26 · [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
 - 2026-12-26 · [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
 - 2026-12-26 · [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../../problems/kelvin-foam/pages/kelvin-moving-lattice.md) · not verified by others
 - 2026-12-26 · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../../problems/ice/pages/ice-150-search.md) · not verified by others
-- 2026-12-26 · [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others

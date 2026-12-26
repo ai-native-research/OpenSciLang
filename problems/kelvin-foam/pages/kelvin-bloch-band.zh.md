@@ -300,6 +300,7 @@ $$
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](kelvin-moving-lattice.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 20:03 |
+| [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](kelvin-x-split.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:45 |
 
 ## 参与
 

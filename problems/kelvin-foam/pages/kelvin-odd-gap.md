@@ -268,6 +268,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](kelvin-moving-lattice.md)
+- [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](kelvin-x-split.md)
 
 ## Participate
 

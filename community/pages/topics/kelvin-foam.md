@@ -19,8 +19,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../../../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
 - [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../../../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others
 - [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../../../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../../../problems/kelvin-foam/pages/kelvin-moving-lattice.md) · not verified by others
 - [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../../../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others
-- ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent …](../../../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) · not verified by others

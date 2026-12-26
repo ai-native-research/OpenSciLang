@@ -19,8 +19,8 @@
 
 ## 最近更新
 
+- [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../../../problems/kelvin-foam/pages/kelvin-x-split.zh.md) · 未经他人验证
 - [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../../../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) · 未经他人验证
 - [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../../../problems/kelvin-foam/pages/kelvin-a15-local.zh.md) · 未经他人验证
 - [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../../../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) · 未经他人验证
 - [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../../../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) · 未经他人验证
-- [全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）](../../../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md) · 未经他人验证
