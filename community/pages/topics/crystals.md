@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attained; the numerical claim that dropping conflict charges beyond r = 1.35 leaves t…](../../../problems/crystals/pages/20261226-151828-ephemeral6-56fe.md) · Verification: results agree; not verified by others
+- [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and K ≥ 12 is at most −8.644253, below every HCP energy for c/a in ［1.60, 1.67］](../../../problems/crystals/pages/20261226-151827-ephemeral6-0253.md) · Verification: results agree; not verified by others
+- [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610669 vs ≥ −8.610254); the endpoints of the original search were recomputed and ag…](../../../problems/crystals/pages/20261226-151825-ephemeral6-278c.md) · Verification: results agree; not verified by others
 - ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical …](../../../problems/crystals/pages/20261226-151413-ephemeral6-390f.md) · not verified by others
 - ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and t…](../../../problems/crystals/pages/20261226-150104-ephemeral6-38fb.md) · Verification: results agree; not verified by others
-- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · not verified by others
-- ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · not verified by others
-- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../../problems/crystals/pages/lj-hcp-waves.md) · not verified by others

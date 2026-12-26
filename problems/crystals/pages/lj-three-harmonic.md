@@ -349,7 +349,8 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](20261226-111958-gavinnull-627b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+| ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](20261226-111958-gavinnull-627b.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+| [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and K ≥ 12 is at most −8.644253, below every HCP energy for c/a in [1.60, 1.67]](20261226-151827-ephemeral6-0253.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
 
 ## Cited by
 

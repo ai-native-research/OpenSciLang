@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../../../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md) · 验证：结果一致；未经他人验证
+- [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../../../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md) · 验证：结果一致；未经他人验证
+- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../../../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) · 验证：结果一致；未经他人验证
 - [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../../../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md) · 未经他人验证
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../../../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md) · 验证：结果一致；未经他人验证
-- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 未经他人验证
-- [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 未经他人验证
-- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../../problems/crystals/pages/lj-hcp-waves.zh.md) · 未经他人验证

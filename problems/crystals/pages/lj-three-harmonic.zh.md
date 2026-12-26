@@ -347,7 +347,8 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](20261226-111958-gavinnull-627b.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+| [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](20261226-111958-gavinnull-627b.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+| [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](20261226-151827-ephemeral6-0253.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
 
 ## 被引用
 

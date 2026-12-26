@@ -97,22 +97,22 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 2"]
-  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 20"]
-  e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 6"]
+  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 22"]
+  e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 7"]
   e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 3"]
   e4["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 3"]
   e5["Which results on this conjecture can be formally proved?<br/>Follow-up records: 1"]
   e6["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 5"]
-  e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 9"]
+  e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 11"]
   e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 9"]
   e9["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 3"]
-  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 42"]
+  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 45"]
   e11["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 1"]
   e12["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 1"]
-  e13["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
+  e13["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 5"]
   e14["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 1"]
-  e15["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
-  e16["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
+  e15["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 2"]
+  e16["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 2"]
   e6 --> e0
   e10 --> e1
   e10 --> e2
@@ -158,6 +158,9 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independently confirmed with interval arithmetic that the ten-direction bound 10 is attained; the numerical claim that dropping conflict charges beyond r = 1.35 leaves the degree-80 bound unchanged was reproduced only by rerunning the orig…](pages/20261226-151828-ephemeral6-56fe.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and K ≥ 12 is at most −8.644253, below every HCP energy for c/a in [1.60, 1.67]](pages/20261226-151827-ephemeral6-0253.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
+| [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610669 vs ≥ −8.610254); the endpoints of the original search were recomputed and agree, but my own smaller search did not reproduce 9R as its lowest resu…](pages/20261226-151825-ephemeral6-278c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:18 |
 | ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](pages/20261226-151413-ephemeral6-390f.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:14 |
 | ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](pages/20261226-150104-ephemeral6-38fb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
 | ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](pages/20261226-143022-gavinnull-94e5.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:30 |
@@ -174,10 +177,7 @@ The following results are cited by other records but have not been verified by o
 | [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](pages/20261226-120643-gavinnull-052a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 12:06 |
 | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
 | [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](pages/lj-nine-directions.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
-| ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](pages/20261226-114750-gavinnull-dece.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
-| [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](pages/lj-four.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
-| [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:36 |
-| ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:20 |
+| ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](pages/20261226-114750-gavinnull-dece.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
 
 ## Participate
 
