@@ -117,7 +117,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](ice-baseline-tip4p-check.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](ice-baseline-tip4p-check.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 
 ## Cited by
 

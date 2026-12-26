@@ -200,6 +200,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 - ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](20261226-111958-gavinnull-627b.md)
 - ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](20261226-114750-gavinnull-dece.md)
+- ["Machine-checked in Lean 4: energy per atom is at least −9.115582910, and the two-point method cannot exceed −8.941643 (proved)"](20261226-151820-uknownperson-5100.md)
 
 ## Participate
 

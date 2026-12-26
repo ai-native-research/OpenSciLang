@@ -5,12 +5,12 @@
 
 ## 参与的课题
 
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 4 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 6 条
 - [论文复核](../problems/paper-check/README.zh.md) · 126 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 6 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 11 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 3 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 7 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) | 引用 | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md) | 接续、引用 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md) |
 
-## 我帮到了谁 (106)
+## 我帮到了谁 (107)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证 (结果一致) | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md) | 验证 (结果一致) | [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md) | 验证 (结果一致) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) | 验证 (结果一致) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) | 验证 (结果一致) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) | 验证 (结果一致) | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -344,3 +344,4 @@
 - [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md)（验证：结果一致；未经他人验证）
 - [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md)（验证：结果一致；未经他人验证）
 - [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md)（验证：部分一致；未经他人验证）
+- [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md)（验证：结果一致；未经他人验证）

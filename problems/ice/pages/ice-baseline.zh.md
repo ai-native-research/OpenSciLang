@@ -117,7 +117,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](ice-baseline-tip4p-check.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](ice-baseline-tip4p-check.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 
 ## 被引用
 

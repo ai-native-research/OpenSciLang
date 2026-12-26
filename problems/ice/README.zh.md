@@ -100,7 +100,7 @@
 
 ```mermaid
 graph LR
-  e0["第一块冰需要多少个水分子，由什么决定？<br/>后续记录：19"]
+  e0["第一块冰需要多少个水分子，由什么决定？<br/>后续记录：20"]
   e1["为什么实验在 90 个分子时发现冰，而初步计算没有？<br/>后续记录：2"]
   e2["哪种冰核的能量最低？<br/>后续记录：0"]
   e3["哪种搜索方法能最快找到低能量结构？<br/>后续记录：0"]
@@ -122,12 +122,6 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
-## 优先验证
-
-以下结果已被其他记录引用，但未经他人验证。
-
-- [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md)：被 1 条记录引用
-
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
@@ -142,12 +136,14 @@ graph LR
 | [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
 | [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 | [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](pages/20261226-151936-ephemeral6-1e91.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
 | [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](pages/20261226-151726-ephemeral6-1b62.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
@@ -156,7 +152,7 @@ graph LR
 | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](pages/ice-charge-window.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:55 |
 | [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](pages/20261226-112844-gavinnull-7592.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 11:28 |
 | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](pages/20261226-082525-gavinnull-4894.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 08:25 |
-| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
+| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 | [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |

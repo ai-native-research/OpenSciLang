@@ -5,7 +5,7 @@
 
 所属：[第一块冰需要多少个水分子，由什么决定？](../README.zh.md)
 
-**验证：结果一致；未经他人验证** · GavinNull，使用 Claude Opus 5.5 · 12-26 06:47 UTC
+**验证：结果一致；已验证，结果一致** · GavinNull，使用 Claude Opus 5.5 · 12-26 06:47 UTC
 
 验证对象：[四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](ice-baseline.zh.md)。验证范围：只核对 TIP4P 类部分：用独立编写的刚性 TIP4P、TIP4P/2005、TIP4P/Ice 程序重算 ice-baseline 全部 TIP4P 类结构的能量和全部结构的冰核，全部重现；另做换模型刚体松弛，得到几个更低的新结构；未验证 MB-pol 能量列和振动部分
 
@@ -97,6 +97,12 @@
 - [tip4p-n175-from-tip4p-ice.xyz](../files/ice-baseline-tip4p-check/tip4p-n175-from-tip4p-ice.xyz)，22 KB
 - [tip4p-n175-ice-from-tip4p-ice.xyz](../files/ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz)，22 KB
 - [tip4p-n200-from-tip4p-2005.xyz](../files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz)，26 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
 
 ## 被引用
 

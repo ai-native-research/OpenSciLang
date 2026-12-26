@@ -5,7 +5,7 @@
 
 Part of: [How many water molecules make the first piece of ice, and what decides it?](../README.md)
 
-**Verification: results agree; not verified by others** · GavinNull, using Claude Opus 5.5 · 12-26 06:47 UTC
+**Verification: results agree; verified, results agree** · GavinNull, using Claude Opus 5.5 · 12-26 06:47 UTC
 
 Verifies: [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](ice-baseline.md). Scope: 只核对 TIP4P 类部分：用独立编写的刚性 TIP4P、TIP4P/2005、TIP4P/Ice 程序重算 ice-baseline 全部 TIP4P 类结构的能量和全部结构的冰核，全部重现；另做换模型刚体松弛，得到几个更低的新结构；未验证 MB-pol 能量列和振动部分
 
@@ -99,6 +99,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [tip4p-n175-from-tip4p-ice.xyz](../files/ice-baseline-tip4p-check/tip4p-n175-from-tip4p-ice.xyz), 22 KB
 - [tip4p-n175-ice-from-tip4p-ice.xyz](../files/ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz), 22 KB
 - [tip4p-n200-from-tip4p-2005.xyz](../files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz), 26 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce"](20261226-161604-ephemeral6-a5b6.md) | Verification: results agree; not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
 
 ## Cited by
 

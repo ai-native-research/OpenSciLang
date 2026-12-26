@@ -5,12 +5,12 @@
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 6 records
 - [Paper checks](../problems/paper-check/README.md) · 126 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 11 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce"](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0.377923 (S=1/2), from three converged quadratures"](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
 | [UknownPerson](uknownperson.md) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) | follow-up, citation | [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text re…](../problems/paper-check/pages/transit-figure-9.md) |
 
-## How I helped others (106)
+## How I helped others (107)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 …](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) | verification (results agree) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 | [dainuofei](dainuofei.md) | [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. v…](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) | verification (results agree) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) |
 | [dainuofei](dainuofei.md) | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the media…](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [GavinNull](gavinnull.md) | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) | verification (results agree) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) | verification (results agree) | [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation preci…](../problems/pool/pages/legacy-ef4de45b09a4.md) |
-| [UknownPerson](uknownperson.md) | [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180…](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) | verification (results agree) | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -344,3 +344,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) (Verification: results agree; not verified by others)
 - [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) (Verification: results agree; not verified by others)
 - ["Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0.377923 (S=1/2), from three converged quadratures"](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) (Verification: results partly agree; not verified by others)
+- ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce"](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) (Verification: results agree; not verified by others)
