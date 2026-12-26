@@ -1,0 +1,87 @@
+cpu: INTEL(R) XEON(R) GOLD 6530
+$ search --n 160 --minutes 6.0 --seed 1607001 --start problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-from-tip4p-ice.xyz --core no --out scratch/r2/n160-noice-A-s1.xyz
+0.3 -7790.9634 core 0 start
+0.7 -7799.8967 core 0 surface+bonds 2
+1.0 -7806.3297 core 0 shake 3
+1.4 -7829.3532 core 0 surface+bonds 5
+2.7 -7835.2211 core 1 surface 17
+3.4 -7839.2419 core 1 surface+bonds 21
+3.9 -7843.1058 core 1 surface+bonds 25
+4.4 -7843.1232 core 1 bonds 31
+4.9 -7853.6779 core 0 surface 36
+8.7 -7854.0817 core 1 surface+bonds 81
+10.7 -7856.5552 core 0 surface 106
+11.2 -7869.5609 core 0 surface+bonds 111
+12.1 -7874.8368 core 0 surface+bonds 119
+12.8 -7879.8748 core 0 surface+bonds 126
+13.3 -7881.0299 core 0 surface+bonds 131
+20.3 -7886.9926 core 0 surface+bonds 209
+26.2 -7893.3718 core 0 bonds 254
+360.0 -7893.3718 core 0 end, 3651 steps
+exit 0, 360.9 s
+$ search --n 160 --minutes 6.0 --seed 1607002 --start scratch/r2/n160-noice-A-s1.xyz --core no --out scratch/r2/n160-noice-A-s2.xyz
+0.0 -7893.3718 core 0 start
+68.8 -7893.7599 core 0 bonds 879
+133.4 -7894.0220 core 0 bonds 1682
+154.2 -7895.3818 core 0 bonds 1925
+154.6 -7897.8651 core 0 shake 1929
+335.4 -7901.5377 core 1 surface+bonds 4172
+338.6 -7901.6965 core 1 shake 4212
+339.4 -7904.1532 core 0 bonds 4223
+345.4 -7904.4875 core 0 shake 4303
+352.3 -7905.2246 core 1 shake 4389
+356.4 -7907.8962 core 1 shake 4442
+360.1 -7907.8962 core 1 end, 4493 steps
+exit 0, 361.2 s
+$ search --n 160 --minutes 6.0 --seed 1607101 --start problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-ice-from-tip4p-ice.xyz --core yes --out scratch/r2/n160-ice-A-s1.xyz
+0.2 -7756.5203 core 11 start
+0.6 -7775.9373 core 12 surface+bonds 2
+0.8 -7790.2629 core 13 surface 3
+1.7 -7795.2504 core 13 surface 7
+2.3 -7797.5557 core 12 bonds 11
+4.9 -7803.8004 core 13 shake 35
+5.9 -7803.8290 core 13 surface+bonds 41
+6.4 -7808.1803 core 13 shake 44
+7.2 -7810.8604 core 13 bonds 52
+8.0 -7823.5782 core 12 surface+bonds 59
+8.4 -7832.0121 core 12 surface+bonds 63
+10.6 -7834.7568 core 12 surface 85
+11.6 -7838.2607 core 12 surface+bonds 95
+12.4 -7842.5980 core 12 bonds 101
+25.5 -7846.8951 core 13 surface+bonds 204
+26.0 -7848.8500 core 12 bonds 208
+28.0 -7849.6696 core 13 surface 226
+31.1 -7855.2235 core 11 surface+bonds 257
+53.0 -7858.9983 core 11 surface+bonds 468
+56.5 -7860.0362 core 11 bonds 499
+90.8 -7863.4084 core 11 surface+bonds 784
+91.5 -7864.9755 core 12 surface+bonds 788
+103.6 -7865.2755 core 10 surface+bonds 910
+103.9 -7867.5627 core 10 surface+bonds 913
+139.7 -7868.1146 core 10 shake 1282
+142.3 -7869.9054 core 10 bonds 1299
+144.7 -7871.4830 core 10 bonds 1315
+156.0 -7879.3575 core 12 shake 1439
+157.8 -7880.3527 core 13 shake 1459
+344.6 -7882.2244 core 10 shake 3587
+344.8 -7884.7567 core 10 surface+bonds 3589
+347.4 -7885.3934 core 10 surface+bonds 3620
+356.2 -7885.8227 core 11 bonds 3733
+360.1 -7885.8227 core 11 end, 3778 steps
+exit 0, 361.1 s
+$ search --n 160 --minutes 6.0 --seed 1607102 --start scratch/r2/n160-ice-A-s1.xyz --core yes --out scratch/r2/n160-ice-A-s2.xyz
+0.0 -7885.8227 core 11 start
+2.0 -7886.0331 core 10 bonds 21
+5.2 -7886.2183 core 10 surface+bonds 56
+14.5 -7888.0691 core 11 bonds 165
+20.2 -7889.7930 core 11 shake 235
+23.3 -7893.5813 core 11 bonds 269
+24.4 -7894.2139 core 11 shake 280
+33.1 -7900.4715 core 11 shake 381
+39.9 -7900.8404 core 11 shake 461
+84.6 -7901.7014 core 13 shake 975
+85.0 -7903.6082 core 11 shake 979
+88.3 -7906.0636 core 13 surface+bonds 1014
+210.4 -7907.8114 core 15 bonds 2453
+360.0 -7907.8114 core 15 end, 4189 steps
+exit 0, 360.9 s
