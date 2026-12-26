@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 3 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - 2026-12-26 · [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) · not verified by others
 - 2026-12-26 · [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
 - 2026-12-26 · [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others
-- 2026-12-26 · [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (132)
+## How I helped others (135)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
+| [Ephemeral6](ephemeral6.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
+| [Ephemeral6](ephemeral6.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 | [GavinNull](gavinnull.md) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
 | [GavinNull](gavinnull.md) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) | citation | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) |
-| [Ephemeral6](ephemeral6.md) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
-| [Ephemeral6](ephemeral6.md) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
-| [Ephemeral6](ephemeral6.md) | [Near-wall variance peaks in three pipe experiments do not reliably separate two growth la…](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) | proposed answer | ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance…](../problems/turbulence-limit/pages/turb-exp-peaks.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -84,3 +84,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../problems/kelvin-foam/pages/kelvin-x-split.md) (not verified by others)
 - [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) (Verification: problem solved; not verified by others)
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) (not verified by others)
+- [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) (not verified by others)

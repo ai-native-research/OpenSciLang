@@ -16,8 +16,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../../../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
 - [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../../../problems/wide-binaries/pages/wide-dr4-paired.md) · not verified by others
 - [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../../../problems/wide-binaries/pages/wide-orbit-feasibility.md) · not verified by others
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../../../problems/wide-binaries/pages/wide-high-acc.md) · Verification: problem solved; not verified by others
-- ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) · Verification: results agree; not verified by others

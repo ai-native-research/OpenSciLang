@@ -54,6 +54,7 @@
 - [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](wide-orbit-feasibility.zh.md)
 - [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](wide-dr4-paired.zh.md)
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](wide-dr4-energy.zh.md)
+- [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](wide-rv-bounds.zh.md)
 
 ## 参与
 

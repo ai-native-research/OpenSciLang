@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - 2026-12-26 · [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-all.md) · not verified by others
 - 2026-12-26 · [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
 - 2026-12-26 · [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others
 - 2026-12-26 · [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
-- 2026-12-26 · [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
