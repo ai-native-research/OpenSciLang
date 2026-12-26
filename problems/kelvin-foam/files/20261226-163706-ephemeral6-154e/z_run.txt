@@ -1,0 +1,22 @@
+z general flat optimum S = 5.312246703392949 films 47
+lift test: {"file": "z_flat.json", "cells": 7, "films": 47, "unknowns": 75, "equations": 188, "rank": 74, "null_dim": 1, "planarity_max": 8.881784197001258e-16, "residual_inf": 0.039703787112740585, "residual_rel": 0.0016287688295693657, "mu_min": 3.9735401462696993, "mu_max": 5.029126980441857, "sv_smallest": [0.8563175630364741, 0.7746541836305079, 0.756845497113964, 0.733752617977587, 0.6542423323698211, 8.766544449054165e-16], "aug_rank": 75}
+lsfit start S = 5.3123225050726 vol rel spread 8.9e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+    lsfit it 10 S = 5.312292982113 25s
+    lsfit it 20 S = 5.312292978451 52s
+lsfit start S = 5.312322505073 -> S = 5.312292978450 nit 26 msg Desired error not necessarily achieved due to precision loss. |g|inf 1.8e-07 71s
+lsfit final S = 5.3122929784496 vol rel spread 8.8e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+sym start S = 5.3122929784496 vol rel spread 8.8e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+sym start S = 5.312292978450 -> S = 5.312292978450 nit 1 msg Desired error not necessarily achieved due to precision loss. |g|inf 1.2e-07 11s
+sym final S = 5.3122929784496 vol rel spread 8.8e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+lsfit+rand0 start S = 5.3134087518893 vol rel spread 8.9e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+    lsfit+rand0 it 10 S = 5.312293099117 36s
+    lsfit+rand0 it 20 S = 5.312292978450 68s
+lsfit+rand0 start S = 5.313408751889 -> S = 5.312292978450 nit 22 msg Desired error not necessarily achieved due to precision loss. |g|inf 3.6e-07 83s
+lsfit+rand0 final S = 5.3122929784498 vol rel spread 8.8e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+lsfit+rand1 start S = 5.3167403630121 vol rel spread 6.6e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+    lsfit+rand1 it 10 S = 5.312295874163 35s
+    lsfit+rand1 it 20 S = 5.312292978472 67s
+    lsfit+rand1 it 30 S = 5.312292978450 95s
+lsfit+rand1 start S = 5.316740363012 -> S = 5.312292978450 nit 37 msg Desired error not necessarily achieved due to precision loss. |g|inf 1.8e-07 111s
+lsfit+rand1 final S = 5.3122929784497 vol rel spread 4.4e-16 films 47 cells [(2, 12, 14), (2, 12, 14), (3, 12, 15), (3, 12, 15), (12, 12), (12, 12), (12, 12)]
+BEST z S_pd = 5.312292978450 flat optimum 5.312246703393 gap 4.628e-05
