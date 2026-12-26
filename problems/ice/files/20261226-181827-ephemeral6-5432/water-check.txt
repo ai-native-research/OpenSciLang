@@ -1,0 +1,12 @@
+problems/ice/files/20261226-181827-ephemeral6-5432/tip4p-n150-ice-seed1.xyz: tip4p  n = 150  E = -7410.7673 kJ/mol  per molecule -49.4051  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/20261226-181827-ephemeral6-5432/tip4p-n150-ice-seed2.xyz: tip4p  n = 150  E = -7410.7673 kJ/mol  per molecule -49.4051  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/20261226-181827-ephemeral6-5432/tip4p-n150-ice-seed3.xyz: tip4p  n = 150  E = -7409.7449 kJ/mol  per molecule -49.3983  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/20261226-181827-ephemeral6-5432/tip4p-n150-noice-seed1.xyz: tip4p  n = 150  E = -7423.8908 kJ/mol  per molecule -49.4926  hydrogen bonds 283  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-181827-ephemeral6-5432/tip4p-n150-noice-seed2.xyz: tip4p  n = 150  E = -7425.9298 kJ/mol  per molecule -49.5062  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-181827-ephemeral6-5432/tip4p-n150-noice-seed3.xyz: tip4p  n = 150  E = -7425.7681 kJ/mol  per molecule -49.5051  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-115759-gavinnull-f546/r2/n150-ice-B-s2.xyz: tip4p  n = 150  E = -7406.6114 kJ/mol  per molecule -49.3774  hydrogen bonds 279  Ih 11  Ic 0  largest group 11  ice core: yes
+problems/ice/files/20261226-115759-gavinnull-f546/r2/n150-noice-A-s2.xyz: tip4p  n = 150  E = -7423.7498 kJ/mol  per molecule -49.4917  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n160-ice.xyz: tip4p  n = 160  E = -7940.2468 kJ/mol  per molecule -49.6265  hydrogen bonds 299  Ih 11  Ic 0  largest group 11  ice core: yes
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n140-noice.xyz: tip4p  n = 140  E = -6909.4127 kJ/mol  per molecule -49.3529  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-baseline/n12.xyz: tip4p  n = 12  E = -492.9082 kJ/mol  per molecule -41.0757  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline/n20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no

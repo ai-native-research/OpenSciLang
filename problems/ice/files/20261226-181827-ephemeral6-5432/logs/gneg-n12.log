@@ -1,0 +1,21 @@
+start n12.xyz E relaxed -492.9082
+  round 0 best of 20: -492.8928 (+0.015) ('ring', 4) 0s
+  round 1 best of 20: -492.8928 (+0.015) ('ring', 4) 1s
+  round 2 best of 20: -492.8928 (+0.015) ('ring', 4) 1s
+  round 3 best of 20: -492.8928 (+0.015) ('ring', 4) 1s
+  round 4 best of 20: -492.8928 (+0.015) ('ring', 4) 2s
+  round 5 best of 20: -492.8928 (+0.015) ('ring', 4) 2s
+  round 6 best of 20: -492.8928 (+0.015) ('ring', 4) 3s
+  round 7 best of 20: -492.8928 (+0.015) ('ring', 4) 4s
+  round 8 best of 20: -492.8928 (+0.015) ('ring', 4) 5s
+  round 9 best of 20: -492.8928 (+0.015) ('ring', 4) 6s
+  round 10 best of 20: -492.8928 (+0.015) ('ring', 4) 6s
+  round 11 best of 20: -492.8928 (+0.015) ('ring', 4) 7s
+  round 12 best of 20: -492.8928 (+0.015) ('ring', 4) 7s
+  round 13 best of 20: -492.8928 (+0.015) ('ring', 4) 8s
+  round 14 best of 20: -492.8928 (+0.015) ('ring', 4) 9s
+  round 15 best of 20: -489.6058 (+3.302) ('ring', 8) 10s
+  round 16 best of 20: -492.8928 (+0.015) ('ring', 4) 11s
+  round 17 best of 20: -492.8928 (+0.015) ('ring', 4) 12s
+  round 18 best of 20: -492.8928 (+0.015) ('ring', 4) 13s
+  round 19 best of 20: -492.8928 (+0.015) ('ring', 4) 14s
