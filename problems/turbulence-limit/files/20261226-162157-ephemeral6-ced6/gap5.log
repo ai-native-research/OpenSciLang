@@ -1,0 +1,17 @@
+2q0/y0^2         B:0.45772 C:0.47700 C-FY:0.47181 C-L:0.48131 C-LL:0.48345 D:0.48588 E:0.49019 F:0.49341 G:0.49552
+2q1/y1^2         B:0.48567 C:0.49193 C-FY:0.49064 C-L:0.49388 C-LL:0.49459 D:0.49540 E:0.49682 F:0.49763 G:0.49856
+2q2/y2^2         B:0.48998 C:0.49478 C-FY:0.49379 C-L:0.49645 C-LL:0.49699 D:0.49759 E:0.49860 F:0.49905 G:0.49971
+parab(0,y0,y1)   B:0.50000 C:0.49926 C-FY:0.50000 C-L:0.50000 C-LL:0.50000 D:0.50000 E:0.50000 F:0.49964 G:0.50000
+parab(y0..y2)    B:0.49433 C:0.49808 C-FY:0.49719 C-L:0.49953 C-LL:0.49990 D:0.50032 E:0.50094 F:0.50101 G:0.50134
+lsq(0,y0..y2)    B:0.49561 C:0.49835 C-FY:0.49783 C-L:0.49964 C-LL:0.49993 D:0.50025 E:0.50072 F:0.50070 G:0.50103
+
+col12, col13 vs c0 of parabola through (0,0),(y0,q0),(y1,q1); col13 from profile and from tke (tke lacks the first cell: uses (0,0),(y1,q1),(y2,q2))
+B     col12 fp 0.149518409 rule 0.149518409 d=+4.9e-11 | col13 fp 0.205868513 rule 0.205866750 d=+1.8e-06 | same rule on rows 2-3 of profile 0.206758 tke 0.206758
+C     col12 fp 0.170002839 rule 0.170256071 d=-2.5e-04 | col13 fp 0.239301028 rule 0.239886704 d=-5.9e-04 | same rule on rows 2-3 of profile 0.238607 tke 0.238121
+C-FY  col12 fp 0.172701557 rule 0.172701557 d=+6.9e-11 | col13 fp 0.243667672 rule 0.243667309 d=+3.6e-07 | same rule on rows 2-3 of profile 0.244345
+C-L   col12 fp 0.170896424 rule 0.170896424 d=-5.6e-11 | col13 fp 0.240537302 rule 0.240535056 d=+2.2e-06 | same rule on rows 2-3 of profile 0.238937
+C-LL  col12 fp 0.171122427 rule 0.171122427 d=-1.2e-11 | col13 fp 0.240854550 rule 0.240852306 d=+2.2e-06 | same rule on rows 2-3 of profile 0.239085
+D     col12 fp 0.182297843 rule 0.182297843 d=+1.3e-10 | col13 fp 0.257350765 rule 0.257348343 d=+2.4e-06 | same rule on rows 2-3 of profile 0.255251 tke 0.255476
+E     col12 fp 0.191095276 rule 0.191095276 d=-6.0e-11 | col13 fp 0.269242469 rule 0.269239846 d=+2.6e-06 | same rule on rows 2-3 of profile 0.266735 tke 0.267259
+F     col12 fp 0.200684009 rule 0.200828483 d=-1.4e-04 | col13 fp 0.282660032 rule 0.282916469 d=-2.6e-04 | same rule on rows 2-3 of profile 0.280077 tke 0.279528
+G     col12 fp 0.209448908 rule 0.209448908 d=+1.5e-11 | col13 fp 0.294530111 rule 0.294528017 d=+2.1e-06 | same rule on rows 2-3 of profile 0.291914 tke 0.291915

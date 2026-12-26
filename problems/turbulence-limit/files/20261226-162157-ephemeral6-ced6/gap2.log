@@ -1,0 +1,46 @@
+== (1) Uniform rescaling test: implied u_tau^2 factor per quantity, fp/profile
+B     uz2 1.000000 ut2 1.000000 ur2 1.000342 uzur 1.000392 sqrt(pp) 1.000000
+C     uz2 1.000621 ut2 0.993698 ur2 0.994820 uzur 1.000231 sqrt(pp) 0.991132
+C-FY  uz2 1.000000 ut2 1.000000 ur2 1.000024 uzur 1.000040 sqrt(pp) 1.000000
+C-L   uz2 1.000000 ut2 1.000000 ur2 1.000072 uzur 1.000139 sqrt(pp) 1.000000
+C-LL  uz2 1.000000 ut2 1.000000 ur2 1.000072 uzur 1.000137 sqrt(pp) 1.000000
+D     uz2 1.000000 ut2 1.000000 ur2 1.000046 uzur 1.000066 sqrt(pp) 1.000000
+E     uz2 1.000000 ut2 1.000000 ur2 1.000029 uzur 1.000028 sqrt(pp) 1.000000
+F     uz2 0.999253 ut2 0.995298 ur2 0.998855 uzur 0.999867 sqrt(pp) 0.997683
+G     uz2 1.000000 ut2 1.000000 ur2 1.000000 uzur 1.000004 sqrt(pp) 1.000000
+
+== (1b) Re_tau implied by the profile: 1-(uzur+dU/dy+) = y+/Re_tau, fit on 0.2<y/R<0.8
+B     Re_fp=495.598 Re_implied=495.473 ratio=0.99975
+C     Re_fp=1132.222 Re_implied=1131.135 ratio=0.99904
+C-FY  Re_fp=1133.009 Re_implied=1132.329 ratio=0.99940
+C-L   Re_fp=1132.258 Re_implied=1132.328 ratio=1.00006
+C-LL  Re_fp=1131.007 Re_implied=1130.132 ratio=0.99923
+D     Re_fp=1971.979 Re_implied=1971.897 ratio=0.99996
+E     Re_fp=3027.297 Re_implied=3037.329 ratio=1.00331
+F     Re_fp=6007.858 Re_implied=5978.708 ratio=0.99515
+G     Re_fp=12054.573 Re_implied=12126.717 ratio=1.00598
+
+== (2) Alternative profile sets
+legacy C: uz2 peak 7.995139 at 14.659; ut2 2.152653 | flowprop 7.977727 at 14.648, ut2 2.168809
+legacy F: uz2 peak 9.109840 at 15.140; ut2 2.765426 | flowprop 9.085231 at 15.058, ut2 2.775495
+legacy B: uz2 peak 7.398654 at 14.344; ut2 1.782087 | flowprop 7.423427 at 14.482, ut2 1.797989
+legacy D: uz2 peak 8.397132 at 14.794; ut2 2.366433 | flowprop 8.386721 at 14.784, ut2 2.389191
+legacy E: uz2 peak 8.684977 at 14.873; ut2 2.523972 | flowprop 8.699682 at 14.916, ut2 2.543486
+tke B: max rel |k_tke-k_prof|=1.26e-04; max rel y+ shift=4.52e-07; prod peak tke=0.235907 at 11.609 | fp col8=0.238655 at 10.709 | 495.6
+tke C: max rel |k_tke-k_prof|=3.60e-02; max rel y+ shift=6.19e-04; prod peak tke=0.243360 at 11.304 | fp col8=0.244956 at 10.478 | 1132.2
+tke D: max rel |k_tke-k_prof|=1.48e-02; max rel y+ shift=1.48e-03; prod peak tke=0.245498 at 11.215 | fp col8=0.247011 at 10.377 | 1969.1
+tke E: max rel |k_tke-k_prof|=2.29e-02; max rel y+ shift=3.38e-04; prod peak tke=0.246276 at 11.201 | fp col8=0.247732 at 10.279 | 3028.3
+tke F: max rel |k_tke-k_prof|=3.45e-02; max rel y+ shift=1.93e-03; prod peak tke=0.247233 at 11.155 | fp col8=0.248692 at 10.247 | 6023.9
+tke G: max rel |k_tke-k_prof|=1.08e-04; max rel y+ shift=4.85e-07; prod peak tke=0.247799 at 11.103 | fp col8=0.249113 at 10.200 | 12054.6
+
+== (3) Peak-rule variants on uz2 (fp - variant)
+case       grid max        3pt lin        3pt log   5pt lsq quad    5pt quartic   cubic spline   drop wall pt
+B         +3.86e-03      -2.16e-10      +2.39e-03      -8.00e-03      +2.77e-03      +2.76e-03      -2.16e-10
+C         +8.95e-03      +4.95e-03      +7.36e-03      -4.30e-03      +7.89e-03      +7.86e-03      +4.95e-03
+C-FY      +7.84e-03      -2.82e-10      +1.51e-03      -5.77e-03      +1.90e-03      +1.87e-03      -2.82e-10
+C-L       +3.62e-03      -2.64e-10      +2.27e-03      -8.84e-03      +2.76e-03      +2.73e-03      -2.64e-10
+C-LL      +3.58e-03      +4.25e-10      +2.26e-03      -8.83e-03      +2.74e-03      +2.71e-03      +4.25e-10
+D         +7.32e-03      +1.35e-11      +3.39e-03      -1.29e-02      +4.31e-03      +4.23e-03      +1.35e-11
+E         +3.11e-03      +3.29e-10      +2.06e-03      -9.39e-03      +2.59e-03      +2.55e-03      +3.29e-10
+F         +2.59e-03      -6.79e-03      -2.93e-03      -2.25e-02      -1.65e-03      -1.79e-03      -6.79e-03
+G         +1.53e-02      -5.63e-10      +4.34e-03      -1.78e-02      +5.90e-03      +5.71e-03      -5.63e-10
