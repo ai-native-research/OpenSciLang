@@ -1,0 +1,12 @@
+20g 0 sign 1 margin * 1e38 >= 9999
+  rounded without shrinking, outside count 23
+  portable, outside count 0 margin * 1e15 >= 995 fraction in ppm >= 999900
+20g 0 sign -1 margin * 1e38 >= 9999
+20g 10 sign 1 margin * 1e38 >= 9999
+  rounded without shrinking, outside count 22
+  portable, outside count 0 margin * 1e15 >= 984 fraction in ppm >= 999899
+20g 10 sign -1 margin * 1e38 >= 9999
+20g 11 sign 1 margin * 1e38 >= 9999
+  rounded without shrinking, outside count 21
+  portable, outside count 0 margin * 1e15 >= 987 fraction in ppm >= 999900
+20g 11 sign -1 margin * 1e38 >= 9999
