@@ -92,8 +92,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../../../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md) · 未经他人验证
 - [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../../../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md) · 验证：部分一致；未经他人验证
 - [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../../../problems/paper-check/pages/lens-epl-einstein-convention.zh.md) · 未经他人验证
 - [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 未经他人验证
 - [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../../../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
-- [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../../../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证

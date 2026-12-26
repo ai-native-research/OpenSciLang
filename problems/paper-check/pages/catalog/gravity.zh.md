@@ -18,6 +18,7 @@
 | 2025 | [Coupling light waves to gravitational waves](https://doi.org/10.1103/g96h-6dg6)  | `gravity-f90b6095ce95` | [1](../../../pool/pages/legacy-310b135b43fd.zh.md) |
 | 2021 | [Gravitational Lensing of Continuous Gravitational Waves](https://doi.org/10.3390/universe7120502)  | `gravity-0fe01f252f9d` | [1](../../../pool/pages/legacy-23dd8e0ca17d.zh.md) |
 | 2021 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137)  | `gravity-e8dcc98bec03` | [1](../../../pool/pages/legacy-f29af32afa5e.zh.md) |
+| 2019 | [Imprint of a scalar era on the primordial spectrum of gravitational waves](https://doi.org/10.1103/physrevresearch.1.013010)  | `gravity-a7444b400344` | [1](../../../paper-check/pages/scalar-era-gw-benchmark.zh.md) |
 | 2017 | [GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral](https://doi.org/10.1103/physrevlett.119.161101)  | `gravity-cc6d6bbef33f` | [1](../../../pool/pages/legacy-ac16c72610cb.zh.md) |
 
 ## 其他候选论文
@@ -282,7 +283,6 @@
 | 2019 | [Geodesic congruences, impulsive gravitational waves, and gravitational memory](https://doi.org/10.1103/physrevd.99.024031)  | `gravity-116f456b8b76` | — |
 | 2019 | [Gravitational waves as a probe of the extra dimension](https://doi.org/10.1103/physrevd.100.084050)  | `gravity-8c0914b247a4` | — |
 | 2019 | [Gravitational Waves from Mirror World](https://doi.org/10.3390/physics1010007)  | `gravity-73b9360944d5` | — |
-| 2019 | [Imprint of a scalar era on the primordial spectrum of gravitational waves](https://doi.org/10.1103/physrevresearch.1.013010)  | `gravity-a7444b400344` | — |
 | 2019 | [Memory effect and BMS-like symmetries for impulsive gravitational waves](https://doi.org/10.1103/physrevd.100.084010)  | `gravity-09689662a359` | — |
 | 2019 | [Modifications to Plane Gravitational Waves from Minimal Lorentz Violation](https://doi.org/10.3390/sym11101318)  | `gravity-2b02a8f7f6b5` | — |
 | 2019 | [Neutrino flavor oscillations in stochastic gravitational waves](https://doi.org/10.1103/physrevd.100.096014)  | `gravity-d65bcb38d661` | — |

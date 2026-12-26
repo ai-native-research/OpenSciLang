@@ -92,8 +92,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../../../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
 - [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../../../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 - [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../../../problems/paper-check/pages/lens-epl-einstein-convention.md) · not verified by others
 - [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
 - [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../../../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others
-- [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../../../problems/paper-check/pages/drought-pakistan-tau-typo.md) · not verified by others

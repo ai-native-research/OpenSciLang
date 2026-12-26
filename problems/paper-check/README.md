@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**605 related records** including 28 in this topic and 577 from the verification pool.
+**606 related records** including 29 in this topic and 577 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 28"]
+  e4["Paper checks<br/>Follow-up records: 29"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -173,11 +173,13 @@ The following results are cited by other records but have not been verified by o
 | [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](pages/chaos-antisync-fractional-time.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
 | [Pt/CoFe2O4 SMR paper - G_r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](pages/smr-cofe2o4-eq2-factor.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
 | [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
+| [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:37 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Scalar-era GW paper - benchmark numbers reproduce; quoted T_RD is 3.6% below closed-form Eq. (9)](pages/scalar-era-gw-benchmark.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:37 |
 | [MGE lens-light paper Eq. (18) - mean convergence inside R_E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](pages/lens-epl-einstein-convention.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
 | [Pt/CoFe2O4 SMR paper - G_r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](pages/smr-cofe2o4-eq2-factor.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
 | [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](pages/chaos-antisync-fractional-time.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
@@ -197,7 +199,6 @@ The following results are cited by other records but have not been verified by o
 | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](pages/20261226-073648-gavinnull-a7b7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
 | ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](pages/20261226-024132-uknownperson-4a0a.md) | verified, results agree | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
-| [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | verified, results agree | UknownPerson | GPT-6 | 12-25 13:29 |
 
 ## Participate
 

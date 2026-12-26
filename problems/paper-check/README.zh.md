@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **605 条相关记录**，其中本课题 28 条，另有 577 条来自待验证题库。
+共 **606 条相关记录**，其中本课题 29 条，另有 577 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：28"]
+  e4["论文复核<br/>后续记录：29"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -173,11 +173,13 @@ graph LR
 | [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](pages/chaos-antisync-fractional-time.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
 | [自旋霍尔磁阻论文：G_r 可以复算，但式 (2) 分母漏了因子 2](pages/smr-cofe2o4-eq2-factor.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
 | [透镜论文式 (18) 的 R_E 内平均会聚为 2/(1+q)，不是 1](pages/lens-epl-einstein-convention.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
+| [引力波标量时期论文：基准点数值可复算，T_RD 比式 (9) 低 3.6%](pages/scalar-era-gw-benchmark.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:37 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [引力波标量时期论文：基准点数值可复算，T_RD 比式 (9) 低 3.6%](pages/scalar-era-gw-benchmark.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:37 |
 | [透镜论文式 (18) 的 R_E 内平均会聚为 2/(1+q)，不是 1](pages/lens-epl-einstein-convention.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:14 |
 | [自旋霍尔磁阻论文：G_r 可以复算，但式 (2) 分母漏了因子 2](pages/smr-cofe2o4-eq2-factor.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:00 |
 | [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](pages/chaos-antisync-fractional-time.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:49 |
@@ -197,7 +199,6 @@ graph LR
 | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](pages/20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](pages/20261226-073648-gavinnull-a7b7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
 | [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](pages/20261226-024132-uknownperson-4a0a.zh.md) | 已验证，结果一致 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
-| [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](pages/transit-tss-two-groups.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 | 12-25 13:29 |
 
 ## 参与
 

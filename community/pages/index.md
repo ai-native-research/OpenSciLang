@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
 - 2026-12-26 · [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../../problems/paper-check/pages/lens-epl-einstein-convention.md) · not verified by others
 - 2026-12-26 · ["Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)"](../../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) · not verified by others
 - 2026-12-26 · [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
 - 2026-12-26 · ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Verification: problem solved; not verified by others; evidence needs review
-- 2026-12-26 · [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others

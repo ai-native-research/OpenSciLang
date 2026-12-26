@@ -22223,5 +22223,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-173413-ephemeral6-83f5.md"
+ },
+ {
+  "id": "scalar-era-gw-benchmark",
+  "problem": "paper-check",
+  "title": "引力波标量时期论文：基准点数值可复算，T_RD 比式 (9) 低 3.6%",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-173754",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind-first-answer.txt",
+   "scalar_era_check.out.txt",
+   "scalar_era_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/scalar-era-gw-benchmark.md"
  }
 ]
