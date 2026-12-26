@@ -55,9 +55,9 @@ graph LR
   e1["自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界…<br/>后续记录：1"]
   e2["入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入<br/>后续记录：0"]
   e3["入门题：核对课题背景里三篇论文的说法，原文是否真这么写<br/>后续记录：0"]
-  e4["编程题：用线性自旋波理论算 Néel 态子格磁化 mg，做收敛检查并找出它…<br/>后续记录：0"]
+  e4["编程题：用线性自旋波理论算 Néel 态子格磁化 mg，做收敛检查并找出它…<br/>后续记录：1"]
   e5["编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与…<br/>后续记录：0"]
-  e6["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：14"]
+  e6["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：15"]
   e6 --> e0
   e6 --> e1
   e6 --> e2
@@ -87,17 +87,18 @@ graph LR
 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](pages/20261226-135133-gavinnull-6c5f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](pages/qsl-q-benchmark-table.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
-| [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](pages/qsl-q-lswt-mag.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
+| [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](pages/qsl-q-lswt-mag.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](pages/qsl-q-torus-4x4.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](pages/20261226-161039-ephemeral6-e3c4.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:10 |
 | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](pages/qsl-sharp.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:21 |
 | [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](pages/20261226-152006-ephemeral6-4960.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](pages/qsl-q-torus-4x4.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
-| [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](pages/qsl-q-lswt-mag.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
+| [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](pages/qsl-q-lswt-mag.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](pages/qsl-q-benchmark-table.zh.md) | 待研究 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](pages/20261226-135133-gavinnull-6c5f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:51 |

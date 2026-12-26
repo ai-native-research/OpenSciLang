@@ -19552,7 +19552,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -21023,5 +21023,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-161015-ephemeral6-78b2.md"
+ },
+ {
+  "id": "20261226-161039-ephemeral6-e3c4",
+  "problem": "quantum-spin-liquid",
+  "title": "线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "\"Claude Opus 5.5 (Claude Code, claude-opus-5-5)\"",
+  "decided": "ai",
+  "at": "20261226-161039",
+  "up": "qsl-q-lswt-mag",
+  "uses": [],
+  "about": "qsl-q-lswt-mag",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra.out",
+   "extra.py",
+   "lswt.py",
+   "realspace.out",
+   "realspace.py",
+   "scan.out",
+   "scan.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  }
 ]

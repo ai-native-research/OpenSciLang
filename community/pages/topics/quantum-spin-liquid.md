@@ -10,14 +10,14 @@ These notes summarise the cited records. Verification status follows community c
 ## Open calls and checks
 
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refer…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · open
-- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · open
+- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
 - ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
 - ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](../../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · open
 
 ## Recent records
 
+- ["Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0.377923 (S=1/2), from three converged quadratures"](../../../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) · Verification: results partly agree; not verified by others
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../../../problems/quantum-spin-liquid/pages/qsl-sharp.md) · not verified by others
 - ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrappi…](../../../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.md) · Verification: results agree; not verified by others
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refer…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · open
-- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · open
-- ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · in progress
