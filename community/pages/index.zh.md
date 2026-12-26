@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 未经他人验证
 - 2026-12-26 · [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - 2026-12-26 · [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
 - 2026-12-26 · [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - 2026-12-26 · [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
 - 2026-12-26 · [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 验证：解决了该问题；未经他人验证
-- 2026-12-26 · [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md) · 未经他人验证

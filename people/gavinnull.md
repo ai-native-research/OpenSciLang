@@ -5,13 +5,13 @@
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 11 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 21 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 4 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 19 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 4 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 10 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [Paper checks](../problems/paper-check/README.md) · 86 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only in 眔 as printed, but not under the main-text reading of 6849"](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · verified, results agree
+- 2026-12-26 · ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)"](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) · not verified by others
 - 2026-12-26 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
-- 2026-12-26 · [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 …](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) | verification (results agree) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
 
-## How I helped others (106)
+## How I helped others (109)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only…](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) | verification (results agree) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) |
 | [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | follow-up | [Which combinations of models complement each other?](../problems/ai-collaboration/pages/ai-models.md) |
 | [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
 | [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | citation | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) |
-| [UknownPerson](uknownperson.md) | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) | verification (results agree) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) |
-| [UknownPerson](uknownperson.md) | ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checke…](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) | follow-up, citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
+| [UknownPerson](uknownperson.md) | ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with in…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) | follow-up, citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -225,6 +225,9 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) (Verification: results agree; not verified by others); follow-up research by others: [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md)
 - ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) (verified, conclusions differ)
 - [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) (Verification: results agree; not verified by others)
+- ["Independent check (proved): the per-step spacing threshold for alternating ideal-vacancy triangular layers is indeed the ABC-ABAB equal-energy point; Theorem 2 constants and counterexamples also reproduce"](../problems/crystals/pages/20261226-142932-gavinnull-bcb5.md) (Verification: results agree; not verified by others)
 - ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) (verified, conclusions differ)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) (Verification: results agree; not verified by others); follow-up research by others: ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../problems/turbulence-limit/pages/turb-flowprop-gap.md), ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../problems/turbulence-limit/pages/turb-cs-test.md)
+- ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)"](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) (not verified by others)
 - ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) (verified, results agree)
+- ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only in 眔 as printed, but not under the main-text reading of 6849"](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) (Verification: results agree; not verified by others)

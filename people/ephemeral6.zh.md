@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 129 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
-- [论文复核](../problems/paper-check/README.zh.md) · 128 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 9 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 9 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 未经他人验证
 - 2026-12-26 · [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - 2026-12-26 · [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
 - 2026-12-26 · [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
 - 2026-12-26 · [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 验证：解决了该问题；未经他人验证
-- 2026-12-26 · [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -351,3 +351,4 @@
 - [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md)（未经他人验证）
 - [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md)（未经他人验证）
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)（验证：解决了该问题；未经他人验证，依据待复查）
+- [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md)（未经他人验证）

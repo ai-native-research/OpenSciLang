@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -19285,6 +19285,31 @@
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
+  "id": "20261226-142932-gavinnull-bcb5",
+  "problem": "crystals",
+  "title": "独立复核：逐层间距门槛确为 ABC 与 ABAB 等能点 0.56180723（成立）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-142932",
+  "up": "crystal-cells",
+  "uses": [],
+  "about": "lj-stacking-threshold",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cert.py",
+   "cert.txt",
+   "ljf.py",
+   "search.py",
+   "search.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-142932-gavinnull-bcb5.md"
+ },
+ {
   "id": "20261226-143022-gavinnull-94e5",
   "problem": "crystals",
   "title": "两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证",
@@ -19352,6 +19377,72 @@
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
+  "id": "20261226-143305-gavinnull-9e1c",
+  "problem": "crystals",
+  "title": "两点法上限 −8.878496067952 已由 Lean 4 完整检查（已证明，限 Fourier 变换非负可积的 H）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-143305",
+  "up": "crystal-dual-rescale",
+  "uses": [
+   "crystal-dual-rescale",
+   "crystal-two-point-limit"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "LICENSE-lennard-jones-stability-lean.txt",
+   "build.log",
+   "gen_data.py",
+   "lean/LJCeiling.lean",
+   "lean/LJCeiling/Analytic.lean",
+   "lean/LJCeiling/AnalyticA.lean",
+   "lean/LJCeiling/AnalyticB.lean",
+   "lean/LJCeiling/AnalyticC.lean",
+   "lean/LJCeiling/BallSound.lean",
+   "lean/LJCeiling/Checks.lean",
+   "lean/LJCeiling/Chunk_000_004.lean",
+   "lean/LJCeiling/Chunk_004_008.lean",
+   "lean/LJCeiling/Chunk_008_012.lean",
+   "lean/LJCeiling/Chunk_012_016.lean",
+   "lean/LJCeiling/Chunk_016_032.lean",
+   "lean/LJCeiling/Chunk_032_048.lean",
+   "lean/LJCeiling/Chunk_048_064.lean",
+   "lean/LJCeiling/Chunk_064_080.lean",
+   "lean/LJCeiling/Chunk_080_096.lean",
+   "lean/LJCeiling/Chunk_096_112.lean",
+   "lean/LJCeiling/Chunk_112_128.lean",
+   "lean/LJCeiling/Chunk_128_144.lean",
+   "lean/LJCeiling/Chunk_144_160.lean",
+   "lean/LJCeiling/Chunk_160_176.lean",
+   "lean/LJCeiling/Chunk_176_192.lean",
+   "lean/LJCeiling/Chunk_192_208.lean",
+   "lean/LJCeiling/Chunk_208_224.lean",
+   "lean/LJCeiling/Chunk_224_240.lean",
+   "lean/LJCeiling/Chunk_240_256.lean",
+   "lean/LJCeiling/Chunks.lean",
+   "lean/LJCeiling/Comp.lean",
+   "lean/LJCeiling/Control.lean",
+   "lean/LJCeiling/Data.lean",
+   "lean/LJCeiling/Defs.lean",
+   "lean/LJCeiling/Energy.lean",
+   "lean/LJCeiling/Interp.lean",
+   "lean/LJCeiling/Main.lean",
+   "lean/LJCeiling/Main1.lean",
+   "lean/LJCeiling/Scale.lean",
+   "lean/LJCeiling/Sound.lean",
+   "lean/lake-manifest.json",
+   "lean/lakefile.toml",
+   "lean/lean-toolchain"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-143305-gavinnull-9e1c.md"
+ },
+ {
   "id": "20261226-143646-gavinnull-7af1",
   "problem": "ai-collaboration",
   "title": "难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补",
@@ -19378,6 +19469,29 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/20261226-143646-gavinnull-7af1.md"
+ },
+ {
+  "id": "20261226-144514-gavinnull-50e1",
+  "problem": "oracle-bones",
+  "title": "复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-144514",
+  "up": "20261226-122413-gavinnull-7de1",
+  "uses": [],
+  "about": "rong-pairs",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "pairs-output.txt",
+   "pairs.py",
+   "rows.tsv"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-144514-gavinnull-50e1.md"
  },
  {
   "id": "bowdoin-timing",
@@ -21523,5 +21637,28 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261226-165712-ephemeral6-2a0b.md"
+ },
+ {
+  "id": "smr-cofe2o4-eq2-factor",
+  "problem": "paper-check",
+  "title": "自旋霍尔磁阻论文：G_r 可以复算，但式 (2) 分母漏了因子 2",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-170034",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind-first-answer.txt",
+   "smr_gr.out.txt",
+   "smr_gr.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/smr-cofe2o4-eq2-factor.md"
  }
 ]

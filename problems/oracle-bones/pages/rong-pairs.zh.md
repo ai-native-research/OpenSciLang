@@ -126,6 +126,7 @@ python3 problems/oracle-bones/files/rong-pairs/check.py --data data.json --pictu
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对](20261226-144514-gavinnull-50e1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 14:45 |
 | [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](20261226-150653-ephemeral6-02c3.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 
 ## 参与

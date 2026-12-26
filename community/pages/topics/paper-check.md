@@ -91,8 +91,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
 - [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../../../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others
 - [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../../../problems/paper-check/pages/drought-pakistan-tau-typo.md) · not verified by others
 - [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../../../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) · Verification: results agree; not verified by others
 - [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a soluti…](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
-- ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open

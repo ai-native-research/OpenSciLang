@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 129 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
-- [Paper checks](../problems/paper-check/README.md) · 128 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 9 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
 - 2026-12-26 · ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Verification: problem solved; not verified by others; evidence needs review
 - 2026-12-26 · [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others
 - 2026-12-26 · [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../problems/paper-check/pages/drought-pakistan-tau-typo.md) · not verified by others
 - 2026-12-26 · [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Verification: problem solved; not verified by others
-- 2026-12-26 · [yo5h3 and tq26t never share a piece and come from different collections, but both sit in the Heji 8000s band where place-like characters cluster](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -351,3 +351,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../problems/paper-check/pages/drought-pakistan-tau-typo.md) (not verified by others)
 - [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../problems/paper-check/pages/chaos-antisync-fractional-time.md) (not verified by others)
 - ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) (Verification: problem solved; not verified by others; evidence needs review)
+- [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) (not verified by others)

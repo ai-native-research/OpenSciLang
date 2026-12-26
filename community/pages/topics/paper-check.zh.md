@@ -91,8 +91,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 未经他人验证
 - [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../../../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
 - [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../../../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
 - [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../../../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) · 验证：结果一致；未经他人验证
-- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究

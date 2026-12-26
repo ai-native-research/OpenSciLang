@@ -115,6 +115,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](20261226-100502-gavinnull-4590.md)
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 - ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](20261226-143022-gavinnull-94e5.md)
+- ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)"](20261226-143305-gavinnull-9e1c.md)
 - ["Partial check: the paper proof that the two-point dual ceiling holds for every positive-definite H checks out, and the three ceilings recompute; the Lean part was not rebuilt"](20261226-152217-ephemeral6-bff3.md)
 
 ## Participate

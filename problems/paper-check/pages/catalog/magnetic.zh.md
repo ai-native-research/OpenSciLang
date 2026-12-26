@@ -17,6 +17,7 @@
 |---|---|---|---|
 | 2020 | [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430)  | `magnetic-48f593b44581` | [1](../../../pool/pages/legacy-b0867ae5aee7.zh.md) |
 | 2018 | [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302)  | `magnetic-6b1ee5c456cc` | [1](../../../pool/pages/legacy-9a403026a657.zh.md) |
+| 2017 | [Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy](https://doi.org/10.1063/1.4978582)  | `magnetic-24446d1451ee` | [1](../../../paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) |
 
 ## 其他候选论文
 
@@ -198,7 +199,6 @@
 | 2017 | [Perpendicular magnetic anisotropy in Mn2VIn (001) films: An ab initio study](https://doi.org/10.1063/1.5007211)  | `magnetic-e755f1586d6d` | — |
 | 2017 | [Probing the temperature-dependent magnetic anisotropy and longitudinal spin Seebeck effect in Y3Fe5O12](https://doi.org/10.1063/1.4973948)  | `magnetic-e75c5e6a7dc3` | — |
 | 2017 | [Representation of microstructural features and magnetic anisotropy of electrical steels in an energy-based vector hysteresis model](https://doi.org/10.1063/1.4994199)  | `magnetic-fcc47679e59c` | — |
-| 2017 | [Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy](https://doi.org/10.1063/1.4978582)  | `magnetic-24446d1451ee` | — |
 | 2017 | [Strong perpendicular magnetic anisotropy energy density at Fe alloy/HfO2 interfaces](https://doi.org/10.1063/1.4983170)  | `magnetic-06af4ab115d0` | — |
 | 2017 | [The effect of annealing temperature on the magnetic anisotropy in Co ultrathin film on MgO(001) substrate](https://doi.org/10.1063/1.4978405)  | `magnetic-a94c7395f5e0` | — |
 | 2017 | [The evolution of in-plane magnetic anisotropy in CoFeB/GaAs(001) films annealed at different temperatures](https://doi.org/10.1063/1.5004512)  | `magnetic-589b32ea6e0a` | — |
