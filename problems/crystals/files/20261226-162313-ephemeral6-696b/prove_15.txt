@@ -1,0 +1,10 @@
+x* in (0.666479002387777, 0.666479002587777)
+e* >= lower end: [-8.61107045937138560533026101497, -8.61107045937138560533026101497]
+e* bracket width = 4.137091632972223e-19
+P(X0) = [-8.611070459371385604916874413, -8.611070459371385604916551852]
+P'' >= 30.080183 on [0.60,0.73] (130 pieces)
+core [0.6, 0.73] has P'' >= 2c = 30.0
+inequality with c = 15 (15.0), tau = 1/20: PROVED on [0.60,0.73]; 80 boxes, max depth 0, 7 P evaluations
+c = 21 FAILS at x ~ 0.717052386344900: P - e* <= 5.000000000000000e-02 < min(tau, c (x-x*)^2) with (x-x*)^2 >= 2.557667144645227e-03
+hence every admissible c is <= (P-e*)_up/((x-x*)^2)_low = 19.549064507741 (exact rational, rounded)
+right tau-crossing ~ 0.717052386344900; time 128s
