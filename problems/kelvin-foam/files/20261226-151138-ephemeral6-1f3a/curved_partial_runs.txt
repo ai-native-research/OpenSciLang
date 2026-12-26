@@ -1,0 +1,56 @@
+kelvin flat check: max|V-V0|=3.91e-14 conv=-1 orient=1 S_flat=5.3147397000
+  m=2 outer=0 S=5.3025712264 maxrelVerr=1.74e-03 nit=681 |g|=1.1e-06
+  m=2 outer=1 S=5.3087447792 maxrelVerr=1.01e-06 nit=518 |g|=4.0e-06
+  m=2 outer=2 S=5.3087411836 maxrelVerr=3.39e-09 nit=52 |g|=6.7e-06
+  m=2 outer=3 S=5.3087411943 maxrelVerr=1.27e-09 nit=2 |g|=2.1e-06
+  m=2 outer=4 S=5.3087411943 maxrelVerr=1.27e-09 nit=0 |g|=3.8e-06
+  m=2 outer=5 S=5.3087411943 maxrelVerr=1.27e-09 nit=1 |g|=8.3e-06
+  m=2 outer=6 S=5.3087411856 maxrelVerr=2.36e-09 nit=2 |g|=2.3e-06
+  m=2 outer=7 S=5.3087411924 maxrelVerr=4.86e-10 nit=1 |g|=1.5e-06
+  m=2 outer=8 S=5.3087411863 maxrelVerr=1.36e-09 nit=1 |g|=6.7e-06
+  m=2 outer=9 S=5.3087411943 maxrelVerr=2.01e-09 nit=2 |g|=1.5e-06
+  m=2 outer=10 S=5.3087411892 maxrelVerr=1.11e-09 nit=1 |g|=1.3e-06
+  m=2 outer=11 S=5.3087411911 maxrelVerr=8.82e-10 nit=1 |g|=1.5e-06
+RESULT {"name": "kelvin", "m": 2, "S": 5.308741190862887, "ntri": 288, "Vrelspread": 1.6411941804556086e-09, "cosmin": 0.9980855625682461, "lattice": [[3.999998467346244, 0.0, 0.0], [-7.526676515886361e-08, 4.000000539760468, 0.0], [7.112029284657848e-07, -4.233639806404648e-08, 4.000000993141327]], "sec": 3.3}
+kelvin flat check: max|V-V0|=3.91e-14 conv=-1 orient=1 S_flat=5.3147397000
+  m=4 outer=0 S=5.3007081821 maxrelVerr=1.74e-03 nit=13023 |g|=4.4e-05
+  m=4 outer=1 S=5.3068773457 maxrelVerr=1.01e-06 nit=11622 |g|=1.1e-05
+  m=4 outer=2 S=5.3068737904 maxrelVerr=2.76e-09 nit=1998 |g|=1.3e-05
+  m=4 outer=3 S=5.3068737736 maxrelVerr=3.44e-09 nit=146 |g|=4.3e-06
+  m=4 outer=4 S=5.3068737837 maxrelVerr=9.22e-10 nit=2 |g|=9.7e-07
+  m=4 outer=5 S=5.3068737804 maxrelVerr=4.52e-10 nit=1 |g|=1.6e-06
+  m=4 outer=6 S=5.3068737830 maxrelVerr=6.61e-10 nit=1 |g|=1.9e-06
+  m=4 outer=7 S=5.3068737830 maxrelVerr=6.61e-10 nit=0 |g|=4.9e-06
+  m=4 outer=8 S=5.3068737783 maxrelVerr=1.32e-09 nit=1 |g|=1.2e-06
+  m=4 outer=9 S=5.3068737789 maxrelVerr=1.05e-09 nit=1 |g|=5.5e-06
+  m=4 outer=10 S=5.3068737802 maxrelVerr=4.86e-10 nit=1 |g|=7.4e-06
+  m=4 outer=11 S=5.3068737850 maxrelVerr=1.61e-09 nit=1 |g|=8.6e-07
+RESULT {"name": "kelvin", "m": 4, "S": 5.306873781154384, "ntri": 1152, "Vrelspread": 1.0234195701914323e-09, "cosmin": 0.9929726414994225, "lattice": [[4.000004938952824, 0.0, 0.0], [1.0493393702355342e-05, 3.9999896580784395, 0.0], [1.3894529630883461e-06, 8.709563610583764e-06, 4.000005407364695]], "sec": 153.3}
+a15 flat check: max|V-V0|=4.44e-15 conv=-1 orient=1 S_flat=5.2969504173
+  m=2 outer=0 S=5.2497111445 maxrelVerr=1.18e-02 nit=1832 |g|=1.4e-02
+  m=2 outer=1 S=5.2889904711 maxrelVerr=4.70e-05 nit=842 |g|=2.8e-03
+  m=2 outer=2 S=5.2888426031 maxrelVerr=1.28e-06 nit=98 |g|=2.9e-04
+  m=2 outer=3 S=5.2888427338 maxrelVerr=9.05e-07 nit=43 |g|=1.7e-03
+  m=2 outer=4 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=1.6e-03
+  m=2 outer=5 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=2.1e-03
+  m=2 outer=6 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=9.9e-03
+  m=2 outer=7 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=8.4e-03
+  m=2 outer=8 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=4.3e-03
+  m=2 outer=9 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=1.2e-02
+  m=2 outer=10 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=9.4e-03
+  m=2 outer=11 S=5.2888427338 maxrelVerr=9.05e-07 nit=1 |g|=6.5e-03
+RESULT {"name": "a15", "m": 2, "S": 5.288843656229139, "ntri": 1104, "Vrelspread": 1.6175706023013231e-06, "cosmin": 0.993584801674217, "lattice": [[3.999974173506934, 0.0, 0.0], [9.363164473783037e-05, 4.000027978403852, 0.0], [5.1663464929535426e-05, 3.193111867149271e-05, 3.9999968018483054]], "sec": 23.8}
+sigma flat check: max|V-V0|=2.49e-14 conv=-1 orient=1 S_flat=5.3013264135
+  m=2 outer=0 S=5.2604384404 maxrelVerr=1.05e-02 nit=3783 |g|=3.5e-02
+  m=2 outer=1 S=5.2947490748 maxrelVerr=3.99e-05 nit=5065 |g|=1.0e-02
+  m=2 outer=2 S=5.2946392252 maxrelVerr=3.56e-06 nit=135 |g|=3.1e-01
+  m=2 outer=3 S=5.2946380904 maxrelVerr=3.73e-06 nit=188 |g|=3.5e-03
+  m=2 outer=4 S=5.2946380904 maxrelVerr=3.73e-06 nit=1 |g|=1.6e-03
+  m=2 outer=5 S=5.2946380904 maxrelVerr=3.73e-06 nit=1 |g|=2.4e-03
+  m=2 outer=6 S=5.2946380904 maxrelVerr=3.73e-06 nit=1 |g|=3.6e-03
+  m=2 outer=7 S=5.2946380904 maxrelVerr=3.73e-06 nit=0 |g|=4.9e-03
+  m=2 outer=8 S=5.2946380904 maxrelVerr=3.73e-06 nit=0 |g|=6.1e-03
+  m=2 outer=9 S=5.2946380904 maxrelVerr=3.73e-06 nit=0 |g|=7.3e-03
+  m=2 outer=10 S=5.2946380904 maxrelVerr=3.73e-06 nit=0 |g|=8.5e-03
+  m=2 outer=11 S=5.2946380904 maxrelVerr=3.73e-06 nit=1 |g|=9.7e-03
+RESULT {"name": "sigma", "m": 2, "S": 5.294638255509211, "ntri": 4128, "Vrelspread": 7.2410392201956385e-06, "cosmin": 0.9928758126430158, "lattice": [[7.984092660057207, 0.0, 0.0], [0.00013731550928779482, 7.984134054694776, 0.0], [-0.0001574920130037286, -0.00017951122190391233, 4.176571258779823]], "sec": 138.2}

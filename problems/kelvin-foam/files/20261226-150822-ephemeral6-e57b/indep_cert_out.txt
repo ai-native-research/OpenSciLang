@@ -1,0 +1,10 @@
+row z=50393/10000 q=238/5 T=275/2 certified, 2562 boxes, N=652
+row z=503/100 q=667/10 T=389/2 certified, 1393 boxes, N=977
+row z=5 q=1157/10 T=683/2 certified, 1548 boxes, N=2052
+row z=99/20 q=2647/10 T=1577/2 certified, 1944 boxes, N=6872
+row z=49/10 q=784 T=4693/2 certified, 1134 boxes, N=36574
+g < -7.4 on [s0, s0+0.1] certified, 1000 boxes
+expected fail ('5.0393', '47.6', '139') fail near 139.0000000000
+expected fail ('5.0393', '50', '137.5') fail near 5.0368057854
+expected fail ('5.0396', '47.6', '137.5') fail near 5.0402637978
+expected fail ('5.0393', '47.6', '137.7') fail near 137.7000000000

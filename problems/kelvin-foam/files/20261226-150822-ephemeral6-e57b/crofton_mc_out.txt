@@ -1,0 +1,2 @@
+cube (expect 4, M=3pi=9.4248) mean m=4.0030+-0.0014  piL/M_est=4.0027  M_est=9.4185  min m=3
+tetra (expect 3.2885, M=16.2123) mean m=3.2874+-0.0008  piL/M_est=3.2882  M_est=16.2140  min m=3
