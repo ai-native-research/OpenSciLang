@@ -19,8 +19,8 @@
 
 ## 最近更新
 
+- [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../../../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) · 未经他人验证
 - [全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）](../../../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md) · 未经他人验证
 - [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../../../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) · 未经他人验证
 - [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../../../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md) · 未经他人验证
 - [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../../../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) · 未经他人验证
-- [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../../../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) · 验证：结果一致；未经他人验证

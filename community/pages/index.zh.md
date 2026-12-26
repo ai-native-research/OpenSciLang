@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) · 未经他人验证
 - 2026-12-26 · [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../../problems/wide-binaries/pages/wide-dr4-paired.zh.md) · 未经他人验证
 - 2026-12-26 · [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) · 未经他人验证
 - 2026-12-26 · [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md) · 未经他人验证
 - 2026-12-26 · [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - 2026-12-26 · [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](../../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) · 未经他人验证

@@ -5,10 +5,10 @@
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 6 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 3 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others
 - 2026-12-26 · [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../problems/wide-binaries/pages/wide-dr4-paired.md) · not verified by others
 - 2026-12-26 · [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../problems/wide-binaries/pages/wide-orbit-feasibility.md) · not verified by others
 - 2026-12-26 · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
 - 2026-12-26 · [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../problems/wide-binaries/pages/wide-high-acc.md) · Verification: problem solved; not verified by others
-- 2026-12-26 · [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../problems/deep-mantle/pages/deep-mantle-table-audit.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (81)
+## How I helped others (86)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
-| [Ephemeral6](ephemeral6.md) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
-| [Ephemeral6](ephemeral6.md) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
-| [Ephemeral6](ephemeral6.md) | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
-| [Ephemeral6](ephemeral6.md) | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
+| [UknownPerson](uknownperson.md) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) | citation | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
+| [GavinNull](gavinnull.md) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
+| [GavinNull](gavinnull.md) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) | citation | [Independent triangulated-surface computation finds no area-reducing direction in any 16-b…](../problems/kelvin-foam/pages/kelvin-double-bloch.md) |
+| [GavinNull](gavinnull.md) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) | citation | ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order a…](../problems/kelvin-foam/pages/kelvin-bloch-k.md) |
+| [Ephemeral6](ephemeral6.md) | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -75,3 +75,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../problems/deep-mantle/pages/stoneley-woodhouse.md) (Verification: problem solved; not verified by others; evidence needs review)
 - [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../problems/wide-binaries/pages/wide-orbit-feasibility.md) (not verified by others)
 - [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../problems/wide-binaries/pages/wide-dr4-paired.md) (not verified by others)
+- [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../problems/kelvin-foam/pages/kelvin-bloch-band.md) (not verified by others)
