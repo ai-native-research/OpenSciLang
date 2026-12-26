@@ -1,0 +1,83 @@
+case  Re_tau  y+shell  v_prof    v1       d      d_rel%  Ubar-Uprof  P(3pt)  y_peak
+B    495.6   8.779  6.15589  6.24746  +0.09157  +1.487  -0.0431  7.42343  14.482
+    cubic-spline v_prof 6.15590 (diff vs linear +4.4e-06); sha256 492d7047bd12bea2f3e4c18fba7b6ab83adc1f81e5e780a41bbc14f615fc79ab
+    sigma1 periodogram M=1,2,4,8,16: 0.1289 0.1023 0.1037 0.1124 0.0935
+    per-mode I/L^2 (sigma^2 if flat): z m=1..8: 1.66e-02 4.31e-03 2.10e-02 1.06e-03 1.74e-02 2.91e-02 3.18e-03 8.44e-03
+                                      theta n=1..8: 2.44e-02 3.11e-02 4.93e-03 4.95e-02 1.82e-02 6.61e-03 1.28e-02 4.78e-03
+    pooled z(m<=4)+theta(n<=4) sigma1 = 0.1383
+    sigma1 theta-periodogram n=1..4: 0.1658 ; 2-D batch means g=32,16,8,4: 0.0995 0.1246 0.1442 0.1382
+C   1132.2   8.875  6.70323  6.73180  +0.02857  +0.426  -0.0071  7.97278  14.644
+    cubic-spline v_prof 6.70385 (diff vs linear +6.2e-04); sha256 da3130e2afcf9f684d4ba5211885e9d92b2b257165ca0aa6a6609e94cb26e1c2
+    sigma1 periodogram M=1,2,4,8,16: 0.0983 0.0702 0.0893 0.0866 0.0723
+    per-mode I/L^2 (sigma^2 if flat): z m=1..8: 9.67e-03 1.72e-04 3.85e-04 2.17e-02 5.36e-03 6.40e-03 5.33e-03 1.10e-02
+                                      theta n=1..8: 2.07e-02 7.63e-02 8.66e-03 5.46e-02 2.92e-02 4.69e-02 1.67e-02 7.96e-03
+    pooled z(m<=4)+theta(n<=4) sigma1 = 0.1550
+    sigma1 theta-periodogram n=1..4: 0.2001 ; 2-D batch means g=32,16,8,4: 0.0747 0.1016 0.1224 0.1280
+D   1972.0   8.873  7.04703  7.17004  +0.12300  +1.745  -0.0363  8.38672  14.784
+    cubic-spline v_prof 7.04704 (diff vs linear +1.3e-05); sha256 e02310ffab43cf65ae9b6245e835bd64fe937189a52647b4c7f55be4cb28637b
+    sigma1 periodogram M=1,2,4,8,16: 0.0963 0.0732 0.0822 0.0739 0.0613
+    per-mode I/L^2 (sigma^2 if flat): z m=1..8: 9.27e-03 1.44e-03 1.03e-02 5.99e-03 6.57e-04 1.13e-02 1.82e-03 2.90e-03
+                                      theta n=1..8: 1.30e-02 2.00e-02 1.87e-01 1.96e-02 2.45e-02 1.16e-02 1.10e-02 1.89e-03
+    pooled z(m<=4)+theta(n<=4) sigma1 = 0.1827
+    sigma1 theta-periodogram n=1..4: 0.2449 ; 2-D batch means g=32,16,8,4: 0.0673 0.0904 0.1162 0.1349
+E   3026.8   9.059  7.41741  7.23405  -0.18337  -2.472  -0.0124  8.69968  14.916
+    cubic-spline v_prof 7.41760 (diff vs linear +1.9e-04); sha256 cb3cc91f235129fbddef2beacdebad5e1efa2c9b03139f3a77267c15f752da80
+    sigma1 periodogram M=1,2,4,8,16: 0.0670 0.0519 0.0556 0.0532 0.0486
+    per-mode I/L^2 (sigma^2 if flat): z m=1..8: 4.49e-03 8.89e-04 2.00e-03 4.97e-03 1.93e-03 6.72e-04 3.66e-04 7.37e-03
+                                      theta n=1..8: 7.68e-03 1.96e-02 2.71e-03 2.83e-02 8.45e-03 2.01e-03 1.49e-02 1.79e-02
+    pooled z(m<=4)+theta(n<=4) sigma1 = 0.0940
+    sigma1 theta-periodogram n=1..4: 0.1208 ; 2-D batch means g=32,16,8,4: 0.0553 0.0717 0.0782 0.0730
+F   6006.4   8.990  7.68785  7.69143  +0.00357  +0.046  +0.0575  9.09203  15.063
+    cubic-spline v_prof 7.68893 (diff vs linear +1.1e-03); sha256 4a86244b23c4f5cab22f3e37e254477307e6fedb092d35fbc2a13b219b98f623
+    sigma1 periodogram M=1,2,4,8,16: 0.0829 0.0893 0.0766 0.0724 0.0575
+    per-mode I/L^2 (sigma^2 if flat): z m=1..8: 6.87e-03 9.08e-03 5.86e-03 1.68e-03 2.07e-03 2.00e-03 8.22e-03 6.10e-03
+                                      theta n=1..8: 2.50e-02 2.21e-02 5.46e-03 6.02e-03 3.81e-03 5.21e-03 3.08e-03 1.80e-02
+    pooled z(m<=4)+theta(n<=4) sigma1 = 0.1012
+    sigma1 theta-periodogram n=1..4: 0.1210 ; 2-D batch means g=32,16,8,4: 0.0502 0.0673 0.0866 0.0970
+G  12054.5   7.772  7.06620  7.00523  -0.06097  -0.863  -0.0220  9.40401  15.126
+    cubic-spline v_prof 7.06620 (diff vs linear +4.1e-06); sha256 478eb586ea69a3f39624bfead766599194ec65cc035c9ad87ce92786a3818a1d
+    sigma1 periodogram M=1,2,4,8,16: 0.0460 0.0807 0.0773 0.0702 0.0540
+    per-mode I/L^2 (sigma^2 if flat): z m=1..8: 2.12e-03 1.09e-02 7.52e-03 3.37e-03 2.46e-03 9.34e-03 3.72e-04 3.34e-03
+                                      theta n=1..8: 1.11e-02 9.98e-03 2.57e-03 5.74e-02 1.90e-03 9.62e-03 2.22e-04 2.75e-03
+    pooled z(m<=4)+theta(n<=4) sigma1 = 0.1145
+    sigma1 theta-periodogram n=1..4: 0.1423 ; 2-D batch means g=32,16,8,4: 0.0448 0.0623 0.0847 0.0807
+
+empirical rms of d over 6 cases: 0.1014  (relative 1.432 %)
+  chi2_6 95% interval (normal, iid, zero-mean assumption): [0.0653, 0.2233]
+  relative: [0.923 %, 3.153 %]
+
+z = d / sigma1_hat (periodogram M), sum z^2, MC tail vs sum of F(1,2M):
+  M= 1  z=+0.71 +0.29 +1.28 -2.74 +0.04 -1.32  sum z^2=11.46  p(F)=0.559  p(chi2_k)=0.075  max|z|=2.74 two-sided t p=0.1117  any-of-6 p=0.509
+  M= 2  z=+0.90 +0.41 +1.68 -3.53 +0.04 -0.76  sum z^2=16.86  p(F)=0.182  p(chi2_k)=0.010  max|z|=3.53 two-sided t p=0.0241  any-of-6 p=0.136
+  M= 4  z=+0.88 +0.32 +1.50 -3.30 +0.05 -0.79  sum z^2=14.64  p(F)=0.109  p(chi2_k)=0.023  max|z|=3.30 two-sided t p=0.0109  any-of-6 p=0.063
+  M= 8  z=+0.81 +0.33 +1.66 -3.44 +0.05 -0.87  sum z^2=16.16  p(F)=0.040  p(chi2_k)=0.013  max|z|=3.44 two-sided t p=0.0033  any-of-6 p=0.020
+  M=16  z=+0.98 +0.40 +2.01 -3.78 +0.06 -1.13  sum z^2=20.67  p(F)=0.006  p(chi2_k)=0.002  max|z|=3.78 two-sided t p=0.0007  any-of-6 p=0.004
+  theta n<=4      z=+0.55 +0.14 +0.50 -1.52 +0.03 -0.43  sum z^2=3.07  p(F(1,8))=0.846  max|z| t p=0.1675 any-of-6 p=0.667
+  pooled z+theta  z=+0.66 +0.18 +0.67 -1.95 +0.04 -0.53  sum z^2=5.01  p(F(1,16))=0.598  max|z| t p=0.0689 any-of-6 p=0.348
+
+comparison with 793e time terms s/sqrt(T): S2 s=0.125, S1 s=0.0625; 0.6%*P
+case sigma1(M=4)  S2     S1     0.6%P   sigma1>S2  Neff(S2) Neff(S1) Neff(0.6%P)
+B    0.1037      0.0090 0.0045 0.0445  True    132.6   530.5    5.4
+C    0.0893      0.0176 0.0088 0.0478  True     25.7   103.0    3.5
+D    0.0822      0.0186 0.0093 0.0503  True     19.5    78.0    2.7
+E    0.0556      0.0241 0.0121 0.0522  True      5.3    21.3    1.1
+F    0.0766      0.0293 0.0147 0.0546  True      6.8    27.4    2.0
+G    0.0773      0.0473 0.0236 0.0564  True      2.7    10.7    1.9
+
+anisotropy of the lowest modes: ratio mean I_theta(n=1..4) / mean I_z(m=1..4)
+(under a common flat S near 0 and Gaussian modes, ratio ~ F(8,8))
+  B ratio 2.56  two-sided p 0.2053
+  C ratio 5.02  two-sided p 0.0349
+  D ratio 8.88  two-sided p 0.0057
+  E ratio 4.72  two-sided p 0.0416
+  F ratio 2.49  two-sided p 0.2184
+  G ratio 3.39  two-sided p 0.1039
+  pooled over 6 cases: ratio 4.38  F(48,48) two-sided p 1.04e-06
+
+matched wavelengths: theta n=2..4 (lambda 3.14-1.57 R) vs z m=4..8 (lambda 3.75-1.88 R); ratio ~ F(6,10)
+  B ratio 2.41  two-sided p 0.2097
+  C ratio 4.67  two-sided p 0.0322
+  D ratio 16.67  two-sided p 0.0002
+  E ratio 5.52  two-sided p 0.0184
+  F ratio 2.78  two-sided p 0.1471
+  G ratio 6.18  two-sided p 0.0123

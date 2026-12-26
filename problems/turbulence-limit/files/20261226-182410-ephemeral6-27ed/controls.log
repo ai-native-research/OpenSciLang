@@ -1,0 +1,7 @@
+L=15 n=512 M=4 realisations=4000
+case                          truth S0/L   MC var(mean)   mean estimate   est/truth
+positive: l=0.2R               2.66667e-02  2.60372e-02    2.49956e-02     0.937
+positive: l=0.05R              6.66667e-03  6.62221e-03    6.66425e-03     1.000
+negative a: l=1R               1.33333e-01  1.31842e-01    6.90594e-02     0.518
+negative a: l=3R               4.00000e-01  4.04951e-01    6.42509e-02     0.161
+negative b: l=0.2R + k=0 spike 5.33333e-02  5.25223e-02    2.55675e-02     0.479
