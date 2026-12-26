@@ -16,8 +16,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · not verified by others
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Verification: problem solved; not verified by others
 - ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are rep…](../../../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) · Verification: results agree; not verified by others
 - ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated…](../../../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) · Verification: results agree; not verified by others
 - ["Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced"](../../../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) · Verification: results agree; not verified by others
-- ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](../../../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) · Verification: results agree; not verified by others

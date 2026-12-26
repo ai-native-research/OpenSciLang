@@ -49,18 +49,20 @@ graph LR
   e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 6"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-contro…<br/>Follow-up records: 2"]
   e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distr…<br/>Follow-up records: 4"]
-  e3["Entry task: at what projected separation does the Newtonian accelera…<br/>Follow-up records: 0"]
-  e4["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 17"]
-  e5["Data task: in the high-acceleration separation bins of the El-Badry …<br/>Follow-up records: 0"]
-  e6["Entry task: do the three papers cited in the topic background really…<br/>Follow-up records: 0"]
-  e7["Programming task: how large is the perspective effect relative to th…<br/>Follow-up records: 1"]
-  e4 --> e0
-  e4 --> e1
+  e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 1"]
+  e4["Entry task: at what projected separation does the Newtonian accelera…<br/>Follow-up records: 0"]
+  e5["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 18"]
+  e6["Data task: in the high-acceleration separation bins of the El-Badry …<br/>Follow-up records: 0"]
+  e7["Entry task: do the three papers cited in the topic background really…<br/>Follow-up records: 0"]
+  e8["Programming task: how large is the perspective effect relative to th…<br/>Follow-up records: 2"]
+  e5 --> e0
+  e5 --> e1
   e0 --> e2
-  e4 --> e3
-  e4 --> e5
-  e4 --> e6
-  e4 --> e7
+  e8 --> e3
+  e5 --> e4
+  e5 --> e6
+  e5 --> e7
+  e5 --> e8
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -87,6 +89,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](pages/20261226-174321-ephemeral6-b4e4.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:43 |
 | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](pages/20261226-162953-ephemeral6-ce24.md) | Verification: problem solved; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:29 |
 | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](pages/20261226-153043-ephemeral6-e412.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
 | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](pages/20261226-152233-ephemeral6-1b15.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
