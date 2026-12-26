@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (115)
+## 别人如何回应我的工作 (116)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md) | 接续、引用 | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证 (结果一致) | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) | 接续、引用 | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) | 引用 | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) | 验证 (结果一致) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 
 ## 我帮到了谁 (106)
 
@@ -190,7 +190,7 @@
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)
 - [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
-- [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；未经他人验证）
+- [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（已验证，结果一致）；他人的后续研究：[核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)、[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)
 - [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)（已验证，结果一致）
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
