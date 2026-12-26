@@ -7,9 +7,16 @@
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
 
+## 正在征集和待核查的问题
+
+- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
+- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
+
 ## 最近更新
 
+- [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) · 验证：部分一致；未经他人验证
+- [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../../../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md) · 验证：部分一致；未经他人验证
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../../../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) · 验证：结果一致；未经他人验证
-- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 未经他人验证
-- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致
-- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 未经他人验证
+- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
+- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查

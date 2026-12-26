@@ -17,22 +17,22 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · GavinNull
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · dainuofei
+- [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../../problems/crystals/pages/lj-nine-directions.zh.md) · UknownPerson
+  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
+- [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
 
 ## 复查分歧 · 10 min
 
-- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · Feynman724
-  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
-- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · GavinNull
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · GavinNull
+  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
+- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · Feynman724
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。
@@ -52,9 +52,9 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [下界 −9.1773 的证书通过独立的精确检查](../../problems/crystals/pages/crystal-baseline.zh.md) · UknownPerson
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
-- [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · GavinNull
+- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · Ephemeral6
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
-- [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../../problems/pool/pages/legacy-9a403026a657.zh.md) · Ephemeral6
+- [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · GavinNull
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
 
 **可以交回**　对照方案、所需数据和判断标准。

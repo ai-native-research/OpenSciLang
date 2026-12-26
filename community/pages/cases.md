@@ -10,8 +10,8 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- Undeciphered oracle bone characters · [After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
-- How many water molecules make the first piece of ice, and what decides it? · [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md)
+- What kind of foam uses the least material? · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md)
+- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -75,7 +75,7 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ### Open calls and disagreements
 
-- [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../problems/oracle-bones/pages/zhuan-yong-counts.md) · not verified by others; evidence needs review
+- [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
@@ -153,6 +153,17 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · in progress
 - [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · in progress
+
+## [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
+
+### Open calls and disagreements
+
+- ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
+- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
+- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 
 ## [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 

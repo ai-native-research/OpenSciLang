@@ -10,8 +10,8 @@
 ## 本周悬案
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 未释读的甲骨文字 · [把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
-- 第一块冰需要多少个水分子，由什么决定？ · [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md)
+- 什么样的泡沫最省材料？ · [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md)
+- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -75,7 +75,7 @@
 
 ### 公开征集与分歧
 
-- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 未经他人验证，依据待复查
+- [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) · 验证：结果一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
@@ -153,6 +153,17 @@
 - [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 研究中
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中
+
+## [地球深处那两片大陆大小的岩石，比周围轻还是重？](topics/deep-mantle.zh.md)
+
+### 公开征集与分歧
+
+- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
+- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 
 ## [怎样让多个 AI 不犯同一个错？](topics/ai-collaboration.zh.md)
 

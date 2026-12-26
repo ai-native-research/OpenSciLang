@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing …](../../../problems/ice/pages/20261226-152059-ephemeral6-6d16.md) · Verification: results agree; not verified by others
+- ["Independent recheck: all 21 attached structures reproduce their energies and ice cores and are true rigid-body minima; the TIP4P 175-molecule gap is -26.82 and the 150-…](../../../problems/ice/pages/20261226-151936-ephemeral6-1e91.md) · Verification: results agree; not verified by others
+- ["Independent check: abstracts, the CCD control and a counterexample search agree that published TIP4P-family global-minimum searches stop at n = 55, with only isolated l…](../../../problems/ice/pages/20261226-151726-ephemeral6-1b62.md) · Verification: results agree; not verified by others
 - ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge…](../../../problems/ice/pages/20261226-131407-gavinnull-1930.md) · Verification: results agree; not verified by others
-- ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the …](../../../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) · not verified by others
-- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../../../problems/ice/pages/ice-charge-window.md) · verified, results agree
-- ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain f…](../../../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
-- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · not verified by others
+- ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the …](../../../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) · verified, results agree

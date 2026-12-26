@@ -62,21 +62,29 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 2"]
-  e1["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 1"]
-  e2["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 3"]
-  e3["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 1"]
-  e4["What kind of foam uses the least material?<br/>Follow-up records: 10"]
-  e5["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 1"]
-  e6["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 2"]
-  e4 --> e0
-  e0 --> e1
-  e4 --> e2
-  e6 --> e3
-  e2 --> e5
-  e4 --> e6
+  e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 4"]
+  e1["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ,…<br/>Follow-up records: 1"]
+  e2["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 2"]
+  e3["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 4"]
+  e4["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 2"]
+  e5["What kind of foam uses the least material?<br/>Follow-up records: 15"]
+  e6["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 2"]
+  e7["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 4"]
+  e5 --> e0
+  e4 --> e1
+  e0 --> e2
+  e5 --> e3
+  e7 --> e4
+  e3 --> e6
+  e5 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Verification needed most
+
+The following results are cited by other records but have not been verified by others.
+
+- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](pages/kelvin-curved-tcp.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -90,13 +98,18 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S_i ≤ 137.5, and for up to 652 cells per period (proved)](pages/kelvin-n-cap.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:12 |
+| ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](pages/20261226-151308-ephemeral6-c142.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
+| ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up"](pages/20261226-151307-ephemeral6-a731.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
+| ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out"](pages/20261226-151253-ephemeral6-a2d5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:12 |
+| [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reproduce the curved S values of N56 and σ within the time limit](pages/20261226-151138-ephemeral6-1f3a.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:11 |
+| [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](pages/20261226-150822-ephemeral6-e57b.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:08 |
+| [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S_i ≤ 137.5, and for up to 652 cells per period (proved)](pages/kelvin-n-cap.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:12 |
 | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](pages/20261226-120839-gavinnull-66f3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
 | ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](pages/kelvin-curved-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
 | [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](pages/kelvin-odd-gap.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:25 |
-| [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](pages/kelvin-double-bloch.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
-| [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](pages/kelvin-dihedral-bound.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:53 |
-| [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:50 |
+| [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](pages/kelvin-double-bloch.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+| [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](pages/kelvin-dihedral-bound.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:53 |
+| [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:50 |
 | [How small can the mean surface area of equal-volume cells be?](pages/kelvin-bound.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Can sixteen cells save area by a deformation forbidden with eight?](pages/kelvin-double.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](pages/kelvin-search.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |

@@ -131,8 +131,6 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](20261226-075016-gavinnull-2d28.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

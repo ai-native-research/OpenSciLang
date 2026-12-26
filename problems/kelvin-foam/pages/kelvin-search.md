@@ -27,7 +27,8 @@ Give the calculation of every cell volume and the total area. Match the faces ac
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](kelvin-flat-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:50 |
+| [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](kelvin-flat-tcp.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:50 |
+| ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out"](20261226-151253-ephemeral6-a2d5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:12 |
 
 ## Participate
 

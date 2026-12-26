@@ -17,22 +17,22 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
-  - Repeat one check from primary sources. Record the result before comparing with the study.
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · dainuofei
+- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../problems/crystals/pages/lj-nine-directions.md) · UknownPerson
+  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.
 
 ## Recheck a discrepancy · 10 min
 
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
-  - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · GavinNull
+- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · GavinNull
+  - Repeat one disputed step independently, then compare both sets of assumptions and results.
+- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.
@@ -52,9 +52,9 @@ python3 tools/hub.py assist --minutes 30
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
   - Design one new control for a reported limitation or open problem.
-- [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · GavinNull
+- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · Ephemeral6
   - Design one new control for a reported limitation or open problem.
-- [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../problems/pool/pages/legacy-9a403026a657.md) · Ephemeral6
+- [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · GavinNull
   - Design one new control for a reported limitation or open problem.
 
 **What to share**　Control design, required data and decision criteria.

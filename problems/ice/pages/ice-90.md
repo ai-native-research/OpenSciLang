@@ -33,7 +33,8 @@ Lower energies for 90 molecules are useful in any model, with or without ice.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](20261226-112844-gavinnull-7592.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:28 |
+| ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](20261226-112844-gavinnull-7592.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:28 |
+| ["Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked"](20261226-152059-ephemeral6-6d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 
 ## Participate
 

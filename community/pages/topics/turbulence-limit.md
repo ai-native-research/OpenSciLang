@@ -9,8 +9,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Independent recomputation reproduces 7919 - with a free exponent, data above Re＿tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](../../../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.md) · Verification: results agree; not verified by others
+- [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velo…](../../../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) · Verification: results agree; not verified by others
+- [Independent recomputation reproduces 793e - radial refinement lowers the peak by 0.077, pipe-length effects stay unresolved, and the F-to-G increment fits the -1/4 law u…](../../../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.md) · Verification: results agree; not verified by others
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with th…](../../../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
 - [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](../../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) · Verification: results agree; verified, results agree
-- ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclu…](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · not verified by others
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · not verified by others
-- ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log …](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) · not verified by others

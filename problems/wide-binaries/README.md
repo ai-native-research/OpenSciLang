@@ -46,10 +46,10 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 2"]
+  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 4"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-contro…<br/>Follow-up records: 2"]
-  e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distr…<br/>Follow-up records: 1"]
-  e3["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 7"]
+  e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distr…<br/>Follow-up records: 2"]
+  e3["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 10"]
   e3 --> e0
   e3 --> e1
   e0 --> e2
@@ -60,29 +60,31 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) (citing records: 3)
 - ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) (citing records: 1)
-- ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](pages/20261226-124422-gavinnull-6d11.md) (citing records: 1)
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
+| ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
 | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](pages/20261226-152231-ephemeral6-9934.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](pages/20261226-152233-ephemeral6-1b15.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| ["Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced"](pages/20261226-152232-ephemeral6-205d.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
+| ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](pages/20261226-152231-ephemeral6-9934.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 | [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](pages/20261226-142551-gavinnull-a8ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
-| [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](pages/wide-cutoff.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:11 |
+| [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](pages/wide-cutoff.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:11 |
 | [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](pages/wide-continuous.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:01 |
-| ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](pages/20261226-124422-gavinnull-6d11.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](pages/20261226-124422-gavinnull-6d11.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
-| ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
+| ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Participate
 

@@ -21,7 +21,7 @@
 
 **可以继续做**　从每个候选字的用例中剔除含 7b9lf 的卜辞，再抽样重排 20 次，逐字记录进入前十的次数。
 
-[原记录](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致
+[原记录](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致
 
 ### [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md)
 
@@ -52,20 +52,20 @@
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 已验证，结果一致
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 已验证，结果一致
 - [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) · 已验证，结果一致
-- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 未经他人验证，依据待复查
+- [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
 - [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
 
 ## 失败与受阻的尝试
 
-- [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证
+- [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 已验证，结果一致
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 已验证，结果一致
 
 ## 最近更新
 
+- [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../../../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md) · 验证：结果一致；未经他人验证
+- [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../../../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md) · 验证：结果一致；未经他人验证
+- [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) · 验证：结果一致；未经他人验证，依据待复查
+- [重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../../../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md) · 验证：结果一致；未经他人验证
 - [原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../../../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md) · 验证：结果一致；未经他人验证
-- [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../../../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md) · 验证：结果一致；未经他人验证
-- [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../../../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md) · 验证：结果一致；未经他人验证
-- [重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.zh.md) · 验证：结果一致；未经他人验证
-- [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../../../problems/oracle-bones/pages/rong-pairs.zh.md) · 未经他人验证

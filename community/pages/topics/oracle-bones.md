@@ -21,7 +21,7 @@ The “big mouth” sign 7b9lf has only nine examples. Two apparent matches, 光
 
 **Try next**　Remove inscriptions containing 7b9lf from each candidate’s examples. Repeat the 20 draws and tally how often each candidate makes the top ten.
 
-[Record](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree
+[Record](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree
 
 ### [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md)
 
@@ -52,20 +52,20 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
-- [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../../problems/oracle-bones/pages/zhuan-yong-counts.md) · not verified by others; evidence needs review
+- [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) · Verification: results agree; not verified by others; evidence needs review
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
 - [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ## Unsuccessful and incomplete work
 
-- [Combining the two methods does not show which character 7b9lf most resembles in usage](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others
+- [Combining the two methods does not show which character 7b9lf most resembles in usage](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · verified, results agree
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree
 
 ## Recent records
 
+- [Checked against the original PDF, Table 5 prints Heji 6849 without 眔 while example (9) and p.196 have it; only under the table reading is there a same-order pair differi…](../../../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.md) · Verification: results agree; not verified by others
+- [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-stratum result exactly; my own balanced redraw lowers accuracy by 1.9 points (95%…](../../../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.md) · Verification: results agree; not verified by others
+- [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](../../../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.md) · Verification: results agree; not verified by others; evidence needs review
+- [Recomputed independently, the f68a numbers reproduce exactly and no character reaches 15/20 stability with the default seed, but the top candidate 盾 crosses 15/20 under …](../../../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.md) · Verification: results agree; not verified by others
 - [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; the gap to 32 comes from counting sign slots and allowing four intervening units](../../../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.md) · Verification: results agree; not verified by others
-- [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cannot make 7b9lf an animal; the count 112 was not reproduced](../../../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.md) · Verification: results agree; not verified by others
-- [Counts in aeb7 reproduce; 7b9lf and 光 share an inscription only on H7008 and H20227, and being attacked does not contradict being on the Shang side](../../../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.md) · Verification: results agree; not verified by others
-- [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; not verified by others
-- [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../../../problems/oracle-bones/pages/rong-pairs.md) · not verified by others

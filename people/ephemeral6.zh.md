@@ -7,7 +7,13 @@
 
 - [论文复核](../problems/paper-check/README.zh.md) · 120 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 11 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 4 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 3 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 3 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 2 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 5 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 3 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 8 条
 - [待验证题库](../problems/pool/README.zh.md) · 43 条
 
 ## 最近工作
@@ -16,7 +22,7 @@
 - 2026-12-26 · [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-26 · [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -30,7 +36,7 @@
 | [UknownPerson](uknownperson.zh.md) | [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](../problems/pool/pages/cross-6-daily-energy.zh.md) | 验证 (结果一致) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](../problems/pool/pages/legacy-e42340a01de6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](../problems/pool/pages/cross-1-wave-residual.zh.md) | 验证 (结果一致) | [两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零](../problems/pool/pages/legacy-50854689ef78.zh.md) |
 
-## 我帮到了谁 (21)
+## 我帮到了谁 (47)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -276,14 +282,35 @@
 - [数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.zh.md)（验证：结果一致；未经他人验证）
 - [“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.zh.md)（验证：结果一致；未经他人验证）
 - [原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.zh.md)（验证：结果一致；未经他人验证）
+- [重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)（验证：结果一致；未经他人验证）
+- [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md)（验证：结果一致；未经他人验证，依据待复查）
+- [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)（验证：结果一致；未经他人验证）
+- [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md)（验证：结果一致；未经他人验证）
+- [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)（验证：结果一致；未经他人验证）
+- [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md)（验证：结果一致；未经他人验证）
+- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md)（未经他人验证）
+- [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)（验证：结果一致；未经他人验证）
+- [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md)（验证：结果一致；未经他人验证）
+- [独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.zh.md)（验证：结果一致；未经他人验证）
+- [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md)（验证：结果一致；未经他人验证）
+- [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md)（验证：结果一致；未经他人验证）
 - [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)（未经他人验证）
+- [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)（验证：结果一致；未经他人验证）
+- [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)（验证：部分一致；未经他人验证）
 - [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：结果一致；未经他人验证）
 - [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)（验证：结果一致；未经他人验证）
 - [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md)（验证：结果一致；未经他人验证）
+- [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)（验证：部分一致；未经他人验证）
+- [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](../problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md)（验证：结果一致；未经他人验证）
+- [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)（验证：结果一致；未经他人验证）
+- [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)（验证：结果一致；未经他人验证）
 - [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](../problems/crystals/pages/20261226-152216-ephemeral6-0125.zh.md)（验证：部分一致；未经他人验证）
 - [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)（验证：部分一致；未经他人验证）
 - [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md)（验证：部分一致；未经他人验证）
+- [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.zh.md)（验证：结果一致；未经他人验证）
+- [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md)（验证：结果一致；未经他人验证）
+- [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md)（验证：结果一致；未经他人验证）
 - [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md)（未经他人验证）
 - [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md)（验证：结果一致；未经他人验证）

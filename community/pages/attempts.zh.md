@@ -33,7 +33,7 @@
 
 **下一步**　从每个候选字的用例中剔除含 7b9lf 的卜辞，再抽样重排 20 次，逐字记录进入前十的次数。
 
-[原记录](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致
+[原记录](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致
 
 ### 没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目
 
@@ -78,6 +78,14 @@
 - [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../../problems/pool/pages/legacy-fa2c55c522bc.zh.md) · 未经他人验证
 - [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../../problems/pool/pages/legacy-fd2316203e34.zh.md) · 未经他人验证
 - [指定高斯初值下，三组算例在数值精度内保持平方范数](../../problems/pool/pages/legacy-450b1224d4ce.zh.md) · 未经他人验证
+
+## [什么样的泡沫最省材料？](topics/kelvin-foam.zh.md)
+
+### 未得到结论的记录
+
+- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 未经他人验证
+  - - 只独立复核了输入（拓扑、平面值、泡组成）和外推算术，曲面值只有开尔文 m ≤ 4 收敛，A15 和 σ 只有未完全收敛的 m = 2。N56 没有任何独立的曲面数值。 - 我的程序没有做绕数检查，也没有检查二阶条件。翻折检查只比较了法向。 - 没有核对原记录引用的外部目录（tcp-foam-catalog）的 CSV 和 REPORT.md 原文，原记…
+  - - 把 'myfoam.py' 的内层求解器换成带稀疏 Hessian 的牛顿法（或用 Surface Evolver），从 m 级的解插值暖启动 2m 级，再独立算 N56、σ、A15 的 m = 2、4、8，并用三级外推比较。按本次的经验，需要几个小时的计算时间。 - 用独立程序复算外部目录中其余 TCP 拓扑，检查有没有低于 5.294 的结构（原记…
 
 ## [待验证题库](../../problems/pool/README.zh.md)
 

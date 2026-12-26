@@ -49,22 +49,15 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, …<br/>Follow-up records: 3"]
-  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-…<br/>Follow-up records: 2"]
-  e2["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 1"]
-  e3["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 6"]
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, …<br/>Follow-up records: 6"]
+  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-…<br/>Follow-up records: 4"]
+  e2["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 2"]
+  e3["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 9"]
   e3 --> e0
   e0 --> e1
   e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
-
-## Verification needed most
-
-The following results are cited by other records but have not been verified by others.
-
-- ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](pages/20261226-084215-gavinnull-793e.md) (citing records: 1)
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -78,11 +71,14 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recomputation reproduces 7919 - with a free exponent, data above Re_tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](pages/20261226-151210-ephemeral6-1027.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
+| [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velocity calibration](pages/20261226-151209-ephemeral6-e743.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:12 |
+| [Independent recomputation reproduces 793e - radial refinement lowers the peak by 0.077, pipe-length effects stay unresolved, and the F-to-G increment fits the -1/4 law under S1/S2/S2b](pages/20261226-151003-ephemeral6-1a36.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:10 |
 | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](pages/20261226-143259-gavinnull-5860.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:32 |
 | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](pages/20261226-132117-uknownperson-8a08.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 13:21 |
-| ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](pages/20261226-123617-gavinnull-7919.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:36 |
-| [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:04 |
-| ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](pages/20261226-084215-gavinnull-793e.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
+| ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re_τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](pages/20261226-123617-gavinnull-7919.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:36 |
+| [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:04 |
+| ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](pages/20261226-084215-gavinnull-793e.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](pages/20261226-075019-gavinnull-36cb.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Participate

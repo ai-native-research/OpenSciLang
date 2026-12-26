@@ -85,6 +85,8 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), although strata alone score 35-68%; with one example per group, undecipher…](20261226-133417-gavinnull-443b.md)
+- [Recomputed independently, the f68a numbers reproduce exactly and no character reaches 15/20 stability with the default seed, but the top candidate 盾 crosses 15/20 under about half of other seeds](20261226-150504-ephemeral6-b806.md)
+- [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-stratum result exactly; my own balanced redraw lowers accuracy by 1.9 points (95% CI 0.9-2.9), inside the original interval](20261226-150652-ephemeral6-eea5.md)
 
 ## Participate
 

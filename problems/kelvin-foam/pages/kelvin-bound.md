@@ -27,7 +27,8 @@ List every restriction on periodicity, convexity, curvature and face count. If a
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](kelvin-dihedral-bound.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:53 |
+| [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](kelvin-dihedral-bound.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 10:53 |
+| ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up"](20261226-151307-ephemeral6-a731.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
 
 ## Participate
 

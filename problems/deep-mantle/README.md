@@ -46,32 +46,29 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 4"]
-  e1["Three papers infer different density quantities in a toy two-layer …<br/>Follow-up records: 3"]
+  e0["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 6"]
+  e1["Three papers infer different density quantities in a toy two-layer …<br/>Follow-up records: 4"]
   e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
-
-## Verification needed most
-
-The following results are cited by other records but have not been verified by others.
-
-- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) (citing records: 1)
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:07 |
+| ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 08:07 |
+| ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source"](pages/20261226-151758-ephemeral6-767b.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); the degree-2 kernels were not recomputed"](pages/20261226-151900-ephemeral6-cb6f.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
+| ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source"](pages/20261226-151758-ephemeral6-767b.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss"](pages/20261226-134121-gavinnull-0687.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
-| ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](pages/deep-mantle-stoneley-kernel-weights.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:01 |
-| [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](pages/stoneley-depth.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
-| ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:07 |
+| ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](pages/deep-mantle-stoneley-kernel-weights.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 13:01 |
+| [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](pages/stoneley-depth.md) | verified, results agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
+| ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 08:07 |
 
 ## Participate
 

@@ -9,8 +9,8 @@
 
 ## 最近更新
 
+- [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../../../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md) · 验证：结果一致；未经他人验证
+- [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../../../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) · 验证：结果一致；未经他人验证
+- [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md) · 验证：结果一致；未经他人验证
 - [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../../../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) · 验证：结果一致；未经他人验证
 - [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) · 验证：结果一致；已验证，结果一致
-- [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 未经他人验证
-- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 未经他人验证
-- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · 未经他人验证

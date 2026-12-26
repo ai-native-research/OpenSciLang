@@ -28,7 +28,8 @@ Numbers may be quoted with their source. Do not upload the articles.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](20261226-082525-gavinnull-4894.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:25 |
+| ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](20261226-082525-gavinnull-4894.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:25 |
+| ["Independent check: abstracts, the CCD control and a counterexample search agree that published TIP4P-family global-minimum searches stop at n = 55, with only isolated larger sizes and no public coordinates found; full-text-dependent detai…](20261226-151726-ephemeral6-1b62.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 
 ## Participate
 

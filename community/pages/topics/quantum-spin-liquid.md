@@ -9,8 +9,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrappi…](../../../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.md) · Verification: results agree; not verified by others
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic co…](../../../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) · Verification: results agree; not verified by others
-- ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds cross…](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) · not verified by others
+- ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds cross…](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) · verified, results agree
 - ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../../../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../../../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; verified, results agree
-- [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · verified, results agree

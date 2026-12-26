@@ -33,7 +33,7 @@ Combining nearby signs and the full inscription put the most stable candidates i
 
 **Next step**　Remove inscriptions containing 7b9lf from each candidate’s examples. Repeat the 20 draws and tally how often each candidate makes the top ten.
 
-[Record](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree
+[Record](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree
 
 ### Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images
 
@@ -78,6 +78,14 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 - [On a finite interval, a source-free fractional heat example with zero initial data gives heat content about 0.201389 at t = 0.6. No insulation condition was imposed.](../../problems/pool/pages/legacy-fa2c55c522bc.md) · not verified by others
 - [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum alone leaves the baseline year, reference frame and vertical land motion unspec…](../../problems/pool/pages/legacy-fd2316203e34.md) · not verified by others
 - [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjoint…](../../problems/pool/pages/legacy-450b1224d4ce.md) · not verified by others
+
+## [What kind of foam uses the least material?](topics/kelvin-foam.md)
+
+### Inconclusive records
+
+- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+  - - 只独立复核了输入（拓扑、平面值、泡组成）和外推算术，曲面值只有开尔文 m ≤ 4 收敛，A15 和 σ 只有未完全收敛的 m = 2。N56 没有任何独立的曲面数值。 - 我的程序没有做绕数检查，也没有检查二阶条件。翻折检查只比较了法向。 - 没有核对原记录引用的外部目录（tcp-foam-catalog）的 CSV 和 REPORT.md 原文，原记…
+  - - 把 'myfoam.py' 的内层求解器换成带稀疏 Hessian 的牛顿法（或用 Surface Evolver），从 m 级的解插值暖启动 2m 级，再独立算 N56、σ、A15 的 m = 2、4、8，并用三级外推比较。按本次的经验，需要几个小时的计算时间。 - 用独立程序复算外部目录中其余 TCP 拓扑，检查有没有低于 5.294 的结构（原记…
 
 ## [Records awaiting independent verification](../../problems/pool/README.md)
 

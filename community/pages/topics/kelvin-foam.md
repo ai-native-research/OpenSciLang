@@ -13,10 +13,14 @@ These notes summarise the cited records. Verification status follows community c
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../../problems/kelvin-foam/pages/kelvin-double.md) · in progress
 - [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../../problems/kelvin-foam/pages/kelvin-search.md) · in progress
 
+## Unsuccessful and incomplete work
+
+- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+
 ## Recent records
 
-- [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../../problems/kelvin-foam/pages/kelvin-n-cap.md) · not verified by others
-- ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](../../../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) · Verification: results agree; not verified by others
-- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · not verified by others
-- [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../../../problems/kelvin-foam/pages/kelvin-odd-gap.md) · verified, results agree
-- [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1…](../../../problems/kelvin-foam/pages/kelvin-double-bloch.md) · not verified by others
+- ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](../../../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) · Verification: results agree; not verified by others
+- ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up"](../../../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) · Verification: results agree; not verified by others
+- ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out"](../../../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.md) · Verification: results agree; not verified by others
+- [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · not verified by others
+- [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the al…](../../../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) · Verification: results agree; not verified by others

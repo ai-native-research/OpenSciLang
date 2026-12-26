@@ -49,7 +49,8 @@ This record is written in Chinese. Original title: 没做完：32 处中间有�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](zhuan-yong-counts.md) | not verified by others; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 10:29 |
+| [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](zhuan-yong-counts.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 10:29 |
+| [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](20261226-150651-ephemeral6-1534.md) | Verification: results agree; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 
 ## Cited by
 
