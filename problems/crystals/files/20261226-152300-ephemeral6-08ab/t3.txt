@@ -1,0 +1,13 @@
+float zero of B(0.96,l): 0.5618072330542515
+ a=0.960  delta(ABC, h=l0) = 1.966e-17
+ a=0.965  delta(ABC, h=l0) = 8.870e-04
+ a=0.970  delta(ABC, h=l0) = 1.805e-03
+ a=0.975  delta(ABC, h=l0) = 2.755e-03
+ a=0.980  delta(ABC, h=l0) = 3.736e-03
+ a=0.985  delta(ABC, h=l0) = 4.749e-03
+ a=0.990  delta(ABC, h=l0) = 5.792e-03
+ABC at a=0.96, h=l0-1e-6: -6.283871194416303e-07
+avg counterexample a=0.960 (0.5,0.5,0.6857) ABC: -0.05584
+avg counterexample a=0.975 (0.5,0.5,0.6857) ABC: -0.05383
+avg counterexample a=0.990 (0.5,0.5,0.6857) ABC: -0.05144
+random min delta: 8.348801038428819e-22 ([1, 1], [3.428004662454872, 3.2042647177732557], 0.9630844941141431)

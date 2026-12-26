@@ -1,0 +1,21 @@
+W1: Q=15 d0=243/250 h=21/1000 shells=14 neighbours=368 D=600000
+  candidate pairs (float < d0+1e-3) 552, min dist^2 = 59049/62500 = 0.944784000000, pairs at exactly d0: 24
+  min centre radius^2 = 986049/1000000
+  S/2 = -8.622577232131084; S/2 < -8.617: True
+  S/2 in [-8.622577232132, -8.622577232131]
+W2: Q=220 d0=981/1000 h=13/1000 shells=204 neighbours=19380 D=16891200347232044553307782552566208000000000
+  candidate pairs (float < d0+1e-3) 66516, min dist^2 = 962361/1000000 = 0.962361000000, pairs at exactly d0: 156
+  min centre radius^2 = 247009/250000
+  S/2 = -8.617099928940922; S/2 < -8.617: True
+  S/2 in [-8.617099928941, -8.617099928940]
+W3: Q=220 d0=97/100 h=23/1000 shells=204 neighbours=19380 D=9547200196261590399695703181885248000000000
+  candidate pairs (float < d0+1e-3) 50916, min dist^2 = 9409/10000 = 0.940900000000, pairs at exactly d0: 156
+  min centre radius^2 = 986049/1000000
+  S/2 = -8.756451134697782; S/2 < -8.617: True
+  S/2 in [-8.756451134698, -8.756451134697]
+W2-h0-control: Q=220 d0=981/1000 h=0 shells=204 neighbours=19380 D=1000
+  candidate pairs (float < d0+1e-3) 110424, min dist^2 = 962361/1000000 = 0.962361000000, pairs at exactly d0: 110424
+  min centre radius^2 = 962361/1000000
+  S/2 = -8.578937972956144; S/2 < -8.617: False
+  S/2 in [-8.578937972957, -8.578937972956]
+control: pairs with float distance < 0.98101 in W2: 13764

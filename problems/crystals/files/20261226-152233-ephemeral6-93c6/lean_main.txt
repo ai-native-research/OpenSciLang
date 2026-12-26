@@ -1,0 +1,23 @@
+# Lean 4.37.1 (commit 6be762c4573d467cf3159beda61a8e74cc269a36), x86_64-w64-windows-gnu, Windows 11, one thread
+$ lean -j1 --tstack=200000 -o LJWitness.olean LJWitness.lean
+'LJWitness.w1_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_pairs_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.labels220_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	15m10.243s
+user	0m0.015s
+sys	0m0.000s
+exit 0

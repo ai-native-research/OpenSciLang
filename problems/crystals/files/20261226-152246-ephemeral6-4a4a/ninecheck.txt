@@ -1,0 +1,16 @@
+acos B, A, C (deg): 57.9945451722 62.0305960668 95.9695553502
+nine: near 13 far 23 outside window 0 near angles [58.077474, 58.7976502] min far 96.4277228
+A10 pairs near-ish 21 far-ish 24 outside rational window 20 min/max near angle 57.21262741 62.92026293 min far angle 111.2612662
+B10 pairs near-ish 21 far-ish 24 outside rational window 11 min/max near angle 60.05241038 62.97549176 min far angle 108.3414313
+C10 pairs near-ish 19 far-ish 26 outside rational window 13 min/max near angle 57.87870032 61.99995132 min far angle 96.00004876
+D10 pairs near-ish 19 far-ish 26 outside rational window 7 min/max near angle 58.0000495 62.53619751 min far angle 96.00004379
+E10 pairs near-ish 19 far-ish 26 outside rational window 1 min/max near angle 58.00004245 61.999954 min far angle 95.24666577
+C10 pairs violating [58,62]u[96,180]: 13
+D10 pairs violating [58,62]u[96,180]: 7
+E10 pairs violating [58,62]u[96,180]: 1
+icosahedron normalized dots: ['-0.4472135955', '-1.0', '0.4472135955'] beta = 63.4349488229
+cubic: F(B)=278.60175, 10F(1)+20*279=14490 < 15766.666666666666
+near azimuth in [66.5801373, 74.8363454], far azimuth >= 114.539083
+a range [0.23512593601089177, 0.42493856209150327]
+special-graph endpoint values -642383/6250000 77653/2000000 -0.10278128 0.0388265
+all own checks passed
