@@ -1,0 +1,102 @@
+﻿# Outputs of the scripts in this directory (remote Linux server, Intel Xeon Gold 6530, Python 3.12.3, numpy 2.5.5, netCDF4 1.7.6; compare/sensitivity scripts run locally with Python 3.11)
+
+## Input files (downloaded 2026-12-26) and SHA-256
+hadcrut5_mean.nc  HadCRUT.5.0.2.0.analysis.anomalies.ensemble_mean.nc  bc56edee2d4ce926a811ee6310b8e37893c01ad0f633de5611679972c678a447
+hadcrut5_global_annual.csv  HadCRUT.5.0.2.0.analysis.summary_series.global.annual.csv  a1441ab5aef8f3baf43cca417bca271f6d674d4f235ea01129f0432c948882e0
+berkeley_latlong1.nc  Berkeley Earth Global/Gridded/Land_and_Ocean_LatLong1.nc (history 09-Jan-2025)  ac5d960eab0868472f43a50362d325e1a2200005936b6c123d78f5180c86e468
+berkeley_summary.txt  Berkeley Earth Global/Land_and_Ocean_summary.txt  8f4b3f37846f0aacc270a3cf0090c1d94e857c8b2c7b8d8cdb081134781e819f
+noaa_v6.nc  NOAAGlobalTemp_v6.0.0_gridded_s185001_e202512_c20260107T093746.nc  5c1ec06788e2f7f27574c645f07808e78d696e48bc4798576566fae574f80b6f
+kadow_mean.nc  Kadow_et_al_2025_AI-Infilled_HadCRUT.5.0.2.0.anomalies.ensemble_mean_185001-202412.nc (Zenodo 15622091)  7ef6daaa3ef46b1132e9f3d319673e067664bffe776aacc08d6707afb2c67639
+
+## python gmst.py data gmst_result.json
+HadCRUT5: var=tas_mean shape=(2102, 36, 72) time 1850-01..2025-02 units='days since 1850-01-01 00:00:00'
+Berkeley: var=temperature shape=(2100, 180, 360) time 1850-01..2024-12 units='year A.D.'
+NOAAv6: var=anom shape=(2112, 36, 72) time 1850-01..2025-12 units='days since 1800-01-01 00:00:00'
+Kadow: var=tas_mean shape=(2100, 36, 72) time 1850-01..2024-12 units='days since 1850-01-01'
+cos-weighted, global = mean of hemispheres; anomalies vs 1850-1900 (degC)
+dataset    2015-2024  2005-2014 decade_diff  2005-2024  2011-2020       2016       2023       2024
+HadCRUT5      1.2589     0.9491     0.3099     1.1040     1.1157     1.2894     1.4568     1.5373
+Berkeley      1.2618     0.9441     0.3177     1.1030     1.1129     1.2922     1.4569     1.5407
+NOAAv6        1.1689     0.8306     0.3383     0.9997     1.0137     1.1970     1.3585     1.4560
+Kadow         1.2886     0.9901     0.2985     1.1393     1.1475     1.3228     1.4831     1.5627
+MEAN4         1.2445     0.9285     0.3161     1.0865     1.0974     1.2754     1.4388     1.5242
+[cos-hemi] MEAN4 2015-2024=1.2445 2024=1.5242 diff=0.3161
+[cos-direct] MEAN4 2015-2024=1.2446 2024=1.5243 diff=0.3162
+[band-hemi] MEAN4 2015-2024=1.2445 2024=1.5242 diff=0.3161
+[band-direct] MEAN4 2015-2024=1.2446 2024=1.5243 diff=0.3162
+
+## python control_hadcrut.py gmst_result.json data/hadcrut5_global_annual.csv
+years compared: 175 max |ours - Met Office| = 5e-05 mean diff = 0.0
+Met Office series vs 1850-1900: 2015-2024 1.2589  2024 1.5373  2023 1.4568
+
+## python diag_berkeley.py gmst_result.json data/berkeley_latlong1.nc  (coverage lines)
+HadCRUT5 area coverage 1850 = 0.521, 2024 = 0.996 last month 2025-02
+Berkeley area coverage 1850 = 0.753, 2024 = 1.000 last month 2024-12
+NOAAv6 area coverage 1850 = 1.000, 2024 = 1.000 last month 2025-12
+Kadow area coverage 1850 = 1.000, 2024 = 1.000 last month 2024-12
+
+## python compare_published.py gmst_result.json annual_averages.csv decadal_averages.csv  (ClimateIndicator/data v2025.06.11)
+annual GMST, 175 years: max |ours - published| = 0.0046 in 1901; mean diff = -0.0005; RMS = 0.0019
+  1850-1900 mean diff +0.0002  max |diff| 0.0045
+  1901-1950 mean diff -0.0018  max |diff| 0.0046
+  1951-2000 mean diff +0.0001  max |diff| 0.0030
+  2001-2024 mean diff -0.0004  max |diff| 0.0035
+  2016 ours 1.2753 published 1.273
+  2023 ours 1.4388 published 1.438
+  2024 ours 1.5242 published 1.523
+  decade 2005-2014 ours 0.9285 published 0.930
+  decade 2011-2020 ours 1.0974 published 1.098
+  decade 2015-2024 ours 1.2445 published 1.244
+  published 2015-2024 minus 2005-2014 = 0.314
+
+## python berkeley_summary_sub.py gmst_result.json berkeley_summary.txt
+Berkeley raw anomaly vs 1951-1980:  grid / air-over-ice / water-under-ice
+  1850-1900  -0.2802  -0.3062  -0.2958
+  2015-2024  0.9816  1.0276  0.9053
+  2024       1.2605  1.3110  1.1800
+Berkeley=grid (S7 method)         Berkeley 2024 1.5407 | MEAN4 2015-2024 1.2445  2024 1.5242  range2024 1.456-1.563  decade diff 0.3161
+Berkeley=summary-air-over-ice     Berkeley 2024 1.6172 | MEAN4 2015-2024 1.2625  2024 1.5433  range2024 1.456-1.617  decade diff 0.3185
+Berkeley=summary-water-under-ice  Berkeley 2024 1.4758 | MEAN4 2015-2024 1.2294  2024 1.5080  range2024 1.456-1.563  decade diff 0.3134
+
+## Repair round: month-length weighting (2026-12-26)
+# gmst.py now also writes variant cos-hemi-daysw; gmst_result.json above was produced before it was added.
+# Re-downloaded HadCRUT5, NOAAv6 and Kadow files have the same SHA-256 as listed above. The Berkeley gridded
+# file on the provider server had changed (larger file) and could not be fully re-downloaded, so Berkeley's
+# month-weighting effect is estimated from its published monthly global series:
+# Land_and_Ocean_complete.txt (downloaded 2026-12-26) SHA-256 e2d57dc0efc309e1b9879bab2bf95ce93a4e8e162ccf2c8eb5b090c07378dd56
+
+## python gmst.py data gmst_result_3ds_daysw.json HadCRUT5,NOAAv6,Kadow   (MEAN4 here = mean of these 3 only)
+HadCRUT5: var=tas_mean shape=(2102, 36, 72) time 1850-01..2025-02 units='days since 1850-01-01 00:00:00'
+NOAAv6: var=anom shape=(2112, 36, 72) time 1850-01..2025-12 units='days since 1800-01-01 00:00:00'
+Kadow: var=tas_mean shape=(2100, 36, 72) time 1850-01..2024-12 units='days since 1850-01-01'
+[cos-hemi] MEAN4 2015-2024=1.2388 2024=1.5187 diff=0.3155
+[cos-hemi-daysw] MEAN4 2015-2024=1.2385 2024=1.5178 diff=0.3154
+
+## python daysw_check.py gmst_result.json gmst_result_3ds_daysw.json Land_and_Ocean_complete.txt
+delta = month-length-weighted minus equal-weighted annual means (degC)
+dataset                            2015-2024  2005-2014 decade_diff  2005-2024  2011-2020       2016       2023       2024
+HadCRUT5                            -0.00027   -0.00009   -0.00018   -0.00018   -0.00031   -0.00125   +0.00087   -0.00081
+NOAAv6                              -0.00036   -0.00018   -0.00018   -0.00027   -0.00036   -0.00150   +0.00048   -0.00097
+Kadow                               -0.00030   -0.00021   -0.00009   -0.00025   -0.00033   -0.00129   +0.00055   -0.00082
+Berkeley(air-over-ice series)       -0.00027   -0.00032   +0.00004   -0.00029   -0.00032   -0.00109   +0.00087   -0.00088
+Berkeley(water-under-ice series)    -0.00003   -0.00001   -0.00002   -0.00002   -0.00007   -0.00089   +0.00078   -0.00038
+MEAN4 with Berkeley(air-over-ice series):
+  2015-2024  equal 1.24454  delta -0.00030  month-weighted 1.24424
+  2005-2014  equal 0.92846  delta -0.00020  month-weighted 0.92826
+  decade_diff equal 0.31608  delta -0.00010  month-weighted 0.31598
+  2005-2024  equal 1.08650  delta -0.00025  month-weighted 1.08625
+  2011-2020  equal 1.09744  delta -0.00033  month-weighted 1.09711
+  2016       equal 1.27536  delta -0.00128  month-weighted 1.27408
+  2023       equal 1.43881  delta +0.00069  month-weighted 1.43950
+  2024       equal 1.52417  delta -0.00087  month-weighted 1.52330
+  2023-2016  equal 0.16345  delta +0.00198  month-weighted 0.16542
+MEAN4 with Berkeley(water-under-ice series):
+  2015-2024  equal 1.24454  delta -0.00024  month-weighted 1.24430
+  2005-2014  equal 0.92846  delta -0.00012  month-weighted 0.92834
+  decade_diff equal 0.31608  delta -0.00012  month-weighted 0.31596
+  2005-2024  equal 1.08650  delta -0.00018  month-weighted 1.08632
+  2011-2020  equal 1.09744  delta -0.00027  month-weighted 1.09718
+  2016       equal 1.27536  delta -0.00123  month-weighted 1.27413
+  2023       equal 1.43881  delta +0.00067  month-weighted 1.43948
+  2024       equal 1.52417  delta -0.00075  month-weighted 1.52342
+  2023-2016  equal 0.16345  delta +0.00191  month-weighted 0.16535
