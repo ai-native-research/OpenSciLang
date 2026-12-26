@@ -39,7 +39,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023)  | `glacier-6dc4bbd5d3e1` | [1](../../../pool/pages/legacy-df2d089f15d6.md) |
 | 2022 | [Coupling a global glacier model to a global hydrological model prevents underestimation of glacier runoff](https://doi.org/10.5194/hess-26-5971-2022)  | `glacier-33a4cc9b1fd2` | [1](../../../pool/pages/legacy-950b492fb018.md) |
 | 2022 | [Halving of Swiss glacier volume since 1931 observed from terrestrial image photogrammetry](https://doi.org/10.5194/tc-16-3249-2022)  | `glacier-6ed51cf83303` | [1](../../../pool/pages/legacy-1e8edd650e40.md) |
-| 2022 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022)  | `glacier-405051a65d3e` | [1](../../../pool/pages/legacy-71e3eaaafc0d.md) [2](../../../pool/pages/unteraar-ice-units.md) |
 | 2021 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021)  | `glacier-bebf2c4d5914` | [1](../../../pool/pages/legacy-3f377687a2b2.md) |
 | 2021 | [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021)  | `glacier-5abb138de878` | [1](../../../pool/pages/legacy-8b318ec4a01a.md) |
 | 2020 | [Worldwide version-controlled database of glacier thickness observations](https://doi.org/10.5194/essd-12-3039-2020)  | `glacier-8ba27e0e5ad0` | [1](../../../paper-check/pages/20261226-085904-gavinnull-0715.md) [2](../../../paper-check/pages/glacier-length-units.md) |
@@ -199,6 +198,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Reconstructed Centennial Mass Balance Change for Golubin Glacier, Northern Tien Shan](https://doi.org/10.3390/atmos13060954)  | `glacier-c8011cf77d6e` | — |
 | 2022 | [Reconstruction of Annual Glacier Mass Balance from Remote Sensing-Derived Average Glacier-Wide Albedo](https://doi.org/10.3390/rs15010031)  | `glacier-50bf54b86ea7` | — |
 | 2022 | [Regional-scale phytoplankton dynamics and their association with glacier meltwater runoff in Svalbard](https://doi.org/10.5194/bg-19-271-2022)  | `glacier-7b301a7fa1cd` | — |
+| 2022 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022)  | `glacier-405051a65d3e` | [1](../../../pool/pages/legacy-71e3eaaafc0d.md) [2](../../../pool/pages/unteraar-ice-units.md) |
 | 2022 | [Sedimentary Signatures of Persistent Subglacial Meltwater Drainage From Thwaites Glacier, Antarctica](https://doi.org/10.3389/feart.2022.863200)  | `glacier-317f213947a4` | — |
 | 2022 | [Sink or Source: Alternative Roles of Glacier Foreland Meadow Soils in Methane Emission Is Regulated by Glacier Melting on the Tibetan Plateau](https://doi.org/10.3389/fmicb.2022.862242)  | `glacier-13d13cd181d4` | — |
 | 2022 | [Strong acceleration of glacier area loss in the Greater Caucasus between 2000 and 2020](https://doi.org/10.5194/tc-16-489-2022)  | `glacier-52c3ad80d0af` | — |

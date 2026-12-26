@@ -49,7 +49,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](unteraar-ice-units.zh.md) | 未经他人验证，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:21 |
+| [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](unteraar-ice-units.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:21 |
+| [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](20261226-161015-ephemeral6-78b2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:10 |
 
 ## 参与
 

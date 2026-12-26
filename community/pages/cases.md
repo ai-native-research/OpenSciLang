@@ -107,8 +107,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../problems/paper-check/pages/topic-background-numbers.md) · open
 - ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
 - ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
-- [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
-  - Recheck the affected evidence. Does the conclusion still hold?
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ

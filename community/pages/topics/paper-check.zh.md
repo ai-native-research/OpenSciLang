@@ -55,7 +55,6 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 待研究
-- [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
@@ -92,8 +91,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../../../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md) · 验证：结果一致；未经他人验证
 - [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) · 验证：结果一致；未经他人验证
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
 - [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../../../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md) · 验证：结果一致；未经他人验证
 - [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
-- [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
