@@ -1,0 +1,73 @@
+== massbalance_point_2020_r2020: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -3835.51  mean 9B -3451.96  diff -383.55  ratio 1.1111  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 98;  W==10B+1: 0;  W-9B range -722..-66, median -393.0
+   within 9u+1 of 9B: 3/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 109, R==T(T(100B/9)/10) 0  (of 109)
+   stake 100 1997-98: R -8022 W -7220 E 1444 Ed 1443  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control: skipped hohlaub (invalid literal for int() with base 10: '637416.0')
+   control: skipped rhone (invalid literal for int() with base 10: '673250.0')
+   control: skipped schwarzberg (invalid literal for int() with base 10: '638320.0')
+   control (other glaciers, rho=900, 1997-99, W<0): 74 rows, 7 glaciers, max |W-9R| = 4 mm
+   unteraar keyed rows max |W-9R| = 64978 mm
+== r2021: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -3835.51  mean 9B -3451.96  diff -383.55  ratio 1.1111  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 98;  W==10B+1: 0;  W-9B range -722..-66, median -393.0
+   within 9u+1 of 9B: 3/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 109, R==T(T(100B/9)/10) 0  (of 109)
+   stake 100 1997-98: R -8022 W -7220 E 1444 Ed 1443  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control (other glaciers, rho=900, 1997-99, W<0): 84 rows, 9 glaciers, max |W-9R| = 4 mm
+   unteraar keyed rows max |W-9R| = 64978 mm
+== r2022: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -38351.48  mean 9B -3451.96  diff -34899.52  ratio 11.1101  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 0;  W==10B+1: 0;  W-9B range -65700..-6003, median -35761.5
+   within 9u+1 of 9B: 0/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 109, R==T(T(100B/9)/10) 0  (of 109)
+   stake 100 1997-98: R -8022 W -72198 E 1083 Ed 1082  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control (other glaciers, rho=900, 1997-99, W<0): 84 rows, 9 glaciers, max |W-9R| = 0 mm
+   unteraar keyed rows max |W-9R| = 0 mm
+== r2023: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -38351.48  mean 9B -3451.96  diff -34899.52  ratio 11.1101  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 0;  W==10B+1: 0;  W-9B range -65700..-6003, median -35761.5
+   within 9u+1 of 9B: 0/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 109, R==T(T(100B/9)/10) 0  (of 109)
+   stake 100 1997-98: R -8022 W -72198 E 1083 Ed 1082  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control (other glaciers, rho=900, 1997-99, W<0): 84 rows, 9 glaciers, max |W-9R| = 0 mm
+   unteraar keyed rows max |W-9R| = 0 mm
+== r2025: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -3834.63  mean 9B -3451.96  diff -382.67  ratio 1.1109  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 12;  W==10B+1: 86;  W-9B range -721..-65, median -392.5
+   within 9u+1 of 9B: 3/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 0, R==T(T(100B/9)/10) 109  (of 109)
+   stake 100 1997-98: R -802 W -7219 E 117 Ed 108  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control (other glaciers, rho=900, 1997-99, W<0): 84 rows, 9 glaciers, max |W-9R| = 0 mm
+   unteraar keyed rows max |W-9R| = 7 mm
+== r2024: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -3834.63  mean 9B -3451.96  diff -382.67  ratio 1.1109  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 12;  W==10B+1: 86;  W-9B range -721..-65, median -392.5
+   within 9u+1 of 9B: 3/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 0, R==T(T(100B/9)/10) 109  (of 109)
+   stake 100 1997-98: R -802 W -7219 E 117 Ed 108  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control (other glaciers, rho=900, 1997-99, W<0): 84 rows, 9 glaciers, max |W-9R| = 0 mm
+   unteraar keyed rows max |W-9R| = 7 mm
+== r2026: rows 109, keys matched 109, unmatched 0, month-day matched 98
+   mean W -3834.63  mean 9B -3451.96  diff -382.67  ratio 1.1109  mean 10B -3835.51
+   |W-9B|<=1: 0/98;  W==10B: 12;  W==10B+1: 86;  W-9B range -721..-65, median -392.5
+   within 9u+1 of 9B: 3/98
+   rho set [900] rq set [1]
+   R==B 0, R==T(100B/9) 0, R==T(T(100B/9)/10) 109  (of 109)
+   stake 100 1997-98: R -802 W -7219 E 117 Ed 108  table b -722+-5  9B -6498
+   md mismatches 11; first: [('100', '19960922', '19971019', (10, 1), (10, 19)), ('101', '19960922', '19971019', (10, 1), (10, 19))]
+   control (other glaciers, rho=900, 1997-99, W<0): 84 rows, 9 glaciers, max |W-9R| = 0 mm
+   unteraar keyed rows max |W-9R| = 7 mm
