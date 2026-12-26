@@ -1,0 +1,187 @@
+A slip counterexample, fixed-interface alternatives and stress tests.
+dainuofei with OpenAI Codex (GPT-6), CC BY 4.0. See README.md for units, inputs and commands.
+Python 3.12.16, NumPy 2.5.5, SciPy 1.18.1. One thread. Rounded floating-point output.
+These are model calculations. See slip-interface.md and balance.md.
+The reported h_km is the outermost liquid element. The scaled L2 uses h in radius units.
+The control removes fluid endpoint terms. The solid-trace calculation replaces them.
+In interface.py each pair after "Move rms" gives rms and ||difference|| / ||volume||.
+In slip_test.py ties 0 and 1 constrain both liquid tangential endpoints, with all fields re-solved.
+balance.py repeats the volume diagnostic as part of the pressure-form comparison.
+
+--- slip_test.py --earth (includes the standard-library and standalone P2 cases) ---
+Local trial U=1,V=0. J, Q(b), limit: -0.180223751573 -0.000434677889339 -0.0001152611534
+width_km Hdiv wedge_load abs_load/Hdiv zero_end_ratio
+10 0.140608064 -0.0001160153599 0.000825097487 5.64935649e-06
+2.5 0.070305825 -0.00011544994889 0.00164211072 2.83001805e-06
+0.625 0.0351531368 -0.00011530836752 0.00328017293 1.41567675e-06
+0.15625 0.0175765964 -0.00011527295788 0.0065583208 7.07921846e-07
+0.0390625 0.00878830172 -0.00011526410458 0.013115629 3.53971357e-07
+h_km U(b) wedge_load limit dU(1) dV(b-) Hdiv dV_control Hdiv_control
+solenoidal max_div 2.66e-15 load -7.223217928e-05 norm 0.030506691 fluid_dU_L2 0.1104086 balance_error 4.03e-17 potential_error 5.83e-19
+collar c 0.252735747 -0.586066663 load -7.2232926316e-05 dual 0.437479114 lower 0.000165111714 L2 0.110287291 div 1.95e-13 cancel 6.29e-17 work_error 5.54e-18
+scaled Hdiv 0.00437423346 scaled potential gradient 3.82546191e-06
+shape h*dV 0.006080185274 ratio -0.271933997 midpoint 6.81007176e-07
+conditional limits 0.006068682801 -0.268661532 1.02361019e-05
+top km 99.93363 scaled L2 0.0043683244304 asymptotic lower constant 0.0043693172352 shape4_max_error 2.30784e-05
+earth.py |direct - adjoint| 1.99e-13
+9.99336 0.626689255 -7.37308422e-05 -7.223292635e-05 -0.00044649484719 3.8762588 0.11044599 0.0015294762 0.00056974934
+solid trace: surface -0.00043603906464 fluid edge 0.00149967475 Hdiv 0.0005745616737 adjoint error 1.46e-18
+tie 0 h_km 9.993363 U(b) 0.62669273788 volume -0.000389698513247 trace -0.000436019872054 Hdiv_differences 0.0092002122 0.011430988
+tie 1 h_km 9.993363 U(b) 0.62668962891 volume -0.000436035980817 trace -0.000436035980817 Hdiv_differences 0.0023744779 0.0030732535
+tie 0 minus tie 1: volume 4.63374675696e-05 trace 1.61087628195e-08
+solenoidal max_div 1.44e-12 load -7.223287922e-05 norm 0.015286114 fluid_dU_L2 0.22068714 balance_error 5.53e-17 potential_error 9.7e-18
+collar c 0.250679587 -0.58401277 load -7.2232926348e-05 dual 0.218857916 lower 0.000330044842 L2 0.22062178 div 2.32e-12 cancel 6.02e-17 work_error 6.89e-17
+scaled Hdiv 0.00437057765 scaled potential gradient 1.91269727e-06
+shape h*dV 0.006071557019 ratio -0.269482625 midpoint 7.85405099e-06
+conditional limits 0.006068682801 -0.268661532 1.02361019e-05
+top km 99.93363 scaled L2 0.0043690699121 asymptotic lower constant 0.0043693172353 shape4_max_error 5.77859e-06
+earth.py |direct - adjoint| 8.7e-13
+2.49834 0.626689255 -7.260813978e-05 -7.223292635e-05 -0.00044649548511 15.483032 0.22070736 0.0015294996 0.00056974935
+solid trace: surface -0.00043603906466 fluid edge 0.0014996976 Hdiv 0.0005745616775 adjoint error 6.73e-16
+tie 0 h_km 2.498341 U(b) 0.62669012596 volume -0.000389713241962 trace -0.000436034260472 Hdiv_differences 0.0046015146 0.0057174796
+tie 1 h_km 2.498341 U(b) 0.62668934793 volume -0.000436038288634 trace -0.000436038288634 Hdiv_differences 0.0011825435 0.001531642
+tie 0 minus tie 1: volume 4.63250466713e-05 trace 4.0281613513e-09
+solenoidal max_div 1.78e-15 load -7.223292343e-05 norm 0.0076492848 fluid_dU_L2 0.44118709 balance_error 4.82e-17 potential_error 7.82e-17
+collar c 0.25016972 -0.583503044 load -7.2232926384e-05 dual 0.109473843 lower 0.000659819045 L2 0.441149597 div 7.3e-12 cancel 9.54e-17 work_error 2.97e-18
+scaled Hdiv 0.00436966357 scaled potential gradient 9.56610133e-07
+shape h*dV 0.006069401685 ratio -0.268867109 midpoint 9.64067919e-06
+conditional limits 0.006068682804 -0.268661532 1.02361019e-05
+top km 99.98893 scaled L2 0.0043692554608 asymptotic lower constant 0.0043693172376 shape4_max_error 1.44604e-06
+earth.py |direct - adjoint| 5.19e-12
+0.624931 0.626689255 -7.232682764e-05 -7.223292638e-05 -0.00044649551583 61.875901 0.44120033 0.0015295013 0.00056974944
+solid trace: surface -0.00043603906461 fluid edge 0.00149969925 Hdiv 0.0005745617664 adjoint error 1.63e-15
+tie 0 h_km 0.6249308 U(b) 0.62668947315 volume -0.00038971692907 trace -0.000436037862527 Hdiv_differences 0.0023015696 0.0028597705
+tie 1 h_km 0.6249308 U(b) 0.62668927849 volume -0.000436038870183 trace -0.000436038870183 Hdiv_differences 0.0005908492 0.00076540473
+tie 0 minus tie 1: volume 4.63219411126e-05 trace 1.00765574378e-09
+PASS
+
+--- interface.py INPUT_DIR (with regional templates) ---
+wedge s=2 l=2 r=1221.5 km; growth old, trace [7.24300619 0.00770411]
+  endpoint (no J), last relative error, last step factors 1.822972701520582e-08 0.0010045423497113681 [1.99399684 0.49999788]
+wedge s=2 l=2 r=3480 km; growth old, trace [1.25393759e+02 7.83268415e-03]
+  endpoint (no J), last relative error, last step factors 0.00040079581933361236 1.2702730662894623e-06 [1.99999237 0.50000037]
+wedge s=6 l=8 r=1221.5 km; growth old, trace [2.98231442 0.00776553]
+  endpoint (no J), last relative error, last step factors 1.5395394707928693e-09 0.002657608717366644 [2.01611704 0.49999861]
+wedge s=6 l=8 r=3480 km; growth old, trace [1.27953633e+02 7.77383422e-03]
+  endpoint (no J), last relative error, last step factors 0.0022298566053669403 2.2244181385744355e-08 [1.99999987 0.49997941]
+step km 10.0
+200 rows; maxima Green 1.39375e-13 jump 8.67362e-17 original 6.93889e-18
+Y20, U22 per unit mantle fraction
+volume -0.000446494846989
+trace -0.000436039064615
+fluid-K -0.000437100442985
+fluid-Vb -0.000437006133876
+stress-1 -0.000564953760258
+stress-2 -0.000572956784461
+B66, endpoint, relative difference (Africa, Pacific, joint)
+[ 0.1569639 -0.01475894j -0.11221789-0.03751152j  0.04474601-0.05227046j] [ 1.01371605e-06-9.53172647e-08j -7.24733989e-07-2.42259729e-07j
+  2.88982065e-07-3.37576994e-07j] 1.3970761274517685e-06
+Move rms (mm) and relative field change, Africa / Pacific / joint
+volume 0.000460848295 0 0.000705293904 0 0.000904621547 0
+trace 0.000450065856 0.0491494 0.000685382865 0.0325927 0.000880791433 0.0353922
+fluid-K 0.000451288417 0.0488426 0.000686833015 0.0318602 0.000883514848 0.0344302
+fluid-Vb 0.000451204793 0.049039 0.00068669062 0.0320751 0.000883315728 0.0346534
+stress-1 0.000537880688 0.316865 0.000865536582 0.308725 0.00108050357 0.2988
+stress-2 0.000544909069 0.345517 0.00088099398 0.340179 0.00109679138 0.328058
+step km 2.5
+200 rows; maxima Green 1.39375e-13 jump 9.02056e-17 original 1.38778e-17
+Y20, U22 per unit mantle fraction
+volume -0.000446495485979
+trace -0.000436039064631
+fluid-K -0.000437100442974
+fluid-Vb -0.000437006133867
+stress-1 -0.000564953760245
+stress-2 -0.000572956784449
+PASS
+
+--- balance.py ---
+P2 static equilibrium: regions, max residual and omitted-flux control 84 4.120281089880273e-17 0.00024290895184513959
+  even-part sup, degrees 0 and 4 [4.54310002e-09 4.28134364e-10]
+nonlinear fluid grid, step, max absolute dPhi, drho errors 28 0.06 [1.20812648e-15 3.99187519e-14]
+  even-part sup, degrees 0 and 4 [4.54299721e-09 4.28134412e-10]
+nonlinear fluid grid, step, max absolute dPhi, drho errors 28 0.03 [1.63491589e-15 1.57079211e-14]
+  even-part sup, degrees 0 and 4 [4.54250773e-09 4.28135426e-10]
+nonlinear fluid grid, step, max absolute dPhi, drho errors 28 0.015 [3.79306097e-15 1.67085584e-14]
+  even-part sup, degrees 0 and 4 [4.54311307e-09 4.28498427e-10]
+nonlinear fluid grid, step, max absolute dPhi, drho errors 56 0.06 [1.21352039e-15 4.05374519e-14]
+  even-part sup, degrees 0 and 4 [4.54297588e-09 4.28498454e-10]
+nonlinear fluid grid, step, max absolute dPhi, drho errors 56 0.03 [4.62784921e-16 1.63956847e-14]
+  even-part sup, degrees 0 and 4 [4.54246766e-09 4.28497348e-10]
+nonlinear fluid grid, step, max absolute dPhi, drho errors 56 0.015 [2.54929812e-16 1.55617435e-14]
+40 rows; maxima Green 5.44356e-14 jump 2.1684e-17 original 1.73472e-18
+stress: 3-D pressure form vs integrated pairing, rows and maximum 78 8.321251673826247e-18
+max step 10.0
+solenoidal max_div 2.66e-15 load -7.223217928e-05 norm 0.030506691 fluid_dU_L2 0.1104086 balance_error 4.03e-17 potential_error 5.83e-19
+collar c 0.252735747 -0.586066663 load -7.2232926316e-05 dual 0.437479114 lower 0.000165111714 L2 0.110287291 div 1.95e-13 cancel 6.29e-17 work_error 5.54e-18
+scaled Hdiv 0.00437423346 scaled potential gradient 3.82546191e-06
+shape h*dV 0.006080185274 ratio -0.271933997 midpoint 6.81007176e-07
+conditional limits 0.006068682801 -0.268661532 1.02361019e-05
+top km 99.93363 scaled L2 0.0043683244304 asymptotic lower constant 0.0043693172352 shape4_max_error 2.30784e-05
+9.99336 0.626689255 -7.37308422e-05 -7.223292635e-05 -0.00044649484719 3.8762588 0.11044599 0.0015294762 0.00056974934
+solid trace: surface -0.00043603906464 fluid edge 0.00149967475 Hdiv 0.0005745616737 adjoint error 1.46e-18
+6 rows; maxima Green 3.62904e-15 jump 2.1684e-17 original 8.67362e-19
+stress-1 U(1) -0.00056495376005 V(b-) -0.0005477274381 fluid_Hdiv 0.0002130067077 adjoint_error 2.08e-13 reciprocity 8.55e-17
+affine block step 0.04, dU -0.000564953707864, error 5.219e-11
+affine block step 0.02, dU -0.000564953868404, error 1.084e-10
+affine block step 0.01, dU -0.000564953832455, error 7.241e-11
+stress-2 U(1) -0.000572956784495 V(b-) -0.0005455884746 fluid_Hdiv 0.0002118281473 adjoint_error 3.43e-14 reciprocity 8.62e-17
+affine block step 0.04, dU -0.000572956883756, error 9.926e-11
+affine block step 0.02, dU -0.000572956975078, error 1.906e-10
+affine block step 0.01, dU -0.000572957046868, error 2.624e-10
+max step 2.5
+solenoidal max_div 1.44e-12 load -7.223287922e-05 norm 0.015286114 fluid_dU_L2 0.22068714 balance_error 5.53e-17 potential_error 9.7e-18
+collar c 0.250679587 -0.58401277 load -7.2232926348e-05 dual 0.218857916 lower 0.000330044842 L2 0.22062178 div 2.32e-12 cancel 6.02e-17 work_error 6.89e-17
+scaled Hdiv 0.00437057765 scaled potential gradient 1.91269727e-06
+shape h*dV 0.006071557019 ratio -0.269482625 midpoint 7.85405099e-06
+conditional limits 0.006068682801 -0.268661532 1.02361019e-05
+top km 99.93363 scaled L2 0.0043690699121 asymptotic lower constant 0.0043693172353 shape4_max_error 5.77859e-06
+2.49834 0.626689255 -7.260813978e-05 -7.223292635e-05 -0.00044649548511 15.483032 0.22070736 0.0015294996 0.00056974935
+solid trace: surface -0.00043603906466 fluid edge 0.0014996976 Hdiv 0.0005745616775 adjoint error 6.73e-16
+6 rows; maxima Green 3.6568e-15 jump 2.34188e-17 original 3.46945e-18
+stress-1 U(1) -0.000564953759904 V(b-) -0.0005477372351 fluid_Hdiv 0.0002130067077 adjoint_error 3.41e-13 reciprocity 1.17e-15
+stress-2 U(1) -0.00057295678608 V(b-) -0.0005455982745 fluid_Hdiv 0.000211828148 adjoint_error 1.63e-12 reciprocity 1.12e-15
+max step 0.625
+solenoidal max_div 1.78e-15 load -7.223292343e-05 norm 0.0076492848 fluid_dU_L2 0.44118709 balance_error 4.82e-17 potential_error 7.82e-17
+collar c 0.25016972 -0.583503044 load -7.2232926384e-05 dual 0.109473843 lower 0.000659819045 L2 0.441149597 div 7.3e-12 cancel 9.54e-17 work_error 2.97e-18
+scaled Hdiv 0.00436966357 scaled potential gradient 9.56610133e-07
+shape h*dV 0.006069401685 ratio -0.268867109 midpoint 9.64067919e-06
+conditional limits 0.006068682804 -0.268661532 1.02361019e-05
+top km 99.98893 scaled L2 0.0043692554608 asymptotic lower constant 0.0043693172376 shape4_max_error 1.44604e-06
+0.624931 0.626689255 -7.232682764e-05 -7.223292638e-05 -0.00044649551583 61.875901 0.44120033 0.0015295013 0.00056974944
+solid trace: surface -0.00043603906461 fluid edge 0.00149969925 Hdiv 0.0005745617664 adjoint error 1.63e-15
+6 rows; maxima Green 3.64986e-15 jump 8.67362e-18 original 1.73472e-18
+stress-1 U(1) -0.000564953761596 V(b-) -0.0005477378639 fluid_Hdiv 0.0002130067097 adjoint_error 1.47e-12 reciprocity 3.15e-15
+stress-2 U(1) -0.000572956778262 V(b-) -0.0005455988971 fluid_Hdiv 0.0002118281463 adjoint_error 6.07e-12 reciprocity 3.19e-15
+PASS
+
+--- radial.py ---
+collocation segments, inner km, order, U(1), U(b) 50 2.0 8 0.6066467163963537 0.6266892549150863
+tie gap inner and outer, sum [2.65888429e-12 4.63209024e-05] 4.6320905021776105e-05
+Y20 surface: volume smooth, tie 0 prediction, tie 1 prediction -0.0004464955284675122 -0.00038971815960569135 -0.00043603906462746743
+collocation segments, inner km, order, U(1), U(b) 58 0.5 12 0.6066467163963878 0.6266892549151355
+tie gap inner and outer, sum [2.65888423e-12 4.63209024e-05] 4.632090502178262e-05
+Y20 surface: volume smooth, tie 0 prediction, tie 1 prediction -0.0004464955284717893 -0.0003897181596059201 -0.00043603906462770276
+200 rows, two collocation grids
+volume     last column 7.61023e-12, total 7.608889e-12, Y20 shell 4.2771e-15
+trace      last column 8.73886e-13, total 6.492398e-12, Y20 shell 2.3533e-16
+fluid-K    last column 1.162015e-12, total 6.780527e-12, Y20 shell 8.7441e-17
+fluid-Vb   last column 1.179105e-12, total 6.797617e-12, Y20 shell 9.8229e-17
+stress-1   last column 1.375992e-12, total 6.994504e-12, Y20 shell 1.0387e-16
+stress-2   last column 1.276467e-12, total 6.894979e-12, Y20 shell 1.0701e-16
+200 rows, P2 step and fine collocation 10.0
+200 rows; maxima Green 1.39375e-13 jump 8.67362e-17 original 6.93889e-18
+volume     last column 5.139114e-07, total 5.13919e-07, Y20 shell 6.8148e-10
+trace      last column 3.564732e-12, total 1.228746e-11, Y20 shell 1.2616e-14
+fluid-K    last column 2.095588e-12, total 1.175305e-11, Y20 shell 4.1698e-15
+fluid-Vb   last column 1.521519e-12, total 1.176148e-11, Y20 shell 4.648e-15
+stress-1   last column 3.740577e-12, total 1.088094e-11, Y20 shell 3.2534e-15
+stress-2   last column 3.788449e-12, total 1.081563e-11, Y20 shell 3.0676e-15
+200 rows, P2 step and fine collocation 2.5
+200 rows; maxima Green 1.39375e-13 jump 9.02056e-17 original 1.38778e-17
+volume     last column 3.204067e-08, total 3.203941e-08, Y20 shell 4.2492e-11
+trace      last column 7.072176e-12, total 7.402008e-12, Y20 shell 3.3651e-15
+fluid-K    last column 3.855539e-12, total 9.925259e-12, Y20 shell 1.5157e-14
+fluid-Vb   last column 2.662695e-12, total 8.732414e-12, Y20 shell 1.4182e-14
+stress-1   last column 3.816336e-12, total 1.06128e-11, Y20 shell 1.6069e-14
+stress-2   last column 3.859284e-12, total 1.047779e-11, Y20 shell 1.4949e-14
+PASS
