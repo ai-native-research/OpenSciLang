@@ -166,7 +166,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../problems/wide-binaries/pages/wide-calibrate-close.md) · open
+- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
 - ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../problems/wide-binaries/pages/wide-a0-scale.md) · open

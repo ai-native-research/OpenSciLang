@@ -9,15 +9,15 @@
 
 ## 正在征集和待核查的问题
 
-- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 待研究
+- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
 - [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../../problems/wide-binaries/pages/wide-perspective.zh.md) · 研究中
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
 
 ## 最近更新
 
+- [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../../../problems/wide-binaries/pages/wide-high-acc.zh.md) · 验证：解决了该问题；未经他人验证
 - [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) · 验证：结果一致；未经他人验证
 - [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) · 未经他人验证
 - [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 验证：解决了该问题；未经他人验证
 - [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../../../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md) · 验证：结果一致；未经他人验证
-- [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../../../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) · 验证：结果一致；未经他人验证

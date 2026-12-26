@@ -9,15 +9,15 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · open
+- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
 - ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../../problems/wide-binaries/pages/wide-perspective.md) · in progress
 - ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
 - ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
 
 ## Recent records
 
+- [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../../../problems/wide-binaries/pages/wide-high-acc.md) · Verification: problem solved; not verified by others
 - ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) · Verification: results agree; not verified by others
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · not verified by others
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Verification: problem solved; not verified by others
 - ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are rep…](../../../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) · Verification: results agree; not verified by others
-- ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated…](../../../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) · Verification: results agree; not verified by others

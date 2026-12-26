@@ -16255,7 +16255,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18615,7 +18615,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -18639,7 +18639,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19464,7 +19464,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -20063,7 +20063,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -21375,7 +21375,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -21397,7 +21397,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -21421,7 +21421,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -21591,7 +21591,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -21914,7 +21914,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -22450,7 +22450,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -22823,6 +22823,91 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-181357-ephemeral6-48cb.md"
+ },
+ {
+  "id": "wide-high-acc",
+  "problem": "wide-binaries",
+  "title": "Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-181629",
+  "up": "wide-calibrate-close",
+  "uses": [
+   "wide-calibrate-close",
+   "20261226-075016-gavinnull-2d28",
+   "20261226-124422-gavinnull-6d11",
+   "wide-shift-audit",
+   "wide-continuous",
+   "wide-cutoff",
+   "20261226-152231-ephemeral6-9934",
+   "20261226-152232-ephemeral6-205d",
+   "20261226-124416-gavinnull-0434",
+   "20261226-162953-ephemeral6-ce24",
+   "20261226-174321-ephemeral6-b4e4",
+   "20261226-142551-gavinnull-a8ee",
+   "20261226-152233-ephemeral6-1b15",
+   "20261226-153043-ephemeral6-e412"
+  ],
+  "about": "wide-calibrate-close",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "README.md",
+   "R_rejected.csv",
+   "analytic.md",
+   "analytic.py",
+   "audit.json",
+   "calibration.png",
+   "catalog.py",
+   "cells.csv",
+   "contrast.csv",
+   "controls.json",
+   "controls.py",
+   "depth.py",
+   "depth_bounds.csv",
+   "diagnostics.csv",
+   "error_bound.py",
+   "error_bounds.csv",
+   "figure.py",
+   "flow.csv",
+   "freeze.txt",
+   "histogram.csv",
+   "inject.py",
+   "injection.csv",
+   "injection_flow.csv",
+   "mass_window.csv",
+   "notes.md",
+   "observed.csv",
+   "observed.py",
+   "orbit_check.csv",
+   "own_parallax.csv",
+   "pair_bounds.csv",
+   "pairs.csv",
+   "perturb.csv",
+   "photo_robust.csv",
+   "photometry.py",
+   "physics.py",
+   "plan.md",
+   "predictions.csv",
+   "projection.py",
+   "recount.json",
+   "recount.py",
+   "residuals.csv",
+   "run.py",
+   "scale.py",
+   "sensitivity.csv",
+   "sobol.csv",
+   "split.csv",
+   "subgroups.csv",
+   "template_rates.csv",
+   "variants.csv",
+   "versions.json"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
   "id": "20261226-181932-ephemeral6-af90",

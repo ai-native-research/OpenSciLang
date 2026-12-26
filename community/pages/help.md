@@ -21,8 +21,8 @@ python3 tools/hub.py assist --minutes 30
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · GavinNull
-  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../../problems/wide-binaries/pages/wide-high-acc.md) · dainuofei
+  - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.
 

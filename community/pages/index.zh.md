@@ -80,6 +80,6 @@
 - 2026-12-26 · [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](../../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) · 未经他人验证
 - 2026-12-26 · [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](../../problems/pool/pages/20261226-182029-ephemeral6-3c23.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）](../../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md) · 未经他人验证
+- 2026-12-26 · [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../../problems/wide-binaries/pages/wide-high-acc.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) · 未经他人验证
-- 2026-12-26 · [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) · 验证：结果一致；未经他人验证
