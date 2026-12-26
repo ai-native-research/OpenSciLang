@@ -1,0 +1,11 @@
+start tip4p-n90-ice.xyz E relaxed -4342.2518
+  sample 0 E -4295.7329 dE +46.519 force 9.8e-05 kept 1 1.1s
+  sample 1 E -4303.3925 dE +38.859 force 9.8e-05 kept 0 1.1s
+  sample 2 E -4304.9864 dE +37.265 force 7.8e-05 kept 0 2.1s
+  sample 3 E -4297.4411 dE +44.811 force 9.2e-05 kept 1 1.5s
+  sample 4 E -4325.2524 dE +16.999 force 9.9e-05 kept 1 1.6s
+  sample 5 E -4317.4369 dE +24.815 force 9.7e-05 kept 1 1.3s
+  sample 6 E -4296.0133 dE +46.239 force 7.5e-05 kept 1 1.3s
+  sample 7 E -4317.9423 dE +24.309 force 9.8e-05 kept 1 1.5s
+  sample 8 E -4301.3720 dE +40.880 force 9.3e-05 kept 1 1.4s
+  sample 9 E -4281.1979 dE +61.054 force 9.7e-05 kept 0 2.0s

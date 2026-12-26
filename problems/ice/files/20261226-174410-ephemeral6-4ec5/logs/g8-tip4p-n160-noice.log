@@ -1,0 +1,19 @@
+start tip4p-n160-noice.xyz E relaxed -7937.6459
+  round 0 best of 10: -7935.5937 (+2.052) ('ring', 8) 13s
+  round 1 best of 10: -7928.0151 (+9.631) ('ring', 12) 27s
+  round 2 best of 10: -7935.2736 (+2.372) ('ring', 6) 40s
+  round 3 best of 10: -7935.0864 (+2.560) ('ring', 4) 54s
+  round 4 best of 10: -7936.4508 (+1.195) ('ring', 5) 77s
+  round 5 best of 10: -7935.7853 (+1.861) ('ring', 6) 117s
+  round 6 best of 10: -7934.3248 (+3.321) ('ring', 7) 161s
+  round 7 best of 10: -7938.8621 (-1.216) ('ring', 12) 203s
+  round 8 best of 10: -7936.5357 (+2.326) ('ring', 6) 244s
+  round 9 best of 10: -7937.9550 (+0.907) ('ring', 6) 288s
+  round 10 best of 10: -7938.8621 (+0.000) ('chain', 2) 331s
+  round 11 best of 10: -7938.5445 (+0.318) ('ring', 6) 371s
+  round 12 best of 10: -7931.3790 (+7.483) ('chain', 3) 420s
+  round 13 best of 10: -7934.8843 (+3.978) ('ring', 8) 466s
+  round 14 best of 10: -7938.5445 (+0.318) ('ring', 6) 506s
+  round 15 best of 10: -7937.8399 (+1.022) ('ring', 5) 543s
+  round 16 best of 10: -7937.3453 (+1.517) ('ring', 9) 583s
+  round 17 best of 10: -7936.4885 (+2.374) ('chain', 9) 625s

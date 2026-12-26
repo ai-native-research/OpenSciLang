@@ -1,0 +1,168 @@
+{
+ "file": "tip4p-n90-ice.xyz",
+ "model": "tip4p",
+ "n": 90,
+ "E_start_relaxed": -4342.251826737174,
+ "runs": [
+  {
+   "sample": 0,
+   "E": -4305.878458763318,
+   "force": 7.383504233260396e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.1
+  },
+  {
+   "sample": 1,
+   "E": -4280.721511560181,
+   "force": 6.318052690090781e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.6
+  },
+  {
+   "sample": 2,
+   "E": -4279.124055622558,
+   "force": 6.111632070382456e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.2
+  },
+  {
+   "sample": 3,
+   "E": -4309.557708476242,
+   "force": 9.762573106586458e-05,
+   "flips": 30,
+   "kept_assignment": 1,
+   "seconds": 2.6
+  },
+  {
+   "sample": 4,
+   "E": -4279.871494095014,
+   "force": 8.655412168678822e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.5
+  },
+  {
+   "sample": 5,
+   "E": -4293.433105860431,
+   "force": 6.07851698690709e-05,
+   "flips": 30,
+   "kept_assignment": 1,
+   "seconds": 1.8
+  },
+  {
+   "sample": 6,
+   "E": -4272.813609556079,
+   "force": 9.180367264605138e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.7
+  },
+  {
+   "sample": 7,
+   "E": -4274.738044196173,
+   "force": 9.003098423399081e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.4
+  },
+  {
+   "sample": 8,
+   "E": -4300.419329709198,
+   "force": 9.756722671561135e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 1.2
+  },
+  {
+   "sample": 9,
+   "E": -4276.208574145008,
+   "force": 5.8229556366029556e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 3.1
+  },
+  {
+   "sample": 10,
+   "E": -4288.496011744481,
+   "force": 8.43508799910353e-05,
+   "flips": 30,
+   "kept_assignment": 1,
+   "seconds": 1.2
+  },
+  {
+   "sample": 11,
+   "E": -4296.661092101161,
+   "force": 9.883890829165409e-05,
+   "flips": 30,
+   "kept_assignment": 1,
+   "seconds": 1.3
+  },
+  {
+   "sample": 12,
+   "E": -4276.407194522023,
+   "force": 8.931487148444717e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.0
+  },
+  {
+   "sample": 13,
+   "E": -4287.455950108935,
+   "force": 7.201797550671074e-05,
+   "flips": 30,
+   "kept_assignment": 1,
+   "seconds": 1.6
+  },
+  {
+   "sample": 14,
+   "E": -4296.36649520863,
+   "force": 7.820006516379152e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 1.9
+  },
+  {
+   "sample": 15,
+   "E": -4291.422292865242,
+   "force": 7.160781799697702e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.5
+  },
+  {
+   "sample": 16,
+   "E": -4285.729674627692,
+   "force": 6.902088436433473e-05,
+   "flips": 30,
+   "kept_assignment": 1,
+   "seconds": 3.5
+  },
+  {
+   "sample": 17,
+   "E": -4282.69254919077,
+   "force": 9.848347352914288e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.8
+  },
+  {
+   "sample": 18,
+   "E": -4282.628603763505,
+   "force": 6.956728397167211e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 1.7
+  },
+  {
+   "sample": 19,
+   "E": -4281.999928986833,
+   "force": 8.801986169704179e-05,
+   "flips": 30,
+   "kept_assignment": 0,
+   "seconds": 2.5
+  }
+ ]
+}

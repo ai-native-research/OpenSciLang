@@ -1,0 +1,23 @@
+# Positive control: numpy energy of hflip.py vs water.py (water.py values from water.py table / check)
+# python problems/ice/files/20261226-174410-ephemeral6-4ec5/hflip.py control <files>
+n12.xyz: model tip4p n 12 E(numpy) -492.9082 max|grad| 7.11e-06
+n20.xyz: model tip4p n 20 E(numpy) -872.9887 max|grad| 7.88e-06
+tip4p-n90.xyz: model tip4p n 90 E(numpy) -4396.5961 max|grad| 1.00e-05
+tip4p-n90-ice.xyz: model tip4p n 90 E(numpy) -4342.2518 max|grad| 1.03e-05
+n140-ice-B-s2.xyz: model tip4p n 140 E(numpy) -6903.9782 max|grad| 7.69e-06
+n140-noice-D-s2.xyz: model tip4p n 140 E(numpy) -6907.2875 max|grad| 1.10e-05
+tip4p-n160-ice.xyz: model tip4p n 160 E(numpy) -7936.1618 max|grad| 9.16e-06
+tip4p-n160-noice.xyz: model tip4p n 160 E(numpy) -7937.6459 max|grad| 5.87e-06
+tip4p-ice-n123-ice.xyz: model tip4p-ice n 123 E(numpy) -7251.5695 max|grad| 5.31e-04
+tip4p-2005-n123.xyz: model tip4p-2005 n 123 E(numpy) -6660.4509 max|grad| 6.23e-04
+# water.py check of the same start files
+problems/ice/files/ice-baseline/n12.xyz: tip4p  n = 12  E = -492.9082 kJ/mol  per molecule -41.0757  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline/n20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline/tip4p-n90.xyz: tip4p  n = 90  E = -4396.5961 kJ/mol  per molecule -48.8511  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline/tip4p-n90-ice.xyz: tip4p  n = 90  E = -4342.2518 kJ/mol  per molecule -48.2472  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/20261226-115759-gavinnull-f546/r2/n140-ice-B-s2.xyz: tip4p  n = 140  E = -6903.9782 kJ/mol  per molecule -49.3141  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+problems/ice/files/20261226-115759-gavinnull-f546/r2/n140-noice-D-s2.xyz: tip4p  n = 140  E = -6907.2875 kJ/mol  per molecule -49.3378  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-115759-gavinnull-f546/tip4p-n160-ice.xyz: tip4p  n = 160  E = -7936.1618 kJ/mol  per molecule -49.6010  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+problems/ice/files/20261226-115759-gavinnull-f546/tip4p-n160-noice.xyz: tip4p  n = 160  E = -7937.6459 kJ/mol  per molecule -49.6103  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline/tip4p-ice-n123-ice.xyz: tip4p-ice  n = 123  E = -7251.5695 kJ/mol  per molecule -58.9558  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+problems/ice/files/ice-baseline/tip4p-2005-n123.xyz: tip4p-2005  n = 123  E = -6660.4509 kJ/mol  per molecule -54.1500  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
