@@ -82,4 +82,4 @@
 - 2026-12-26 · [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
 - 2026-12-26 · [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - 2026-12-26 · [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
-- 2026-12-26 · [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 验证：解决了该问题；未经他人验证
+- 2026-12-26 · [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md) · 未经他人验证

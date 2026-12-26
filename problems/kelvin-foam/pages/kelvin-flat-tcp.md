@@ -93,6 +93,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](kelvin-curved-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
+| ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equal-volume power diagram stretched along c (numerical)"](20261226-163706-ephemeral6-154e.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:37 |
 
 ## Cited by
 

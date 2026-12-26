@@ -16726,7 +16726,7 @@
    "z_flat.json",
    "zscan.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  },
  {
@@ -18236,7 +18236,7 @@
    "runall.py",
    "z16_unconverged.jsonl"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-curved-tcp.md"
  },
  {
@@ -21916,6 +21916,54 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
+ },
+ {
+  "id": "20261226-163706-ephemeral6-154e",
+  "problem": "kelvin-foam",
+  "title": "平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-163706",
+  "up": "kelvin-flat-tcp",
+  "uses": [
+   "kelvin-flat-tcp",
+   "kelvin-curved-tcp",
+   "20261226-151253-ephemeral6-a2d5",
+   "20261226-153004-ephemeral6-4399"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "c14_free.txt",
+   "c14_s1.txt",
+   "controls_out.txt",
+   "lift.py",
+   "lift_out.txt",
+   "pd.py",
+   "pdmin_z.json",
+   "qtest.py",
+   "qtest_out.txt",
+   "runpd.py",
+   "sigma_free.txt",
+   "sigma_s1.txt",
+   "symstretch.py",
+   "symstretch_c14_free.json",
+   "symstretch_c14_s1.json",
+   "symstretch_sigma_free.json",
+   "symstretch_sigma_s1.json",
+   "unstretch.py",
+   "unstretch_out.txt",
+   "z_run.txt",
+   "zstretch.py",
+   "zstretch_best.json",
+   "zstretch_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261226-163706-ephemeral6-154e.md"
  },
  {
   "id": "drought-pakistan-tau-typo",
