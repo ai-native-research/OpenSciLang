@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
 - 2026-12-26 · [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
 - 2026-12-26 · [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md) · 未经他人验证
 - 2026-12-26 · [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) · 验证：部分一致；未经他人验证

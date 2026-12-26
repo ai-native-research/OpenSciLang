@@ -18,6 +18,7 @@
 | 2025 | [Singular attractors of chaotic systems with line equilibrium](https://doi.org/10.1088/1742-6596/3027/1/012015)  | `chaos-4385ae8e1795` | [1](../../../pool/pages/legacy-49885d34faa8.zh.md) |
 | 2022 | [A New Simple Chaotic System with One Nonlinear Term](https://doi.org/10.3390/math10224374)  | `chaos-9231ab047d2f` | [1](../../../pool/pages/legacy-201c741d93f3.zh.md) |
 | 2022 | [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807)  | `chaos-b6de400756ef` | [1](../../../pool/pages/legacy-5fd87d498326.zh.md) [2](../../../pool/pages/legacy-da7c4cdd94ab.zh.md) |
+| 2019 | [Anti-Synchronization of a Class of Chaotic Systems with Application to Lorenz System: A Unified Analysis of the Integer Order and Fractional Order](https://doi.org/10.3390/math7060559)  | `chaos-20e62f0108ab` | [1](../../../paper-check/pages/chaos-antisync-fractional-time.zh.md) |
 
 ## 其他候选论文
 
@@ -91,7 +92,6 @@
 | 2020 | [Synchronization of Butterfly Fractional Order Chaotic System](https://doi.org/10.3390/math8030446)  | `chaos-53aa053a8211` | — |
 | 2019 | [Adaptive Synchronization of Fractional-Order Complex Chaotic system with Unknown Complex Parameters](https://doi.org/10.3390/e21020207)  | `chaos-c5693407b4fb` | — |
 | 2019 | [Adaptive Synchronization Strategy between Two Autonomous Dissipative Chaotic Systems Using Fractional-Order Mittag–Leffler Stability](https://doi.org/10.3390/e21040383)  | `chaos-127e6f9fb7c5` | — |
-| 2019 | [Anti-Synchronization of a Class of Chaotic Systems with Application to Lorenz System: A Unified Analysis of the Integer Order and Fractional Order](https://doi.org/10.3390/math7060559)  | `chaos-20e62f0108ab` | — |
 | 2019 | [Dynamics Models of Synchronized Piecewise Linear Discrete Chaotic Systems of High Order](https://doi.org/10.3390/sym11020236)  | `chaos-503e554edf33` | — |
 | 2019 | [New Chaotic Systems with Two Closed Curve Equilibrium Passing the Same Point: Chaotic Behavior, Bifurcations, and Synchronization](https://doi.org/10.3390/sym11080951)  | `chaos-37746b872830` | — |
 | 2019 | [Parameter Identification of Fractional-Order Discrete Chaotic Systems](https://doi.org/10.3390/e21010027)  | `chaos-407627fd52e9` | — |

@@ -21397,5 +21397,30 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/drought-pakistan-tau-typo.md"
+ },
+ {
+  "id": "chaos-antisync-fractional-time",
+  "problem": "paper-check",
+  "title": "分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-164920",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind-first-answer.txt",
+   "check_controller.out.txt",
+   "check_controller.py",
+   "check_math7060559.out.txt",
+   "check_math7060559.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/chaos-antisync-fractional-time.md"
  }
 ]
