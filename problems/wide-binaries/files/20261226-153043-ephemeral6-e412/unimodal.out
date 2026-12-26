@@ -1,0 +1,4 @@
+thr 1 gamma -0.5 grid 400 direction changes 1 max ordered ratio-1 0.00293754 T(last)=1.48e-05
+thr 1 gamma -1 grid 400 direction changes 1 max ordered ratio-1 0.000160413 T(last)=1.27e-05
+thr 1.2 gamma -0.5 grid 400 direction changes 1 max ordered ratio-1 0.000145837 T(last)=1.41e-06
+thr 1.2 gamma -1 grid 400 direction changes 1 max ordered ratio-1 9.79953e-07 T(last)=1.02e-06
