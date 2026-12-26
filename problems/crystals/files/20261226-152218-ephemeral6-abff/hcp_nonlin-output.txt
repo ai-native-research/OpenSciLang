@@ -1,0 +1,8 @@
+supercell (1, 1, 1): atoms 2, pairs 3496, trials 20: min (E-E0)/G found = 5.6647 (max |v|/|X| at minimiser 0.1250); min small-amplitude ratio along minimisers = 8.5255; claim needs >= 0.1
+   control: same minimiser scaled x6 (max |v|/|X| = 0.750): ratio = 0.6542
+supercell (2, 2, 1): atoms 8, pairs 13984, trials 12: min (E-E0)/G found = 4.7754 (max |v|/|X| at minimiser 0.1250); min small-amplitude ratio along minimisers = 10.0940; claim needs >= 0.1
+   control: same minimiser scaled x6 (max |v|/|X| = 0.750): ratio = 46.9447
+supercell (2, 1, 2): atoms 8, pairs 13984, trials 10: min (E-E0)/G found = 5.2821 (max |v|/|X| at minimiser 0.1250); min small-amplitude ratio along minimisers = 8.5298; claim needs >= 0.1
+   control: same minimiser scaled x6 (max |v|/|X| = 0.750): ratio = 0.6636
+supercell (3, 1, 1): atoms 6, pairs 10488, trials 10: min (E-E0)/G found = 5.0561 (max |v|/|X| at minimiser 0.1250); min small-amplitude ratio along minimisers = 8.3851; claim needs >= 0.1
+   control: same minimiser scaled x6 (max |v|/|X| = 0.750): ratio = 60.8935

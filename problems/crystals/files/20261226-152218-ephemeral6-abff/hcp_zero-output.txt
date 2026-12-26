@@ -1,0 +1,4 @@
+rc=20: a=0.971277785 h=0.792933200 e*=-8.6110640277
+rc=28: a=0.971275369 h=0.792931248 e*=-8.6110634895
+energy at record a,h (rc=28): -8.6110634888
+zero class (strain + sublattice shift): generalized eigenvalues Q/G: [ 6.312   6.312  17.0773 17.0773 25.3256 25.3256 29.1815 41.7077 54.7788]
