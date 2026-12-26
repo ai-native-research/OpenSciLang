@@ -1,0 +1,25 @@
+residuals against the conjectured closed forms (duffy n=40, levels=12):
+  Neel:      delta ~ ln^2(4/eps)/(2 pi^2) - 1/4
+  collinear: delta ~ ln(4/eps)/(2 pi)    - 1/2
+eps=1e-02  Neel resid= 3.197e-02  (resid/(eps ln^2)= 0.151)   col resid= 7.572e-02  (resid/sqrt(eps)= 0.757)
+eps=1e-03  Neel resid= 6.282e-03  (resid/(eps ln^2)= 0.132)   col resid= 2.545e-02  (resid/sqrt(eps)= 0.805)
+eps=1e-04  Neel resid= 1.045e-03  (resid/(eps ln^2)= 0.123)   col resid= 8.267e-03  (resid/sqrt(eps)= 0.827)
+eps=1e-05  Neel resid= 1.570e-04  (resid/(eps ln^2)= 0.118)   col resid= 2.644e-03  (resid/sqrt(eps)= 0.836)
+eps=1e-06  Neel resid= 2.202e-05  (resid/(eps ln^2)= 0.115)   col resid= 8.398e-04  (resid/sqrt(eps)= 0.840)
+eps=1e-07  Neel resid= 2.942e-06  (resid/(eps ln^2)= 0.113)   col resid= 2.660e-04  (resid/sqrt(eps)= 0.841)
+eps=1e-08  Neel resid= 3.789e-07  (resid/(eps ln^2)= 0.112)   col resid= 8.418e-05  (resid/sqrt(eps)= 0.842)
+eps=1e-09  Neel resid= 4.742e-08  (resid/(eps ln^2)= 0.110)   col resid= 2.662e-05  (resid/sqrt(eps)= 0.842)
+eps=1e-10  Neel resid= 5.760e-09  (resid/(eps ln^2)= 0.109)   col resid= 8.420e-06  (resid/sqrt(eps)= 0.842)
+eps=1e-11  Neel resid= 5.592e-10  (resid/(eps ln^2)= 0.087)   col resid= 2.663e-06  (resid/sqrt(eps)= 0.842)
+eps=1e-12  Neel resid=-3.844e-10  (resid/(eps ln^2)=-0.504)   col resid= 8.415e-07  (resid/sqrt(eps)= 0.841)
+eps=1e-13  Neel resid=-1.453e-09  (resid/(eps ln^2)=-16.215)   col resid= 2.651e-07  (resid/sqrt(eps)= 0.838)
+eps=1e-14  Neel resid=-4.724e-09  (resid/(eps ln^2)=-454.567)   col resid= 8.235e-08  (resid/sqrt(eps)= 0.824)
+eps=1e-15  Neel resid=-1.557e-08  (resid/(eps ln^2)=-13049.019)   col resid= 2.264e-08  (resid/sqrt(eps)= 0.716)
+
+alternative hypothesis: extrapolating the free fit over eps in [1e-6,1e-2] (c2=0.0514) to eps=1e-12 misses by -0.212
+
+zeros of m = S - delta(g) on both sides, generic code (m1 n=80):
+S=0.5  Neel zero 0.3779232137 (asympt. 0.414681)   collinear zero 0.5127051442 (asympt. 0.507470)   window 0.134782
+S=1.0  Neel zero 0.4682233988 (asympt. 0.472152)   collinear zero 0.5003556012 (asympt. 0.500323)   window 0.032132
+S=1.5  Neel zero 0.4880930591 (asympt. 0.488792)   collinear zero 0.5000142282 (asympt. 0.500014)   window 0.011921
+S=2.0  Neel zero 0.4947377536 (asympt. 0.494898)   collinear zero 0.5000006053 (asympt. 0.500001)   window 0.005263
