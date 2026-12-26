@@ -1,0 +1,77 @@
+## python -I coercive.py fig1.png  (Figure 1 bitmap extracted from the published PDF, 1520x1163)
+  -9.98.. -9.98 V   -146.5 deg area 35
+  -9.68.. -9.68 V   -161.5 deg area 25
+  -9.51.. -9.58 V   -134.6 deg area 30
+  -9.20.. -9.20 V   -112.5 deg area 25
+  -8.62.. -8.49 V   -156.0 deg area 59
+  -7.95.. -7.95 V   -132.3 deg area 35
+  -7.64.. -7.57 V   -156.8 deg area 30
+  -7.06.. -6.93 V   -157.3 deg area 57
+  -6.15.. -6.08 V   -154.8 deg area 58
+  -5.53.. -5.47 V    -12.0 deg area 30
+  -5.20.. -5.13 V   -155.6 deg area 30
+  -4.72.. -4.65 V     26.3 deg area 30
+  -4.38.. -4.38 V   -156.8 deg area 25
+  -3.87.. -3.94 V     15.0 deg area 30
+  -3.57.. -3.57 V   -153.2 deg area 25
+  -3.09.. -3.09 V     29.9 deg area 25
+  -2.82.. -2.75 V   -157.9 deg area 30
+  -2.31.. -2.24 V      4.2 deg area 42
+  -2.00.. -1.94 V   -157.9 deg area 30
+  -1.43.. -1.49 V     20.9 deg area 30
+  -1.19.. -1.12 V   -155.6 deg area 30
+  -0.61.. -0.68 V     52.1 deg area 30
+  -0.27.. -0.34 V   -158.5 deg area 30
+   0.14..  0.14 V     56.8 deg area 36
+   0.44..  0.51 V   -155.6 deg area 30
+   0.92..  0.98 V     44.3 deg area 30
+   1.26..  1.26 V   -154.4 deg area 25
+   1.77..  1.70 V     54.4 deg area 30
+   2.07..  2.07 V   -154.4 deg area 25
+   2.58..  2.51 V     19.7 deg area 30
+   2.85..  2.85 V   -143.0 deg area 36
+   3.40..  3.40 V     13.8 deg area 36
+   3.74..  3.74 V      5.5 deg area 35
+   4.21..  4.14 V     12.6 deg area 30
+   4.55..  4.48 V     20.9 deg area 30
+   5.09..  5.23 V     14.9 deg area 61
+   5.84..  6.04 V     13.7 deg area 67
+   6.62..  6.83 V     13.1 deg area 61
+   7.44..  7.64 V     13.2 deg area 61
+   8.32..  8.52 V     13.2 deg area 60
+   9.10..  9.30 V     12.5 deg area 67
+   9.85..  9.78 V     16.2 deg area 30
+positive switching between 2.85 and 3.40 V -> Vc+ ~ 3.12 V
+negative switching between -6.08 and -5.53 V -> Vc- ~ -5.81 V
+lower bounds: no switching up to +2.85 V (up sweep) and down to -5.53 V (down sweep)
+half width 4.47 V, imprint -1.34 V
+
+## synthetic loop, true Vc+=3.3 V, Vc-=-5.9 V, 0.8 V steps, branches offset 0.4 V: python -I synth.py fig1.png syn.png 3.3 -5.9; python -I coercive.py syn.png
+positive switching between 2.78 and 3.19 V -> Vc+ ~ 2.99 V
+negative switching between -6.04 and -5.64 V -> Vc- ~ -5.84 V
+lower bounds: no switching up to +2.78 V (up sweep) and down to -5.64 V (down sweep)
+half width 4.41 V, imprint -1.43 V
+
+## synthetic loop, true Vc+=3.0 V, Vc-=-6.0 V, 0.8 V steps, branches offset 0.4 V: python -I synth.py fig1.png syn.png 3.0 -6.0; python -I coercive.py syn.png
+positive switching between 2.78 and 3.19 V -> Vc+ ~ 2.99 V
+negative switching between -6.04 and -5.64 V -> Vc- ~ -5.84 V
+lower bounds: no switching up to +2.78 V (up sweep) and down to -5.64 V (down sweep)
+half width 4.41 V, imprint -1.43 V
+
+## synthetic loop, true Vc+=2.0 V, Vc-=-2.0 V, 0.8 V steps, branches offset 0.4 V: python -I synth.py fig1.png syn.png 2.0 -2.0; python -I coercive.py syn.png
+positive switching between 1.15 and 1.56 V -> Vc+ ~ 1.36 V
+negative switching between -2.04 and -1.63 V -> Vc- ~ -1.83 V
+lower bounds: no switching up to +1.15 V (up sweep) and down to -1.63 V (down sweep)
+half width 1.60 V, imprint -0.24 V
+
+## synthetic loop, true Vc+=2.0 V, Vc-=-5.9 V, 0.8 V steps, branches offset 0.4 V: python -I synth.py fig1.png syn.png 2.0 -5.9; python -I coercive.py syn.png
+positive switching between 1.15 and 1.56 V -> Vc+ ~ 1.36 V
+negative switching between -6.04 and -5.64 V -> Vc- ~ -5.84 V
+lower bounds: no switching up to +1.15 V (up sweep) and down to -5.64 V (down sweep)
+half width 3.60 V, imprint -2.24 V
+
+## synthetic loop, true Vc+=2.5 V, Vc-=-2.5 V, 0.8 V steps, branches offset 0.4 V: python -I synth.py fig1.png syn.png 2.5 -2.5; python -I coercive.py syn.png
+positive switching between 1.97 and 2.38 V -> Vc+ ~ 2.17 V
+negative switching between -2.85 and -2.44 V -> Vc- ~ -2.65 V
+lower bounds: no switching up to +1.97 V (up sweep) and down to -2.44 V (down sweep)
+half width 2.41 V, imprint -0.24 V
