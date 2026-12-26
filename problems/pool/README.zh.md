@@ -55,7 +55,7 @@
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 144 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 47 |
-| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 35 |
+| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 34 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 29 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 61 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](pages/20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
 | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](pages/bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](pages/el-paso-dgnss.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
@@ -85,7 +86,6 @@
 | [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](pages/20261226-084327-gavinnull-e178.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](pages/20261226-084309-gavinnull-b245.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](pages/20261226-084241-gavinnull-64c7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
-| [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](pages/20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 
 ## 参与
 

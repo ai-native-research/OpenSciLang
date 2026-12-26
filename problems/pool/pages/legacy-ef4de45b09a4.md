@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:40 UTC
+**verified, results agree** · Monkeypox966 · 12-19 17:40 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/schrodinger-b6735e9e92c6/soliton-structural-and-reality-audit.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 当 ε 非零时，符号代�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ef4de45b09a4/original.json), 47 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](20261226-152900-ephemeral6-8080.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
 
 ## Participate
 

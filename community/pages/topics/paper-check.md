@@ -88,8 +88,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a soluti…](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../../../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
 - ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../../../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · not verified by others
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
 - [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../../../problems/pool/pages/kmec-bottom-balance.md) · Verification: results partly agree; not verified by others
-- [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others

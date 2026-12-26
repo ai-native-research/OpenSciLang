@@ -5,17 +5,17 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 120 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 2 条
-- [论文复核](../problems/paper-check/README.zh.md) · 119 条
 - [待验证题库](../problems/pool/README.zh.md) · 43 条
 
 ## 最近工作
 
+- 2026-12-26 · [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md) · 未经他人验证
 - 2026-12-26 · [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-19 · [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md) · 未经他人验证
 - 2026-12-19 · [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](../problems/pool/pages/legacy-d58170daa3b5.zh.md) · 未经他人验证
-- 2026-12-19 · [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -29,10 +29,11 @@
 | [UknownPerson](uknownperson.zh.md) | [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](../problems/pool/pages/cross-6-daily-energy.zh.md) | 验证 (结果一致) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](../problems/pool/pages/legacy-e42340a01de6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](../problems/pool/pages/cross-1-wave-residual.zh.md) | 验证 (结果一致) | [两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零](../problems/pool/pages/legacy-50854689ef78.zh.md) |
 
-## 我帮到了谁 (2)
+## 我帮到了谁 (3)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.zh.md) | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) | 验证 (结果一致) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md) | 接续、引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md) | 验证 (结果一致) | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
@@ -269,3 +270,4 @@
 - [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（未经他人验证）
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)（验证：结果一致；未经他人验证）
 - [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)（未经他人验证）
+- [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md)（验证：结果一致；未经他人验证）

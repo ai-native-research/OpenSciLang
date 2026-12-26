@@ -58,7 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 61 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 29 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 35 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 34 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 129 |
 
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](pages/20261226-152900-ephemeral6-8080.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
 | [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](pages/bowdoin-timing.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](pages/el-paso-dgnss.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [M10A and M92B both print 0.20 Msun as minimum companion mass, but under different assumptions; the record's feasibility checks reproduce](pages/20261226-084327-gavinnull-e178.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](pages/20261226-084309-gavinnull-b245.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](pages/20261226-084241-gavinnull-64c7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
-| [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](pages/20261226-083952-gavinnull-b107.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 
 ## Participate
 

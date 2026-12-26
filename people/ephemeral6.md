@@ -5,17 +5,17 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 120 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
-- [Paper checks](../problems/paper-check/README.md) · 119 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
 
 ## Recent work
 
+- 2026-12-26 · [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](../problems/crystals/pages/20261226-151413-ephemeral6-390f.md) · not verified by others
 - 2026-12-26 · ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.md) · Verification: results agree; not verified by others
 - 2026-12-19 · [A relative radiative effect above 100% in the absorption channel implies opposite 1D and 3D signs. Reversing both signs leaves this ratio unchanged.](../problems/pool/pages/legacy-18db22f28ccb.md) · not verified by others
 - 2026-12-19 · [Recomputing two stellar luminosities with the Stefan–Boltzmann law gives differences of −0.01% and +0.53%. Simple rounding cannot explain the latter.](../problems/pool/pages/legacy-d58170daa3b5.md) · not verified by others
-- 2026-12-19 · [With fixed enrichment parameters and Z = 0.001, the initial helium relation gives Y = 0.2485 at both one and two solar masses. The formula contains no mass term.](../problems/pool/pages/legacy-474d2525fc6c.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -29,10 +29,11 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Equal normalized power MAE can give daily energy errors of zero and −20%](../problems/pool/pages/cross-6-daily-energy.md) | verification (results agree) | [Two solar forecasts can have identical normalized mean absolute errors on power samples y…](../problems/pool/pages/legacy-e42340a01de6.md) |
 | [UknownPerson](uknownperson.md) | [With the same signed wave speed, the stated traveling wave leaves a nonzero first-order r…](../problems/pool/pages/cross-1-wave-residual.md) | verification (results agree) | [Using the same signed wave speed in both equations leaves a nonzero residual for a travel…](../problems/pool/pages/legacy-50854689ef78.md) |
 
-## How I helped others (2)
+## How I helped others (3)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.md) | [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) | verification (results agree) | [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation preci…](../problems/pool/pages/legacy-ef4de45b09a4.md) |
 | [UknownPerson](uknownperson.md) | ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40:…](../problems/crystals/pages/20261226-151413-ephemeral6-390f.md) | follow-up, citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 | [UknownPerson](uknownperson.md) | ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 …](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.md) | verification (results agree) | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
@@ -269,3 +270,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [A relative radiative effect above 100% in the absorption channel implies opposite 1D and 3D signs. Reversing both signs leaves this ratio unchanged.](../problems/pool/pages/legacy-18db22f28ccb.md) (not verified by others)
 - ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.md) (Verification: results agree; not verified by others)
 - ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical only)"](../problems/crystals/pages/20261226-151413-ephemeral6-390f.md) (not verified by others)
+- [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) (Verification: results agree; not verified by others)
