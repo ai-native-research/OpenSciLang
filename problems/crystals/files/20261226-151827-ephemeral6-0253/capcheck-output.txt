@@ -1,0 +1,24 @@
+== cap_K12_r1.3
+shells 57 mass(r<=13/10)=12.000000000  K=12 ok=True
+ceiling (exact rational) = -8.644253056900
+F(0)=0.346780025  M=8123.1350  tail bound at k>=400: 0.398345 ok=True
+grid h=1e-05: min F on grid 3.879e-06; min certified lower bound 3.778e-06 near k=47.8550
+VALID
+== cap_K12_r1.2
+shells 59 mass(r<=6/5)=12.000000000  K=12 ok=True
+ceiling (exact rational) = -8.705884964423
+F(0)=0.300956745  M=8157.4685  tail bound at k>=400: 0.395807 ok=True
+grid h=1e-05: min F on grid 1.194e-05; min certified lower bound 1.184e-05 near k=10.6223
+VALID
+== cap_K12_r1.05
+shells 57 mass(r<=21/20)=12.000000000  K=12 ok=True
+ceiling (exact rational) = -8.824300960823
+F(0)=0.464044852  M=8233.0268  tail bound at k>=400: 0.390073 ok=True
+grid h=1e-05: min F on grid 5.255e-06; min certified lower bound 5.152e-06 near k=38.6310
+VALID
+== cap_K10_r1.044
+shells 56 mass(r<=261/250)=10.000000000  K=10 ok=True
+ceiling (exact rational) = -8.707190613415
+F(0)=0.289886101  M=8005.0600  tail bound at k>=400: 0.407203 ok=True
+grid h=1e-05: min F on grid 3.515e-05; min certified lower bound 3.505e-05 near k=12.4972
+VALID

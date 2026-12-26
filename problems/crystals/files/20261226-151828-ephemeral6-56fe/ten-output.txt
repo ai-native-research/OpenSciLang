@@ -1,0 +1,4 @@
+n vectors 10 distinct directions: True
+window [57,63] U [96,180]: pairs certainly failing 0, undecided 0
+window [57.4,62.6] U [96.4,180]: pairs certainly failing 0, undecided 0
+window [57.5,62.5] U [96.5,180]: pairs certainly failing 12, undecided 0

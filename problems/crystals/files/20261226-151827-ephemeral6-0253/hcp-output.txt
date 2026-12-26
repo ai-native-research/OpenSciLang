@@ -1,0 +1,2 @@
+c/a in [1.60,1.67], 70 intervals, Rc=20: HCP energy >= -8.632797001
+float trunc energy at c/a=1.632763, Rc=40: -8.610960238 (upper bound)
