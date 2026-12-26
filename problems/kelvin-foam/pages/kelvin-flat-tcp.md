@@ -86,6 +86,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out"](20261226-151253-ephemeral6-a2d5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:12 |
+| ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](20261226-153004-ephemeral6-4399.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
 
 ## Follow-up research
 

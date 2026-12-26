@@ -6,12 +6,12 @@
 ## 参与的课题
 
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 8 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 6 条
 - [论文复核](../problems/paper-check/README.zh.md) · 125 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 11 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 3 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 7 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 5 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 8 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 8 条
@@ -20,10 +20,10 @@
 ## 最近工作
 
 - 2026-12-26 · [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
-- 2026-12-26 · [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [UknownPerson](uknownperson.zh.md) | [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](../problems/pool/pages/cross-6-daily-energy.zh.md) | 验证 (结果一致) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](../problems/pool/pages/legacy-e42340a01de6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](../problems/pool/pages/cross-1-wave-residual.zh.md) | 验证 (结果一致) | [两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零](../problems/pool/pages/legacy-50854689ef78.zh.md) |
 
-## 我帮到了谁 (104)
+## 我帮到了谁 (105)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [dainuofei](dainuofei.zh.md) | [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md) | 验证 (结果一致) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) | 验证 (结果一致) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) | 验证 (结果一致) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) | 验证 (结果一致) | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) | 接续、引用 | [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) | 验证 (结果一致) | [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -340,4 +340,5 @@
 - [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md)（未经他人验证）
 - [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md)（验证：结果一致；未经他人验证）
+- [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md)（验证：结果一致；未经他人验证）
