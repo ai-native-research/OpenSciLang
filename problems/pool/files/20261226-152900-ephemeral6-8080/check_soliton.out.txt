@@ -1,0 +1,11 @@
+R/((1+i)e^{it}) = -16*I*epsilon*(k1*exp(2*x) - k1*exp(2*epsilon*t) + k2*exp(2*x) - k2*exp(2*epsilon*t) - 3*exp(2*x) + 3*exp(2*epsilon*t))*exp(3*epsilon*t + 3*x)/(exp(8*x) + exp(8*epsilon*t) + 4*exp(2*epsilon*t + 6*x) + 6*exp(4*epsilon*t + 4*x) + 4*exp(6*epsilon*t + 2*x))
+R/((1+i)e^{it}) - (-2i eps)(k1+k2-3)sech^3 tanh = 0
+原文直线 k2=k1-3 上 (1,-2): max|R| = 1.837e+00, max|R - 预测| = 4.547e-19
+Sasa-Satsuma 点 (9/2,3/2): max|R| = 1.378e+00, max|R - 预测| = 9.094e-19
+Hirota 点 (3,0): max|R| = 4.410e-31, max|R - 预测| = 4.410e-31
+k1+k2=3 但不在 k2=k1-3 上 (1,2): max|R| = 4.547e-19, max|R - 预测| = 4.547e-19
+k1+k2=3, (0,3): max|R| = 4.410e-31, max|R - 预测| = 4.410e-31
+一般点 (2,5): max|R| = 1.837e+00, max|R - 预测| = 9.094e-19
+周期解 (19)-(20) 在原文条件下残差: 0
+周期解一般 c2 的残差: -I*(c1 - c2 - epsilon*k1 + epsilon*k2 + epsilon)*exp(-I*x)*exp(I*c1*t)*exp(-I*c2*t)
+eps=0 时原文孤子残差: 0
