@@ -1,0 +1,16 @@
+tip4p-n175-ice.xyz want_ice=1 seed=1 secs=720 steps=60 accepted=43 rejected_core=0 start=-8718.2839 best=-8718.2839 improvement=0.0000 core=26 maxg=4.2e-06
+tip4p-n175-ice.xyz want_ice=1 seed=2 secs=720 steps=57 accepted=40 rejected_core=0 start=-8718.2839 best=-8718.2839 improvement=0.0000 core=26 maxg=4.2e-06
+tip4p-n175-ice.xyz want_ice=1 seed=3 secs=720 steps=58 accepted=40 rejected_core=0 start=-8718.2839 best=-8718.2839 improvement=0.0000 core=26 maxg=4.2e-06
+tip4p-n175-ice.xyz want_ice=1 seed=4 secs=720 steps=55 accepted=32 rejected_core=0 start=-8718.2839 best=-8718.2839 improvement=0.0000 core=26 maxg=4.2e-06
+tip4p-n175.xyz want_ice=0 seed=1 secs=720 steps=60 accepted=43 rejected_core=0 start=-8691.4661 best=-8691.4661 improvement=0.0000 core=0 maxg=2.9e-05
+tip4p-n175.xyz want_ice=0 seed=2 secs=720 steps=57 accepted=35 rejected_core=0 start=-8691.4661 best=-8691.4661 improvement=0.0000 core=0 maxg=2.9e-05
+tip4p-n175.xyz want_ice=0 seed=3 secs=720 steps=57 accepted=35 rejected_core=0 start=-8691.4661 best=-8691.4661 improvement=0.0000 core=0 maxg=2.9e-05
+tip4p-n175.xyz want_ice=0 seed=4 secs=720 steps=56 accepted=35 rejected_core=0 start=-8691.4661 best=-8691.4661 improvement=0.0000 core=0 maxg=2.9e-05
+tip4p-n175-ice-from-tip4p-ice.xyz want_ice=1 seed=1 secs=720 steps=63 accepted=44 rejected_core=0 start=-8714.1086 best=-8714.1086 improvement=0.0000 core=23 maxg=5.3e-05
+tip4p-n175-ice-from-tip4p-ice.xyz want_ice=1 seed=2 secs=720 steps=62 accepted=48 rejected_core=0 start=-8714.1086 best=-8714.1086 improvement=0.0000 core=23 maxg=5.3e-05
+tip4p-n175-ice-from-tip4p-ice.xyz want_ice=1 seed=3 secs=720 steps=61 accepted=36 rejected_core=0 start=-8714.1086 best=-8714.1086 improvement=0.0000 core=23 maxg=5.3e-05
+tip4p-n175-ice-from-tip4p-ice.xyz want_ice=1 seed=4 secs=720 steps=57 accepted=34 rejected_core=0 start=-8714.1086 best=-8714.1086 improvement=0.0000 core=23 maxg=5.3e-05
+tip4p-n175-from-tip4p-ice.xyz want_ice=0 seed=1 secs=720 steps=57 accepted=38 rejected_core=0 start=-8671.6084 best=-8675.5996 improvement=3.9912 core=0 maxg=4.9e-05
+tip4p-n175-from-tip4p-ice.xyz want_ice=0 seed=2 secs=720 steps=58 accepted=33 rejected_core=0 start=-8671.6084 best=-8671.6084 improvement=0.0000 core=0 maxg=1.0e-04
+tip4p-n175-from-tip4p-ice.xyz want_ice=0 seed=3 secs=720 steps=55 accepted=36 rejected_core=0 start=-8671.6084 best=-8671.6084 improvement=0.0000 core=0 maxg=1.0e-04
+tip4p-n175-from-tip4p-ice.xyz want_ice=0 seed=4 secs=720 steps=54 accepted=28 rejected_core=0 start=-8671.6084 best=-8671.6084 improvement=0.0000 core=0 maxg=1.0e-04

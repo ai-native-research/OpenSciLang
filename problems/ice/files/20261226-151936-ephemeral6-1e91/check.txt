@@ -1,0 +1,1 @@
+tip4p-n175-bh-from-baseline.xyz: tip4p  n = 175  E = -8675.5996 kJ/mol  per molecule -49.5749  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
