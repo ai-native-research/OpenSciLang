@@ -1,0 +1,42 @@
+Affine arm and seam transport including ordered parameter [('12', 192), ('24', 192), ('48', 384), ('8', 128), ('seam1', 192), ('seam2', 192), ('seam3', 192)]
+Ordered 64-cell patches and stabilizers Counter({1: 384, 2: 384, 3: 192}) [[((0, 1, 2), (1, 1, 1), (0, 0, 0))], [((0, 1, 2), (1, 1, 1), (0, 0, 0))], [((0, 1, 2), (-1, 1, 1), (0, 0, 0)), ((0, 1, 2), (1, 1, 1), (0, 0, 0))]]
+Whole faces and side valences [((1, 2), 192), ((2, 2), 192), ((3, 4), 48)] [(2, 576), (3, 896)]
+R^2 and conjugacy verified. Omit half translation: missing charts 960
+Rank on 64 chambers 63
+Columns: t, sector, allowed patches, trace rank/segment, p, CR
+100 +++ 13 38 3 15840
+100 ++- 15 39 1 18180
+100 +-+ 15 37 0 18140
+100 +-- 17 34 0 20400
+100 -++ 13 38 3 15840
+100 -+- 15 37 0 18140
+100 --+ 15 39 1 18180
+100 --- 17 34 0 20400
+110 +++ 14 38 2 17000
+110 ++- 16 36 0 19280
+110 +-+ 14 37 1 16980
+110 +-- 16 37 1 19300
+110 -++ 14 39 2 17020
+110 -+- 16 35 0 19260
+110 --+ 14 38 2 17000
+110 --- 16 36 0 19280
+111 +++ 15 37 1 18140
+111 ++- 15 37 1 18140
+111 +-+ 15 37 1 18140
+111 +-- 15 37 1 18140
+111 -++ 15 37 1 18140
+111 -+- 15 37 1 18140
+111 --+ 15 37 1 18140
+111 --- 15 37 1 18140
+000 +++ 12 37 4 14660
+000 ++- 14 39 1 17020
+000 +-+ 14 39 1 17020
+000 +-- 16 37 0 19300
+000 -++ 14 39 1 17020
+000 -+- 16 37 0 19300
+000 --+ 16 37 0 19300
+000 --- 18 31 0 21500
+Allowed phases and q histogram [((1, 0), 1), ((2, 0), 4), ((2, 1), 3), ((4, 0), 1), ((4, 1), 3), ((4, 2), 3), ((8, 3), 1)]
+++- fourfold extension to 64, 0 seam/triple errors, omit orientation in R: 11616
++-+ fourfold extension to 64, 0 seam/triple errors, omit orientation in R: 11576
+PASS: 64 cells, 960 ordered patches, two lifted trial fields

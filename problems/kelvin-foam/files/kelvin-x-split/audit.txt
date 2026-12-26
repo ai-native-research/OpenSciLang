@@ -1,0 +1,111 @@
+=== propose.py, stderr. Output fields matched the saved file byte for byte. ===
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Proposal only ++- 6181 1 [1.06578086 4.15018283 7.45550721]
+Proposal only +-+ 6140 0 [1.27037836 4.47712728 5.28325416]
+
+=== audit_upper.py ===
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.00025956557144187186 0.3368076525167413
+Direct lift ++- to --+ all seam and triple conditions, flux polynomials, exchange squared = -I
+Direct lift +-+ to -+- all seam and triple conditions, flux polynomials, exchange squared = -I
+Min (E_B-E_A), separate and joint, gain -0.1458045408 -0.1458045408 -0.1455804225 -0.1455804225 0.000224118325 0.000224118325
+All copies ++- E, mass lower, |correction|, Robin upper, reference curvature lower, quotient 1.319437577 0.9949295398 0.0005565885491 -0.1813787028 0.03606377575 1.108834289
+All copies +-+ E, mass lower, |correction|, Robin upper, reference curvature lower, quotient 1.21900139 0.9935986694 0 0.144310907 0.05142518638 1.321561074
+PASS: direct trial checks and joint stiffness comparison
+
+=== audit_lower.py ===
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.00025956557144187186 0.3368076525167413
+X ++- CR coordinates 18180 pressure [0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 0, 0, 0, 0, -1, 1]
+P1 lift: 240 charts, 3024 + 4704 knot tests, broken sign: 1 failure
+Flip one representative, failed knots on mirror / on arm a 0 16
+Reference M(T) and (T,W) 0.9982507658 1.00167401 -0.004149067032 0.004108034294
+Reference M(W), E upper pooled / separate 25.61699681 25.61699681 1.319437577 1.367530899
+True |flux|, |correction|, mass lower, curvature lower 0.004159512213 0.0001623734749 0.998248032 0.03610734043
+Robin: step at T, integrated gap cost, material charge, upper -0.1878940616 0.001459960488 3.945292728e-05 -0.1862710263
+Rayleigh upper pooled / separate 1.098987322 1.147165148
+CR gains G, J and anchor bulk upper 0.03515260457 0.02027430044 0.05290969597
+Bulk at T, bulk gain, total gain, scalar diagonal 0.07938271108 0.02088211779 0.0763090228 -1.287874203
+Same local stencils, gains checked, identical nonzero coefficients 97355
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 18194 14 0.0002430522606
+X +-+ CR coordinates 18140 pressure [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+P1 lift: 240 charts, 3024 + 4704 knot tests, broken sign: 1 failure
+Flip one representative, failed knots on mirror / on arm a 0 16
+Reference M(T) and (T,W) 0.9976047022 1.002355912 0 0
+Reference M(W), E upper pooled / separate 0 0 1.21900139 1.253724092
+True |flux|, |correction|, mass lower, curvature lower 0 0 0.9976026451 0.05142559756
+Robin: step at T, integrated gap cost, material charge, upper 0.1430192044 0.001289288465 3.739638805e-05 0.1443458892
+Rayleigh upper pooled / separate 1.315076901 1.349883118
+CR gains G, J and anchor bulk upper 0.02595710291 0.02567111892 0.07850644823
+Bulk at T, bulk gain, total gain, scalar diagonal 0.1112250999 0.02573528523 0.07736350706 -1.382458026
+Same local stencils, gains checked, identical nonzero coefficients 87394
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 18153 13 0.0001490162448
+PASS: internal cross-check of extended comparisons
+
+=== audit_count.py ===
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.00025956557144187186 0.3368076525167413
+Direct X: 120 base charts, 72 seams, 112 triple sides, 592 traces, 8 pressures
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1242 1 3.934765535e-05
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1242 1 3.880658606e-05
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1241 0 0.0001050671991
+X, finite threshold, dimension, negative count, index, lower .92 600 8 1 0.9116516575
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1242 1 2.439104689e-05
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1242 1 3.655320923e-05
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1241 0 5.49395175e-05
+X, finite threshold, dimension, negative count, index, lower 1.125 600 10 3 1.11653746
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1242 1 1.879615904e-05
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1242 1 2.941907369e-05
+Reverse order, dimension, negative pivots, upper Frobenius error / shift 1241 0 0.0001399513614
+X, finite threshold, dimension, negative count, index, lower 3.64 600 12 5 3.628281992
+PASS: whole X lower counts without reflection splitting
