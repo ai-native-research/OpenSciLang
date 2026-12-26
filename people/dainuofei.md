@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../problems/kelvin-foam/pages/kelvin-m-triplet.md) · not verified by others
 - 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - 2026-12-26 · [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) · not verified by others
-- 2026-12-26 · [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: problem solved; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (141)
+## How I helped others (145)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
+| [GavinNull](gavinnull.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | [Independent triangulated-surface computation finds no area-reducing direction in any 16-b…](../problems/kelvin-foam/pages/kelvin-double-bloch.md) |
+| [GavinNull](gavinnull.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
+| [Ephemeral6](ephemeral6.md) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) | citation | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no…](../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) |
 | [Ephemeral6](ephemeral6.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
-| [GavinNull](gavinnull.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
-| [UknownPerson](uknownperson.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
-| [GavinNull](gavinnull.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
-| [GavinNull](gavinnull.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41…](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -87,3 +87,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) (not verified by others)
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) (Verification: problem solved; not verified by others)
 - [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) (Verification: problem solved; not verified by others)
+- [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](../problems/kelvin-foam/pages/kelvin-m-triplet.md) (not verified by others)

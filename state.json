@@ -15906,7 +15906,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -15948,7 +15948,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/kelvin-double.md"
  },
  {
@@ -17718,7 +17718,7 @@
    "supercell_check.py",
    "wpmesh.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/kelvin-foam/entries/kelvin-double-bloch.md"
  },
  {
@@ -18318,7 +18318,7 @@
    "fullspace_check.py",
    "fullspace_runs.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md"
  },
  {
@@ -19709,7 +19709,7 @@
    "scan_m24.jsonl",
    "scan_m8.jsonl"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-k.md"
  },
  {
@@ -20793,7 +20793,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -24171,5 +24171,63 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/qsl-torus-4x4.md"
+ },
+ {
+  "id": "kelvin-m-triplet",
+  "problem": "kelvin-foam",
+  "title": "给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-231737",
+  "up": "kelvin-x-split",
+  "uses": [
+   "kelvin-foam",
+   "kelvin-double",
+   "kelvin-odd-gap",
+   "kelvin-double-bloch",
+   "kelvin-bloch-band",
+   "kelvin-moving-lattice",
+   "kelvin-x-split",
+   "20261226-120839-gavinnull-66f3",
+   "20261226-151308-ephemeral6-c142"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "README.md",
+   "SHA256SUMS",
+   "algebra.py",
+   "audit_forms.py",
+   "audit_local.py",
+   "boundary.py",
+   "budgets.py",
+   "certificate.json",
+   "check_m.py",
+   "comparison.py",
+   "controls.py",
+   "controls.txt",
+   "coons.py",
+   "cr.py",
+   "fields.json",
+   "finer.txt",
+   "forms.txt",
+   "geometry.py",
+   "inputs.py",
+   "mesh.py",
+   "projected.py",
+   "proof.md",
+   "propose.py",
+   "run.txt",
+   "search.txt",
+   "topology.py",
+   "trial.py",
+   "volume.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-m-triplet.md"
  }
 ]

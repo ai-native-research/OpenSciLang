@@ -158,6 +158,7 @@ Results cited directly or indirectly that have not been verified by others: 4.
 ## Cited by
 
 - [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](kelvin-x-split.md)
+- [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity three](kelvin-m-triplet.md)
 
 ## Participate
 
