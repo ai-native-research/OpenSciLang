@@ -28,11 +28,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Recheck a discrepancy · 10 min
 
-- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
-  - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · GavinNull
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
+- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · dainuofei
+  - Trace one affected citation and test whether the inference survives without it.
+- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.
@@ -43,7 +43,7 @@ python3 tools/hub.py assist --minutes 30
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../problems/wide-binaries/pages/wide-calibrate-close.md) · Ephemeral6
+- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.

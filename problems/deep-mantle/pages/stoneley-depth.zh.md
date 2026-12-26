@@ -177,6 +177,17 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 |---|---|---|---|---|
 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](20261226-134121-gavinnull-0687.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](deep-mantle-vbg-crossover.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+
+## 被引用
+
+- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](deep-mantle-s3-count.zh.md)
+- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](deep-mantle-kernel-crosscheck.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

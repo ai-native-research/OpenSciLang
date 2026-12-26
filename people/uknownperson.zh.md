@@ -25,7 +25,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (106)
+## 别人如何回应我的工作 (108)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -306,7 +306,7 @@
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md)（已验证，结果一致）
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md)（研究中）；他人的后续研究：[投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)、[宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md)、[独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md)、[入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)、[入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md)（研究中）；他人的后续研究：[2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)、[独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md)、[圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md)、[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md)
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md)（研究中）；他人的后续研究：[用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)、[独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md)（研究中）；他人的后续研究：[用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)、[独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)、[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md)（研究中）；他人的后续研究：[三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)、[部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（研究中）；他人的后续研究：[平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md)、[独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.zh.md)
@@ -332,4 +332,4 @@
 - [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md)（已验证，结果一致）；他人的后续研究：[两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)
 - [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)（验证：结果一致；未经他人验证）
 - [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md)（已验证，结果一致）；他人的后续研究：[孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)
-- [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)（验证：结果一致；已验证，结果一致）
+- [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)

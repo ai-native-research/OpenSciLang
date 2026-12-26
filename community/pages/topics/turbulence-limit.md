@@ -7,10 +7,18 @@
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
 
+## Open calls and checks
+
+- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../../problems/turbulence-limit/pages/turb-cs-test.md) · open
+- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../../problems/turbulence-limit/pages/turb-cs-formula.md) · open
+- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../../../problems/turbulence-limit/pages/turb-exp-peaks.md) · open
+- ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · open
+- ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../../../problems/turbulence-limit/pages/turb-cite-check.md) · open
+
 ## Recent records
 
 - [Independent recomputation reproduces 7919 - with a free exponent, data above Re＿tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](../../../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.md) · Verification: results agree; not verified by others
 - [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velo…](../../../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) · Verification: results agree; not verified by others
 - [Independent recomputation reproduces 793e - radial refinement lowers the peak by 0.077, pipe-length effects stay unresolved, and the F-to-G increment fits the -1/4 law u…](../../../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.md) · Verification: results agree; not verified by others
-- [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with th…](../../../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
-- [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](../../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) · Verification: results agree; verified, results agree
+- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../../problems/turbulence-limit/pages/turb-cs-test.md) · open
+- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../../problems/turbulence-limit/pages/turb-cs-formula.md) · open

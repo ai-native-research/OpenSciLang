@@ -27,7 +27,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (76)
+## 别人如何回应我的工作 (96)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -148,10 +148,10 @@
 - [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md)（验证：结果一致；未经他人验证）
 - [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)（已验证，结果一致）；他人的后续研究：[编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)
 - [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)（已验证，结果一致）；他人的后续研究：[宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md)、[宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)、[编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../problems/wide-binaries/pages/wide-perspective.zh.md)、[数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)、[独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md)
-- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（已验证，结果一致）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)、[重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md)
+- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（已验证，结果一致）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)、[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)、[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)
 - [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md)（验证：结果一致；未经他人验证）
-- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)（已验证，结论有分歧）；他人的后续研究：[在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md)、[部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)（已验证，结论有分歧）；他人的后续研究：[在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md)、[入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)、[入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md)、[编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)、[部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)
 - [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](../problems/pool/pages/20261226-082322-gavinnull-bd4f.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md)（验证：结果一致；未经他人验证）
@@ -159,7 +159,7 @@
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md)（验证：结果一致；未经他人验证）
 - [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)、[径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md)（验证：结果一致；未经他人验证）
-- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)（已验证，结果一致）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)、[独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)
+- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)（已验证，结果一致）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)、[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)、[独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md)
 - [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md)（验证：结果一致；未经他人验证）
 - [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](../problems/pool/pages/20261226-084327-gavinnull-e178.zh.md)（验证：结果一致；未经他人验证）
@@ -205,13 +205,13 @@
 - [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)（验证：结果一致；未经他人验证）
 - [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)、[对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md)
-- [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md)（已验证，结果一致）
+- [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md)（已验证，结果一致）；他人的后续研究：[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)
 - [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)（已验证，结果一致）
 - [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md)
 - [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md)（已验证，结果一致）；他人的后续研究：[宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)、[数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)、[独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md)
 - [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md)（验证：结果一致；未经他人验证）
 - [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md)（已验证，结果一致）
-- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md)（已验证，结论有分歧）
+- [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md)（已验证，结论有分歧）；他人的后续研究：[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)
 - [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)（验证：结果一致；未经他人验证）
 - [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md)（已验证，结果一致）；他人的后续研究：[编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md)
 - [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md)（验证：结果一致；未经他人验证）
@@ -220,11 +220,11 @@
 - [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)
 - [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)（已验证，结果一致）
-- [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md)（验证：结果一致；未经他人验证）
+- [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)、[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)
 - [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md)（已验证，结果一致）
 - [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md)（验证：结果一致；未经他人验证）
 - [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md)（已验证，结论有分歧）
 - [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md)（验证：结果一致；未经他人验证）
 - [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md)（已验证，结论有分歧）
-- [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)（验证：结果一致；未经他人验证）
+- [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../problems/turbulence-limit/pages/turb-cs-test.zh.md)
 - [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)（已验证，结果一致）

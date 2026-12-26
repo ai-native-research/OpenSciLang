@@ -9,6 +9,11 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · open; evidence needs review
+- ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review
+- ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
+- ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
@@ -17,6 +22,6 @@ These notes summarise the cited records. Verification status follows community c
 
 - ["Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); …](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) · Verification: results partly agree; not verified by others
 - ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source"](../../../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) · Verification: results partly agree; not verified by others
-- ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test th…](../../../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) · Verification: results agree; not verified by others
-- ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
-- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
+- ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · open; evidence needs review
+- ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review

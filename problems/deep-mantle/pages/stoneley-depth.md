@@ -179,6 +179,17 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss"](20261226-134121-gavinnull-0687.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](deep-mantle-vbg-crossover.md) | open; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+
+## Cited by
+
+- ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](deep-mantle-s3-count.md)
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](deep-mantle-kernel-crosscheck.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

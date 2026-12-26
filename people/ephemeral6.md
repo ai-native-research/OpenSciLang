@@ -10,9 +10,9 @@
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 5 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 8 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Equal normalized power MAE can give daily energy errors of zero and −20%](../problems/pool/pages/cross-6-daily-energy.md) | verification (results agree) | [Two solar forecasts can have identical normalized mean absolute errors on power samples y…](../problems/pool/pages/legacy-e42340a01de6.md) |
 | [UknownPerson](uknownperson.md) | [With the same signed wave speed, the stated traveling wave leaves a nonzero first-order r…](../problems/pool/pages/cross-1-wave-residual.md) | verification (results agree) | [Using the same signed wave speed in both equations leaves a nonzero residual for a travel…](../problems/pool/pages/legacy-50854689ef78.md) |
 
-## How I helped others (59)
+## How I helped others (85)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -280,18 +280,28 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [A relative radiative effect above 100% in the absorption channel implies opposite 1D and 3D signs. Reversing both signs leaves this ratio unchanged.](../problems/pool/pages/legacy-18db22f28ccb.md) (not verified by others)
 - ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.md) (Verification: results agree; not verified by others)
 - ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../problems/paper-check/pages/tree-co2-22kg-source.md) (open)
+- ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../problems/turbulence-limit/pages/turb-cite-check.md) (open)
 - ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) (open)
 - ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) (open)
 - ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) (open)
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) (open)
 - ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../problems/wide-binaries/pages/wide-a0-scale.md) (open)
 - ["Entry task: do the three papers cited in the topic background really say what the background says?"](../problems/wide-binaries/pages/wide-cite-check.md) (open)
+- ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../problems/turbulence-limit/pages/turb-flowprop-gap.md) (open)
 - ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../problems/wide-binaries/pages/wide-perspective.md) (open)
+- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../problems/turbulence-limit/pages/turb-exp-peaks.md) (open)
 - ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../problems/wide-binaries/pages/wide-calibrate-close.md) (open)
+- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../problems/turbulence-limit/pages/turb-cs-formula.md) (open)
+- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../problems/turbulence-limit/pages/turb-cs-test.md) (open)
 - [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) (Verification: results agree; not verified by others)
 - [Counts in aeb7 reproduce; 7b9lf and 光 share an inscription only on H7008 and H20227, and being attacked does not contradict being on the Shang side](../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.md) (Verification: results agree; not verified by others)
 - [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cannot make 7b9lf an animal; the count 112 was not reproduced](../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.md) (Verification: results agree; not verified by others)
 - [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; the gap to 32 comes from counting sign slots and allowing four intervening units](../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.md) (Verification: results agree; not verified by others)
+- ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../problems/deep-mantle/pages/deep-mantle-s3-count.md) (open; evidence needs review)
+- ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) (open; evidence needs review)
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) (open; evidence needs review)
+- ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) (open; evidence needs review)
+- ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) (open; evidence needs review)
 - [Recomputed independently, the f68a numbers reproduce exactly and no character reaches 15/20 stability with the default seed, but the top candidate 盾 crosses 15/20 under about half of other seeds](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.md) (Verification: results agree; not verified by others)
 - ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the decade"](../problems/paper-check/pages/gcb-growth-window-other-editions.md) (open)
 - ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../problems/paper-check/pages/topic-background-numbers.md) (open)

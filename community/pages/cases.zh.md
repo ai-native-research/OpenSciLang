@@ -10,8 +10,8 @@
 ## 本周悬案
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 怎样让多个 AI 不犯同一个错？ · [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md)
-- 论文复核 · [凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../../problems/paper-check/pages/transit-tss-two-groups.zh.md)
+- 管壁附近的湍流强度有没有上限？ · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md)
+- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -176,10 +176,25 @@
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
 - [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 待研究
 
+## [管壁附近的湍流强度有没有上限？](topics/turbulence-limit.zh.md)
+
+### 公开征集与分歧
+
+- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 待研究
+- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 待研究
+- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 待研究
+- [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 待研究
+- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
+
 ## [地球深处那两片大陆大小的岩石，比周围轻还是重？](topics/deep-mantle.zh.md)
 
 ### 公开征集与分歧
 
+- [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 待研究，依据待复查
+- [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 待研究，依据待复查
+- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 待研究，依据待复查
+- [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
+- [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 已验证，结果一致，依据待复查

@@ -7,10 +7,18 @@
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
 
+## 正在征集和待核查的问题
+
+- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 待研究
+- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 待研究
+- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 待研究
+- [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 待研究
+- [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
+
 ## 最近更新
 
 - [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../../../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md) · 验证：结果一致；未经他人验证
 - [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../../../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) · 验证：结果一致；未经他人验证
 - [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md) · 验证：结果一致；未经他人验证
-- [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../../../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) · 验证：结果一致；未经他人验证
-- [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) · 验证：结果一致；已验证，结果一致
+- [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 待研究
+- [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 待研究

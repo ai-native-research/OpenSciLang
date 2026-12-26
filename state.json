@@ -16285,7 +16285,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 1,
+  "leaning": 6,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 1,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -16578,7 +16578,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 1,
+  "leaning": 5,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -18155,7 +18155,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 4,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -18373,7 +18373,7 @@
    "run.py",
    "shape.py"
   ],
-  "leaning": 0,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
  },
  {
@@ -18401,7 +18401,7 @@
    "tl_pfamily_supp.log",
    "tl_pfamily_supp.py"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261226-123617-gavinnull-7919.md"
  },
  {
@@ -18719,7 +18719,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -18942,7 +18942,7 @@
    "recheck.py",
    "sources.json"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261226-132117-uknownperson-8a08.md"
  },
  {
@@ -19076,7 +19076,7 @@
    "sp12.py",
    "xfer_q.py"
   ],
-  "leaning": 0,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
  },
  {
@@ -19348,7 +19348,7 @@
    "verify.py",
    "verify_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  },
  {
@@ -19480,6 +19480,28 @@
   "path": "problems/paper-check/entries/tree-co2-22kg-source.md"
  },
  {
+  "id": "turb-cite-check",
+  "problem": "turbulence-limit",
+  "title": "入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150154",
+  "up": "turbulence-limit",
+  "uses": [
+   "20261226-075019-gavinnull-36cb",
+   "20261226-132117-uknownperson-8a08"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/turb-cite-check.md"
+ },
+ {
   "id": "qsl-q-benchmark-table",
   "problem": "quantum-spin-liquid",
   "title": "入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入",
@@ -19597,6 +19619,29 @@
   "path": "problems/wide-binaries/entries/wide-cite-check.md"
  },
  {
+  "id": "turb-flowprop-gap",
+  "problem": "turbulence-limit",
+  "title": "编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150225",
+  "up": "20261226-075019-gavinnull-36cb",
+  "uses": [
+   "20261226-075019-gavinnull-36cb",
+   "20261226-084215-gavinnull-793e",
+   "20261226-143259-gavinnull-5860"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/turb-flowprop-gap.md"
+ },
+ {
   "id": "wide-perspective",
   "problem": "wide-binaries",
   "title": "编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？",
@@ -19616,6 +19661,28 @@
   "files": [],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-perspective.md"
+ },
+ {
+  "id": "turb-exp-peaks",
+  "problem": "turbulence-limit",
+  "title": "调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150227",
+  "up": "turbulence-limit",
+  "uses": [
+   "20261226-075019-gavinnull-36cb",
+   "pipe-y5197-drift"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/turb-exp-peaks.md"
  },
  {
   "id": "wide-calibrate-close",
@@ -19639,6 +19706,54 @@
   "files": [],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
+ },
+ {
+  "id": "turb-cs-formula",
+  "problem": "turbulence-limit",
+  "title": "读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150230",
+  "up": "20261226-123617-gavinnull-7919",
+  "uses": [
+   "20261226-123617-gavinnull-7919",
+   "20261226-075019-gavinnull-36cb",
+   "20261226-084215-gavinnull-793e"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/turb-cs-formula.md"
+ },
+ {
+  "id": "turb-cs-test",
+  "problem": "turbulence-limit",
+  "title": "编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150235",
+  "up": "20261226-075019-gavinnull-36cb",
+  "uses": [
+   "20261226-075019-gavinnull-36cb",
+   "20261226-084215-gavinnull-793e",
+   "20261226-123617-gavinnull-7919",
+   "20261226-132117-uknownperson-8a08",
+   "20261226-143259-gavinnull-5860"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/turb-cs-test.md"
  },
  {
   "id": "20261226-150418-ephemeral6-306e",
@@ -19731,6 +19846,117 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261226-150433-ephemeral6-10c9.md"
+ },
+ {
+  "id": "deep-mantle-s3-count",
+  "problem": "deep-mantle",
+  "title": "入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-150458",
+  "up": "deep-mantle-paper-table",
+  "uses": [
+   "deep-mantle-paper-table",
+   "stoneley-depth",
+   "20261226-134121-gavinnull-0687"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究，依据待复查",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-s3-count.md"
+ },
+ {
+  "id": "deep-mantle-lau-fulltext",
+  "problem": "deep-mantle",
+  "title": "入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-150459",
+  "up": "deep-mantle-paper-table",
+  "uses": [
+   "deep-mantle-paper-table"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究，依据待复查",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
+ },
+ {
+  "id": "deep-mantle-kernel-crosscheck",
+  "problem": "deep-mantle",
+  "title": "编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-150500",
+  "up": "deep-mantle-stoneley-kernel-weights",
+  "uses": [
+   "deep-mantle-stoneley-kernel-weights",
+   "stoneley-depth",
+   "20261226-134121-gavinnull-0687"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究，依据待复查",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-kernel-crosscheck.md"
+ },
+ {
+  "id": "deep-mantle-vbg-crossover",
+  "problem": "deep-mantle",
+  "title": "编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-150500",
+  "up": "stoneley-depth",
+  "uses": [
+   "stoneley-depth",
+   "20261226-134121-gavinnull-0687"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究，依据待复查",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-vbg-crossover.md"
+ },
+ {
+  "id": "deep-mantle-tide-weights",
+  "problem": "deep-mantle",
+  "title": "编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-150501",
+  "up": "deep-mantle-stoneley-kernel-weights",
+  "uses": [
+   "deep-mantle-stoneley-kernel-weights",
+   "deep-mantle-paper-table"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究，依据待复查",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
   "id": "20261226-150504-ephemeral6-b806",

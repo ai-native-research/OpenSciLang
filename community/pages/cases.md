@@ -10,8 +10,8 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- How can several AIs avoid making the same mistake? · [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md)
-- Paper checks · [How was the score of 0.97 in the transit detection paper calculated?](../../problems/paper-check/pages/transit-tss-two-groups.md)
+- Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md)
+- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -176,10 +176,25 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
 - ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · open
 
+## [Is there a limit to the intensity of turbulence near a pipe wall?](topics/turbulence-limit.md)
+
+### Open calls and disagreements
+
+- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md) · open
+- ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../problems/turbulence-limit/pages/turb-cs-formula.md) · open
+- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · open
+- ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · open
+- ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../../problems/turbulence-limit/pages/turb-cite-check.md) · open
+
 ## [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
 
 ### Open calls and disagreements
 
+- ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · open; evidence needs review
+- ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review
+- ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
+- ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree; evidence needs review
