@@ -11,7 +11,7 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
 - Is there a limit to the intensity of turbulence near a pipe wall? · ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md)
-- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../problems/deep-mantle/pages/deep-mantle-s3-count.md)
+- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -194,12 +194,14 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
-- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · in progress
 - ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ

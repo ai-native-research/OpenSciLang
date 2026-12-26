@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 4 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 4 条
 - [论文复核](../problems/paper-check/README.zh.md) · 3 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 2 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 3 条
@@ -17,11 +17,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - 2026-12-26 · [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
-- 2026-12-26 · [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -35,15 +35,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) | 验证 (结果一致) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md) | 验证 (部分一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
-## 我帮到了谁 (70)
+## 我帮到了谁 (74)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) | 提交解答 | [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) | 引用 | [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) | 引用 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) | 引用 | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) | 提交解答 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) | 引用 | [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) | 引用 | [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) | 引用 | [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -72,3 +72,4 @@
 - [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md)（验证：结果一致；未经他人验证）
 - [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)（验证：部分一致；未经他人验证）
 - [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)（验证：解决了该问题；未经他人验证）
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)（验证：解决了该问题；未经他人验证，依据待复查）

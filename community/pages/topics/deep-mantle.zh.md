@@ -9,10 +9,11 @@
 
 ## 正在征集和待核查的问题
 
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 待研究，依据待复查
-- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 待研究，依据待复查
+- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 研究中
 - [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · 待研究，依据待复查
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../../../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md) · 待研究，依据待复查
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 已验证，结论有分歧
@@ -21,8 +22,8 @@
 
 ## 最近更新
 
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../../../problems/deep-mantle/pages/stoneley-woodhouse.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../../../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) · 验证：部分一致；未经他人验证
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · 验证：解决了该问题；已验证，结果一致
 - [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
-- [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) · 验证：部分一致；未经他人验证

@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
 - 2026-12-26 · [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../../problems/pool/pages/20261226-182855-ephemeral6-4959.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) · not verified by others
 - 2026-12-26 · [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent …](../../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) · not verified by others
-- 2026-12-26 · ["150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 …](../../problems/ice/pages/20261226-181827-ephemeral6-5432.md) · not verified by others

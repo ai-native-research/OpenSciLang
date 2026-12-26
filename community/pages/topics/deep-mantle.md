@@ -9,10 +9,11 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
 - ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
-- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review
+- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · in progress
 - ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · open; evidence needs review
 - ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../../../problems/deep-mantle/pages/deep-mantle-s3-count.md) · open; evidence needs review
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · verified, conclusions differ
@@ -21,8 +22,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](../../../problems/deep-mantle/pages/stoneley-woodhouse.md) · Verification: problem solved; not verified by others; evidence needs review
 - [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../../../problems/deep-mantle/pages/deep-mantle-table-audit.md) · Verification: results partly agree; not verified by others
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](../../../problems/deep-mantle/pages/m2-love-kernels.md) · Verification: results agree; not verified by others; evidence needs review
 - ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Verification: problem solved; verified, results agree
 - [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
-- ["Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); …](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) · Verification: results partly agree; not verified by others

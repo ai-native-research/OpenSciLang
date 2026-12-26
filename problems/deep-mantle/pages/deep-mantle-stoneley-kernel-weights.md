@@ -132,13 +132,14 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](deep-mantle-kernel-crosscheck.md) | open; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](deep-mantle-kernel-crosscheck.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](deep-mantle-tide-weights.md) | solved; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## Cited by
 
 - ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](20261226-165712-ephemeral6-2a0b.md)
 - [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md)
+- [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](stoneley-woodhouse.md)
 
 ## Participate
 

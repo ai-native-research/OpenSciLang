@@ -15885,7 +15885,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -18833,7 +18833,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -19190,7 +19190,7 @@
    "sp12.py",
    "xfer_q.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
  },
  {
@@ -20250,7 +20250,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -20270,7 +20270,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究，依据待复查",
+  "status": "研究中",
   "unchecked": 1,
   "files": [],
   "leaning": 0,
@@ -20317,7 +20317,7 @@
   "status": "已解决，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -20954,7 +20954,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -21163,7 +21163,7 @@
    "fe.py",
    "run.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md"
  },
  {
@@ -23099,5 +23099,79 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-182855-ephemeral6-4959.md"
+ },
+ {
+  "id": "stoneley-woodhouse",
+  "problem": "deep-mantle",
+  "title": "斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-183109",
+  "up": "deep-mantle-kernel-crosscheck",
+  "uses": [
+   "deep-mantle-kernel-crosscheck",
+   "deep-mantle-stoneley-kernel-weights",
+   "stoneley-depth",
+   "20261226-134121-gavinnull-0687",
+   "20261226-151900-ephemeral6-cb6f",
+   "tidal-depth"
+  ],
+  "about": "deep-mantle-kernel-crosscheck",
+  "result": "holds",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 4,
+  "files": [
+   "BLIND.sha256",
+   "METHOD.md",
+   "README.md",
+   "audit/branch.csv",
+   "audit/models_matched.csv",
+   "audit/parts.csv",
+   "audit/profiles.csv",
+   "audit/sampling.csv",
+   "basis.md",
+   "compare.py",
+   "comparison/degree0.csv",
+   "comparison/degree2.csv",
+   "comparison/rounding.csv",
+   "design.txt",
+   "diagnose.py",
+   "dispersion.md",
+   "dispersion.py",
+   "dispersion/residuals.csv",
+   "experiment.py",
+   "extension.txt",
+   "fluid.py",
+   "kernels.png",
+   "plot.py",
+   "pressure.py",
+   "pressure/angular.csv",
+   "pressure/mantle.csv",
+   "pressure/weights.csv",
+   "pressure/work.csv",
+   "raw/controls.csv",
+   "raw/coupling.csv",
+   "raw/fluid.csv",
+   "raw/integrals.csv",
+   "raw/kernels.csv",
+   "raw/limits.csv",
+   "raw/models.csv",
+   "raw/neighbors.csv",
+   "raw/radial.csv",
+   "raw/summary.csv",
+   "raw/surface.csv",
+   "raw/terms.csv",
+   "track.py",
+   "tracking/cowling.csv",
+   "tracking/pairs.csv",
+   "tracking/selection.csv",
+   "verify.py",
+   "waves.py",
+   "woodhouse.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/stoneley-woodhouse.md"
  }
 ]

@@ -178,6 +178,7 @@ Al-Attar 与 Tromp 的 [Sensitivity kernels for viscoelastic loading based on ad
 
 - [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md)
 - [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](deep-mantle-table-audit.zh.md)
+- [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](stoneley-woodhouse.zh.md)
 
 ## 参与
 
