@@ -1,0 +1,64 @@
+D_L(z=0.035) = 158.65 Mpc (H0 67.9, Om 0.306)
+positive control: recomputation reproduces synthetic source masses, max diff 4.4e-16
+cosmology tag: Planck15_lal
+== PhenomPNRT-HS N = 226598
+  detector-frame chirp mass    1.4873 -0.0006 +0.0008
+  D_L (Mpc)                    158.6 -71.3 +68.8
+  redshift (file)              0.0350 -0.0155 +0.0147
+  M_src from file               1.4371 -0.0201 +0.0219
+  M_src recomputed              1.4371 -0.0201 +0.0219
+  max |recomputed - file| M_src 2.67e-06, z 2.09e-06
+  90% width full 0.0420, distance-only 0.0419 (99.9%), det-only 0.00134 (3.2%)
+  width ratio source/detector  30.3 ; corr(M_det, D_L) -0.031 ; var share of distance-only 0.997
+  with Om=0.3065: max |dM_src| 5.45e-09, max |dz| 4.08e-09
+cosmology tag: Planck15_lal
+== PhenomPNRT-LS N = 46709
+  detector-frame chirp mass    1.4868 -0.0003 +0.0003
+  D_L (Mpc)                    159.0 -72.3 +68.7
+  redshift (file)              0.0351 -0.0157 +0.0146
+  M_src from file               1.4364 -0.0200 +0.0222
+  M_src recomputed              1.4364 -0.0200 +0.0222
+  max |recomputed - file| M_src 2.14e-06, z 1.64e-06
+  90% width full 0.0422, distance-only 0.0422 (99.9%), det-only 0.00065 (1.5%)
+  width ratio source/detector  62.5 ; corr(M_det, D_L) -0.013 ; var share of distance-only 0.999
+  with Om=0.3065: max |dM_src| 5.36e-09, max |dz| 4.08e-09
+cosmology tag: Planck15_lal
+== PhenomDNRT-HS N = 58713
+  detector-frame chirp mass    1.4872 -0.0005 +0.0008
+  D_L (Mpc)                    162.5 -73.6 +67.8
+  redshift (file)              0.0358 -0.0160 +0.0144
+  M_src from file               1.4359 -0.0197 +0.0225
+  M_src recomputed              1.4359 -0.0197 +0.0225
+  max |recomputed - file| M_src 2.36e-06, z 1.82e-06
+  90% width full 0.0422, distance-only 0.0422 (100.1%), det-only 0.00128 (3.0%)
+  width ratio source/detector  31.9 ; corr(M_det, D_L) 0.035 ; var share of distance-only 1.001
+  with Om=0.3065: max |dM_src| 5.29e-09, max |dz| 3.90e-09
+cosmology tag: Planck15_lal
+== TaylorF2-HS N = 28025
+  detector-frame chirp mass    1.4872 -0.0005 +0.0007
+  D_L (Mpc)                    163.9 -77.1 +71.9
+  redshift (file)              0.0361 -0.0168 +0.0153
+  M_src from file               1.4354 -0.0208 +0.0236
+  M_src recomputed              1.4354 -0.0208 +0.0236
+  max |recomputed - file| M_src 2.25e-06, z 1.73e-06
+  90% width full 0.0444, distance-only 0.0444 (100.1%), det-only 0.00115 (2.6%)
+  width ratio source/detector  37.2 ; corr(M_det, D_L) 0.010 ; var share of distance-only 1.000
+  with Om=0.3065: max |dM_src| 5.36e-09, max |dz| 4.02e-09
+
+== criteria (PhenomPNRT-HS, high-spin column of Table 1)
+J1 file quantiles round to 1.44 +-0.02: True 1.4371 -0.0201 +0.0219
+J2 recompute vs file < 1e-4: True 2.67e-06
+J3 analytic mapping 1.4369 -0.0201 +0.0218 vs samples 1.4371 -0.0201 +0.0219 -> True
+J4 distance dominates: True
+J5 printed-z propagation median 1.44 -0.01 +0.03 (lower side from z=0.04, upper from z=0.01)
+Table 1 D_L 159 -71 +69 vs samples 158.6 -71.3 +68.8
+Table/text z 0.03 -0.02 +0.01 vs samples 0.0350 -0.0155 +0.0147
+
+== negative controls (each must fail)
+N1 multiply by (1+z): 1.5394 -0.0231 +0.0218 J1 -> False
+N2 H0 = 6.79: max |dM_src| 0.094, J2 -> False
+N3 reversed quantile mapping: 1.4369 -0.0218 +0.0201 J3 -> True (preset tolerance 0.002 too loose to catch this; see post-hoc check)
+   post-hoc max side difference: correct mapping 0.00017, reversed 0.00176
+   z quantiles (5,50,95%) 0.01949 0.03499 0.04964 ; D_L median 158.58 Mpc
+N4 M_det misread +0.01: M_src 1.4467 -0.0202 +0.0220 J1 -> False
+N5 shuffled pairing (sensitivity, not a must-fail): 1.4371 -0.0201 +0.0219
