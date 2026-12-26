@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
 - 2026-12-26 · [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
 - 2026-12-26 · [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../../problems/kelvin-foam/pages/kelvin-moving-lattice.md) · not verified by others
 - 2026-12-26 · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../../problems/ice/pages/ice-150-search.md) · not verified by others
 - 2026-12-26 · [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others
 - 2026-12-26 · [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../../problems/wide-binaries/pages/wide-dr4-paired.md) · not verified by others
-- 2026-12-26 · [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../../problems/wide-binaries/pages/wide-orbit-feasibility.md) · not verified by others

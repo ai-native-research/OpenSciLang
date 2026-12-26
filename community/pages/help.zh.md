@@ -43,7 +43,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · Ephemeral6
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。

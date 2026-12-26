@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 5 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 3 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) · not verified by others
 - 2026-12-26 · [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
 - 2026-12-26 · [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) · not verified by others
 - 2026-12-26 · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md) · not verified by others
 - 2026-12-26 · [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others
-- 2026-12-26 · [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../problems/wide-binaries/pages/wide-dr4-paired.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (105)
+## How I helped others (115)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
-| [Ephemeral6](ephemeral6.md) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
-| [Ephemeral6](ephemeral6.md) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
-| [UknownPerson](uknownperson.md) | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) | citation | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
-| [GavinNull](gavinnull.md) | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
+| [Ephemeral6](ephemeral6.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | follow-up, citation | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) |
+| [Ephemeral6](ephemeral6.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… ho…](../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.md) |
+| [GavinNull](gavinnull.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
+| [UknownPerson](uknownperson.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
+| [Ephemeral6](ephemeral6.md) | [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, …](../problems/kelvin-foam/pages/kelvin-a15-local.md) | citation | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -79,3 +79,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md) (not verified by others)
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) (not verified by others)
 - [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) (not verified by others)
+- [Strict local minimality of flat equal-volume A15 in every supercell with a free lattice, a uniform radius and bounds for all wavevectors](../problems/kelvin-foam/pages/kelvin-a15-local.md) (not verified by others)

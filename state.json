@@ -15906,7 +15906,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -15927,7 +15927,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -15969,7 +15969,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-bound.md"
  },
  {
@@ -16726,7 +16726,7 @@
    "z_flat.json",
    "zscan.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  },
  {
@@ -17525,7 +17525,7 @@
    "multi_cell_out.txt",
    "run_log.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-dihedral-bound.md"
  },
  {
@@ -17718,7 +17718,7 @@
    "supercell_check.py",
    "wpmesh.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-double-bloch.md"
  },
  {
@@ -18236,7 +18236,7 @@
    "runall.py",
    "z16_unconverged.jsonl"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/kelvin-foam/entries/kelvin-curved-tcp.md"
  },
  {
@@ -18971,7 +18971,7 @@
    "crofton_check.py",
    "crofton_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-n-cap.md"
  },
  {
@@ -19709,7 +19709,7 @@
    "scan_m24.jsonl",
    "scan_m8.jsonl"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-k.md"
  },
  {
@@ -20548,7 +20548,7 @@
    "indep_cert.py",
    "indep_cert_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-150822-ephemeral6-e57b.md"
  },
  {
@@ -20715,7 +20715,7 @@
    "zphase.py",
    "zphase_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-151253-ephemeral6-a2d5.md"
  },
  {
@@ -20771,7 +20771,7 @@
    "line.py",
    "out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-151307-ephemeral6-a731.md"
  },
  {
@@ -20793,7 +20793,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -21557,7 +21557,7 @@
    "opt_log.txt",
    "probe_log.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-153004-ephemeral6-4399.md"
  },
  {
@@ -21962,7 +21962,7 @@
    "zstretch_best.json",
    "zstretch_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261226-163706-ephemeral6-154e.md"
  },
  {
@@ -22368,7 +22368,7 @@
    "topocheck.py",
    "topocheck_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261226-173006-ephemeral6-3954.md"
  },
  {
@@ -22991,7 +22991,7 @@
    "summarize.py",
    "summary_table.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/kelvin-foam/entries/20261226-181932-ephemeral6-af90.md"
  },
  {
@@ -23769,5 +23769,60 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-dr4-energy.md"
+ },
+ {
+  "id": "kelvin-a15-local",
+  "problem": "kelvin-foam",
+  "title": "平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-204555",
+  "up": "20261226-153004-ephemeral6-4399",
+  "uses": [
+   "20261226-153004-ephemeral6-4399",
+   "20261226-151253-ephemeral6-a2d5",
+   "kelvin-flat-tcp",
+   "kelvin-search",
+   "kelvin-foam",
+   "20261226-163706-ephemeral6-154e",
+   "20261226-173006-ephemeral6-3954",
+   "20261226-181932-ephemeral6-af90",
+   "kelvin-double-bloch",
+   "kelvin-bloch-k",
+   "20261226-151308-ephemeral6-c142",
+   "kelvin-contact-bound"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 11,
+  "files": [
+   "a15.py",
+   "audit.py",
+   "certificate.py",
+   "defects.md",
+   "defects.py",
+   "dispersion.md",
+   "dispersion.py",
+   "exact.py",
+   "faces.png",
+   "faces.py",
+   "gluing.md",
+   "linear.md",
+   "linear.py",
+   "local.md",
+   "mixed.md",
+   "mixed.py",
+   "periods.md",
+   "rank.md",
+   "sharpen.md",
+   "sharpen.py",
+   "supercell.py",
+   "waves.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-a15-local.md"
  }
 ]
