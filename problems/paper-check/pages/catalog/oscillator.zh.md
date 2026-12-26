@@ -18,7 +18,6 @@
 | 2026 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b)  | `oscillator-0d35531ed3f2` | [1](../../../pool/pages/legacy-b8ab4a9460c8.zh.md) |
 | 2025 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554)  | `oscillator-6fa9b3885587` | [1](../../../pool/pages/legacy-2d3bcc4930e8.zh.md) |
 | 2025 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5)  | `oscillator-aff24904aa3c` | [1](../../../pool/pages/legacy-3d926482574d.zh.md) |
-| 2024 | [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040)  | `oscillator-f43b3bf8f2c5` | [1](../../../pool/pages/legacy-02e6ececd765.zh.md) |
 | 2022 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000)  | `oscillator-bcfed489d60c` | [1](../../../pool/pages/legacy-ad25293dd0c8.zh.md) |
 | 2022 | [H-Theorem in an Isolated Quantum Harmonic Oscillator](https://doi.org/10.3390/e24081163)  | `oscillator-ec5ca100de0d` | [1](../../../pool/pages/legacy-5d0d6f04461e.zh.md) |
 | 2022 | [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214)  | `oscillator-2c13941b6df7` | [1](../../../pool/pages/legacy-801a2edfa8f1.zh.md) |
@@ -89,6 +88,7 @@
 | 2024 | [A Reconfigurable Local Oscillator Harmonic Mixer with Simultaneous Phase Shifting and Image Rejection](https://doi.org/10.3390/electronics13050971)  | `oscillator-c4f29f38612a` | — |
 | 2024 | [A spin-torque nano-oscillator based on interlayer-coupled meron–skyrmion pairs with a fixed orbit](https://doi.org/10.1063/5.0195197)  | `oscillator-d275d6f40f7b` | — |
 | 2024 | [Algebraic discrete quantum harmonic oscillator with dynamic resolution scaling](https://doi.org/10.1088/1751-8121/ad7ae5)  | `oscillator-f3d14dbc246b` | — |
+| 2024 | [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040)  | `oscillator-f43b3bf8f2c5` | [1](../../../pool/pages/legacy-02e6ececd765.zh.md) |
 | 2024 | [Asymmetric Duffing oscillator: the birth and build-up of a period-doubling cascade](https://doi.org/10.15632/jtam-pl/193829)  | `oscillator-ad3f4ea0da24` | — |
 | 2024 | [Chimera states in pulse-coupled oscillator systems](https://doi.org/10.1103/physreve.110.054214)  | `oscillator-9e12de4af4db` | — |
 | 2024 | [Classical Chaos in a Driven One-Dimensional Quartic Anharmonic Oscillator](https://doi.org/10.3390/computation12120246)  | `oscillator-2b539cd74cec` | — |

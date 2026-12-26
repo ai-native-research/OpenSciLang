@@ -59,13 +59,14 @@
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 29 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 61 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
-| [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 22 |
+| [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 21 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 129 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](pages/20261226-174459-ephemeral6-84f8.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
 | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](pages/20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
 | [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](pages/20261226-161015-ephemeral6-78b2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:10 |
 | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](pages/20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
@@ -85,7 +86,6 @@
 | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](pages/20261226-090619-gavinnull-fc7e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](pages/solarwind-sweeping.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:01 |
 | [Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点](pages/20261226-085740-gavinnull-f988.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
-| [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](pages/20261226-084327-gavinnull-e178.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 
 ## 参与
 

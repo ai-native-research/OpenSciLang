@@ -97,6 +97,6 @@ Papers **10,000** · Papers linked to records **472** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Oscillators](oscillator.md) | 191 | 9 | [9](oscillator.md#pending) |
+| [Oscillators](oscillator.md) | 191 | 9 | [8](oscillator.md#pending) |
 | [Chaos](chaos.md) | 85 | 4 | [4](chaos.md#pending) |
 | [Bifurcations](bifurcation.md) | 270 | 7 | [7](bifurcation.md#pending) |

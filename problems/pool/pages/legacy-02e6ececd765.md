@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · UknownPerson · 12-19 14:51 UTC
+**verified, results agree** · UknownPerson · 12-19 14:51 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/oscillator-f43b3bf8f2c5/equal-period.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 核对五个非线性阶数�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-02e6ececd765/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](20261226-174459-ephemeral6-84f8.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
 
 ## Participate
 

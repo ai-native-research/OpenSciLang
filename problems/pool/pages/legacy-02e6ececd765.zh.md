@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [非线性系统](pool-nonlinear.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 14:51 UTC
+**已验证，结果一致** · UknownPerson · 12-19 14:51 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/oscillator-f43b3bf8f2c5/equal-period.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-02e6ececd765/original.json)，7 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](20261226-174459-ephemeral6-84f8.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
 
 ## 参与
 

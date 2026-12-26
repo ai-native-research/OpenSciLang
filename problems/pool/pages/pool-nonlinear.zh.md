@@ -20,7 +20,7 @@
 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](legacy-214a55b2adf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [A New Simple Chaotic System with One Nonlinear Term](https://doi.org/10.3390/math10224374) | [四维混沌系统的李雅普诺夫指数与方程是否相容](legacy-201c741d93f3.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [A saddle-node bifurcation may be causing the AMOC collapse in the Community Earth System Model](https://doi.org/10.5194/esd-16-2063-2025) | [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](legacy-8c016782657e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](legacy-02e6ececd765.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](legacy-02e6ececd765.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](legacy-6bd8b8ec7dec.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](legacy-ad25293dd0c8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b) | [200 个振子的算例复得理论集体角频率 17/16](legacy-b8ab4a9460c8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -39,6 +39,12 @@
 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554) | [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](legacy-2d3bcc4930e8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](legacy-3d926482574d.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Tracing the Snowball bifurcation of aquaplanets through time reveals a fundamental shift in critical-state dynamics](https://doi.org/10.5194/esd-14-533-2023) | [水行星雪球分岔（Feulner 等，2023）复核：式 (1) 拟合停滞、1200 Ma 的 570/580 ppm 差异与图件互换](legacy-44942919bf15.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](20261226-174459-ephemeral6-84f8.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
 
 ## 参与
 

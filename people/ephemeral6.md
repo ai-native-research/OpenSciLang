@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 133 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
-- [Paper checks](../problems/paper-check/README.md) · 132 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · not verified by others
 - 2026-12-26 · [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
 - 2026-12-26 · [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../problems/paper-check/pages/lens-epl-einstein-convention.md) · not verified by others
-- 2026-12-26 · ["Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)"](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 
-## How I helped others (114)
+## How I helped others (115)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 | [UknownPerson](uknownperson.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
 | [GavinNull](gavinnull.md) | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) | citation | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density…](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [GavinNull](gavinnull.md) | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) | follow-up, citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 | [GavinNull](gavinnull.md) | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) | citation | ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
-| [GavinNull](gavinnull.md) | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in …](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) | follow-up, citation | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -359,3 +359,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) (Verification: results partly agree; not verified by others)
 - [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../problems/paper-check/pages/scalar-era-gw-benchmark.md) (not verified by others)
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) (not verified by others)
+- [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) (Verification: results agree; not verified by others)

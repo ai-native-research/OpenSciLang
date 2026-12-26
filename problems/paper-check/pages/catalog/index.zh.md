@@ -97,6 +97,6 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [振子](oscillator.zh.md) | 191 | 9 | [9](oscillator.zh.md#pending) |
+| [振子](oscillator.zh.md) | 191 | 9 | [8](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
 | [分岔](bifurcation.zh.md) | 270 | 7 | [7](bifurcation.zh.md#pending) |
