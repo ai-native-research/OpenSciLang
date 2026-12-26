@@ -1,0 +1,13 @@
+stage,variant,limit,n,old,new,both
+direct,new,3,4489,64,95,10
+direct,new,5,4489,1,8,0
+direct,new,8,4489,0,1,0
+direct,agis,3,4489,64,103,11
+direct,agis,5,4489,1,9,0
+direct,agis,8,4489,0,2,0
+all,new,3,4762,71,109,13
+all,new,5,4762,1,10,0
+all,new,8,4762,0,1,0
+all,agis,3,4762,71,128,13
+all,agis,5,4762,1,13,0
+all,agis,8,4762,0,2,0
