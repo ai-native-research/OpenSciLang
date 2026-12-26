@@ -1,0 +1,52 @@
+mode thermal N 16777216 max u 1.409709322592678
+  gamma -0.50 x 0.000000 thr 1.0  quad 0.086102  MC 0.086200  pull +1.21
+  gamma -0.50 x 0.000000 thr 1.2  quad 0.013881  MC 0.013920  pull +0.99
+  gamma -0.50 x 0.049039 thr 1.0  quad 0.086355  MC 0.086457  pull +1.26
+  gamma -0.50 x 0.049039 thr 1.2  quad 0.013711  MC 0.013740  pull +0.77
+  gamma -1.00 x 0.000000 thr 1.0  quad 0.066441  MC 0.066491  pull +0.82
+  gamma -1.00 x 0.000000 thr 1.2  quad 0.008111  MC 0.008129  pull +0.82
+  gamma -1.00 x 0.100000 thr 1.0  quad 0.066174  MC 0.066224  pull +0.82
+  gamma -1.00 x 0.100000 thr 1.2  quad 0.007816  MC 0.007832  pull +0.72
+  gamma -1.00 x 0.500000 thr 1.0  quad 0.045519  MC 0.045533  pull +0.25
+  gamma -1.00 x 0.500000 thr 1.2  quad 0.000411  MC 0.000418  pull +1.44
+  gamma -2.00 x 0.000000 thr 1.0  quad 0.036446  MC 0.036451  pull +0.13
+  gamma -2.00 x 0.000000 thr 1.2  quad 0.002532  MC 0.002539  pull +0.96
+mode thermal_trunc N 16777216 max u 1.4084951276907793
+  gamma -0.50 x 0.000000 thr 1.0  quad 0.086102  MC 0.086018  pull -1.03
+  gamma -0.50 x 0.000000 thr 1.2  quad 0.013881  MC 0.013848  pull -0.86
+  gamma -0.50 x 0.049039 thr 1.0  quad 0.086355  MC 0.086268  pull -1.07
+  gamma -0.50 x 0.049039 thr 1.2  quad 0.013711  MC 0.013678  pull -0.87
+  gamma -1.00 x 0.000000 thr 1.0  quad 0.066441  MC 0.066405  pull -0.59
+  gamma -1.00 x 0.000000 thr 1.2  quad 0.008111  MC 0.008093  pull -0.82
+  gamma -1.00 x 0.100000 thr 1.0  quad 0.066174  MC 0.066145  pull -0.48
+  gamma -1.00 x 0.100000 thr 1.2  quad 0.007816  MC 0.007799  pull -0.78
+  gamma -1.00 x 0.500000 thr 1.0  quad 0.045519  MC 0.045504  pull -0.27
+  gamma -1.00 x 0.500000 thr 1.2  quad 0.000411  MC 0.000411  pull +0.04
+  gamma -2.00 x 0.000000 thr 1.0  quad 0.036446  MC 0.036448  pull +0.05
+  gamma -2.00 x 0.000000 thr 1.2  quad 0.002532  MC 0.002526  pull -0.90
+mode uniform_e N 16777216 max u 1.4074878114932439
+  gamma -0.50 x 0.000000 thr 1.0  quad 0.086102  MC 0.066092  pull -290.00
+  gamma -0.50 x 0.000000 thr 1.2  quad 0.013881  MC 0.008165  pull -190.55
+  gamma -0.50 x 0.049039 thr 1.0  quad 0.086355  MC 0.066322  pull -290.33
+  gamma -0.50 x 0.049039 thr 1.2  quad 0.013711  MC 0.008072  pull -194.44
+  gamma -1.00 x 0.000000 thr 1.0  quad 0.066441  MC 0.054631  pull -214.73
+  gamma -1.00 x 0.000000 thr 1.2  quad 0.008111  MC 0.004939  pull -186.59
+  gamma -1.00 x 0.100000 thr 1.0  quad 0.066174  MC 0.054575  pull -207.13
+  gamma -1.00 x 0.100000 thr 1.2  quad 0.007816  MC 0.004784  pull -178.36
+  gamma -1.00 x 0.500000 thr 1.0  quad 0.045519  MC 0.042570  pull -54.61
+  gamma -1.00 x 0.500000 thr 1.2  quad 0.000411  MC 0.000286  pull -24.96
+  gamma -2.00 x 0.000000 thr 1.0  quad 0.036446  MC 0.034912  pull -39.34
+  gamma -2.00 x 0.000000 thr 1.2  quad 0.002532  MC 0.001702  pull -138.38
+mode thermal_noR N 16777216 max u 1.4138253025428973
+  gamma -0.50 x 0.000000 thr 1.0  quad 0.086102  MC 0.196900  pull +852.29
+  gamma -0.50 x 0.000000 thr 1.2  quad 0.013881  MC 0.058159  pull +491.97
+  gamma -0.50 x 0.049039 thr 1.0  quad 0.086355  MC 0.190316  pull +904.01
+  gamma -0.50 x 0.049039 thr 1.2  quad 0.013711  MC 0.051824  pull +522.10
+  gamma -1.00 x 0.000000 thr 1.0  quad 0.066441  MC 0.148114  pull +938.77
+  gamma -1.00 x 0.000000 thr 1.2  quad 0.008111  MC 0.033068  pull +567.21
+  gamma -1.00 x 0.100000 thr 1.0  quad 0.066174  MC 0.141927  pull +870.72
+  gamma -1.00 x 0.100000 thr 1.2  quad 0.007816  MC 0.028462  pull +503.56
+  gamma -1.00 x 0.500000 thr 1.0  quad 0.045519  MC 0.079559  pull +425.50
+  gamma -1.00 x 0.500000 thr 1.2  quad 0.000411  MC 0.000973  pull +62.47
+  gamma -2.00 x 0.000000 thr 1.0  quad 0.036446  MC 0.078789  pull +742.85
+  gamma -2.00 x 0.000000 thr 1.2  quad 0.002532  MC 0.009977  pull +496.31
