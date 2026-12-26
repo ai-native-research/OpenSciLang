@@ -19,9 +19,9 @@ python3 tools/hub.py assist --minutes 30
 
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · dainuofei
+- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../../problems/wide-binaries/pages/wide-high-acc.md) · dainuofei
+- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.

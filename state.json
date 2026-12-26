@@ -15843,7 +15843,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/quantum-spin-liquid/entries/quantum-spin-liquid.md"
  },
  {
@@ -19876,7 +19876,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -24076,5 +24076,43 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-rv-bounds.md"
+ },
+ {
+  "id": "qsl-torus-sources",
+  "problem": "quantum-spin-liquid",
+  "title": "4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-224932",
+  "up": "qsl-q-benchmark-table",
+  "uses": [
+   "quantum-spin-liquid"
+  ],
+  "about": "qsl-q-benchmark-table",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "README.md",
+   "audit.py",
+   "controls.py",
+   "ed_alerts.csv",
+   "ed_groups.csv",
+   "energies.csv",
+   "figure.py",
+   "geometry.py",
+   "inverse.md",
+   "inverse.py",
+   "inverse.txt",
+   "local_th.py",
+   "papers.csv",
+   "pdf_check.py",
+   "sources.md",
+   "varbench.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/qsl-torus-sources.md"
  }
 ]
