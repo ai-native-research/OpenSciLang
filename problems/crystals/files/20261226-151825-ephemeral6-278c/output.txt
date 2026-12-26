@@ -1,0 +1,15 @@
+Hagg symbols of 9R +-++-++-+ (minimal period should be 3)
+FCC Rc=40: S6_trunc=14.4538284574 S12_trunc=12.1318801965 dmin=1.000000 tail6<=1.375e-04
+  float energy (trunc) -8.6100898497
+  rigorous-ish lower bound E_FCC >= -8.6102536323
+ideal 9R H=0.816496581: S6=14.4544789973 S12=12.1321558827, trunc energy (upper bound, Rc*s>1) -8.6106692456, s=0.971231
+---
+9r.json: trunc Rc=30 (upper bound) -8.6105403794 ; with tail est -8.6107798601
+9R relax H only (Rc=12, tail est): H=0.816465317 E=-8.6107788257; at Rc=30: -8.6107798078
+random  author e=-8.6107798792  mine(Rc=20,tail est)=-8.6107799497
+random  author e=-8.6107798792  mine(Rc=20,tail est)=-8.6107835050
+seeded  author e=-8.6107798792  mine(Rc=20,tail est)=-8.6107847771
+random  author e=-8.6102001567  mine(Rc=20,tail est)=-8.6101971896
+random  author e=-8.6102001567  mine(Rc=20,tail est)=-8.6102013938
+seeded  author e=-8.6099275259  mine(Rc=20,tail est)=-8.6099613546
+seeded  author e=-7.4089916494  mine(Rc=20,tail est)=-7.4089897290

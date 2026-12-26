@@ -1,0 +1,8 @@
+202 search(Rc=3.2) -8.6189293  accurate(Rc=25, tail est) -8.610201491  nn at opt scale 0.97123
+238 search(Rc=3.2) -8.6189293  accurate(Rc=25, tail est) -8.610200893  nn at opt scale 0.97123
+78 search(Rc=3.2) -8.6189293  accurate(Rc=25, tail est) -8.610200180  nn at opt scale 0.97123
+187 search(Rc=3.2) -8.6189293  accurate(Rc=25, tail est) -8.610200204  nn at opt scale 0.97123
+180 search(Rc=3.2) -8.5996146  accurate(Rc=25, tail est) -8.590993947  nn at opt scale 0.95665
+72 search(Rc=3.2) -8.5988090  accurate(Rc=25, tail est) -8.590140516  nn at opt scale 0.95785
+100 search(Rc=3.2) -8.5986293  accurate(Rc=25, tail est) -8.590016955  nn at opt scale 0.95732
+135 search(Rc=3.2) -8.5874418  accurate(Rc=25, tail est) -8.581054097  nn at opt scale 0.95567
