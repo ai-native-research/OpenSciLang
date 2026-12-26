@@ -1,0 +1,34 @@
+$ python -I dig2.py 璁烘枃.pdf
+x [(np.float64(5.9), np.float64(19.6), 28, 356), (np.float64(24.8), np.float64(19.58), 13, 146), (np.float64(49.8), np.float64(19.29), 13, 140), (np.float64(99.6), np.float64(16.63), 13, 147), (np.float64(149.7), np.float64(13.44), 12, 131), (np.float64(199.7), np.float64(10.95), 13, 139), (np.float64(259.7), np.float64(8.81), 13, 139)]
+y [(np.float64(5.8), np.float64(3.99), 28, 314), (np.float64(24.9), np.float64(3.99), 11, 122), (np.float64(49.8), np.float64(3.97), 11, 117), (np.float64(99.8), np.float64(3.72), 12, 123), (np.float64(149.9), np.float64(3.43), 13, 132), (np.float64(199.7), np.float64(3.2), 13, 149), (np.float64(259.7), np.float64(3.04), 11, 123)]
+z [(np.float64(5.7), np.float64(0.61), 28, 328), (np.float64(24.7), np.float64(0.6), 12, 131), (np.float64(49.8), np.float64(0.6), 13, 138), (np.float64(99.8), np.float64(0.63), 12, 131), (np.float64(149.7), np.float64(0.64), 12, 133), (np.float64(199.7), np.float64(0.64), 13, 138), (np.float64(259.8), np.float64(0.67), 12, 132)]
+
+$ python -I vv_check.py
+Curie constant S=1/2 g=2 (cm3 K/mol) = 0.3751
+
+[1] T->0 两能级估算 vs 图 4a
+ chi_x: 20.51  (m 舍入区间 19.63-21.41)  numeric=20.51  fig=19.6
+   反推所需 |<0|M|n>| = 2.248 muB
+ chi_y: 4.44  (m 舍入区间 4.18-4.70)  numeric=4.44  fig=3.99
+   反推所需 |<0|M|n>| = 1.612 muB
+
+[2] 有限场修正（两能级精确解，M/B）：
+ B=5 T chi_x(M/B, 2K) = 20.47
+ B=9 T chi_x(M/B, 2K) = 20.38
+
+[3] 温度依赖：模型/图 归一化到 2 K，及由图反推的 Delta_x
+ T= 50  x: model 0.985 fig 0.984 反推Delta= 167.9 cm-1 | y: model 0.992 fig 0.995
+ T=100  x: model 0.837 fig 0.848 反推Delta= 173.9 cm-1 | y: model 0.915 fig 0.932
+ T=150  x: model 0.661 fig 0.686 反推Delta= 175.1 cm-1 | y: model 0.810 fig 0.860
+ T=200  x: model 0.524 fig 0.559 反推Delta= 175.4 cm-1 | y: model 0.710 fig 0.802
+ T=260  x: model 0.409 fig 0.449 反推Delta= 174.9 cm-1 | y: model 0.609 fig 0.762
+
+[4] 错误注入（负对照），对比 chi_x(2K) 图值 19.60，判据 |偏差|>10%
+ 正确公式                           20.512  偏差    +4.7%  未检出
+ 漏因子2                           10.256  偏差   -47.7%  检出
+ x 与 y 耦合对调 (1.7 @169)          11.206  偏差   -42.8%  检出
+ x 用 427 cm-1                    8.119  偏差   -58.6%  检出
+ 耦合按 2|<0|M|1>| 理解               5.128  偏差   -73.8%  检出
+ cm-1 当作 K 不换算                  29.513  偏差   +50.6%  检出
+ 漏 4pi (cgs 数值当 SI)              1.632  偏差   -91.7%  检出
+ Delta 取 179 cm-1 (+10 cm-1)    19.367  偏差    -1.2%  未检出

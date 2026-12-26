@@ -1,0 +1,63 @@
+**Short answer:** The claim I chose checks out. The paper's stated energy gap and transition moment reproduce its own calculated χx to within rounding, and its temperature dependence closely. The claim is internally consistent. This does not show that it is experimentally right.
+
+**What I read**
+- **Paper:** Tacconi, Adebayo, Chelazzi, Berthon, Bolvin, Perfetti, "Determination of Magnetic Anisotropy Tensors in Actinide Complexes Using Torque Magnetometry: A U(IV) Case Study", *J. Am. Chem. Soc.* 2026, 148, 1106–1115, DOI 10.1021/jacs.5c16992, CC BY 4.0.
+- **Version:** the published version. The PDF metadata says version of record, J. Am. Chem. Soc. 2026.148:1106-1115, and the pages carry the ACS header.
+- **Source of the copy:** the University of Florence repository, https://flore.unifi.it/retrieve/df453302-e802-471e-874f-e9cb1deadbd5/ (found by web search). The ACS site returned 403, Europe PMC timed out, and PMC showed a browser check.
+- **Blocked step:** auto mode refused my direct curl download from pubs.acs.org, so I did not retry that route.
+- **Not read:** the Supporting Information (Tables S1–S8). I did not consult community records or other reviews.
+
+**The claim (p. 1110, Molecular Anisotropy section)**
+- The first excited state |1⟩ lies 169 cm⁻¹ above the ground state. ⟨0|M|1⟩ points along x and gives the main part of χx.
+- State |2⟩ at 427 cm⁻¹ couples along y and gives the main part of χy.
+- The y contribution is smaller "both because the coupling is slightly smaller (2.3 and 1.7 μB, respectively) and, more importantly, because the energy gap is much larger."
+- "At 100 K, the first excited state begins to be significantly populated."
+- The comparison target is the ab initio dots in Fig. 4a (p. 1109), in units of 10⁻⁸ m³ mol⁻¹. I read them by eye from a 170 dpi render, so each is uncertain by about ±0.3.
+
+**Method**
+- Model: a non-Kramers singlet ground state with second-order Van Vleck susceptibility, χ = 2·N_A·|⟨0|μ|n⟩|²/ΔE.
+- Constants: N_A·μB²/k_B = 0.375148 cm³ K mol⁻¹ and 1 cm⁻¹ = 1.438777 K. I converted from cgs to SI by multiplying by 4π×10⁻⁶.
+- Temperature dependence: I scaled χx by the population difference (p0 − p1), using Boltzmann populations over the three levels at 0, 169 and 427 cm⁻¹.
+- I assumed the stated "coupling" means |⟨0|μ|n⟩| in μB. The paper does not define it.
+
+**Results**
+
+| Quantity | Two-level recalculation | Fig. 4a (by eye) |
+|---|---|---|
+| χx at 2 K | 20.5 (19.6–21.4 if 2.3 is rounded from 2.25–2.35) | about 19.5 |
+| χy at 2 K | 4.44 (4.18–4.70 for 1.65–1.75) | about 4.0 |
+
+- **Ratio of reasons:** χx/χy comes out at 4.6. The squared couplings differ by a factor of 1.83 and the gaps by 2.53, so the paper is right that the larger gap matters more.
+- **Excited-state population:** 0.8% at 50 K, 8.1% at 100 K, 26% at 260 K. The "begins at 100 K" statement fits this.
+- **χx(T)/χx(2 K):**
+
+| T | Model | Figure |
+|---|---|---|
+| 100 K | 0.837 | 0.846 |
+| 150 K | 0.661 | 0.692 |
+| 200 K | 0.524 | 0.564 |
+| 260 K | 0.409 | 0.451 |
+
+At higher temperatures the figure sits a little above the model. That is the expected direction, because the model leaves out other states that add a temperature-independent contribution.
+
+**Trying to refute it**
+- **Convention:** if "coupling" meant something like 2|⟨0|μ|1⟩|, the estimate would miss the figure by a factor of about 4. The close match supports my reading, but it remains an assumption.
+- **χy temperature dependence:** the same simple model predicts χy falling to 0.61 of its low-temperature value at 260 K. The figure shows about 0.75. So χy is less well described, probably because state |1⟩ also couples along y to other states. The paper only calls |2⟩ the "main" contribution, so this does not contradict it.
+- **What the check covers:** it tests the text against the ab initio values only. The dots in Fig. 4a are ab initio and the lines are the experimental fit. Nothing here confirms 169 cm⁻¹ by experiment.
+
+**Other things I noticed**
+- **Two different measurement ranges:** p. 1108 gives 2–260 K and 5–9 T, and mentions measurements at 260 K. The Experimental Section (p. 1111) gives 2–250 K and 0–9 T. This is a small inconsistency, and I can't tell which is correct without the SI.
+- **Citation trace not finished:** the Dy g-values [0.255, 0.668, 19.238] and the Pr/Dy torsion angles (38.1° and 40.5°) are cited to ref. 35, Briganti et al., *J. Am. Chem. Soc.* 2021, 143, 8108 (DOI 10.1021/jacs.1c02502). I got the published version from https://flore.unifi.it/retrieve/e398c381-4b21-179a-e053-3705fe0a4cff/. Its main text does not contain these numbers. It points to SI Tables S4 (EPR) and S6–S9 (ab initio), which I could not access. So I can't confirm the values, or tell whether they are experimental or calculated.
+
+**Not checked**
+- The SI tables: S5 (fitted vs. ab initio χ), S6 (energy levels) and S7–S8 (Es).
+- The 2°/1°/2° angular deviations between the fitted and ab initio axes.
+- Any refit of the torque data, which has not been released as numbers.
+
+Files are in [已删除本机路径]:
+- jacs5c16992\vv.py (the recalculation script)
+- jacs5c16992\ref35.txt (extracted text of ref. 35)
+- paper.txt (extracted text of the paper)
+- p4.png (render of the page with Fig. 4)
+
+Nothing was committed or posted.
