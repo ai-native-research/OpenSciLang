@@ -1,0 +1,40 @@
+**Paper:** D'Eramo & Schmitz, "Imprint of a scalar era on the primordial spectrum of gravitational waves", Phys. Rev. Research 1, 013010 (2019), DOI 10.1103/physrevresearch.1.013010, CC-BY 4.0. Crossref metadata checked.
+
+**Version I actually read:** I could not get the published edition. The APS abstract page returned HTTP 403, and the APS PDF link returned an HTML challenge page instead of the PDF. So I read arXiv:1904.07870v3 (stamped 19 Aug 2019, the same day as online publication), both the PDF (6 pp.) and its LaTeX source `arxiv_3.tex`. I did not compare it word for word with the published layout, so the page numbers below are arXiv pages.
+
+**Claim checked** (p. 4, "Discussion" paragraph, benchmark point ② of Fig. 3): for m_φ = 10 GeV, Γ_φ = 10 eV and φ_ini = 10^18 GeV, the paper states "5.4×10^4 ≲ T/GeV ≲ 1.7×10^8", "D ≃ 7.9×10^-2" and "1.6×10^-3 ≲ f/Hz ≲ 4.9×10^-1".
+
+**Inputs:** all taken from the paper (pp. 2–3, Eqs. 8–13): M_Pl = 2.44×10^18 GeV, b = Γ(5/4)/Γ(3/2) = 1.0228, c = 1.07, d = 0.80, α_SD = α_RD = 2/3, h²Ω_R^0 = 4.2×10^-5, f_0/h = 5.2×10^-19 Hz, T_0 = 2.72548 K. My own assumptions were constant g* = 106.75 at the high temperatures (Standard Model), and g*s0 = 3.91, g*ρ0 = 3.36 today.
+
+**Step 1, the paper's closed-form formulas (Eqs. 8–13):**
+- T_SD = 1.714×10^8 GeV (matches 1.7e8)
+- T_RD = 5.60×10^4 GeV (quoted 5.4e4, 3.6% high)
+- η = 1.068×10^-7
+- D = 7.87×10^-2 (matches)
+- f_RD = 1.70×10^-3 Hz (quoted 1.6e-3)
+- f_SD = 5.12×10^-1 Hz (quoted 4.9e-1)
+- f_SD/f_RD = 301. The quoted ratio is 306, which agrees within rounding.
+
+If you put T_RD = 5.4×10^4 into Eqs. 12–13 you get f_RD ≈ 1.64e-3 and f_SD ≈ 0.494, which are the quoted values. So the only gap is in T_RD from Eq. 9, and the frequency gaps follow from it.
+
+**Step 2, independent numerical solution of Eqs. 5–7:**
+- Method: the full Klein–Gordon equation up to m·t = 3000, then a decaying-dust fluid in N = ln a, with constant g*. T_RD is where ρ_R = ρ_φ late on, which is the definition implied by the factor 2 in Eq. 9 and the (Ω_R^0/(1/2)) factor in Eq. 12. T_SD is where they are equal early on. Frequencies come from k = aH at those two moments, mapped to today by entropy conservation.
+- Results: T_RD = 5.41×10^4 GeV, T_SD = 1.63×10^8 GeV, D = 7.86×10^-2, f_RD = 1.62×10^-3 Hz, f_SD = 4.79×10^-1 Hz.
+
+**Why the 3.6% gap appears:** in the numerical run Γ·t_RD = 1.054, close to c = 1.07, but H·t_RD = 0.611 rather than α_RD = 2/3. Since T_RD scales as √H, the ratio is √[(0.611/1.054)/(0.667/1.07)] = 0.965. That accounts for exactly the 5.60 → 5.4 difference. Eq. 9 is written with ≈ approximations, and the paper says it does a full numerical analysis. The quoted values match a full solution better than its own closed form.
+
+**Conclusion:**
+- All four quoted numbers reproduce at the precision given (two significant figures).
+- T_RD, f_RD and D match my numerical solution within about 1%.
+- T_SD matches Eq. 8 (1.71e8). My crossing-based number is 5% lower (1.63e8), which I put down to the definition of "onset of domination".
+- f_SD is within about 2% by either method.
+- I found no error. The one finding is a small internal inconsistency: the closed-form Eq. 9 gives T_RD about 3.6% above the value quoted for point ②. My best explanation is that the quoted value comes from the numerical solution.
+
+**Limitations and checks not done:**
+- I did not use the tabulated g*(T) from their Ref. [26]; I used a constant 106.75.
+- I did not check d = 0.80 separately, although the total D from the numerical run agrees.
+- I did not solve the tensor-mode equation (Eq. 2), so the kink positions on the actual GW spectrum and the SNR and detector statements (LISA/DECIGO/BBO etc.) are unchecked.
+- The exact definitions of T_SD and f_SD in the authors' code are unknown.
+- Using the exact f_0/h = 5.158e-19 instead of 5.2e-19 changes the frequencies by less than 1%.
+- I did not trace the cited sources for h²Ω_R^0 or for c ≈ 1.07 beyond the paper's own statements.
+- I did not consult any community records, and I wrote nothing to the repository.
