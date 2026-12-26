@@ -1,0 +1,16 @@
+Route B (Gauss-Legendre in mean anomaly, step function in g) vs route A:
+ thermal g=-1 x=0.1 A=8.610318e-03 B=8.610336e-03 rel=2.14e-06
+ thermal g=-1 x=0.3 A=6.792671e-02 B=6.792662e-02 rel=-1.32e-06
+ uniform g=-1 x=0.5 A=1.616969e-01 B=1.616989e-01 rel=1.24e-05
+ a1.32 g=-1.5 x=0.3 A=3.099394e-02 B=3.099386e-02 rel=-2.34e-06
+ thermal g=-2 x=0.5 A=5.529352e-02 B=5.529324e-02 rel=-5.14e-06
+ circ g=-1 x=0.3 A=4.606080e-02 B=4.601183e-02 rel=-1.06e-03
+Negative control 1: circular orbit, t wrongly uniform on [0,1], gamma=-1, x=0.3:
+  wrong eps = x = 0.3 vs correct 1-sqrt(1-x^2) = 0.046061
+Negative control 2: circular upper constant (=1) applied to eccentric models:
+  eps > x^k * 1 in 13 of 120 eccentric cases (bound fails without the (1-e^2)^-1/2 factor)
+E_pinf[1/g] closed form (prop 3) vs direct quadrature:
+  thermal g=-1 closed=1.5707963268 direct=1.5707963268
+  thermal g=-1.5 closed=1.1998586467 direct=1.1998586467
+  uniform g=-2 closed=1.0916599281 direct=1.0916599281
+  a1.32 g=-0.5 closed=2.7832658404 direct=2.7832658404
