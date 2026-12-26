@@ -1,0 +1,3 @@
+UTC 2026-12-26T17:26:46Z
+SHA256 898dbb98b8481562ff7f72ea24ac8b0e14111e1c1ae3dbb1e71661c8a4abc40d plan.md
+Local freeze before either catalogue was opened in this analysis. No third-party timestamp.
