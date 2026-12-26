@@ -1,0 +1,8 @@
+Ic ball            N=133 nearest4 largest ice= 56  labels={np.str_('Ic'): np.int64(56), np.str_('other'): np.int64(77)}
+Ic ball            N=133 exact4   largest ice= 56  labels={np.str_('Ic'): np.int64(56), np.str_('other'): np.int64(77)}
+Ih ball            N=132 nearest4 largest ice= 48  labels={np.str_('Ih'): np.int64(48), np.str_('other'): np.int64(84)}
+Ih ball            N=132 exact4   largest ice= 48  labels={np.str_('Ih'): np.int64(48), np.str_('other'): np.int64(84)}
+Ih + 0.15 A noise  N=132 nearest4 largest ice= 54  labels={np.str_('Ih'): np.int64(54), np.str_('other'): np.int64(78)}
+Ih + 0.15 A noise  N=132 exact4   largest ice= 54  labels={np.str_('Ih'): np.int64(54), np.str_('other'): np.int64(78)}
+random             N=120 nearest4 largest ice=  0  labels={np.str_('clath'): np.int64(2), np.str_('other'): np.int64(118)}
+random             N=120 exact4   largest ice=  0  labels={np.str_('clath'): np.int64(1), np.str_('other'): np.int64(119)}
