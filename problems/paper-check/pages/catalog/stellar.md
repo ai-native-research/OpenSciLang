@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Dartmouth Stellar Evolution Emulator (DSEE). 1. Generative Stellar Evolution Model Database](https://doi.org/10.3847/1538-4357/ae5d36)  | `stellar-c99ce3cd7960` | [1](../../../pool/pages/legacy-474d2525fc6c.md) |
 | 2025 | [Coupling 1D stellar evolution with 3D-hydrodynamical simulations on-the-fly – III: stellar evolution at different metallicities](https://doi.org/10.1093/mnras/staf937)  | `stellar-64f631979ef1` | [1](../../../pool/pages/legacy-d58170daa3b5.md) |
-| 2025 | [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d)  | `stellar-b7b63a961713` | [1](../../../pool/pages/legacy-6968db49bd6a.md) |
 
 ## Other candidates
 
@@ -39,6 +38,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Determining the impact of post-main-sequence stellar evolution on the transiting giant planet population](https://doi.org/10.1093/mnras/staf1771)  | `stellar-ddd517ef1b11` | — |
 | 2025 | [Exploring Mixing Thresholds in Asteroseismic Stellar Evolution Models](https://doi.org/10.3847/2515-5172/adf06d)  | `stellar-f2c4f3b9980d` | — |
 | 2025 | [Flare behaviour in single and binary F and G stars – II. Cumulative flare frequency variation over stellar evolution](https://doi.org/10.1093/mnras/staf2274)  | `stellar-525cf7945137` | — |
+| 2025 | [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d)  | `stellar-b7b63a961713` | [1](../../../pool/pages/legacy-6968db49bd6a.md) |
 | 2025 | [Information–Entropy Analysis of Stellar Evolutionary Stages with Application to FS CMa Objects](https://doi.org/10.3390/e27111106)  | `stellar-207abde73cc5` | — |
 | 2025 | [Lithium Abundances of Main-sequence Stars in the Old Open Cluster NGC 188: Probes of Stellar Evolution beyond the Solar Age∗](https://doi.org/10.3847/1538-4357/ae032a)  | `stellar-c1459dbcd4e8` | — |
 | 2025 | [Mapping the Outcomes of Stellar Evolution in the Disks of Active Galactic Nuclei](https://doi.org/10.3847/1538-4357/ada896)  | `stellar-09daa0b2a604` | — |

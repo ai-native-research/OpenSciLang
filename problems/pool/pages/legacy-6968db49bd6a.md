@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · GavinNull · 12-22 07:45 UTC
+**verified, results agree** · GavinNull · 12-22 07:45 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/stellar-b7b63a961713/duplicate-age-row.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 机读表 1 能否按年龄�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6968db49bd6a/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](mesa-age-steps.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:51 |
 
 ## Participate
 

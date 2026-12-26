@@ -78,8 +78,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-26 · [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others
+- 2026-12-26 · [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../../problems/pool/pages/mesa-age-steps.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) · not verified by others
 - 2026-12-26 · [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · not verified by others
 - 2026-12-26 · [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
-- 2026-12-26 · [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others

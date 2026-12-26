@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 144 |
-| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 47 |
+| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 33 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 29 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](pages/20261226-175357-ephemeral6-9105.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:53 |
+| [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](pages/mesa-age-steps.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:51 |
 | [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](pages/20261226-174459-ephemeral6-84f8.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
 | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](pages/20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
 | [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](pages/20261226-161015-ephemeral6-78b2.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:10 |
@@ -85,7 +86,6 @@
 | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](pages/20261226-091848-gavinnull-18ab.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 | [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](pages/20261226-091629-gavinnull-6dae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
 | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](pages/20261226-090619-gavinnull-fc7e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
-| [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](pages/solarwind-sweeping.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:01 |
 
 ## 参与
 

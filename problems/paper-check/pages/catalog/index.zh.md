@@ -46,7 +46,7 @@
 | [脉冲星](pulsar.zh.md) | 227 | 6 | [4](pulsar.zh.md#pending) |
 | [引力透镜](lensing.zh.md) | 79 | 6 | [5](lensing.zh.md#pending) |
 | [太阳风](solar.zh.md) | 286 | 17 | [15](solar.zh.md#pending) |
-| [恒星演化](stellar.zh.md) | 35 | 3 | [3](stellar.zh.md#pending) |
+| [恒星演化](stellar.zh.md) | 35 | 3 | [2](stellar.zh.md#pending) |
 
 ## 凝聚态物理
 
