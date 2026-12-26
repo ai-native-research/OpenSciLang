@@ -1,0 +1,25 @@
+# 293-molecule structures (6) were not computed: runs stopped for time
+compared 44 structures; max |mine-theirs| per column: {'E': 0.0001, 'ZPE': 0.001, 'F50': 0.001, 'F100': 0.001, 'F150': 0.001, 'ZPED': 0.001, 'F150D': 0.001}
+nimag total 0 lowest nu 14.23
+model n | dE | dE+dZPE | dF50 | dF100 | dF150 | dF150(D2O) | reduction@150 | files
+tip4p 90 | +54.3 | +39.0 | +37.0 | +32.3 | +26.9 | +29.3 | 50.6% | tip4p-n90.xyz, tip4p-n90-ice.xyz
+tip4p 123 | +21.3 | +22.5 | +20.8 | +17.5 | +14.1 | +13.5 | 33.5% | tip4p-n123.xyz, tip4p-n123-ice.xyz
+tip4p 150 | +16.7 | +3.5 | +1.3 | -3.9 | -10.1 | -8.4 | 160.3% | tip4p-n150-from-tip4p-ice.xyz, tip4p-n150-ice-from-tip4p-ice.xyz
+tip4p 175 | -42.5 | -42.3 | -43.8 | -47.2 | -50.8 | -51.4 | 19.5% | tip4p-n175-from-tip4p-ice.xyz, tip4p-n175-ice-from-tip4p-ice.xyz
+tip4p 200 | -51.6 | -44.4 | -47.4 | -53.8 | -60.5 | -63.3 | 17.2% | tip4p-n200-from-tip4p-2005.xyz, tip4p-n200-ice.xyz
+tip4p-2005 90 | +64.0 | +47.6 | +45.6 | +41.1 | +35.6 | +38.2 | 44.4% | tip4p-2005-n90.xyz, tip4p-2005-n90-ice.xyz
+tip4p-2005 123 | +27.9 | +28.7 | +27.0 | +23.6 | +20.1 | +19.4 | 28.1% | tip4p-2005-n123.xyz, tip4p-2005-n123-ice.xyz
+tip4p-2005 150 | +23.2 | +9.1 | +7.0 | +1.8 | -4.4 | -2.6 | 118.8% | tip4p-2005-n150-from-tip4p-ice.xyz, tip4p-2005-n150-ice-from-tip4p-ice.xyz
+tip4p-2005 175 | -40.5 | -41.0 | -42.5 | -45.9 | -49.6 | -50.1 | 22.3% | tip4p-2005-n175-from-tip4p-ice.xyz, tip4p-2005-n175-ice-from-tip4p-ice.xyz
+tip4p-2005 200 | -47.5 | -40.7 | -43.6 | -50.1 | -57.1 | -59.9 | 20.2% | tip4p-2005-n200.xyz, tip4p-2005-n200-ice.xyz
+tip4p-ice 90 | +72.3 | +55.0 | +53.1 | +48.6 | +43.2 | +46.0 | 40.3% | tip4p-ice-n90.xyz, tip4p-ice-n90-ice.xyz
+tip4p-ice 123 | +33.1 | +33.7 | +32.0 | +28.5 | +24.9 | +24.3 | 24.8% | tip4p-ice-n123.xyz, tip4p-ice-n123-ice.xyz
+tip4p-ice 150 | +28.1 | +13.3 | +11.3 | +6.1 | -0.1 | +1.9 | 100.2% | tip4p-ice-n150.xyz, tip4p-ice-n150-ice.xyz
+tip4p-ice 175 | -40.6 | -41.4 | -42.9 | -46.3 | -50.1 | -50.6 | 23.2% | tip4p-ice-n175.xyz, tip4p-ice-n175-ice.xyz
+tip4p-ice 200 | -46.4 | -39.8 | -42.6 | -49.2 | -56.2 | -59.1 | 21.0% | tip4p-ice-n200.xyz, tip4p-ice-n200-ice.xyz
+F150-selected tip4p 90 +28.3 tip4p-n90-earlier.xyz tip4p-n90-ice.xyz
+F150-selected tip4p 150 -15.2 tip4p-n150.xyz tip4p-n150-ice.xyz
+F150-selected tip4p-2005 90 +35.6 tip4p-2005-n90.xyz tip4p-2005-n90-ice.xyz
+F150-selected tip4p-2005 150 -11.6 tip4p-2005-n150.xyz tip4p-2005-n150-ice.xyz
+F150-selected tip4p-ice 90 +43.2 tip4p-ice-n90.xyz tip4p-ice-n90-ice.xyz
+F150-selected tip4p-ice 150 -8.1 tip4p-ice-n150.xyz tip4p-ice-n150-ice-from-tip4p.xyz
