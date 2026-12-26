@@ -1,0 +1,36 @@
+== 1. controls (N=100000, s=30 kau, d=50 pc, z ~ beta=1 conditional) ==
+V=0: max|T| = 0.0
+z=0: max|T(z=0)-E| = 0.0
+own distances d_i: median |T_own - E_own| / median Z = 0.0015522678958634036  max|T_own-E_own| = 0.002210304818913142  median|E_own|/median|E| = 1.0001952009070727
+z doubled: median Z2/Z1 = 2.0000138771439486  min/max: 1.9618233569695873 2.0412102209481002
+d_c=mean vs d_c=d1: median |Z_mean-Z_d1|/Z_d1 = 0.0011375799681456638
+V along n1 (|V|=40): median Z/(theta*40) = 0.00331191326775959  vs iso40: 0.42259482913219887
+first-order Z ~ |z|/d |V_t|: max rel err for theta scaled by:
+   theta=2.909e-03  median rel err 2.72e-03  max 4.19e-01
+   theta=2.909e-04  median rel err 2.73e-04  max 3.74e-02
+   theta=2.909e-05  median rel err 2.73e-05  max 3.69e-03
+x=|z|/s at fixed s: analytic sampler vs direct r^-beta draw (median, 90%):
+   beta=1.0 analytic 0.5784 2.0540 | direct (n=58094) 0.5761 2.0572
+   beta=1.6 analytic 0.4835 1.5560 | direct (n=207071) 0.4837 1.5515
+   exact beta=1 median 1/sqrt(3) = 0.5774, 90%: 0.9/sqrt(1-0.81) = 2.0647
+E k check iso40, z=0: expected 0.5*40*1e4/206264.8/vc(10kau,1Msun)= 3.2555
+
+== 2. k = (ratio to v_c) * d * sqrt(M) / (s/10 kau)^1.5 ; medians and 90% over N=100000 each ==
+iso40   beta=1.0  kE med 3.258  kZ med 2.755  kT med 5.137 | 90%: kE 5.859 kZ 10.330 kT 11.168 | P(Z>E) 0.495
+        rel. spread over 20 grid cells: 0.0030 0.0141 0.0075 0.0009 0.0499 0.0413
+iso40   beta=1.6  kE med 3.258  kZ med 2.326  kT med 4.808 | 90%: kE 5.861 kZ 8.077 kT 9.179 | P(Z>E) 0.449
+        rel. spread over 20 grid cells: 0.0024 0.0085 0.0037 0.0011 0.0197 0.0146
+gauss25 beta=1.0  kE med 2.745  kZ med 2.454  kT med 4.566 | 90%: kE 6.695 kZ 10.599 kT 12.097 | P(Z>E) 0.495
+        rel. spread over 20 grid cells: 0.0030 0.0179 0.0116 0.0025 0.0517 0.0371
+gauss25 beta=1.6  kE med 2.742  kZ med 2.065  kT med 4.224 | 90%: kE 6.689 kZ 8.379 kT 10.391 | P(Z>E) 0.449
+        rel. spread over 20 grid cells: 0.0038 0.0079 0.0048 0.0031 0.0218 0.0138
+
+== 3. u = |dv_sky|/sqrt(GM/s_obs), s_obs in [18,22] kau, M=1, a~a^-1.6 on [2e3,1e5] au, thermal e ==
+variants: none = true relative velocity on n_m plane; full = common-distance d1 estimate;
+          RVcorr = full minus exact equal-distance term E (as if V_r were known exactly)
+gauss25 d=   50 pc | none: n=254715 med 0.5266 q90 0.8937 P(u>1) 0.0448 P(u>sqrt2) 0.00000 | full: n=254715 med 0.6101 q90 1.0528 P(u>1) 0.1291 P(u>sqrt2) 0.01568 | RVcorr: n=254715 med 0.5843 q90 0.9904 P(u>1) 0.0950 P(u>sqrt2) 0.01027 
+gauss25 d=  100 pc | none: n=254956 med 0.5278 q90 0.8968 P(u>1) 0.0460 P(u>sqrt2) 0.00000 | full: n=254956 med 0.5566 q90 0.9384 P(u>1) 0.0662 P(u>sqrt2) 0.00093 | RVcorr: n=254956 med 0.5509 q90 0.9224 P(u>1) 0.0568 P(u>sqrt2) 0.00064 
+gauss25 d=  200 pc | none: n=254391 med 0.5264 q90 0.8936 P(u>1) 0.0450 P(u>sqrt2) 0.00000 | full: n=254391 med 0.5362 q90 0.9028 P(u>1) 0.0489 P(u>sqrt2) 0.00001 | RVcorr: n=254391 med 0.5343 q90 0.8983 P(u>1) 0.0468 P(u>sqrt2) 0.00000 
+iso40   d=   50 pc | none: n=255633 med 0.5257 q90 0.8958 P(u>1) 0.0459 P(u>sqrt2) 0.00000 | full: n=255633 med 0.6107 q90 1.0418 P(u>1) 0.1240 P(u>sqrt2) 0.00911 | RVcorr: n=255633 med 0.5855 q90 0.9866 P(u>1) 0.0925 P(u>sqrt2) 0.00607 
+iso40   d=  100 pc | none: n=255431 med 0.5263 q90 0.8941 P(u>1) 0.0449 P(u>sqrt2) 0.00000 | full: n=255431 med 0.5552 q90 0.9297 P(u>1) 0.0607 P(u>sqrt2) 0.00021 | RVcorr: n=255431 med 0.5484 q90 0.9156 P(u>1) 0.0527 P(u>sqrt2) 0.00011 
+iso40   d=  200 pc | none: n=255830 med 0.5262 q90 0.8960 P(u>1) 0.0456 P(u>sqrt2) 0.00000 | full: n=255830 med 0.5347 q90 0.9032 P(u>1) 0.0487 P(u>sqrt2) 0.00000 | RVcorr: n=255830 med 0.5332 q90 0.9001 P(u>1) 0.0469 P(u>sqrt2) 0.00000 
