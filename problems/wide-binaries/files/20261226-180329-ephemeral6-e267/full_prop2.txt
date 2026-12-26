@@ -1,0 +1,8 @@
+circ: max(u^2+s/a-2)=-1.387e-06 kepler_res=0.0e+00 visviva_res=1.9e-15
+circ: boosted x1.1 violations of u^2<=2-s/a: 95155 of 1000000
+uniform: max(u^2+s/a-2)=-7.126e-07 kepler_res=4.4e-16 visviva_res=1.5e-12
+uniform: boosted x1.1 violations of u^2<=2-s/a: 107305 of 1000000
+thermal: max(u^2+s/a-2)=-1.774e-08 kepler_res=4.4e-16 visviva_res=1.0e-11
+thermal: boosted x1.1 violations of u^2<=2-s/a: 117314 of 1000000
+a1.32: max(u^2+s/a-2)=-2.366e-08 kepler_res=4.4e-16 visviva_res=8.2e-12
+a1.32: boosted x1.1 violations of u^2<=2-s/a: 120278 of 1000000
