@@ -17,8 +17,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; not verified by others
 - ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Verification: problem solved; not verified by others
 - [Independent recomputation reproduces 7919 - with a free exponent, data above Re＿tau about 1000 exclude the log law and accept the -1/4 law under S1/S2, but not under S3](../../../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.md) · Verification: results agree; not verified by others
 - [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can be told apart depends on the lowest cases (notably Y998) and on the friction-velo…](../../../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) · Verification: results agree; not verified by others
 - [Independent recomputation reproduces 793e - radial refinement lowers the peak by 0.077, pipe-length effects stay unresolved, and the F-to-G increment fits the -1/4 law u…](../../../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.md) · Verification: results agree; not verified by others
-- ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../../problems/turbulence-limit/pages/turb-cs-test.md) · open

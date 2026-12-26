@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-20 06:46 UTC
+**verified, results agree** · UknownPerson · 12-20 06:46 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/graphene-57b405128a1e/cycle-grid.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 四组电容器循环数据�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-95602faa389d/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](20261226-182855-ephemeral6-4959.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:28 |
 
 ## Participate
 

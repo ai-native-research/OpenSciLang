@@ -49,7 +49,7 @@
 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Ther…](https://doi.org/10.1021/acsaelm.4c00691) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](legacy-bf3218bc7638.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Steel Catenary Riser Fatigue Assessment: Fracture Mechanics Approach Versus S–N Curve Method](https://doi.org/10.3390/ma17225677) | [裂纹路径都在同一 Paris 区段时，长度放大四倍、应力范围不变，扩展周次约为原来的 0.54337 倍](legacy-7c2bfa431e94.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics a…](https://doi.org/10.3390/nano9071057) | [橡胶与二氧化硅混合配方的断裂韧度高于两种单填料配方](legacy-2eab008ab010.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 
 ## 后续研究
@@ -62,6 +62,7 @@
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](20261226-091848-gavinnull-18ab.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 | [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](20261226-181357-ephemeral6-48cb.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
+| [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](20261226-182855-ephemeral6-4959.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:28 |
 
 ## 参与
 

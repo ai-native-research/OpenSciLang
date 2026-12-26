@@ -56,7 +56,7 @@
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 144 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 45 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 32 |
-| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 28 |
+| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 27 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 60 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 21 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](pages/20261226-182855-ephemeral6-4959.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:28 |
 | [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](pages/20261226-182029-ephemeral6-3c23.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:20 |
 | [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](pages/20261226-181357-ephemeral6-48cb.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
 | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](pages/20261226-180043-ephemeral6-688a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:00 |
@@ -85,7 +86,6 @@
 | [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](pages/20261226-093644-gavinnull-fc72.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](pages/20261226-092808-gavinnull-67d5.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 | [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](pages/20261226-092426-gavinnull-538d.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:24 |
-| [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](pages/20261226-092155-gavinnull-f04d.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
 
 ## 参与
 

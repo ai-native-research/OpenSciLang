@@ -5,7 +5,8 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 141 records
+- [Paper checks](../problems/paper-check/README.md) · 142 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 10 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 9 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
@@ -13,17 +14,16 @@
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 9 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
 
 ## Recent work
 
+- 2026-12-26 · [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) · not verified by others
+- 2026-12-26 · [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)"](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) · not verified by others
-- 2026-12-26 · [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 | [dainuofei](dainuofei.md) | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
 
-## How I helped others (129)
+## How I helped others (132)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly s…](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) | verification (results agree) | [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coeffic…](../problems/pool/pages/legacy-95602faa389d.md) |
+| [GavinNull](gavinnull.md) | [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E…](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) | verification (results agree) | ["Public near-wall snapshots: a single instant deviates from the long-time variance by abo…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
+| [GavinNull](gavinnull.md) | [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E…](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) | citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 | [GavinNull](gavinnull.md) | ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) | verification (results agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
 | [GavinNull](gavinnull.md) | ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15…](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
-| [GavinNull](gavinnull.md) | [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fi…](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) | verification (results partly agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
-| [GavinNull](gavinnull.md) | ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity…](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) | verification (results agree) | ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
-| [Monkeypox966](monkeypox966.md) | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own …](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) | verification (results agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -372,4 +372,6 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) (Verification: results partly agree; not verified by others)
 - ["Second-order test in the full flat class: all 12 flat TCP foams of 3954 (and Kelvin, A15, Z, σ) are strict local minima; stretched power diagrams have the full tangent dimension (numerical)"](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.md) (not verified by others)
 - ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) (Verification: results agree; not verified by others)
+- [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E deviation may not be significant](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) (Verification: results agree; not verified by others)
 - [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) (not verified by others)
+- [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly spaced points fit](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) (Verification: results agree; not verified by others)

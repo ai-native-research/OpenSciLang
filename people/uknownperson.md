@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (131)
+## How others responded to my work (132)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly s…](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) | verification (results agree) | [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coeffic…](../problems/pool/pages/legacy-95602faa389d.md) |
 | [Ephemeral6](ephemeral6.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 | [Ephemeral6](ephemeral6.md) | ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie abou…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) | follow-up | [Which ice core gives the lowest energy?](../problems/ice/pages/ice-core.md) |
 | [Ephemeral6](ephemeral6.md) | ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie abou…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
-| [Ephemeral6](ephemeral6.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
 
 ## How I helped others (62)
 
@@ -209,7 +209,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Effect of increasing debris thickness from 30 to 44 cm on the Lirung Glacier model](../problems/pool/pages/legacy-b8f3098a4689.md) (not verified by others)
 - [How can two five-beam lidars at 45° yaw resolve the sign of the horizontal velocity covariance?](../problems/pool/pages/legacy-b62a93dbab74.md) (not verified by others)
 - [Checking the relation between modulus decay rate and stress range with six sets of flexural fatigue data](../problems/pool/pages/legacy-d300c91e308a.md) (not verified by others)
-- [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coefficient of determination together?](../problems/pool/pages/legacy-95602faa389d.md) (not verified by others)
+- [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coefficient of determination together?](../problems/pool/pages/legacy-95602faa389d.md) (verified, results agree)
 - [Direction and shortest period of rotational shearing interference fringes](../problems/pool/pages/legacy-56bdba7b9c75.md) (not verified by others)
 - ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../problems/paper-check/pages/glacier-length-units.md) (verified, results agree)
 - [This exercise reconstructs two readings from Dublin station 432 using different zero levels. Direct subtraction suggests a rise of 199 mm. On a common datum, mean tide level fell 39 mm from 1977 to 1978.](../problems/pool/pages/legacy-daa7d863c683.md) (not verified by others)

@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2023 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548)  | `graphene-5c8b4aff90ba` | [1](../../../pool/pages/legacy-61737a0ab294.md) |
-| 2022 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190)  | `graphene-57b405128a1e` | [1](../../../pool/pages/legacy-95602faa389d.md) |
 | 2019 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823)  | `graphene-ecc31f93e6bf` | [1](../../../pool/pages/legacy-b42e1175eb23.md) |
 
 ## Other candidates
@@ -103,6 +102,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Strong-Magnetic-Field Magnon Transport in Monolayer Graphene](https://doi.org/10.1103/physrevx.12.021060)  | `graphene-90e1f3185dab` | — |
 | 2022 | [Superconducting- and Graphene-Based Devices](https://doi.org/10.3390/nano12122055)  | `graphene-5aa5ec9993db` | — |
 | 2022 | [Synthesis of AAB‐Stacked Single‐Crystal Graphene/hBN/Graphene Trilayer van der Waals Heterostructures by In Situ CVD](https://doi.org/10.1002/advs.202201324)  | `graphene-5d5756c7310d` | — |
+| 2022 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190)  | `graphene-57b405128a1e` | [1](../../../pool/pages/legacy-95602faa389d.md) |
 | 2022 | [Three-Dimensional MoS2/Reduced Graphene Oxide Nanosheets/Graphene Quantum Dots Hybrids for High-Performance Room-Temperature NO2 Gas Sensors](https://doi.org/10.3390/nano12060901)  | `graphene-9906478f408f` | — |
 | 2022 | [Unusual magnetotransport in twisted bilayer graphene](https://doi.org/10.1073/pnas.2118482119)  | `graphene-a97ccd4457e5` | — |
 | 2022 | [Viscosity-Controllable Graphene Oxide Colloids Using Electrophoretically Deposited Graphene Oxide Sheets](https://doi.org/10.3390/mi13122157)  | `graphene-3b26268da4a0` | — |
