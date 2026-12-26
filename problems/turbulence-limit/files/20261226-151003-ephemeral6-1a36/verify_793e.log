@@ -1,0 +1,75 @@
+B     n=  95 grid y+=14.107 P=7.41957  3pt y+=14.482 P=7.42343  2k-peak(prof)=9.11595 sha=96381405b310
+C     n= 163 grid y+=14.252 P=7.96877  3pt y+=14.644 P=7.97278  2k-peak(prof)=10.00697 sha=20025e3b7811
+D     n= 242 grid y+=14.258 P=8.37940  3pt y+=14.784 P=8.38672  2k-peak(prof)=10.59580 sha=c001aacb9b92
+E     n= 326 grid y+=14.560 P=8.69657  3pt y+=14.916 P=8.69968  2k-peak(prof)=11.03557 sha=25c9971cdf7b
+F     n= 545 grid y+=14.460 P=9.08264  3pt y+=15.063 P=9.09203  2k-peak(prof)=11.61041 sha=4c5839cb5d86
+G     n=1023 grid y+=14.372 P=9.38869  3pt y+=15.126 P=9.40401  2k-peak(prof)=12.07405 sha=959fc0658232
+C-FY  n= 327 grid y+=13.900 P=7.88824  3pt y+=14.431 P=7.89608  2k-peak(prof)=9.89447 sha=e90fe0c0f8d5
+C-L   n= 163 grid y+=14.261 P=7.98061  3pt y+=14.634 P=7.98423  2k-peak(prof)=10.00844 sha=20654e7e9178
+C-LL  n= 163 grid y+=14.246 P=7.96893  3pt y+=14.616 P=7.97252  2k-peak(prof)=9.99213 sha=80cd60e4ad8a
+B21   n= 139 grid y+=13.341 P=7.36527  3pt y+=14.344 P=7.39865  2k-peak(prof)=9.07712 sha=c686dbf3d618
+C21   n= 269 grid y+=14.545 P=7.99482  3pt y+=14.659 P=7.99514  2k-peak(prof)=10.00983 sha=1d4cf492dff1
+D21   n= 398 grid y+=15.003 P=8.39619  3pt y+=14.794 P=8.39713  2k-peak(prof)=10.59482 sha=b0a1b0935a02
+E21   n= 539 grid y+=15.339 P=8.68070  3pt y+=14.873 P=8.68498  2k-peak(prof)=11.01120 sha=3ab4b2a9c1aa
+F21   n= 909 grid y+=15.196 P=9.10977  3pt y+=15.140 P=9.10984  2k-peak(prof)=11.63356 sha=36182c31eb81
+C-FY -C -0.0767
+C-L -C 0.0115
+C-LL -C -0.0003
+C-LL - C-L -0.0117
+B 2021-cur -0.0248
+C 2021-cur 0.0224
+D 2021-cur 0.0104
+E 2021-cur -0.0147
+F 2021-cur 0.0178
+B TKE 2k peak 9.11702
+C TKE 2k peak 10.001
+D TKE 2k peak 10.60784
+E TKE 2k peak 11.06388
+F TKE 2k peak 11.59199
+G TKE 2k peak 12.07498
+sum nEzz/n spectra 9.38988 cospectra 9.35234 delta 0.03754
+s (profile window = fields 1379-1611) 0.0335
+s (profile window = spectra window)    0.0375
+D f=0.235 d=+0.0120 s=0.0448
+E f=0.398 d=+0.0283 s=0.1193
+F f=0.203 d=-0.0184 s=0.0397
+C-L s=0.0669
+C-LL s=0.0016
+rho 0.7027048659122386
+q05 1.5112629279443923 chi2_6 q05 1.6353828943279067
+s pooled 0.0625  95% up 0.1246
+== S1 sigma [0.006 0.01  0.01  0.013 0.015 0.024]
+log   zF -3.61 zG -8.43 chi2(B-G) 79.55 | incr obs 0.312+-0.028 | BE pred 0.487 z -6.10 ; BG pred 0.466 z -5.45
+inv4  zF +6.45 zG +5.27 chi2(B-G) 131.41 | incr obs 0.312+-0.028 | BE pred 0.288 z +0.84 ; BG pred 0.300 z +0.42
+== S2 sigma [0.01  0.018 0.019 0.024 0.029 0.047]
+log   zF -1.85 zG -4.32 chi2(B-G) 21.25 | incr obs 0.312+-0.056 | BE pred 0.486 z -3.10 ; BG pred 0.467 z -2.80
+inv4  zF +3.48 zG +2.81 chi2(B-G) 37.99 | incr obs 0.312+-0.056 | BE pred 0.287 z +0.45 ; BG pred 0.298 z +0.25
+== S2b sigma [0.027 0.031 0.031 0.035 0.039 0.053]
+log   zF -1.41 zG -3.38 chi2(B-G) 12.30 | incr obs 0.312+-0.066 | BE pred 0.490 z -2.63 ; BG pred 0.457 z -2.22
+inv4  zF +2.01 zG +1.78 chi2(B-G) 13.07 | incr obs 0.312+-0.066 | BE pred 0.294 z +0.27 ; BG pred 0.308 z +0.06
+== S3 sigma [0.078 0.079 0.079 0.081 0.082 0.09 ]
+log   zF -0.64 zG -1.61 chi2(B-G) 2.93 | incr obs 0.312+-0.122 | BE pred 0.492 z -1.39 ; BG pred 0.445 z -1.10
+inv4  zF +0.79 zG +0.77 chi2(B-G) 2.03 | incr obs 0.312+-0.122 | BE pred 0.297 z +0.12 ; BG pred 0.314 z -0.01
+21f1e005aed53ab70bcc36475d2268c9afabfaf85a0dc4c63136f8f01fc5fab3 *cospG.dat
+92ed50e5a6e125fcc2226da6b6cec968dd547f98e6d04b66b76e116298c663af *specG.dat
+e90fe0c0f8d5686335307dbe5beabf97e846b599ceabbb2d24be99d3fbec01cc *stat_2025_Retau1140_FY_Pipe_profile_Retau1140_FY.dat
+80cd60e4ad8abc7a50c7c2be7754cca954b7ce2372140dc28196ce884706508c *stat_2025_Retau1140_LL_Pipe_profile_Retau1140_LL.dat
+20654e7e917876fefbc54048c97e1b4f5e1bccb0827059986b4d749f7aab1be7 *stat_2025_Retau1140_L_Pipe_profile_Retau1140_L.dat
+3eea3590d441cbdd8802f6c91a41f2703824dc2c6e45a15acb0b3c71f9562447 *stat_2025_flowprop_2025.dat
+1d4cf492dff1b303b07e7895c30854d9e90a7f92d1e657fbfa5bcebdfcd84289 *stat_Pipe_profiles_Retau1140.dat
+b0a1b0935a02b3b81917fabc2adad0ba2b8c759de1cdb4b20921950eafbbab8c *stat_Pipe_profiles_Retau2000.dat
+3ab4b2a9c1aa1bc81b40cddf38fa3208f5813ac56fd5799dadd29817dcb7f5f2 *stat_Pipe_profiles_Retau3000.dat
+c686dbf3d6188ef86260e3e0115cb74d18bf0f8cfb1cb1e80413fff13180d0e2 *stat_Pipe_profiles_Retau500.dat
+36182c31eb81fd25e4d9d890d2c621662849d0fba4c2f238ef5d329932175867 *stat_Pipe_profiles_Retau6000.dat
+20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c *stat_new_Pipe_profiles_Retau1140.dat
+959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef *stat_new_Pipe_profiles_Retau12000.dat
+c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1 *stat_new_Pipe_profiles_Retau2000.dat
+25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320 *stat_new_Pipe_profiles_Retau3000.dat
+96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e *stat_new_Pipe_profiles_Retau500.dat
+4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2 *stat_new_Pipe_profiles_Retau6000.dat
+f1525380f7b561944f2aaf8f2f89e0cfe490578e80545dbeaf11b3ab29e8ccbd *tke_2024_pipe_tke_budget_Retau1140.dat
+aad93942738fcfd93513a803b0b803d5b46a44d25220d59ef350849d9a25add3 *tke_2024_pipe_tke_budget_Retau12000.dat
+1ac2c1243ae958b1df19bac80a42cf2878062cb521a963d02d70854e7a2cece7 *tke_2024_pipe_tke_budget_Retau2000.dat
+a50e033d6cc4876f102fee3ae9c379aa60f28db8677e533b39fbd2d61f1d594b *tke_2024_pipe_tke_budget_Retau3000.dat
+2210a6cba5163e5418a9898c8fbc7f43e11c71bc7540de4702b63fd759eeb4fb *tke_2024_pipe_tke_budget_Retau500.dat
+0d3b0eb5889283a8ca5a270d48303342023866be439b0f0cbd80caee015c8e63 *tke_2024_pipe_tke_budget_Retau6000.dat
