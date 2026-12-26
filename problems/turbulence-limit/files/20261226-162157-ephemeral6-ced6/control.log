@@ -1,0 +1,2 @@
+rescaling control (s=1.0003, expect all factors = 1/s^2 = 0.9994003): uz2 0.9994003 ut2 0.9994003 sqrt(pp) 0.9994003
+u_z-only control (x1.00062): uz2 1.0006200 ut2 1.0000000 sqrt(pp) 1.0000000  -> factors disagree, no single u_tau
