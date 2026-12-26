@@ -1,0 +1,88 @@
+x* in (0.666479002387777, 0.666479002587777)
+e* >= lower end: [-8.61107045937138560533026101497, -8.61107045937138560533026101497]
+e* bracket width = 4.137091632972223e-19
+P(X0) = [-8.611070459371385604916874413, -8.611070459371385604916551852]
+P'' >= 30.080183 on [0.60,0.73] (130 pieces)
+core [0.6, 0.683] has P'' >= 2c = 39.0984
+Traceback (most recent call last):
+  File "prove.py", line 197, in <module>
+    main()
+  File "prove.py", line 160, in main
+    cover(b1 + (XR - b1) * i / k, b1 + (XR - b1) * (i + 1) / k, +1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  [Previous line repeated 2 more times]
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  [Previous line repeated 1 more time]
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  [Previous line repeated 5 more times]
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  [Previous line repeated 3 more times]
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 155, in cover
+    cover(l, m, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 156, in cover
+    cover(m, h, side, depth + 1)
+  File "prove.py", line 153, in cover
+    raise RuntimeError(f"failed near x = {float(l):.15f} (side {side})")
+RuntimeError: failed near x = 0.717046778508705 (side 1)
