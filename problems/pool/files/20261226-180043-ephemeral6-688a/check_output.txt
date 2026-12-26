@@ -1,0 +1,30 @@
+PASS A1 glass n=3/2 :: 5.8 -> 4/9, 5.10 -> 5/9, diff 1/9
+PASS A1 equality set :: positive solutions of 1/n^2 = 1-1/n^2: [sqrt(2)]
+PASS A1 rationals p/q (q<=200,p<=400) never equal :: 0 rational coincidences
+PASS A1 control n=sqrt2 detected equal :: 1/2 vs 1/2
+     n=2: 5.8 1/4, 5.10 3/4, diff 1/2
+     n=12/5: 5.8 25/144, 5.10 119/144, diff 47/72
+     n=17/5: 5.8 25/289, 5.10 264/289, diff 239/289
+PASS A3 pure t-space wave satisfies 5.4a-d, 5.7a,b :: all residuals simplify to 0
+PASS A3 real/imag parts of 5.4 fully decoupled :: no r-space field enters a t-space equation or vice versa
+PASS A3 control wrong amplitude detected :: 5.4b im z residual = E0*omega*(n - 1)*cos(omega*(n*t1 - t))/c
+PASS A4 Sect.4 rule: residual of 5.7a :: residual/sin(phi) = Omega**2*(n - 1)*(n + 1)  (zero only for n = 1)
+PASS A4 control vacuum n=1 residual 0 :: n=1 -> 0
+PASS A4 control speed 1/n (violates Eq. 3.4) residual 0 :: residual = 0; so v_t = c/n needs |dtvec|/dt = 1/n, not Eq. 3.4
+PASS B1 witness satisfies 2.12a & 2.13c :: div_x Ex = rho/eps0, div_t Bt = rho/eps0
+PASS B1 div_x Bprime_x = -c mu0 rho :: div_x B'_x = -c*mu0*rho0
+PASS B1 numeric (rho0=6, eps0=2, c=3) :: = -1
+PASS B1 current witness satisfies 2.12d & 2.13b :: static, rho = 0
+PASS B1 curl_x Eprime_x = c mu0 J != 0 :: curl_x E'_x = [0, 0, J0*c*mu0]; numeric J0=9,eps0=2,c=3: 3/2
+PASS B2 derived relation :: 0 = -c*Derivative(rho(x1, x2, x3, t1, t2, t3, t), t) - Derivative(J0(x1, x2, x3, t1, t2, t3, t), t1) - Derivative(J1(x1, x2, x3, t1, t2, t3, t), t2) - Derivative(J2(x1, x2, x3, t1, t2, t3, t), t3)  i.e. (1/c) div_t J + d rho/dt = 0
+PASS B2 example: r-continuity 0, t-continuity nonzero :: r: 0; t: -omega*rho0*cos(k*x1 - omega*t); at rho0=6,w=6,cos=4/5 -> -144/5
+PASS B2 control sign flip changes relation :: flipped -> 0 = -c*Derivative(rho(x1, x2, x3, t1, t2, t3, t), t) + Derivative(J0(x1, x2, x3, t1, t2, t3, t), t1) + Derivative(J1(x1, x2, x3, t1, t2, t3, t), t2) + Derivative(J2(x1, x2, x3, t1, t2, t3, t), t3)
+PASS C1 independent variables: RHS/LHS :: ratio 0 -> not a solution
+PASS C1 fixed u_hat, cos=3/5 :: ratio 9/25
+PASS C1 control cos=1 (Eq. 4.7 choice) :: ratio 1 -> solution
+PASS D1 Eq. 3.17 with v_x = 0 :: v_tau = [c]
+PASS E1 control nonmagnetic n=3/2 -> R=1/25 :: n=3/2, R=1/25
+PASS E1 eps_r=16/9, mu_r=81/64 -> R=25/3481 :: n=3/2, R=25/3481 = 0.718184%
+PASS E1 impedance matched -> R=0 :: n=3/2, R=0
+
+25/25 checks behaved as expected
