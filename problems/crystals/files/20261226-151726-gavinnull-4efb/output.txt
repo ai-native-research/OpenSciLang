@@ -1,0 +1,84 @@
+E(a0,h0) = -8.61107045937138560491655826811
+dE/da = -1.69817e-16  dE/dh = -8.42113e-17
+Hessian = 369.7213339 83.65253829 226.4242557
+Newton step to stationary point: da = 4.09382e-19  dh = 2.20672e-19
+a* = 0.9712738593601200794093818  h* = 0.7929301583042164372206721
+e* = -8.611070459371385604916558  -2e* = 17.2221409187428
+S6 = 17.22214091874277120983312  S3 = 17.22214091874277120983312
+C12 in [17.22214091871161223756478520482185986970430978354746, 17.22214091876976357512821198418619829968826717796856]  < 17.224: True
+graph distance: BFS vs closed form L_X: 26606 bonds, 0 mismatches, max L = 21
+max nn length 0.971273859360 (<0.972) ; max 0.972 L/r for r<=16: 1.415337 (<1.42)
+j=6 non-nn mass bound <= 0.173868 <= p_j=9/50: True
+j=12 non-nn mass bound <= 0.020393 <= p_j=1/40: True
+T = 2021/32000 = 0.063156
+max U12/L6 over |m|<=T  <= 1.49127832  vs 1.07^6 = 1.50073035 : True
+max 0.935^6 U6/L12     <= 0.99074466  (<1): True
+mu<=1.05: max(|mu-1|+mu d) = 0.1234375 < 1/8
+mu in (1.05,1.07): nn |v'|/r < 0.136875 (<0.14); if X.v'<0: |v'|^2/q < 0.001972265625 (<0.0025)
+   non-nn |v'|/r < 0.1649625 (<0.17); X.v'/q > -0.0449625 (>-0.08)
+(a) brute-force per-cell sum 2051.9265905659   2*Phi(p) 2051.9265905659   rel.diff 3.99e-15
+(b) fixed: min over samples of (LHS-RHS)/(|v|^2 q^-7) = 9.143e-03  (>=0 expected)
+(b) expanded: min over samples of (LHS-RHS)/(|v|^2 q^-7) = 2.819e-03  (>=0 expected)
+(b') invalid support k=K0, g=w'(q), |v|<=r/8: min sampled slack = -2.121e+01  (negative expected)
+(c) exact_pd(I)=True  exact_pd(diag(1,-1e-6,..))=False  exact_pd(1e-9 I, rad 1e-9)=False
+(d) max |D~(2^-20,n) - D~(0,n)| = 8.58e-11
+[  11.9s] branch fixed c0 0.1 XI0 1.0 bonds 26606 groups 1835 tail {'C': 74.6544133788736, 'L6': 0.0024188065562669066, 'L8': 6.025165125146734e-06, 'crude': 0.0008996103358564543, 'b1': 0.03160055229360728, 'b2': 0.01889181705298554}
+[  12.0s] zero mode (sym F, o): lam_min(K - tail) = 1.783557  rad=7.4e-09  exact PD: True
+[  18.7s] R1 depth 0 cells 768 passed so far 676 vertices 1215
+[  24.4s] R1 depth 1 cells 736 passed so far 1412 vertices 2212
+[  26.5s] R1 done: cells 1412, vertices 2212, exact (cell,vertex) tests 11296, failed exact 0, failed cells 0
+[  26.5s] R1 exploratory (float): min over vertices of lam_min(D~) without deductions = 0.6159
+[  32.0s] R2 depth 0 cells 5984 passed so far 5984 vertices 7337
+[  41.3s] R2 done: cells 5984, vertices 7337, exact tests 47872, failed exact 0, failed cells 0
+[  41.3s] volume check: R2 93.5000000000 + R1 cube 4.0000000000 = 97.5000000000 (box 97.5000000000)
+[  41.3s] RESULT fixed c0=0.1 IFAC=1 CERTIFIED
+[  11.2s] branch expanded c0 0.1 XI0 1.0 bonds 26606 groups 1835 tail {'C': 74.6544133788736, 'L6': 0.0024188065562669066, 'L8': 6.025165125146734e-06, 'crude': 0.0008996103358564543, 'b1': 0.03160055229360728, 'b2': 0.01889181705298554}
+[  11.4s] zero mode (sym F, o): lam_min(K - tail) = 3.001330  rad=6.9e-09  exact PD: True
+[  18.1s] R1 depth 0 cells 768 passed so far 768 vertices 1215
+[  19.2s] R1 done: cells 768, vertices 1215, exact (cell,vertex) tests 6144, failed exact 0, failed cells 0
+[  19.2s] R1 exploratory (float): min over vertices of lam_min(D~) without deductions = 1.2903
+[  24.7s] R2 depth 0 cells 5984 passed so far 5984 vertices 7337
+[  30.3s] R2 done: cells 5984, vertices 7337, exact tests 47872, failed exact 0, failed cells 0
+[  30.3s] volume check: R2 93.5000000000 + R1 cube 4.0000000000 = 97.5000000000 (box 97.5000000000)
+[  30.3s] RESULT expanded c0=0.1 IFAC=1 CERTIFIED
+[   9.3s] branch harmonic c0 5.46 XI0 1.0 bonds 26606 groups 1835 tail {'C': 42.00000000004201, 'L6': 0.0024188065562669066, 'L8': 6.025165125146734e-06, 'crude': 0.0005061138705123256, 'b1': 0.017778228188561764, 'b2': 0.010628391280758837}
+[   9.4s] zero mode (sym F, o): lam_min(K - tail) = 5.959788  rad=1.3e-08  exact PD: True
+[  16.3s] R1 depth 0 cells 768 passed so far 552 vertices 1215
+[  31.0s] R1 depth 1 cells 1728 passed so far 1980 vertices 3353
+[  51.4s] R1 depth 2 cells 2400 passed so far 3964 vertices 6336
+[  77.6s] R1 depth 3 cells 3328 passed so far 7292 vertices 10559
+[  88.0s] R1 done: cells 7292, vertices 10559, exact (cell,vertex) tests 58336, failed exact 0, failed cells 0
+[  88.0s] R1 exploratory (float): min over vertices of lam_min(D~) without deductions = 0.0400
+[  93.7s] R2 depth 0 cells 5984 passed so far 5984 vertices 7337
+[  99.1s] R2 done: cells 5984, vertices 7337, exact tests 47872, failed exact 0, failed cells 0
+[  99.2s] volume check: R2 93.5000000000 + R1 cube 4.0000000000 = 97.5000000000 (box 97.5000000000)
+[  99.2s] RESULT harmonic c0=5.46 IFAC=1 CERTIFIED
+--- long-wave limit (xi = 0), min over directions of the generalized eigenvalue
+finite sum r<=16 only: min ratio 5.46932605 at n=[0.545 0.839 0.   ]
+witness xi=0.000976562 n=e_x: generalized eig (float) 5.46986377 ; rigorous Q/G upper bound 5.4698637705 ; < 5.47: True
+   amplitude (U~, o): [ 0.       1.      -0.      -0.55934 -0.       0.     ]
+   Q + tail_up - 5.47 G <= -0.0007684  (rounded up; negative => harmonic certificate with c0=5.47 impossible)
+witness xi=0.015625 n=e_x: generalized eig (float) 5.47069154 ; rigorous Q/G upper bound 5.4706915383 ; < 5.47: False
+   amplitude (U~, o): [-0.      -1.      -0.       0.55927  0.      -0.     ]
+   Q + tail_up - 5.47 G <= 0.0039005  (rounded up; negative => harmonic certificate with c0=5.47 impossible)
+--- numerical estimate including bonds 16<r<=32 (float, not rigorous)
+n=[1. 0. 0.]  ratio at xi=0,0.05,0.1,0.2: [np.float64(5.469178), np.float64(5.477684), np.float64(5.503137), np.float64(5.603993)]
+n=[0. 1. 0.]  ratio at xi=0,0.05,0.1,0.2: [np.float64(5.469178), np.float64(5.471184), np.float64(5.477193), np.float64(5.501106)]
+n=[0.995 0.    0.1  ]  ratio at xi=0,0.05,0.1,0.2: [np.float64(5.479388), np.float64(5.487823), np.float64(5.513065), np.float64(5.613097)]
+coarse scan |p|_inf>=0.5 (r<=16): min ratio 5.66288 at p=[ 0.  -0.5  0. ]
+--- negative controls
+old support (d=0.12, no (1+rho/2)^2), finite form at F=e_y e_x^T, o=-e_x/2: -0.087549428777 (rad 7.5e-10)
+d=0.13, bond (-2,-2,1): 2q^3 P6(z)/P12(z) = [0.9953649198643391869745768509994279639278950911066817, 0.9953649198643573987624312296823961625120999048330591]
+d=1/8 , same bond:               2q^3 P6(z)/P12(z) = [1.031468767491060973539561176940539757902949179880608, 1.031468767491079564595640039608335951391785924086201]
+[  12.9s] branch old c0 0.0 XI0 1.0 bonds 26606 groups 1835 tail {'C': 74.6544133788736, 'L6': 0.0024188065562669066, 'L8': 6.025165125146734e-06, 'crude': 0.0008996103358564543, 'b1': 0.03160055229360728, 'b2': 0.01889181705298554}
+[  13.1s] zero mode (sym F, o): lam_min(K - tail) = 0.394628  rad=6.8e-09  exact PD: True
+[  19.5s] R1 depth 0 cells 768 passed so far 488 vertices 1215
+[  35.4s] R1 depth 1 cells 2192 passed so far 2160 vertices 3796
+[  35.4s] R1 failed cells: 520; with xi_lo = 0: 256; with an indefinite vertex matrix (no deductions): 192; failing only after the interpolation/tail deductions: 328
+[  37.8s] R1 done: cells 2160, vertices 3796, exact (cell,vertex) tests 17280, failed exact 0, failed cells 520
+[  37.8s] R1 exploratory (float): min over vertices of lam_min(D~) without deductions = -0.1199
+[  43.6s] R2 depth 0 cells 5984 passed so far 5980 vertices 7337
+[  43.8s] R2 depth 1 cells 32 passed so far 6012 vertices 7403
+[  52.0s] R2 done: cells 6012, vertices 7403, exact tests 48096, failed exact 0, failed cells 0
+[  52.1s] volume check: R2 93.5000000000 + R1 cube 4.0000000000 = 97.5000000000 (box 97.5000000000)
+[  52.1s] RESULT old c0=0 IFAC=1 NOT CERTIFIED
