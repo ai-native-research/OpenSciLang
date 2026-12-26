@@ -1,0 +1,10 @@
+DOI 10.3390/app9214588 — internal consistency check of Tables 1 and 2
+Paper: Jamro, Dars, Ansari & Krakauer, Applied Sciences 2019, 9(21), 4588 (CC BY 4.0). Read: publisher HTML https://www.mdpi.com/2076-3417/9/21/4588/htm, PDF, Figures 10 and 12.
+Claim checked: Table 1 (MMK) Zone 1 SPEI p = 5.05e-2, tau = -2.84e-3, Sen's slope = -9.91e-5; Sec. 3.3 "The SPEI in each zone except zone 1 demonstrates a statistically significant trend".
+Method: n ~ 1368 monthly SPEI-3 values 1902-2015 (not stated explicitly; Fig. 12 trend line ~4.6e-4/month vs tabled Zone 3 slope 4.72e-4).
+Check A tau vs p: plain MK n=1368, tau=-0.00284 -> S ~ -2655, Var(S) ~ 2.85e8, Z ~ -0.16, p ~ 0.88. Reported p=0.0505 needs Hamed-Rao variance factor 0.0065. Other zones need 0.78, 0.94, 0.92, 0.29.
+Check B Sen/tau: Zones 2-5 3.46e-3, 3.06e-3, 3.33e-3, 3.50e-3; Zone 1 3.49e-2 (10x).
+Check C Figure 10 Zone 1 trend line +0.07 -> -0.05, ~ -8.8e-5/month, matches tabled slope.
+Verdict: Zone 1 tau most likely typo for ~ -2.84e-2 (Z_MK ~1.57, factor 0.65). Non-significance conclusion stands (p just above 0.05).
+Other findings: (1) Zone 5 severity Sen's slope -5.12e0, slope/tau 227 vs 0.032-0.047 for Zones 1-4; likely -5.12e-4 but exponent not pinned. (2) Sec. 3.3 says no trend in drought duration in any zone, but Table 1 Zone 1 duration p=0.0152, Zone 2 p=0.0472, shaded significant; Sen's slopes 0.00. (3) Table 2: intensity = severity/duration for 17 events; inclusive month count matches duration for 16/17; exception Zone 1 16 Aug 1920 - 16 May 1921 counts 10 but listed 11; text says Aug 1920 till June 1921. |Intensity| <= |Peak| for all. (4) Zone 3 "below -2" text vs Table 2 peak -1.62 for Jan-Oct 1918; Fig. 12 dip ~-2.1 around mid-1917. (5) Event-level p-values imply very different n under plain MK (Zone 2: 134, 192, 1621, 1801).
+Limitations: no recomputation from CRU TS 3.24/SPEIbase; Hamed-Rao factor can be <1 so Check A alone not conclusive; figures read by eye +-0.02; no erratum search.

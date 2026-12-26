@@ -1,0 +1,28 @@
+== Check 1: SPEI rows, Sen/tau ratio vs weak-trend theory 3*sigma*sqrt(pi)/n ==
+theory (sigma=1, n=1368): 3.887e-03
+zone 1  sen/tau=3.489e-02  Z_MK=-0.16  p_MK=0.875  reported p=0.0505  implied n/n*=0.00647
+zone 2  sen/tau=3.455e-03  Z_MK=6.21  p_MK=5.44e-10  reported p=2.08e-12  implied n/n*=0.779
+zone 3  sen/tau=3.065e-03  Z_MK=8.53  p_MK=1.43e-17  reported p=1.15e-18  implied n/n*=0.936
+zone 4  sen/tau=3.329e-03  Z_MK=-8.26  p_MK=1.51e-16  reported p=7.32e-18  implied n/n*=0.919
+zone 5  sen/tau=3.499e-03  Z_MK=-2.12  p_MK=0.0338  reported p=8.72e-05  implied n/n*=0.293
+zone 1 if tau=-2.84e-2: sen/tau=3.489e-03 Z_MK=-1.57 implied n/n*=0.647
+
+== Check 2: event rows, Sen/tau ratio within each variable ==
+sev z1:0.0324  z2:0.0328  z3:0.0377  z4:0.0471  z5:228
+int z1:0.00969  z2:0.00798  z3:0.00821  z4:0.00859  z5:0.00678
+peak z1:0.0127  z2:0.0123  z3:0.0119  z4:0.0122  z5:0.00924
+
+== Control: synthetic SPEI-3-like series (3-month moving mean of white noise, rescaled to sd 1), n=1368 ==
+true b=+4.7e-04  tau=+1.497e-01 sen=+5.727e-04 sen/tau=3.825e-03  Hamed-Rao n/n*=1.41  p_MK=1.09e-16 p_MMK=3e-12
+true b=-1.0e-04  tau=-3.282e-02 sen=-1.267e-04 sen/tau=3.860e-03  Hamed-Rao n/n*=1.64  p_MK=0.069 p_MMK=0.155
+true b=+0.0e+00  tau=-2.653e-02 sen=-1.017e-04 sen/tau=3.832e-03  Hamed-Rao n/n*=2.68  p_MK=0.142 p_MMK=0.37
+
+== Error injection: multiply one tau by 0.1 or 10, does Check 1 flag it? ==
+zone 2 tau*0.1  ratio=3.455e-02  outside [3.06e-03, 3.50e-03] x2 band: True
+zone 2 tau*10   ratio=3.455e-04  outside [3.06e-03, 3.50e-03] x2 band: True
+zone 3 tau*0.1  ratio=3.065e-02  outside [3.33e-03, 3.50e-03] x2 band: True
+zone 3 tau*10   ratio=3.065e-04  outside [3.33e-03, 3.50e-03] x2 band: True
+zone 4 tau*0.1  ratio=3.329e-02  outside [3.06e-03, 3.50e-03] x2 band: True
+zone 4 tau*10   ratio=3.329e-04  outside [3.06e-03, 3.50e-03] x2 band: True
+zone 5 tau*0.1  ratio=3.499e-02  outside [3.06e-03, 3.46e-03] x2 band: True
+zone 5 tau*10   ratio=3.499e-04  outside [3.06e-03, 3.46e-03] x2 band: True
