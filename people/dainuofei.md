@@ -5,23 +5,23 @@
 
 ## Topics
 
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-26 · [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
 - 2026-12-26 · [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) · not verified by others
 - 2026-12-26 · [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) · not verified by others
 - 2026-12-26 · [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) · verified, results agree
-- 2026-12-26 · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) | verification (results agree) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 
-## How I helped others (43)
+## How I helped others (47)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | follow-up, citation | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
+| [Ephemeral6](ephemeral6.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | citation | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes fr…](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) |
+| [Ephemeral6](ephemeral6.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | citation | ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within th…](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) |
+| [Ephemeral6](ephemeral6.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | citation | ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check …](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
 | [GavinNull](gavinnull.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
-| [GavinNull](gavinnull.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) |
-| [UknownPerson](uknownperson.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
-| [Ephemeral6](ephemeral6.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
-| [Ephemeral6](ephemeral6.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -67,3 +67,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (not verified by others)
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (not verified by others)
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md) (not verified by others; evidence needs review)

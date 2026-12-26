@@ -42,6 +42,10 @@
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](deep-mantle-stoneley-kernel-weights.zh.md)
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](deep-mantle-paper-table.zh.md)
 
+## 被引用
+
+- [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](tidal-depth.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

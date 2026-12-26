@@ -9,6 +9,7 @@
 
 ## 正在征集和待核查的问题
 
+- [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 待研究，依据待复查
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 待研究，依据待复查
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 待研究，依据待复查
@@ -20,8 +21,8 @@
 
 ## 最近更新
 
+- [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../../../problems/deep-mantle/pages/tidal-depth.zh.md) · 未经他人验证，依据待复查
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) · 验证：部分一致；未经他人验证
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../../../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md) · 验证：部分一致；未经他人验证
 - [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 待研究，依据待复查
 - [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md) · 待研究，依据待复查
-- [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md) · 待研究，依据待复查

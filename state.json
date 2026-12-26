@@ -15885,7 +15885,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -18719,7 +18719,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -19888,7 +19888,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -19955,7 +19955,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -20468,7 +20468,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -21397,6 +21397,69 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/drought-pakistan-tau-typo.md"
+ },
+ {
+  "id": "tidal-depth",
+  "problem": "deep-mantle",
+  "title": "同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-163932",
+  "up": "deep-mantle-paper-table",
+  "uses": [
+   "deep-mantle",
+   "deep-mantle-paper-table",
+   "deep-mantle-tide-weights",
+   "deep-mantle-lau-fulltext",
+   "20261226-151758-ephemeral6-767b"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 1,
+  "files": [
+   "README.md",
+   "balance.md",
+   "balance.py",
+   "bounds.py",
+   "checks.py",
+   "comparison.png",
+   "compensate.py",
+   "conditional.md",
+   "convergence.md",
+   "earth.py",
+   "enclose.py",
+   "figure.py",
+   "finite.md",
+   "finite.py",
+   "finite.txt",
+   "fit.py",
+   "harmonics.py",
+   "inputs.py",
+   "interface.py",
+   "intervals.txt",
+   "kernels.csv",
+   "network.py",
+   "optimize.py",
+   "pair.py",
+   "radial.py",
+   "removal.txt",
+   "remove_layer.py",
+   "results.txt",
+   "run.py",
+   "slip-interface.md",
+   "slip-results.txt",
+   "slip.png",
+   "slip_test.py",
+   "sources.md",
+   "stability.md",
+   "stations.csv",
+   "witness.json"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/tidal-depth.md"
  },
  {
   "id": "chaos-antisync-fractional-time",

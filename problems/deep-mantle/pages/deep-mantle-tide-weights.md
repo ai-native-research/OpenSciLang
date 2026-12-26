@@ -44,6 +44,10 @@ This record is written in Chinese. Original title: 编程题：M2 固体潮对�
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](deep-mantle-stoneley-kernel-weights.md)
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](deep-mantle-paper-table.md)
 
+## Cited by
+
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

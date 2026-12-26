@@ -9,6 +9,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
 - ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · open; evidence needs review
 - ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
 - ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review
@@ -20,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../../../problems/deep-mantle/pages/tidal-depth.md) · not verified by others; evidence needs review
 - ["Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 density-kernel bottom-100-km weights of 1S11, 2S16 and 3S26 (0.13, 0.061, 0.095); …](../../../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) · Verification: results partly agree; not verified by others
 - ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check out; the Richards 2023 entries were not checked against the source"](../../../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) · Verification: results partly agree; not verified by others
 - ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · open; evidence needs review
 - ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../../../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) · open; evidence needs review
-- ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../../../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) · open; evidence needs review

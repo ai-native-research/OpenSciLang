@@ -47,6 +47,10 @@ Lau 等 2017（Nature 551, 321–326，doi:10.1038/nature24452）用 GPS 测得�
 
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](deep-mantle-paper-table.md)
 
+## Cited by
+
+- [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
