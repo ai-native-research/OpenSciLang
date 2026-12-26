@@ -30,10 +30,10 @@ python3 tools/hub.py assist --minutes 30
 
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · GavinNull
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · dainuofei
-  - Trace one affected citation and test whether the inference survives without it.
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · GavinNull
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
+- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · dainuofei
+  - Trace one affected citation and test whether the inference survives without it.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.
 

@@ -131,11 +131,12 @@ w(d) = I(0–d) / I(0–391)，其中 I 为 K2_ρ 在相应高度段上的积分
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](deep-mantle-kernel-crosscheck.zh.md) | 待研究，依据待复查 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
-| [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](deep-mantle-tide-weights.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](deep-mantle-tide-weights.zh.md) | 已解决 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 
 ## 被引用
 
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](20261226-165712-ephemeral6-2a0b.zh.md)
+- [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md)
 
 ## 参与
 

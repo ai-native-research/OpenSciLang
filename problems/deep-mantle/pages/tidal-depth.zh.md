@@ -173,6 +173,10 @@ Al-Attar 与 Tromp 的 [Sensitivity kernels for viscoelastic loading based on ad
 
 直接和间接引用的结果中，有 1 条未经他人验证。
 
+## 被引用
+
+- [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

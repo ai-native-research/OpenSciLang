@@ -129,6 +129,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](deep-mantle-tide-weights.md)
+- [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md)
 
 ## Participate
 

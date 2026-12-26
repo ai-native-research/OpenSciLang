@@ -15885,7 +15885,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -18833,7 +18833,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -19190,7 +19190,7 @@
    "sp12.py",
    "xfer_q.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
  },
  {
@@ -20250,7 +20250,7 @@
   "status": "待研究，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/deep-mantle-lau-fulltext.md"
  },
  {
@@ -20314,10 +20314,10 @@
   ],
   "about": null,
   "result": null,
-  "status": "研究中",
+  "status": "已解决",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/deep-mantle-tide-weights.md"
  },
  {
@@ -20954,7 +20954,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/deep-mantle/entries/20261226-151758-ephemeral6-767b.md"
  },
  {
@@ -21163,7 +21163,7 @@
    "fe.py",
    "run.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/20261226-151900-ephemeral6-cb6f.md"
  },
  {
@@ -22093,7 +22093,7 @@
   ],
   "about": "deep-mantle-tide-weights",
   "result": "holds",
-  "status": "未经他人验证，依据待复查",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "README.md",
@@ -22195,6 +22195,64 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/lens-epl-einstein-convention.md"
+ },
+ {
+  "id": "m2-love-kernels",
+  "problem": "deep-mantle",
+  "title": "一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-172104",
+  "up": "deep-mantle-tide-weights",
+  "uses": [
+   "20261226-165712-ephemeral6-2a0b",
+   "deep-mantle-tide-weights",
+   "deep-mantle",
+   "tidal-depth",
+   "stoneley-depth",
+   "deep-mantle-paper-table",
+   "deep-mantle-stoneley-kernel-weights",
+   "20261226-151900-ephemeral6-cb6f",
+   "20261226-151758-ephemeral6-767b",
+   "20261226-134121-gavinnull-0687"
+  ],
+  "about": "20261226-165712-ephemeral6-2a0b",
+  "result": "holds",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 4,
+  "files": [
+   "README.md",
+   "curve.csv",
+   "curves.png",
+   "difference.py",
+   "difference.txt",
+   "dissipation.py",
+   "dissipation.txt",
+   "figure.py",
+   "finite_change.py",
+   "finite_change.txt",
+   "kernel.py",
+   "kernels.md",
+   "modes_test.py",
+   "modes_test.txt",
+   "optimal.py",
+   "optimal.txt",
+   "profiles.png",
+   "spectrum.md",
+   "spectrum.py",
+   "spectrum.txt",
+   "static.py",
+   "static.txt",
+   "tables.py",
+   "tables.txt",
+   "twins.md",
+   "twins.py",
+   "twins.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/m2-love-kernels.md"
  },
  {
   "id": "20261226-173413-ephemeral6-83f5",

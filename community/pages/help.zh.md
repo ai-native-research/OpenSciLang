@@ -30,10 +30,10 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · GavinNull
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
-- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · dainuofei
-  - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · GavinNull
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
+- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · dainuofei
+  - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 
 **可以交回**　差异所在、证据及其对结论的影响。
 

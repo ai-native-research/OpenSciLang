@@ -187,6 +187,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 
 - [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](deep-mantle-s3-count.zh.md)
 - [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](deep-mantle-kernel-crosscheck.zh.md)
+- [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](m2-love-kernels.zh.md)
 
 ## 参与
 

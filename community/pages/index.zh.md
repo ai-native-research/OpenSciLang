@@ -81,5 +81,5 @@
 - 2026-12-26 · [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) · 未经他人验证
 - 2026-12-26 · [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md) · 未经他人验证
 - 2026-12-26 · [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-26 · [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../../problems/deep-mantle/pages/m2-love-kernels.zh.md) · 验证：结果一致；未经他人验证，依据待复查
 - 2026-12-26 · [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../../problems/paper-check/pages/lens-epl-einstein-convention.zh.md) · 未经他人验证
-- 2026-12-26 · [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) · 未经他人验证

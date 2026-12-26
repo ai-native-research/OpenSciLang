@@ -189,6 +189,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](deep-mantle-s3-count.md)
 - ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](deep-mantle-kernel-crosscheck.md)
+- [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](m2-love-kernels.md)
 
 ## Participate
 
