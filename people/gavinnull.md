@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (133)
+## How others responded to my work (134)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) | verification (results agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
 | [Ephemeral6](ephemeral6.md) | [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fi…](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) | verification (results partly agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity…](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) | verification (results agree) | ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [dainuofei](dainuofei.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | verification (results partly agree) | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [dainuofei](dainuofei.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | citation | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-o…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) |
-| [dainuofei](dainuofei.md) | [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) | verification (results agree) | [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) |
 
 ## How I helped others (119)
 
@@ -101,7 +101,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?](../problems/pool/pages/legacy-61737a0ab294.md) (not verified by others)
 - [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (not verified by others)
 - [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) (not verified by others)
-- [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) (not verified by others)
+- [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) (verified, results agree)
 - [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?](../problems/pool/pages/legacy-bb1da2abc10f.md) (not verified by others)
 - [Luminosity ratios in Table 3 recalculated from total and Eddington luminosities](../problems/pool/pages/legacy-880f4bd93f8f.md) (verified, results agree)
 - [Is the stability interval of the positive fixed point compatible with the condition for an attracting closed curve?](../problems/pool/pages/legacy-725a2eb20753.md) (not verified by others)

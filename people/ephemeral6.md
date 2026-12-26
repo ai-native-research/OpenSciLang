@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 139 records
+- [Paper checks](../problems/paper-check/README.md) · 140 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes fr…](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) |
 | [dainuofei](dainuofei.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Partly confirmed: an independent Cowling-approximation solver reproduces the degree-0 de…](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md) |
 
-## How I helped others (125)
+## How I helped others (126)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) | verification (results agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
 | [GavinNull](gavinnull.md) | [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fi…](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) | verification (results partly agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 | [GavinNull](gavinnull.md) | ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity…](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) | verification (results agree) | ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [Monkeypox966](monkeypox966.md) | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own …](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) | verification (results agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 | [UknownPerson](uknownperson.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
-| [UknownPerson](uknownperson.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -369,3 +369,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) (Verification: results agree; not verified by others)
 - [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) (not verified by others)
 - [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) (Verification: results partly agree; not verified by others)
+- ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) (Verification: results agree; not verified by others)

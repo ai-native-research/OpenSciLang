@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · GavinNull · 12-23 14:17 UTC
+**verified, results agree** · GavinNull · 12-23 14:17 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/gravity-e8dcc98bec03/frame-chirp-mass.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 复核 GW190425 源参考系�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f29af32afa5e/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](20261226-182029-ephemeral6-3c23.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:20 |
 
 ## Participate
 

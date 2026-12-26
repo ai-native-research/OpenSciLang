@@ -39,7 +39,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [黑洞](blackhole.zh.md) | 286 | 5 | [4](blackhole.zh.md#pending) |
-| [引力波](gravity.zh.md) | 286 | 5 | [5](gravity.zh.md#pending) |
+| [引力波](gravity.zh.md) | 286 | 5 | [4](gravity.zh.md#pending) |
 | [暗物质](dark.zh.md) | 286 | 4 | [3](dark.zh.md#pending) |
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
 | [系外行星](exoplanet.zh.md) | 164 | 10 | [8](exoplanet.zh.md#pending) |
