@@ -1,0 +1,139 @@
+# outputs of the scripts in this folder (inputs: MDPI HTML and figure PNGs, not redistributed)
+# sha256 applsci-14-03673-g004.png 992f0be14264ac9710bb7ee0a3060de214b58f97842efc80712d2e4a93210973
+# sha256 applsci-14-03673-g005.png 761584e82d2c15fa53299bed93a91aaaf1d2e94f5ee030ab72d53e7f7b429720
+# sha256 applsci-14-03673-g008.png e72ec20cf16087e166ae0bc3bf81f4a69e32e9371f39ec9b5b6e712ebf240615
+## python axes.py g004.png
+x-axis candidates (len,start,end,row): [(1665, 243, 1907, 1352), (1665, 243, 1907, 1351), (1663, 244, 1906, 1353), (1661, 245, 1905, 1354)]
+y-axis candidates (len,start,end,col): [(1217, 139, 1355, 247), (1217, 139, 1355, 246), (1216, 139, 1354, 245), (1213, 141, 1353, 244)]
+y ticks (rows): [141.0, 314.5, 487.5, 660.0, 834.0, 1006.5, 1179.0, 1353.0]
+x ticks (cols): [137.5, 157.0, 205.0, 245.0, 577.5, 909.5, 1240.5, 1572.5, 1905.0]
+## python axes.py g005.png
+x-axis candidates (len,start,end,row): [(1732, 244, 1975, 1348), (1731, 244, 1974, 1349), (1728, 246, 1973, 1351), (1728, 246, 1973, 1350)]
+y-axis candidates (len,start,end,col): [(1267, 83, 1349, 245), (1266, 84, 1349, 244), (1047, 83, 1129, 246), (1046, 83, 1128, 247)]
+y ticks (rows): [85.5, 338.0, 591.0, 844.0, 1097.0, 1126.5, 1194.0, 1349.0]
+x ticks (cols): [184.5, 208.0, 245.5, 558.5, 873.0, 1187.5, 1501.0, 1816.0]
+## python axes.py g008.png
+x-axis candidates (len,start,end,row): [(1770, 220, 1989, 1351), (1769, 221, 1989, 1353), (1769, 221, 1989, 1352), (1767, 222, 1988, 1354)]
+y-axis candidates (len,start,end,col): [(1294, 61, 1354, 223), (1294, 61, 1354, 222), (1292, 62, 1353, 221), (208, 331, 538, 220)]
+y ticks (rows): [63.0, 247.5, 432.0, 617.0, 798.5, 983.0, 1168.0, 1352.0]
+x ticks (cols): [161.0, 184.5, 221.5, 299.5, 606.0, 912.0, 1220.5, 1527.0, 1834.5]
+## python markers.py g004.png 245 0.2 1905 0.7 141 1.0 1353 0.3 255,150,1300,1345 9   (x~0.494 column = legend symbols)
+px=( 1221.5,  332.5) area= 1188 rgb=(10, 10, 10)  x=0.4941 y=0.8894
+px=(  743.5,  348.4) area=  952 rgb=(13, 13, 13)  x=0.3501 y=0.8802
+px=(  410.5,  400.5) area= 1260 rgb=(13, 13, 13)  x=0.2498 y=0.8501
+px=( 1221.9,  406.5) area= 1309 rgb=(16, 16, 16)  x=0.4943 y=0.8467
+px=( 1221.8,  479.3) area=  975 rgb=(16, 16, 16)  x=0.4942 y=0.8046
+px=(  709.3,  504.4) area= 1391 rgb=(15, 15, 15)  x=0.3398 y=0.7901
+px=(  743.1,  521.8) area=  409 rgb=(12, 12, 12)  x=0.3500 y=0.7801
+px=(  577.4,  539.0) area= 1344 rgb=(22, 21, 185)  x=0.3001 y=0.7701
+px=( 1221.8,  570.7) area=  976 rgb=(17, 17, 17)  x=0.4942 y=0.7518
+px=(  908.8,  607.3) area=  954 rgb=(17, 17, 17)  x=0.4000 y=0.7307
+px=(  776.7,  629.1) area= 2592 rgb=(15, 15, 18)  x=0.3601 y=0.7181
+px=( 1221.5,  643.4) area= 1447 rgb=(16, 16, 16)  x=0.4941 y=0.7098
+px=(  675.8,  658.5) area= 1271 rgb=(12, 12, 12)  x=0.3298 y=0.7011
+px=(  890.4,  719.4) area= 2348 rgb=(19, 18, 133)  x=0.3944 y=0.6660
+px=( 1222.2,  733.3) area= 1009 rgb=(18, 18, 18)  x=0.4943 y=0.6579
+px=(  843.0,  729.5) area=  496 rgb=(15, 15, 17)  x=0.3801 y=0.6601
+px=(  477.5,  764.5) area= 1188 rgb=(14, 13, 220)  x=0.2700 y=0.6399
+px=(  842.2,  780.9) area= 1627 rgb=(15, 15, 43)  x=0.3799 y=0.6304
+px=(  975.5,  799.2) area= 1052 rgb=(17, 17, 17)  x=0.4200 y=0.6199
+px=( 1222.0,  806.5) area= 1034 rgb=(17, 17, 17)  x=0.4943 y=0.6156
+px=(  776.5,  816.0) area= 1224 rgb=(17, 17, 215)  x=0.3601 y=0.6101
+px=(  883.4,  833.6) area= 1906 rgb=(36, 142, 54)  x=0.3923 y=0.6000
+px=(  710.2,  850.3) area= 1305 rgb=(19, 19, 66)  x=0.3401 y=0.5903
+px=( 1222.0,  879.2) area= 1355 rgb=(14, 14, 14)  x=0.4943 y=0.5737
+px=(  776.6,  901.8) area= 1340 rgb=(19, 18, 62)  x=0.3601 y=0.5606
+px=(  942.2,  920.9) area= 1462 rgb=(28, 59, 42)  x=0.4100 y=0.5495
+px=(  859.6,  944.8) area= 2660 rgb=(17, 17, 130)  x=0.3851 y=0.5358
+px=(  477.7,  955.4) area= 1295 rgb=(224, 27, 29)  x=0.2701 y=0.5297
+px=( 1008.7,  955.0) area=  984 rgb=(16, 15, 15)  x=0.4300 y=0.5298
+px=(  908.7,  991.2) area= 2326 rgb=(15, 15, 16)  x=0.3999 y=0.5089
+px=( 1222.0,  969.2) area=  458 rgb=(16, 16, 16)  x=0.4943 y=0.5216
+px=(  643.0, 1024.1) area= 1457 rgb=(18, 18, 19)  x=0.3199 y=0.4900
+px=( 1108.1, 1022.4) area= 1041 rgb=(16, 16, 16)  x=0.4600 y=0.4909
+px=( 1041.5, 1041.1) area= 1441 rgb=(42, 240, 43)  x=0.4399 y=0.4802
+px=(  708.3, 1076.3) area= 2712 rgb=(32, 19, 20)  x=0.3396 y=0.4598
+px=( 1139.0, 1058.8) area= 1224 rgb=(17, 17, 17)  x=0.4693 y=0.4699
+px=(  775.7, 1118.6) area= 3252 rgb=(102, 18, 19)  x=0.3599 y=0.4354
+px=(  858.8, 1110.1) area= 2681 rgb=(120, 20, 22)  x=0.3849 y=0.4403
+px=( 1007.7, 1109.5) area= 1319 rgb=(42, 243, 244)  x=0.4297 y=0.4406
+px=(  909.7, 1144.3) area= 1574 rgb=(175, 26, 26)  x=0.4002 y=0.4206
+px=(  975.3, 1144.7) area= 1365 rgb=(228, 27, 30)  x=0.4200 y=0.4203
+px=( 1042.4, 1171.0) area= 1933 rgb=(93, 178, 178)  x=0.4402 y=0.4051
+px=( 1207.1, 1162.2) area=  932 rgb=(14, 15, 14)  x=0.4898 y=0.4102
+px=(  841.8, 1162.4) area=  930 rgb=(15, 13, 14)  x=0.3797 y=0.4101
+px=( 1106.0, 1202.6) area=  829 rgb=(168, 49, 90)  x=0.4593 y=0.3868
+px=( 1223.6, 1248.2) area= 3016 rgb=(47, 241, 150)  x=0.4948 y=0.3605
+px=( 1108.7, 1265.0) area= 1379 rgb=(22, 22, 217)  x=0.4601 y=0.3508
+px=(  909.4, 1265.4) area= 1270 rgb=(226, 24, 27)  x=0.4001 y=0.3506
+## python markers.py g008.png 299.5 0 1834.5 1 63 7 1352 0 230,560,1980,1345 7   (black circles partly hidden by hollow circles; centroids biased)
+px=( 1382.5,  625.9) area=  228 rgb=(206, 70, 74)  x=0.7055 y=3.9433
+px=(  966.4,  697.7) area=  814 rgb=(221, 40, 43)  x=0.4345 y=3.5533
+px=( 1832.5,  875.7) area=  506 rgb=(23, 23, 23)  x=0.9987 y=2.5864
+px=( 1203.5,  920.2) area=  832 rgb=(21, 21, 21)  x=0.5889 y=2.3449
+px=( 1032.9,  955.8) area=  377 rgb=(22, 22, 22)  x=0.4778 y=2.1516
+px=(  298.8, 1056.7) area= 1339 rgb=(224, 31, 34)  x=-0.0004 y=1.6037
+px=(  589.8, 1113.1) area=  842 rgb=(21, 21, 21)  x=0.1891 y=1.2971
+px=(  469.0, 1156.0) area= 1119 rgb=(18, 18, 18)  x=0.1104 y=1.0646
+## ring.py g008 hollow circle at Sr=0
+n=541 bbox_y=(1166,1211) px=(298.6,1187.1) x=-0.0006 y=0.8956
+## ring.py g008 filled red triangle at Sr=0
+n=1308 bbox_y=(1029,1072) px=(299.3,1056.3) x=-0.0001 y=1.6056
+## fig5_curves.py g005
+Sample A (red) [(0.3, np.float64(3.128), np.float64(0.728), 1), (0.55, np.float64(3.67), np.float64(0.737), 1), (0.6, np.float64(3.732), np.float64(0.732), 1), (0.7, np.float64(3.839), np.float64(0.727), 1), (0.85, np.float64(3.967), np.float64(0.729), 1), (0.95, np.float64(4.032), np.float64(0.728), 1)]
+Silica (green) [(0.3, np.float64(2.94), np.float64(0.633), 1), (0.55, np.float64(3.686), np.float64(0.631), 1), (0.6, np.float64(3.791), np.float64(0.633), 1), (0.7, np.float64(3.967), np.float64(0.634), 1), (0.85, np.float64(4.171), np.float64(0.629), 1), (0.95, np.float64(4.286), np.float64(0.632), 1)]
+Quartzite (blue) [(0.3, np.float64(2.398), np.float64(0.546), 1), (0.55, np.float64(3.021), np.float64(0.544), 1), (0.6, np.float64(3.115), np.float64(0.551), 1), (0.7, np.float64(3.259), np.float64(0.546), 1), (0.85, np.float64(3.447), np.float64(0.556), 1), (0.95, np.float64(3.538), np.float64(0.55), 1)]
+PS14-H (black) [(0.3, np.float64(2.339), np.float64(0.8), 1), (0.55, np.float64(1.294), np.float64(-0.842), 4), (0.6, np.float64(3.021), np.float64(0.799), 2), (0.7, np.float64(3.172), np.float64(0.799), 2), (0.85, np.float64(1.854), np.float64(-0.702), 3), (0.95, np.float64(0.995), np.float64(-1.662), 2)]
+## fig8_curve.py g008 0.177 0.175 (printed)
+columns used=92  Sr range 0.037-0.963
+implied dry: median=1.599 mean=1.587 sd=0.091 min=1.229 max=1.912
+  Sr in [0,0.2): mean implied dry 1.493 (n=16)
+  Sr in [0.2,0.5): mean implied dry 1.609 (n=28)
+  Sr in [0.5,0.8): mean implied dry 1.611 (n=31)
+  Sr in [0.8,1.01): mean implied dry 1.594 (n=17)
+## fig8_curve.py g008 0.25 0.05 (negative control)
+columns used=92  Sr range 0.037-0.963
+implied dry: median=0.741 mean=0.753 sd=0.208 min=0.260 max=1.173
+  Sr in [0,0.2): mean implied dry 0.713 (n=16)
+  Sr in [0.2,0.5): mean implied dry 0.565 (n=28)
+  Sr in [0.5,0.8): mean implied dry 0.802 (n=31)
+  Sr in [0.8,1.01): mean implied dry 1.011 (n=17)
+## fig8_curve.py g008 0.175 0.177 (A,B swapped)
+columns used=92  Sr range 0.037-0.963
+implied dry: median=1.604 mean=1.592 sd=0.091 min=1.234 max=1.918
+  Sr in [0,0.2): mean implied dry 1.498 (n=16)
+  Sr in [0.2,0.5): mean implied dry 1.617 (n=28)
+  Sr in [0.5,0.8): mean implied dry 1.616 (n=31)
+  Sr in [0.8,1.01): mean implied dry 1.595 (n=17)
+## verify.py
+C1 Eq.(7) with Fig.8 params: lambda(0)=0.8890 lambda(1)=2.7125  PASS vs record 0.889/2.713
+   Eq.(7) model at Sr=0.015 (with f term): 0.9394; measured value implied if lambda_es=1.60 came from Eq.(4) at Sr=0.015: 0.8929; from Eq.(3) treating it as dry: 0.8890
+C2 Fig.8 hollow circle at Sr=0 read (0.888, 0.896) -> PASS; filled triangle (1.606, 1.637) vs 1.60 PASS
+   Eq.(3) positive control: dry_from_meas(lambda(0))=1.6000 (should be 1.6000)
+C3 record: Fig.4 max at n 0.43-0.48 ~0.49; this work reads 0.530 (diff +0.040, tolerance 0.03 -> FAIL)
+   dry lambda via Eq.(9) form: 0.49 -> 0.2785 (ratio 3.19); 0.53 -> 0.3005 (ratio 2.96); 1.60/0.53=3.02, 1.60/0.88=1.82
+   1.60 exceeds every Fig.4 point: PASS
+C4 f(0.015): {'PS14-H': 0.121, 'Sample A': 0.279, 'Silica': 0.205, 'Quartzite': 0.16, 'Fig8': 0.084} max=0.279 < gap 1.60-0.53=1.07: PASS
+   B needed with A=0 to add 1.60-0.49 at Sr=0.015: 0.0135; with 0.53: 0.0140
+   Sample A from 0.49 at Sr=0.015: lambda=0.4359 (record 0.436)
+C5 Fig.5 implied dry from curves: {'Sample A': 0.73, 'Silica': 0.63, 'Quartzite': 0.55, 'PS14-H': 0.8} -> max 0.8 << 1.60
+   PS14-H: 1/(A+B)=2.703
+   Sample A: 1/(A+B)=3.333
+   Silica: 1/(A+B)=3.704
+   Quartzite: 1/(A+B)=3.030
+   Fig8: 1/(A+B)=2.841; lambda_es(1)=4.441
+X Johansen dry soil at gamma_d=14.5 kN/m3 (rho_d=1478): 0.203; n from rho_s=2.65: 0.442; Fig.8 implied dry 0.889 is 4.4x
+
+Negative controls (error injection) - each should FAIL the 0.889/2.713 match:
+  dry=0.49 instead of 1.60     lambda(0)=0.2785 lambda(1)=2.1020 match=False -> control OK
+  A,B swapped                  lambda(0)=0.8890 lambda(1)=2.7125 match=True -> control NOT DETECTED
+  n=0.55                       lambda(0)=0.7310 lambda(1)=2.3284 match=False -> control OK
+  lambda_w/lambda_a swapped    lambda(0)=1.1500 lambda(1)=2.4515 match=False -> control OK
+  A,B = Sample A               lambda(0)=0.8890 lambda(1)=2.9833 match=False -> control OK
+  domain control OK (rejected) {'n': 0, 'dry': 1.6, 'A': 0.2, 'B': 0.1, 's': 0.5}
+  domain control OK (rejected) {'n': 0.45, 'dry': 1.6, 'A': 0.2, 'B': 0, 's': 0.5}
+  domain control OK (rejected) {'n': 0.45, 'dry': 1.6, 'A': 0.2, 'B': 0.1, 's': 1.2}
+  Fig.5 red curve with Sample A (printed, positive)  : implied dry 0.728 / 0.728, spread 0.000 -> consistent
+  Fig.5 red curve with Silica params (negative)      : implied dry 0.820 / 0.378, spread 0.442 -> inconsistent
+  Fig.5 red curve with PS14-H params (negative)      : implied dry 1.590 / 1.375, spread 0.215 -> inconsistent
+  Note: Fig.8 A<->B swap (0.177/0.175) changes f by <=0.008 over Sr in [0,1]; endpoints test only A+B, so that injected error is below the resolution of both the formula check and the pixel reading.
