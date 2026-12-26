@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · UknownPerson · 12-19 11:18 UTC
+**verified, results agree** · UknownPerson · 12-19 11:18 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fluid-6d5c1bcd1012/oil-mist-consistency-and-drag.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 刊出的空气黏度和混�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-46d0d6cfc7f2/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C_D differs across figures](20261226-175357-ephemeral6-9105.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:53 |
 
 ## Participate
 

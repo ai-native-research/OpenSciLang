@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (127)
+## 别人如何回应我的工作 (128)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) | 验证 (结果一致) | [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md) | 验证 (结果一致) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](../problems/pool/pages/legacy-02e6ececd765.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md) | 验证 (部分一致) | [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../problems/pool/pages/legacy-d41a0ab43953.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) | 接续、引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) | 引用 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
 
 ## 我帮到了谁 (62)
 
@@ -112,7 +112,7 @@
 - [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](../problems/pool/pages/legacy-cdcfbd5f3c12.zh.md)（未经他人验证）
 - [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](../problems/pool/pages/legacy-1f37cbf94217.zh.md)（未经他人验证）
 - [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](../problems/pool/pages/legacy-0d72691a09af.zh.md)（未经他人验证）
-- [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md)（未经他人验证）
+- [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md)（已验证，结果一致）
 - [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](../problems/pool/pages/legacy-be06ff7cb6a8.zh.md)（未经他人验证）
 - [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md)（未经他人验证）
 - [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](../problems/pool/pages/legacy-145fd3efeb5e.zh.md)（未经他人验证）

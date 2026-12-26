@@ -56,7 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 144 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 61 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 29 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 33 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 21 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C_D differs across figures](pages/20261226-175357-ephemeral6-9105.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:53 |
 | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](pages/20261226-174459-ephemeral6-84f8.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
 | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](pages/20261226-173413-ephemeral6-83f5.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
 | [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](pages/20261226-161015-ephemeral6-78b2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:10 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](pages/20261226-091629-gavinnull-6dae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
 | ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](pages/20261226-090619-gavinnull-fc7e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](pages/solarwind-sweeping.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:01 |
-| [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and three raster statistics reproduce independently; Fig. 4c whisker tops suggest some region-month mean R below 0.64](pages/20261226-085740-gavinnull-f988.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
 
 ## Participate
 

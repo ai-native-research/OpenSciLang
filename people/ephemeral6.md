@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 134 records
+- [Paper checks](../problems/paper-check/README.md) · 135 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) · not verified by others
 - 2026-12-26 · [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · not verified by others
 - 2026-12-26 · [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
-- 2026-12-26 · [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check …](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
 | [dainuofei](dainuofei.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | citation | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes fr…](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) |
 
-## How I helped others (115)
+## How I helped others (116)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
 | [UknownPerson](uknownperson.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 | [UknownPerson](uknownperson.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
 | [GavinNull](gavinnull.md) | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) | citation | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density…](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [GavinNull](gavinnull.md) | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) | follow-up, citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
-| [GavinNull](gavinnull.md) | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) | citation | ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -361,3 +361,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) (not verified by others)
 - [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) (Verification: results agree; not verified by others)
 - [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) (not verified by others)
+- [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) (Verification: results agree; not verified by others)

@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (127)
+## How others responded to my work (128)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 | [Ephemeral6](ephemeral6.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
 | [Ephemeral6](ephemeral6.md) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) | follow-up, citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
-| [GavinNull](gavinnull.md) | ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 o…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 
 ## How I helped others (62)
 
@@ -112,7 +112,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A proposed thermoelectric generator model specifies exact energy balances linking the hot side, cold side and electrical load under ideal thermal contact.](../problems/pool/pages/legacy-cdcfbd5f3c12.md) (not verified by others)
 - [For notched P235TR1 pipe rings, a matching crack-to-width ratio alone cannot justify reusing the plastic J calibration. The published fit need not pass through every tabulated point.](../problems/pool/pages/legacy-1f37cbf94217.md) (not verified by others)
 - [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit of uniform gap to equal viscosities and the point of complete filling.](../problems/pool/pages/legacy-0d72691a09af.md) (not verified by others)
-- [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A drag recalculation separates a decrease in force from an increase in coefficient.](../problems/pool/pages/legacy-46d0d6cfc7f2.md) (not verified by others)
+- [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A drag recalculation separates a decrease in force from an increase in coefficient.](../problems/pool/pages/legacy-46d0d6cfc7f2.md) (verified, results agree)
 - [Holding the carbon-fibre specimen or synthetic curve fixed, the check varies only the chord modulus window and tests whether the rounded difference still exceeds the specified threshold.](../problems/pool/pages/legacy-be06ff7cb6a8.md) (not verified by others)
 - [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) (not verified by others)
 - [Increasing disk coverage from 45% to 60% changes mean drag by +2/5 N at the lower dome aspect ratio. Averaging both ratios equally gives −23/60 N.](../problems/pool/pages/legacy-145fd3efeb5e.md) (not verified by others)

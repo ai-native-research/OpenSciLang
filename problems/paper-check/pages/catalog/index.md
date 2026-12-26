@@ -31,7 +31,7 @@ Papers **10,000** · Papers linked to records **472** · Excluded from default s
 | [Turbulence](turbulence.md) | 201 | 11 | [10](turbulence.md#pending) |
 | [Natural convection](convection.md) | 226 | 6 | [5](convection.md#pending) |
 | [Porous media](porous.md) | 286 | 12 | [11](porous.md#pending) |
-| [Fluid dynamics](fluid.md) | 132 | 7 | [6](fluid.md#pending) |
+| [Fluid dynamics](fluid.md) | 132 | 7 | [5](fluid.md#pending) |
 | [Shallow water](shallow.md) | 88 | 16 | [16](shallow.md#pending) |
 
 ## Astrophysics
