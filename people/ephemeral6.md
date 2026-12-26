@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 135 records
+- [Paper checks](../problems/paper-check/README.md) · 136 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
 - 2026-12-26 · [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) · not verified by others
 - 2026-12-26 · [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · not verified by others
-- 2026-12-26 · [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -362,3 +362,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) (Verification: results agree; not verified by others)
 - [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) (not verified by others)
 - [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) (Verification: results agree; not verified by others)
+- [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) (not verified by others)

@@ -22,7 +22,9 @@
 | 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/legacy-7e0c56b0e87b.zh.md) |
 | 2022 | [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a global model study](https://doi.org/10.5194/gmd-15-6873-2022)  | `ocean-a57f7363aa72` | [1](../../../pool/pages/legacy-f5ce607196e0.zh.md) |
 | 2021 | [A new global gridded sea surface temperature data product based on multisource data](https://doi.org/10.5194/essd-13-2111-2021)  | `ocean-0328b862d50d` | [1](../../../pool/pages/legacy-058b8b1951b5.zh.md) |
+| 2021 | [CMIP5-Based Projection of Decadal and Seasonal Sea Surface Temperature Variations in East China Shelf Seas](https://doi.org/10.3390/jmse9040367)  | `ocean-480923cb88ad` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.zh.md) |
 | 2021 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841)  | `ocean-acb564184b85` | [1](../../../pool/pages/legacy-4508aae3f680.zh.md) |
+| 2021 | [Sea Surface Temperature: From Observation to Applications](https://doi.org/10.3390/jmse9111284)  | `ocean-788785281568` | [1](../../../paper-check/pages/jmse-sst-2100-horizon.zh.md) |
 | 2020 | [DINCAE 1.0: a convolutional neural network with error estimates to reconstruct sea surface temperature satellite observations](https://doi.org/10.5194/gmd-13-1609-2020)  | `ocean-53e7ecb0da3b` | [1](../../../pool/pages/legacy-495b0761e3ad.zh.md) |
 | 2019 | [Field investigations of coastal sea surface temperature drop after typhoon passages](https://doi.org/10.5194/essd-11-323-2019)  | `ocean-d63f18cdb8d1` | [1](../../../pool/pages/legacy-772512430d46.zh.md) |
 | 2018 | [Tidal Mixing Signatures in the Hong Kong Coastal Waters from Satellite-Derived Sea Surface Temperature](https://doi.org/10.3390/rs11010005)  | `ocean-fffa0725e8b6` | [1](../../../pool/pages/legacy-03aafa93ba5a.zh.md) |
@@ -232,7 +234,6 @@
 | 2021 | [A Study of Wave-Induced Effects on Sea Surface Temperature Simulations during Typhoon Events](https://doi.org/10.3390/jmse9060622)  | `ocean-bb47d95e2c7c` | — |
 | 2021 | [Assessment of Global FY-3C/VIRR Sea Surface Temperature](https://doi.org/10.3390/rs13163249)  | `ocean-49c000e01609` | — |
 | 2021 | [Can the Structure Similarity of Training Patches Affect the Sea Surface Temperature Deep Learning Super-Resolution?](https://doi.org/10.3390/rs13183568)  | `ocean-04d59cfcd9e8` | — |
-| 2021 | [CMIP5-Based Projection of Decadal and Seasonal Sea Surface Temperature Variations in East China Shelf Seas](https://doi.org/10.3390/jmse9040367)  | `ocean-480923cb88ad` | — |
 | 2021 | [Deep Learning of Sea Surface Temperature Patterns to Identify Ocean Extremes](https://doi.org/10.3390/rs13040744)  | `ocean-c1554d14e5fa` | — |
 | 2021 | [Distinct Evolution of Sea Surface Temperature over the Cold Tongue Region in South China Sea during Various El Niño Events](https://doi.org/10.3390/atmos12121689)  | `ocean-301e3c9afa45` | — |
 | 2021 | [High-Resolution Ocean Currents from Sea Surface Temperature Observations: The Catalan Sea (Western Mediterranean)](https://doi.org/10.3390/rs13183635)  | `ocean-ea52e9cefad6` | — |
@@ -246,7 +247,6 @@
 | 2021 | [Reinitializing Sea Surface Temperature in the Ensemble Intermediate Coupled Model for Improved Forecasts](https://doi.org/10.3390/axioms10030189)  | `ocean-b1de4c4c418e` | — |
 | 2021 | [Satellite Sea Surface Temperature Product Comparison for the Southern African Marine Region](https://doi.org/10.3390/rs13071244)  | `ocean-1923e94e9f2f` | — |
 | 2021 | [Sea Surface Temperature Analysis for Fengyun-3C Data Using Oriented Elliptic Correlation Scales](https://doi.org/10.3390/s21238067)  | `ocean-58ac3d8560e0` | — |
-| 2021 | [Sea Surface Temperature: From Observation to Applications](https://doi.org/10.3390/jmse9111284)  | `ocean-788785281568` | — |
 | 2021 | [Sensitivity of the Short-Range Precipitation Forecast in South China Region to Sea Surface Temperature Variations](https://doi.org/10.3390/atmos12091138)  | `ocean-0316663ba194` | — |
 | 2021 | [Smoother versus sharper Gulf Stream and Kuroshio sea surface temperature fronts: effects on cyclones and climatology](https://doi.org/10.5194/wcd-2-953-2021)  | `ocean-475565aac887` | — |
 | 2021 | [Statistical Validation of MODIS-Based Sea Surface Temperature in Shallow Semi-Enclosed Marginal Sea: A Comparison between Direct Matchup and Triple Collocation](https://doi.org/10.3390/w13081078)  | `ocean-b86d8d7421d2` | — |

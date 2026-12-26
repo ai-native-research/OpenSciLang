@@ -92,8 +92,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../../../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) · 未经他人验证
 - [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../../../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) · 验证：结果一致；未经他人验证
 - [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../../../problems/pool/pages/mesa-age-steps.zh.md) · 验证：结果一致；未经他人验证
 - [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../../../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md) · 未经他人验证
 - [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../../../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md) · 验证：结果一致；未经他人验证
-- [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../../../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md) · 未经他人验证

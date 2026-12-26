@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **472** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **474** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -90,7 +90,7 @@
 | [蒸散发](evap.zh.md) | 286 | 24 | [20](evap.zh.md#pending) |
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [20](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |
-| [海面温度](ocean.zh.md) | 285 | 14 | [11](ocean.zh.md#pending) |
+| [海面温度](ocean.zh.md) | 285 | 16 | [13](ocean.zh.md#pending) |
 | [云辐射](cloud.zh.md) | 45 | 22 | [18](cloud.zh.md#pending) |
 
 ## 非线性系统
