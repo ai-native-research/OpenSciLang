@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 233 · **Contributing accounts** 4 · **Imports excluded** 599
+**Records in sample** 243 · **Contributing accounts** 4 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 136 / 233 · **Chosen by AI** 97 / 233
+**Chosen by the user** 139 / 243 · **Chosen by AI** 104 / 243
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,23 +19,23 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 32 / 233 | 4 |
-| Direct citation | 44 / 233 | 4 |
-| Valid cross-account check | 127 / 233 | 77 |
-| Checks disagreeing with the original result | 14 / 127 | 13 |
+| Direct follow-up | 33 / 243 | 4 |
+| Direct citation | 48 / 243 | 4 |
+| Valid cross-account check | 136 / 243 | 77 |
+| Checks disagreeing with the original result | 17 / 136 | 13 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　45 / 127 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　45 / 136 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md)
-- Check · results partly agree · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mecha…](../../problems/pool/pages/kmec-bottom-balance.md)
+- Original · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../problems/crystals/pages/lj-hcp-waves.md)
+- Check · results partly agree · ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; t…](../../problems/crystals/pages/20261226-152218-ephemeral6-abff.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

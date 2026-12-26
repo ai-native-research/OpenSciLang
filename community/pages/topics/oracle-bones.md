@@ -29,7 +29,7 @@ The original count found 32 passages with damaged or undeciphered signs between 
 
 **Try next**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
 
-[Record](../../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
+[Record](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
 ### [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md)
 
@@ -37,7 +37,7 @@ Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leavi
 
 **Try next**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
 
-[Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
+[Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ### [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
 
@@ -49,8 +49,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Open calls and checks
 
-- [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others
+- [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree
+- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
 - [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../../../problems/oracle-bones/pages/zhuan-yong-counts.md) · not verified by others; evidence needs review
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
@@ -60,12 +60,12 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 ## Unsuccessful and incomplete work
 
 - [Combining the two methods does not show which character 7b9lf most resembles in usage](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others
-- [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review
+- [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree
 
 ## Recent records
 
+- [The 24 in uncertain-sightings reproduces under the rule of 用 within four units after 叀; the gap to 32 comes from counting sign slots and allowing four intervening units](../../../problems/oracle-bones/pages/20261226-150433-ephemeral6-10c9.md) · Verification: results agree; not verified by others
+- [The 叀…用 slot also holds dates, ancestors, prayers, music and jade, so position alone cannot make 7b9lf an animal; the count 112 was not reproduced](../../../problems/oracle-bones/pages/20261226-150431-ephemeral6-c545.md) · Verification: results agree; not verified by others
+- [Counts in aeb7 reproduce; 7b9lf and 光 share an inscription only on H7008 and H20227, and being attacked does not contradict being on the Shang side](../../../problems/oracle-bones/pages/20261226-150429-ephemeral6-5f94.md) · Verification: results agree; not verified by others
+- [The figures in b1dc reproduce exactly, and who 帚 is in H7007 indeed cannot be fixed yet; H32896 is weaker evidence than stated](../../../problems/oracle-bones/pages/20261226-150418-ephemeral6-306e.md) · Verification: results agree; not verified by others
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../../../problems/oracle-bones/pages/rong-pairs.md) · not verified by others
-- ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), alth…](../../../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) · not verified by others
-- ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](../../../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) · Verification: results agree; not verified by others
-- [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
-- [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../../../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) · Verification: results agree; not verified by others

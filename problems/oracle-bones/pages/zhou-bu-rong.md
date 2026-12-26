@@ -79,7 +79,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](20261224-151743-uknownperson-b1dc.md)
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](20261226-063733-gavinnull-7084.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Verifications
 

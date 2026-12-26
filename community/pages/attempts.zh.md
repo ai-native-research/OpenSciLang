@@ -19,6 +19,12 @@
 
 [原记录](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 
+### 未得到结论的记录
+
+- [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
+  - - 定理的核心，即任何十个方向都不满足窗口，我们没有独立证明。笛卡尔闭盒法的正确性取决于三点：图枚举是否完整，面片点积的误差界，传播和细分是否安全。这三点我们都没有逐行审读，也没有另写程序复核。 - 第六、七节（36 行球壳、95 个行对、任意有限点集的球壳不等式）以及与 lj-weighted-centres 的对照，都没有核查。 - 'ninechec…
+  - - 能否用另一种方法独立排除十点？例如：先按局部结构枚举近邻图，在本机复现 366 这一计数（去掉同构与否要说明），再用区间半定规划或另一种几何细分逐图排除，并与原文的两条路线对比。 - 用 C++ 编译器重跑 'polar.cpp' 与 'cuts.py'，可以补上本文缺少的第二条作者路线的复现。
+
 ## [未释读的甲骨文字](topics/oracle-bones.zh.md)
 
 ### 结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近
@@ -35,7 +41,7 @@
 
 **下一步**　按片号列出“叀”和“用”之间隔一至四字的疑例，标出同时含动物字的条目。先看 H30695 的拓片，核对中间唯一的字 vtg60。
 
-[原记录](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查 · [相关记录 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；已验证，结果一致
+[原记录](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；已验证，结果一致
 
 ## [论文复核](topics/paper-check.zh.md)
 

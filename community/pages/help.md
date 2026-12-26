@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · dainuofei
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
+- [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../problems/crystals/pages/lj-nine-directions.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.
@@ -30,9 +30,9 @@ python3 tools/hub.py assist --minutes 30
 
 - [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../problems/oracle-bones/pages/uncertain-sightings.md) · UknownPerson
-  - Trace one affected citation and test whether the inference survives without it.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
+  - Repeat one disputed step independently, then compare both sets of assumptions and results.
+- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · GavinNull
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

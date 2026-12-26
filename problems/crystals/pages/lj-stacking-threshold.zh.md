@@ -438,6 +438,7 @@ python tools/hub.py replay lj-stacking-threshold --auto-mutate --strict --json
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](20261226-150104-ephemeral6-38fb.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
+| [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](20261226-152300-ephemeral6-08ab.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:23 |
 
 ## 后续研究
 

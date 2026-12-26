@@ -446,6 +446,12 @@ python tools/hub.py replay lj-nine-directions --strict --auto-mutate
 
 直接和间接引用的结果中，有 2 条未经他人验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](20261226-152246-ephemeral6-4a4a.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

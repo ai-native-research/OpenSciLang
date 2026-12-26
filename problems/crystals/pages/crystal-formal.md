@@ -33,7 +33,8 @@ Attach the source files and state which parts are unfinished. A proof containing
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum below −8.617 (proved)"](20261226-125349-gavinnull-633b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:53 |
+| ["Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum below −8.617 (proved)"](20261226-125349-gavinnull-633b.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 12:53 |
+| [Verified - the Lean file passes the kernel check again on Windows, and an independent exact recomputation confirms W2 has minimum spacing exactly 0.981 and central half-sum about -8.6171 ＜ -8.617](20261226-152233-ephemeral6-93c6.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:22 |
 
 ## Participate
 

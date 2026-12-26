@@ -20,20 +20,20 @@
 - 2026-12-26 · [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) · not verified by others
 - 2026-12-26 · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) · not verified by others
-- 2026-12-26 · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) · not verified by others
+- 2026-12-26 · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ
 - 2026-12-26 · [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (11)
+## How others responded to my work (12)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [GavinNull](gavinnull.md) | [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 5…](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) | verification (results agree) | [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining …](../problems/wide-binaries/pages/wide-continuous.md) |
 | [GavinNull](gavinnull.md) | ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41…](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) | verification (results agree) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) |
 | [GavinNull](gavinnull.md) | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-o…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) | verification (results agree) | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
 | [GavinNull](gavinnull.md) | ["Independent check (proved): the four local stability bounds and reference energies of lj…](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) | verification (results agree) | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
-| [GavinNull](gavinnull.md) | ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of …](../problems/ice/pages/20261226-131407-gavinnull-1930.md) | verification (results agree) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
 
 ## How I helped others (33)
 
@@ -54,14 +54,14 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md) (not verified by others; evidence needs review)
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (verified, results agree); follow-up research by others: [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](../problems/kelvin-foam/pages/kelvin-double-bloch.md)
 - [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) (verified, results agree)
-- [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) (verified, results agree)
+- [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) (verified, results agree); follow-up research by others: ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived"](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md)
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) (verified, results agree)
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) (not verified by others); follow-up research by others: ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md)
 - [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) (verified, results agree)
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../problems/deep-mantle/pages/stoneley-depth.md) (verified, results agree)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) (Verification: results agree; verified, results agree)
 - [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) (verified, results agree)
-- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (not verified by others)
+- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (verified, conclusions differ)
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) (not verified by others)
 - [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (not verified by others)
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)

@@ -33,6 +33,12 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 ### Open calls and disagreements
 
+- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
+- ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
+- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · in progress
 - [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · in progress
   - Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
@@ -49,7 +55,7 @@ The original count found 32 passages with damaged or undeciphered signs between 
 
 **Next step**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
 
-[Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
+[Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
 ### How should 帚不戎 on H7007 be divided? Does 不 belong to a name or negate the act of fighting?
 
@@ -57,7 +63,7 @@ Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leavi
 
 **Next step**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
 
-[Record](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
+[Record](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ### After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?
 

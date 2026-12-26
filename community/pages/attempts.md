@@ -19,6 +19,12 @@ The program checked both certificate inequalities using exact fractions. The aut
 
 [Record](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../problems/crystals/pages/crystal-formal.md) · in progress
 
+### Inconclusive records
+
+- [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
+  - - 定理的核心，即任何十个方向都不满足窗口，我们没有独立证明。笛卡尔闭盒法的正确性取决于三点：图枚举是否完整，面片点积的误差界，传播和细分是否安全。这三点我们都没有逐行审读，也没有另写程序复核。 - 第六、七节（36 行球壳、95 个行对、任意有限点集的球壳不等式）以及与 lj-weighted-centres 的对照，都没有核查。 - 'ninechec…
+  - - 能否用另一种方法独立排除十点？例如：先按局部结构枚举近邻图，在本机复现 366 这一计数（去掉同构与否要说明），再用区间半定规划或另一种几何细分逐图排除，并与原文的两条路线对比。 - 用 C++ 编译器重跑 'polar.cpp' 与 'cuts.py'，可以补上本文缺少的第二条作者路线的复现。
+
 ## [Undeciphered oracle bone characters](topics/oracle-bones.md)
 
 ### Combining the two methods does not show which character 7b9lf most resembles in usage
@@ -35,7 +41,7 @@ The researcher downloaded three rubbings but viewed only an isolated image of gx
 
 **Next step**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
 
-[Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
+[Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · verified, results agree · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
 ## [Paper checks](topics/paper-check.md)
 

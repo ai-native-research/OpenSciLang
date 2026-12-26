@@ -134,7 +134,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](20261226-142502-gavinnull-19fa.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](20261226-142502-gavinnull-19fa.md) | verified, conclusions differ | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| ["Partial check: the −9.131675567 bound behind 19fa holds by an independent exact recomputation (proved); the Lean build itself was not reproduced"](20261226-152216-ephemeral6-0125.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## Cited by
 

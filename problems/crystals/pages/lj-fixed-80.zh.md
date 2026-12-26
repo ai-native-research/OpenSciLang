@@ -132,7 +132,8 @@ Both certificates reproduced
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](20261226-142502-gavinnull-19fa.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](20261226-142502-gavinnull-19fa.zh.md) | 已验证，结论有分歧 | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| [下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现](20261226-152216-ephemeral6-0125.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:22 |
 
 ## 被引用
 

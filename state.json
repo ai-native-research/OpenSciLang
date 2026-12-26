@@ -9687,7 +9687,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 2,
@@ -9777,7 +9777,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -9935,7 +9935,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -9979,7 +9979,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证，依据待复查",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 1,
@@ -10003,7 +10003,7 @@
   "about": "20261224-155349-uknownperson-f207",
   "result": "partly",
   "status": "已验证，结果一致",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 1,
   "path": "problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md"
@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 13,
+  "leaning": 16,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 6,
+  "leaning": 9,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 6,
+  "leaning": 9,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 6,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -16695,7 +16695,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -17093,7 +17093,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -17151,7 +17151,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -17368,7 +17368,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -17390,7 +17390,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证，依据待复查",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "check_source.py",
    "hyz.tsv",
@@ -17551,7 +17551,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -17571,7 +17571,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "boxes.tsv",
    "compare.py"
@@ -17775,7 +17775,7 @@
    "output.txt",
    "ten.cpp"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-112017-gavinnull-d223.md"
  },
  {
@@ -18015,7 +18015,7 @@
    "polar.cpp",
    "shell_witness.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-nine-directions.md"
  },
  {
@@ -18426,7 +18426,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -18640,7 +18640,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "LJWitness.lean",
@@ -19020,7 +19020,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 3,
   "files": [
    "example.json",
@@ -19155,7 +19155,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "check.py",
    "table.tsv"
@@ -19210,7 +19210,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "LICENSE-LJStability.txt",
@@ -19303,7 +19303,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 2,
   "files": [
    "lean/LJCeiling/Analytic.lean",
@@ -19461,6 +19461,98 @@
   "path": "problems/crystals/entries/20261226-150104-ephemeral6-38fb.md"
  },
  {
+  "id": "20261226-150418-ephemeral6-306e",
+  "problem": "oracle-bones",
+  "title": "重数一遍，H7007 里“帚”是谁确实还定不下来；只是 H32896 那条证据比原文说的弱",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150418",
+  "up": "oracle-bones",
+  "uses": [
+   "20261224-151743-uknownperson-b1dc"
+  ],
+  "about": "20261224-151743-uknownperson-b1dc",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "zhou_count.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-150418-ephemeral6-306e.md"
+ },
+ {
+  "id": "20261226-150429-ephemeral6-5f94",
+  "problem": "oracle-bones",
+  "title": "数字全对得上：“大嘴怪”和“光”同条的确有第二片，被打也不和替商王出力矛盾",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150429",
+  "up": "oracle-bones",
+  "uses": [
+   "20261224-154630-uknownperson-aeb7"
+  ],
+  "about": "20261224-154630-uknownperson-aeb7",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "guang_count.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-150429-ephemeral6-5f94.md"
+ },
+ {
+  "id": "20261226-150431-ephemeral6-c545",
+  "problem": "oracle-bones",
+  "title": "“叀……用”中间也放日期、祖先、祝祷和玉器，位置不能说明“大嘴怪”是动物",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150431",
+  "up": "oracle-bones",
+  "uses": [
+   "20261224-154956-uknownperson-000f"
+  ],
+  "about": "20261224-154956-uknownperson-000f",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hui_yong_slot.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-150431-ephemeral6-c545.md"
+ },
+ {
+  "id": "20261226-150433-ephemeral6-10c9",
+  "problem": "oracle-bones",
+  "title": "原记录数出的 24 处能重现，它和 32 的差别来自“隔几项”和“按条还是按字位数”",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-150433",
+  "up": "20261224-155349-uknownperson-f207",
+  "uses": [
+   "uncertain-sightings"
+  ],
+  "about": "uncertain-sightings",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "uncertain_count.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-150433-ephemeral6-10c9.md"
+ },
+ {
   "id": "20261226-151413-ephemeral6-390f",
   "problem": "crystals",
   "title": "孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）",
@@ -19567,6 +19659,169 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-151828-ephemeral6-56fe.md"
+ },
+ {
+  "id": "20261226-152216-ephemeral6-0125",
+  "problem": "crystals",
+  "title": "下界 −9.131675567 经独立精确复算成立（已证明），Lean 编译未复现",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-152216",
+  "up": "lj-fixed-80",
+  "uses": [
+   "lj-fixed-80"
+  ],
+  "about": "20261226-142502-gavinnull-19fa",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check80-output.txt",
+   "check80.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-152216-ephemeral6-0125.md"
+ },
+ {
+  "id": "20261226-152217-ephemeral6-bff3",
+  "problem": "crystals",
+  "title": "两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-152217",
+  "up": "crystal-dual-rescale",
+  "uses": [
+   "crystal-two-point-limit",
+   "crystal-dual-rescale",
+   "20261226-123952-uknownperson-7813"
+  ],
+  "about": "20261226-143022-gavinnull-94e5",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "dual_check-output.txt",
+   "dual_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-152217-ephemeral6-bff3.md"
+ },
+ {
+  "id": "20261226-152218-ephemeral6-abff",
+  "problem": "crystals",
+  "title": "数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-152218",
+  "up": "lj-four",
+  "uses": [],
+  "about": "lj-hcp-waves",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hcp_harm-output.txt",
+   "hcp_harm.py",
+   "hcp_nonlin-output.txt",
+   "hcp_nonlin.py",
+   "hcp_zero-output.txt",
+   "hcp_zero.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-152218-ephemeral6-abff.md"
+ },
+ {
+  "id": "20261226-152233-ephemeral6-93c6",
+  "problem": "crystals",
+  "title": "复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-152233",
+  "up": "crystal-formal",
+  "uses": [
+   "20261226-125349-gavinnull-633b",
+   "20261226-105642-uknownperson-6cd9"
+  ],
+  "about": "20261226-125349-gavinnull-633b",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "lean_main.txt",
+   "lean_neg.txt",
+   "shellwit.py",
+   "shellwit.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-152233-ephemeral6-93c6.md"
+ },
+ {
+  "id": "20261226-152246-ephemeral6-4a4a",
+  "problem": "crystals",
+  "title": "九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-152246",
+  "up": "lj-nine-directions",
+  "uses": [
+   "lj-nine-directions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "cartesian_rerun.txt",
+   "ninecheck.py",
+   "ninecheck.txt",
+   "tensearch.py",
+   "tensearch.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-152246-ephemeral6-4a4a.md"
+ },
+ {
+  "id": "20261226-152300-ephemeral6-08ab",
+  "problem": "crystals",
+  "title": "复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-152300",
+  "up": "crystal-cells",
+  "uses": [
+   "lj-stacking-threshold"
+  ],
+  "about": "lj-stacking-threshold",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stack.py",
+   "t2.py",
+   "t2.txt",
+   "t3.py",
+   "t3.txt",
+   "t4.py",
+   "t4.txt",
+   "t5.py",
+   "t5.txt",
+   "t6.py",
+   "t6.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-152300-ephemeral6-08ab.md"
  },
  {
   "id": "20261226-152900-ephemeral6-8080",

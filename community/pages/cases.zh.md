@@ -33,6 +33,12 @@
 
 ### 公开征集与分歧
 
+- [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
+- [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
+- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../problems/crystals/pages/lj-hcp-waves.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 - [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
   - 选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。
@@ -49,7 +55,7 @@
 
 **下一步**　按片号列出“叀”和“用”之间隔一至四字的疑例，标出同时含动物字的条目。先看 H30695 的拓片，核对中间唯一的字 vtg60。
 
-[原记录](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查 · [相关记录 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；已验证，结果一致
+[原记录](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；已验证，结果一致
 
 ### H7007 的“帚不戎”该怎么断句？“不”是名字的一部分，还是说不去打仗？
 
@@ -57,7 +63,7 @@
 
 **下一步**　对照《甲骨文合集释文》中的 H7006 和 H7007，记录编者在两片上怎样读“帚”，在 H7007 上是否把“帚不”连读。
 
-[原记录](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
+[原记录](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
 
 ### 把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？
 

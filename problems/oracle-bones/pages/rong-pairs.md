@@ -122,7 +122,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](zhou-bu-rong.md)
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](20261226-063733-gavinnull-7084.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Participate
 

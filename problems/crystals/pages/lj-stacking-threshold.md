@@ -440,6 +440,7 @@ Results cited directly or indirectly that have not been verified by others: 2.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and the St1 increment not covered by PR](20261226-150104-ephemeral6-38fb.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:01 |
+| [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold was found (numerical check of Theorem 1)](20261226-152300-ephemeral6-08ab.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:23 |
 
 ## Follow-up research
 

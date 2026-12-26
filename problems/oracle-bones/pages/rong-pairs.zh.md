@@ -120,7 +120,7 @@ python3 problems/oracle-bones/files/rong-pairs/check.py --data data.json --pictu
 - [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](zhou-bu-rong.zh.md)
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](20261226-063733-gavinnull-7084.zh.md)
 
-直接和间接引用的结果中，有 3 条未经他人验证。
+直接和间接引用的结果中，有 2 条未经他人验证。
 
 ## 参与
 
