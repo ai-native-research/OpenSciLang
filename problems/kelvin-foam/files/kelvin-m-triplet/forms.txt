@@ -1,0 +1,145 @@
+Input hashes verified: four geometric JSON files, three arcs and moments
+Regular receiver pieces, end receivers 112037 12
+Original integral checks 980 and negative-part controls 140
+Material J, gd, Lb, Le, eg, em 2.061196777688e-06 2.061197839822e-06 1.90949936561e-07 2.311769322957e-06 1.06238801607e-05 0.001208849268829
+Gauss-Bonnet: I and true F2 1.195967272679 1.195968784895 0.03091071543724 0.03163972154233
+F1 true half minima, welded half maxima 0.009096124076321 0.009460754108328
+F2 true half minima, welded half maxima 0.01545535771862 0.01581995624614
+Local form 1 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 1.5118315e-79
+Local form 2 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 7.7808649e-79
+Local form 3 trace 2 n 1241 zero rows 0 negative 0 relative pivot width 6.46834e-83
+Interval count234 +++ 90 neg / aux 15 14 maximum relative pivot width 5.856962399691e-64
+Interval count234 ++- 84 neg / aux 13 12 maximum relative pivot width 5.439264455626e-66
+Interval count234 +-+ 87 neg / aux 14 13 maximum relative pivot width 9.052743057078e-65
+Interval count234 +-- 87 neg / aux 14 13 maximum relative pivot width 1.591968660146e-62
+Interval count234 -++ 92 neg / aux 15 14 maximum relative pivot width 6.128868748912e-61
+Interval count234 -+- 82 neg / aux 13 12 maximum relative pivot width 4.684049452811e-66
+Interval count234 --+ 90 neg / aux 15 14 maximum relative pivot width 1.49174115633e-61
+Interval count234 --- 84 neg / aux 13 12 maximum relative pivot width 4.574791389843e-66
+Local form 1 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 1.4890671e-79
+Local form 2 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 7.7311921e-79
+Local form 3 trace 2 n 1241 zero rows 0 negative 0 relative pivot width 6.4212764e-83
+Interval count2099 +++ 90 neg / aux 14 14 maximum relative pivot width 2.364052453648e-65
+Interval count2099 ++- 84 neg / aux 13 12 maximum relative pivot width 5.084300556103e-66
+Interval count2099 +-+ 87 neg / aux 14 13 maximum relative pivot width 1.022598262224e-65
+Interval count2099 +-- 87 neg / aux 14 13 maximum relative pivot width 1.811923273757e-63
+Interval count2099 -++ 92 neg / aux 14 14 maximum relative pivot width 5.482607860096e-62
+Interval count2099 -+- 82 neg / aux 12 12 maximum relative pivot width 1.953673442985e-66
+Interval count2099 --+ 90 neg / aux 14 14 maximum relative pivot width 6.836973214542e-64
+Interval count2099 --- 84 neg / aux 13 12 maximum relative pivot width 1.509968863681e-63
+Local form 1 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 1.6355905e-79
+Local form 2 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 8.2944013e-79
+Local form 3 trace 2 n 1241 zero rows 0 negative 0 relative pivot width 6.4878742e-83
+Interval count3786 +++ 90 neg / aux 15 14 maximum relative pivot width 3.823633291822e-63
+Interval count3786 ++- 84 neg / aux 13 12 maximum relative pivot width 1.952781103769e-66
+Interval count3786 +-+ 87 neg / aux 14 13 maximum relative pivot width 3.168286274877e-63
+Interval count3786 +-- 87 neg / aux 14 13 maximum relative pivot width 7.977965342693e-64
+Interval count3786 -++ 92 neg / aux 15 14 maximum relative pivot width 5.697532885036e-63
+Interval count3786 -+- 82 neg / aux 13 12 maximum relative pivot width 4.718762324373e-67
+Interval count3786 --+ 90 neg / aux 15 14 maximum relative pivot width 3.704398084553e-63
+Interval count3786 --- 84 neg / aux 13 12 maximum relative pivot width 5.613824290331e-65
+edge 12 L upper, slack, q half widths 0.2933091266257 6.266256899455e-07 4.996063370854e-05
+12 tangent model residual, global, radial min, mean, max 6.884395350389e-13 5.430663364094e-06 1.298588466151e-05 0.0001165189835299 0.0002274881945784
+12 model chord, L1 averaged, L1 total, L2 0 0.2929422398084 -0.01242775814678 3.417608429447e-05 9.443097364944e-05 0.000110873449329
+edge 24 L upper, slack, q half widths 0.4157800753657 9.075365689016e-06 9.039335797573e-05
+24 tangent model residual, global, radial min, mean, max 6.953188067701e-13 0.0002480774138863 0.0003468551894835 0.0004497545660807 0.000626262755013
+24 model chord, L1 averaged, L1 total, L2 0 -0.207055 -0.360105 0.0001869989903811 0.0003400950451549 0.0003535224133457
+edge 48 L upper, slack, q half widths 0.4833758228678 3.822867751405e-06 7.535038072613e-05 4.213190597486e-05
+48 tangent model residual, global, radial min, mean, max 6.910993350662e-13 0.0002488470425245 0.004990542553807 0.006493553336024 0.01363635156645
+48 refined radial min, mean, max 0.001683925682884 0.002132125070225 0.004455352434457
+48 refined radial min, mean, max 0.001564725902499 0.001966270452752 0.003959032180001
+48 refined radial min, mean, max 0.00156104798985 0.001961193855136 0.003942331203353
+48 model chord, L1 averaged, L1 total, L2 0.408045 0.1150999999999 -0.2318499999999 0.0009479936965297 0.001042780226933 0.001380572499045
+G 1 integrated drift, components, max, area(model) 0.01322955892469 0.004892180655764 0.0006931502444 0.001232270661721 0.006411957362805 0.02791310303533 0.2186559864188
+G 2 integrated drift, components, max, area(model) 0.02408559718469 0.004258781027632 0.001244568759343 0.002218405663378 0.01636384173433 0.04962070595667 0.1522447158678
+G 3 integrated drift, components, max, area(model) 0.003181853636965 0.0020601023372 0.0004742737452825 0.0006474775544825 0 0.02372409259391 0.1381494880707
+Arc area vector, velocity error, area error 12 -0.0006561311303675 0 0 3.480270698442e-05 2.32827178927e-06
+Arc area vector, velocity error, area error 24 0.002146259866571 0 0 0.0001960743530701 2.08921095338e-05
+Arc area vector, velocity error, area error 48 -0.0006607642032008 -0.0005092658580227 -0.001421800118862 0.0009518165612811 0.0001285030095026
+Projected area lower F1, F2, joint 0.2184825435358 0.1520899294046 0.3708294789594
+Surplus upper F1, F2, joint 0.000526587017625 0.000534376482625 0.00080096350025
+Local form 1 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 1.6838276e-79
+Local form 2 trace 2 n 1242 zero rows 0 negative 0 relative pivot width 7.9403036e-79
+Local form 3 trace 2 n 1241 zero rows 0 negative 0 relative pivot width 7.0650238e-83
+Interval count2295 +++ 90 neg / aux 14 14 maximum relative pivot width 7.754542002076e-65
+Interval count2295 ++- 84 neg / aux 13 12 maximum relative pivot width 3.914795518114e-66
+Interval count2295 +-+ 87 neg / aux 14 13 maximum relative pivot width 1.264845039184e-65
+Interval count2295 +-- 87 neg / aux 14 13 maximum relative pivot width 3.492723529122e-63
+Interval count2295 -++ 92 neg / aux 15 14 maximum relative pivot width 2.990415805059e-62
+Interval count2295 -+- 82 neg / aux 12 12 maximum relative pivot width 3.121666178093e-63
+Interval count2295 --+ 90 neg / aux 14 14 maximum relative pivot width 5.949877764591e-61
+Interval count2295 --- 84 neg / aux 13 12 maximum relative pivot width 3.814725869348e-65
+Trial table SHA-256 15ecc68f5bed313eccc907d1531742a939973c3ab61d4add2b980593c0b0f875
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ swap +-+ square +1, both copies verified
+Local form 1 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 8.4414591e-91
+Local form 2 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 1.0957821e-90
+Local form 3 trace 20 n 1242 zero rows 1 negative 0 relative pivot width 7.2920271e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.3367599930949 0.02905007706764 0.08612583876139 0.01110185418263 0.01151622624602 0.2049645821013 0.4228858318563
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.4669468222302 0.1407068469426 -0.09722769294402 -0.0470481103852 10.01576465403 -0.003568956386672
+Interval lower +-+ 393 neg / aux 13 13 maximum relative pivot width 5.790017723102e-62
+Local form 1 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 8.4435966e-91
+Local form 2 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 1.0949384e-90
+Local form 3 trace 20 n 1242 zero rows 1 negative 0 relative pivot width 7.3299237e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.3367599930949 0.02905007706764 0.08612583876139 0.01110185418263 0.01166910784218 0.2063205818811 0.4228858318563
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.4669468222302 0.1407068469426 -0.07034492539645 -0.02849791348038 10.01712065381 0.04186400806573
+Interval strong lower +-+ 393 neg / aux 13 13 maximum relative pivot width 1.124495017079e-61
+M ++- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M --- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M ++- swap --- square +1, both copies verified
+Local form 1 trace 20 n 1249 zero rows 1 negative 0 relative pivot width 7.6244363e-91
+Local form 2 trace 20 n 1249 zero rows 1 negative 0 relative pivot width 1.0324205e-90
+Local form 3 trace 20 n 1245 zero rows 1 negative 0 relative pivot width 6.8490242e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.09611454020125 0.007561141766216 0.01162156740801 0.004462029522839 0.00569875544537 0.05619705708362 0.1077361076093
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.1066953211741 0.03582485677225 -0.01608359693085 -0.009593979582278 1.562291798525 0.01014728025912
+Interval lower ++- 745 neg / aux 25 25 maximum relative pivot width 8.998806825273e-60
+Local form 1 trace 20 n 1249 zero rows 1 negative 0 relative pivot width 7.6378011e-91
+Local form 2 trace 20 n 1249 zero rows 1 negative 0 relative pivot width 1.0275374e-90
+Local form 3 trace 20 n 1245 zero rows 1 negative 0 relative pivot width 6.8488782e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.09611454020125 0.007561141766216 0.01162156740801 0.004462029522839 0.005736846805692 0.05638455918065 0.1077361076093
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.1066953211741 0.03582485677225 -0.01209205692387 -0.007652841808408 1.562479300622 0.01607995803997
+Interval strong lower ++- 745 neg / aux 25 25 maximum relative pivot width 1.213898291e-59
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- swap +-- square +1, both copies verified
+Local form 1 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 8.5066964e-91
+Local form 2 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 1.1021304e-90
+Local form 3 trace 20 n 1243 zero rows 1 negative 0 relative pivot width 7.2499664e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.5016579799535 0.04475615922492 0.0614640908917 0.02125319962426 0.009514965191357 0.1802659400535 0.5631220708452
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.3201389688558 0.0769246438834 -0.08271729051596 -0.0542879404805 9.17153915809 -0.06008058711306
+Interval lower +-- 393 neg / aux 13 13 maximum relative pivot width 8.267681439023e-64
+Local form 1 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 9.0036544e-91
+Local form 2 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 1.1383577e-90
+Local form 3 trace 20 n 1243 zero rows 1 negative 0 relative pivot width 7.2968363e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.5016579799535 0.04473847809783 0.0614640908917 0.01518085687447 0.005729970707808 0.1823940796236 0.5631220708452
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.3180458664124 0.0774098617649 -0.05647126764784 -0.02446330322454 13.82763907212 -0.003524709107467
+Interval strong lower +-- 393 neg / aux 13 13 maximum relative pivot width 3.941720607798e-62
+M -++ uncorrected center. Nonzero flux coefficients 42336
+M -++ uncorrected center. Nonzero flux coefficients 42336
+M -++ swap -++ square +1, both copies verified
+Local form 1 trace 20 n 1249 zero rows 0 negative 0 relative pivot width 7.601494e-91
+Local form 2 trace 20 n 1249 zero rows 0 negative 0 relative pivot width 1.0487945e-90
+Local form 3 trace 20 n 1243 zero rows 0 negative 0 relative pivot width 6.9582581e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.4580553193548 0.04164772961065 0.0755681902629 0.02817178141016 0.02403099756665 0.2293638517572 0.5336235096177
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.3514409377421 0.126211709936 -0.07808144607877 -0.03437406574037 6.103765509948 0.0137561981169
+Interval strong lower -++ 807 neg / aux 27 27 maximum relative pivot width 2.529607036054e-59
+M -+- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M -+- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M -+- swap -+- square +1, both copies verified
+Local form 1 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 8.4593246e-91
+Local form 2 trace 20 n 1246 zero rows 1 negative 0 relative pivot width 1.0928592e-90
+Local form 3 trace 20 n 1243 zero rows 1 negative 0 relative pivot width 7.1495633e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.344417552054 0.03016308901869 0.07669534968919 0.01209228282513 0.02301935706459 0.26551532019 0.4211129017432
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.5833988594708 0.1605589174883 -0.06284826542704 -0.04043449450628 9.177128211943 0.05727615755496
+Interval lower -+- 373 neg / aux 13 13 maximum relative pivot width 1.046919838926e-61
+M +++ uncorrected center. Nonzero flux coefficients 24696
+M --+ uncorrected center. Nonzero flux coefficients 24696
+M +++ swap --+ square +1, both copies verified
+Local form 1 trace 20 n 1249 zero rows 0 negative 0 relative pivot width 7.6017126e-91
+Local form 2 trace 20 n 1249 zero rows 0 negative 0 relative pivot width 1.03941e-90
+Local form 3 trace 20 n 1243 zero rows 0 negative 0 relative pivot width 7.0605631e-91
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.1023297954771 0.008079586687586 0.009727095496005 0.00493005773079 0.008358402406159 0.06704370739886 0.1120568909731
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.1303439305663 0.04224453522915 -0.01172520354173 -0.009776182215086 1.69923548702 0.02074314947234
+Interval lower +++ 787 neg / aux 27 27 maximum relative pivot width 3.417528777958e-61
+PASS six full-box gradient calculations, 39 local form differences and 41 assembly and interval inertia checks

@@ -1,0 +1,87 @@
+Input hashes verified: four geometric JSON files, three arcs and moments
+Optional source hashes verified 14
+Regular receiver pieces, end receivers 112037 12
+Original integral checks 980 and negative-part controls 140
+Material J, gd, Lb, Le, eg, em 2.061196777688e-06 2.061197839822e-06 1.90949936561e-07 2.311769322957e-06 1.06238801607e-05 0.001208849268829
+Gauss-Bonnet: I and true F2 1.195967272679 1.195968784895 0.03091071543724 0.03163972154233
+F1 true half minima, welded half maxima 0.009096124076321 0.009460754108328
+F2 true half minima, welded half maxima 0.01545535771862 0.01581995624614
+Known negative index, recovered 7 2 2
+Known negative index, recovered 18 6 6
+Known negative index, recovered 33 11 11
+Omitting the flat-12 pressure offset: variation, lower Y, permitted upper Y 0.04453470850041 0.2930176083346 0.2929502521463
+Trial table SHA-256 15ecc68f5bed313eccc907d1531742a939973c3ab61d4add2b980593c0b0f875
+Wrong spatial action, missing ordered charts 960
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ swap +-+ square +1, both copies verified
+Perturbation +-+ seam defects 2 nonzero volume columns 2 wrong last segment, delta upper edge -5.70809731279e-06
+M ++- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M --- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M ++- swap --- square +1, both copies verified
+Perturbation ++- seam defects 2 nonzero volume columns 2 wrong last segment, delta upper edge -2.750812852017e-06
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- swap +-- square +1, both copies verified
+Perturbation +-- seam defects 2 nonzero volume columns 2 wrong last segment, delta upper edge -2.90242021457e-05
+edge 12 L upper, slack, q half widths 0.2933091266257 6.266256899455e-07 4.996063370854e-05
+12 tangent model residual, global, radial min, mean, max 6.884395350389e-13 5.430663364094e-06 1.298588466151e-05 0.0001165189835299 0.0002274881945784
+12 model chord, L1 averaged, L1 total, L2 0 0.2929422398084 -0.01242775814678 3.417608429447e-05 9.443097364944e-05 0.000110873449329
+edge 24 L upper, slack, q half widths 0.4157800753657 9.075365689016e-06 9.039335797573e-05
+24 tangent model residual, global, radial min, mean, max 6.953188067701e-13 0.0002480774138863 0.0003468551894835 0.0004497545660807 0.000626262755013
+24 model chord, L1 averaged, L1 total, L2 0 -0.207055 -0.360105 0.0001869989903811 0.0003400950451549 0.0003535224133457
+edge 48 L upper, slack, q half widths 0.4833758228678 3.822867751405e-06 7.535038072613e-05 4.213190597486e-05
+48 tangent model residual, global, radial min, mean, max 6.910993350662e-13 0.0002488470425245 0.004990542553807 0.006493553336024 0.01363635156645
+48 refined radial min, mean, max 0.001683925682884 0.002132125070225 0.004455352434457
+48 refined radial min, mean, max 0.001564725902499 0.001966270452752 0.003959032180001
+48 refined radial min, mean, max 0.00156104798985 0.001961193855136 0.003942331203353
+48 model chord, L1 averaged, L1 total, L2 0.408045 0.1150999999999 -0.2318499999999 0.0009479936965297 0.001042780226933 0.001380572499045
+G 1 integrated drift, components, max, area(model) 0.01322955892469 0.004892180655764 0.0006931502444 0.001232270661721 0.006411957362805 0.02791310303533 0.2186559864188
+G 2 integrated drift, components, max, area(model) 0.02408559718469 0.004258781027632 0.001244568759343 0.002218405663378 0.01636384173433 0.04962070595667 0.1522447158678
+G 3 integrated drift, components, max, area(model) 0.003181853636965 0.0020601023372 0.0004742737452825 0.0006474775544825 0 0.02372409259391 0.1381494880707
+12 model chord, L1 averaged, L1 total, L2 0 0.2929422398084 -0.01242775814678 3.417608429447e-05 9.443097364944e-05 0.000110873449329
+24 model chord, L1 averaged, L1 total, L2 0 -0.207055 -0.360105 0.0001869989903811 0.0003400950451549 0.0003535224133457
+48 model chord, L1 averaged, L1 total, L2 0.408045 0.1150999999999 -0.2318499999999 0.0009479936965297 0.001042780226933 0.001380572499045
+Checked Coons means and centered second moments, chart 1 800
+Checked Coons means and centered second moments, chart 2 800
+Checked Coons means and centered second moments, chart 3 800
+PASS all 2400 triangles by exact midpoint integration
+Arc area vector, velocity error, area error 12 -0.0006561311303675 0 0 3.480270698442e-05 2.32827178927e-06
+Arc area vector, velocity error, area error 24 0.002146259866571 0 0 0.0001960743530701 2.08921095338e-05
+Arc area vector, velocity error, area error 48 -0.0006607642032008 -0.0005092658580227 -0.001421800118862 0.0009518165612811 0.0001285030095026
+Shared 48, opposite projected determinants before normalization 0.001064032606017 -0.001064032606017
+PASS three projected arcs, cyclic orientation and wrong-sign control
+Trial table SHA-256 15ecc68f5bed313eccc907d1531742a939973c3ab61d4add2b980593c0b0f875
+Arc area vector, velocity error, area error 12 -0.0006561311303675 0 0 3.480270698442e-05 2.32827178927e-06
+Arc area vector, velocity error, area error 24 0.002146259866571 0 0 0.0001960743530701 2.08921095338e-05
+Arc area vector, velocity error, area error 48 -0.0006607642032008 -0.0005092658580227 -0.001421800118862 0.0009518165612811 0.0001285030095026
+Projected area lower F1, F2, joint 0.2184825435358 0.1520899294046 0.3708294789594
+Surplus upper F1, F2, joint 0.000526587017625 0.000534376482625 0.00080096350025
+12 model chord, L1 averaged, L1 total, L2 0 0.2929422398084 -0.01242775814678 3.417608429447e-05 9.443097364944e-05 0.000110873449329
+24 model chord, L1 averaged, L1 total, L2 0 -0.207055 -0.360105 0.0001869989903811 0.0003400950451549 0.0003535224133457
+48 model chord, L1 averaged, L1 total, L2 0.408045 0.1150999999999 -0.2318499999999 0.0009479936965297 0.001042780226933 0.001380572499045
+G 1 integrated drift, components, max, area(model) 0.01322955892469 0.004892180655764 0.0006931502444 0.001232270661721 0.006411957362805 0.02791310303533 0.2186559864188
+G 2 integrated drift, components, max, area(model) 0.02408559718469 0.004258781027632 0.001244568759343 0.002218405663378 0.01636384173433 0.04962070595667 0.1522447158678
+G 3 integrated drift, components, max, area(model) 0.003181853636965 0.0020601023372 0.0004742737452825 0.0006474775544825 0 0.02372409259391 0.1381494880707
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ swap +-+ square +1, both copies verified
+M ++- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M --- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M ++- swap --- square +1, both copies verified
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- swap +-- square +1, both copies verified
+M -++ uncorrected center. Nonzero flux coefficients 42336
+M -++ uncorrected center. Nonzero flux coefficients 42336
+M -++ swap -++ square +1, both copies verified
+M -+- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M -+- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M -+- swap -+- square +1, both copies verified
+M +++ uncorrected center. Nonzero flux coefficients 24696
+M --+ uncorrected center. Nonzero flux coefficients 24696
+M +++ swap --+ square +1, both copies verified
+PASS all 12 area allocations by primal and dual equality
+Affine coordinate 12 pieces / reverse-speed failures 13383 4266 possible derivative 0.29294 0.2929459634293
+Affine coordinate 24 pieces / reverse-speed failures 17883 8886 possible derivative 0.56715 0.56717
+PASS arithmetic, negative controls and independent Coons integration

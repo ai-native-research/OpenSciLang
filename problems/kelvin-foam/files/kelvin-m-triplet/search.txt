@@ -1,0 +1,18 @@
+Input hashes verified: four geometric JSON files, three arcs and moments
+Regular receiver pieces, end receivers 112037 12
+Original integral checks 980 and negative-part controls 140
+Material J, gd, Lb, Le, eg, em 2.061196777688e-06 2.061197839822e-06 1.90949936561e-07 2.311769322957e-06 1.06238801607e-05 0.001208849268829
+Gauss-Bonnet: I and true F2 1.195967272679 1.195968784895 0.03091071543724 0.03163972154233
+F1 true half minima, welded half maxima 0.009096124076321 0.009460754108328
+F2 true half minima, welded half maxima 0.01545535771862 0.01581995624614
+Floating search only. NumPy 2.5.5 SciPy 1.18.1
+proposal +-+ [ 2.04304496  4.77359867  5.94363617 12.37370925]
+unprojected swap defects 3200
+proposal ++- [ 2.1574968   4.60906733  8.40529997 13.88444437]
+proposal +-- [ 2.25398031  9.73082445 11.73693829 13.23105949]
+unprojected swap defects 4096
+proposal -++ [ 2.42074783  5.37046004  6.0543703  12.18763817]
+unprojected swap defects 2816
+proposal -+- [ 2.48525253  7.06106589 11.67202135 14.22291625]
+unprojected swap defects 3584
+proposal +++ [ 2.56524179  5.95261849 10.61156662 13.0588409 ]
