@@ -1,0 +1,43 @@
+neel L=4 g=0.00 h=0.05 <n>real=0.258606584788618 k-formula=0.258606584788618 diff=1.7e-16 site-spread=7.8e-16
+neel L=4 g=0.00 h=0.30 <n>real=0.091677433795837 k-formula=0.091677433795837 diff=0.0e+00 site-spread=4.2e-16
+neel L=4 g=0.20 h=0.05 <n>real=0.286522190798000 k-formula=0.286522190797999 diff=4.4e-16 site-spread=5.0e-16
+neel L=4 g=0.20 h=0.30 <n>real=0.108082436564640 k-formula=0.108082436564641 diff=1.4e-16 site-spread=4.2e-16
+neel L=4 g=0.35 h=0.05 <n>real=0.344361768555703 k-formula=0.344361768555703 diff=2.8e-16 site-spread=7.8e-16
+neel L=4 g=0.35 h=0.30 <n>real=0.134321125394483 k-formula=0.134321125394483 diff=8.3e-17 site-spread=2.5e-16
+neel L=6 g=0.00 h=0.05 <n>real=0.170295818758759 k-formula=0.170295818758759 diff=2.5e-16 site-spread=5.8e-16
+neel L=6 g=0.00 h=0.30 <n>real=0.078927959141116 k-formula=0.078927959141116 diff=9.7e-17 site-spread=1.8e-16
+neel L=6 g=0.20 h=0.05 <n>real=0.209030595268085 k-formula=0.209030595268085 diff=1.1e-16 site-spread=8.9e-16
+neel L=6 g=0.20 h=0.30 <n>real=0.098456277718259 k-formula=0.098456277718259 diff=2.8e-17 site-spread=3.5e-16
+neel L=6 g=0.35 h=0.05 <n>real=0.277012490780820 k-formula=0.277012490780820 diff=2.8e-16 site-spread=8.9e-16
+neel L=6 g=0.35 h=0.30 <n>real=0.124747650307757 k-formula=0.124747650307757 diff=5.6e-17 site-spread=3.6e-16
+neel L=8 g=0.00 h=0.05 <n>real=0.147688131541976 k-formula=0.147688131541976 diff=2.8e-16 site-spread=3.6e-16
+neel L=8 g=0.00 h=0.30 <n>real=0.077308299824498 k-formula=0.077308299824498 diff=2.8e-17 site-spread=2.1e-16
+neel L=8 g=0.20 h=0.05 <n>real=0.191678067604462 k-formula=0.191678067604461 diff=2.5e-16 site-spread=5.8e-16
+neel L=8 g=0.20 h=0.30 <n>real=0.097578746393296 k-formula=0.097578746393296 diff=6.9e-17 site-spread=3.2e-16
+neel L=8 g=0.35 h=0.05 <n>real=0.264256520983234 k-formula=0.264256520983233 diff=2.2e-16 site-spread=1.0e-15
+neel L=8 g=0.35 h=0.30 <n>real=0.123844170388371 k-formula=0.123844170388370 diff=1.1e-16 site-spread=3.1e-16
+col  L=4 g=0.60 h=0.05 <n>real=0.360624403751788 k-formula=0.360624403751789 diff=1.5e-15 site-spread=1.8e-15
+col  L=4 g=0.60 h=0.30 <n>real=0.117484426677875 k-formula=0.117484426677875 diff=1.2e-16 site-spread=3.7e-16
+col  L=4 g=1.00 h=0.05 <n>real=0.444761152852903 k-formula=0.444761152852903 diff=2.2e-16 site-spread=2.3e-15
+col  L=4 g=1.00 h=0.30 <n>real=0.136644613175197 k-formula=0.136644613175197 diff=2.8e-17 site-spread=1.9e-16
+col  L=4 g=2.00 h=0.05 <n>real=0.670834304568980 k-formula=0.670834304568980 diff=0.0e+00 site-spread=6.2e-15
+col  L=4 g=2.00 h=0.30 <n>real=0.216990142445515 k-formula=0.216990142445515 diff=1.9e-16 site-spread=8.9e-16
+col  L=6 g=0.60 h=0.05 <n>real=0.246138594858577 k-formula=0.246138594858578 diff=6.9e-16 site-spread=7.8e-16
+col  L=6 g=0.60 h=0.30 <n>real=0.095201129643172 k-formula=0.095201129643172 diff=0.0e+00 site-spread=4.0e-16
+col  L=6 g=1.00 h=0.05 <n>real=0.249131524329716 k-formula=0.249131524329716 diff=1.9e-16 site-spread=1.7e-15
+col  L=6 g=1.00 h=0.30 <n>real=0.097711394789621 k-formula=0.097711394789621 diff=8.3e-17 site-spread=4.2e-16
+col  L=6 g=2.00 h=0.05 <n>real=0.341387474248281 k-formula=0.341387474248280 diff=1.0e-15 site-spread=3.0e-15
+col  L=6 g=2.00 h=0.30 <n>real=0.133614198883187 k-formula=0.133614198883187 diff=2.2e-16 site-spread=4.4e-16
+col  L=8 g=0.60 h=0.05 <n>real=0.210012038974508 k-formula=0.210012038974508 diff=3.9e-16 site-spread=5.6e-16
+col  L=8 g=0.60 h=0.30 <n>real=0.089913892707365 k-formula=0.089913892707365 diff=1.1e-16 site-spread=3.3e-16
+col  L=8 g=1.00 h=0.05 <n>real=0.192230210298982 k-formula=0.192230210298982 diff=2.8e-17 site-spread=6.9e-16
+col  L=8 g=1.00 h=0.30 <n>real=0.089660856258514 k-formula=0.089660856258514 diff=5.6e-17 site-spread=4.0e-16
+col  L=8 g=2.00 h=0.05 <n>real=0.239698442044710 k-formula=0.239698442044710 diff=3.6e-16 site-spread=1.6e-15
+col  L=8 g=2.00 h=0.30 <n>real=0.113923991192478 k-formula=0.113923991192479 diff=8.3e-17 site-spread=3.1e-16
+worst diff 1.4988010832439613e-15
+== negative controls ==
+duplicate J1 bond, col L=6 g=1 h=0.3: real 0.09651869322087947 formula 0.09771139478962104 diff 0.001192701568741572
+wrong B (kx<->ky in B only): formula nan real 0.09771139478962096
+col g=0.30 h=0.05: not positive definite (collinear state unstable), as expected
+col g=0.45 h=0.05: not positive definite (collinear state unstable), as expected
+neel g=0.70 h=0.05: not positive definite, as expected

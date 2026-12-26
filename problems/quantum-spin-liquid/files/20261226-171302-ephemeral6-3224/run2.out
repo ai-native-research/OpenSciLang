@@ -1,0 +1,5 @@
+cross-check against generic code (lsw.m1, n=80):
+neel 0.49  generic delta=1.600566558376  nearhalf GL=1.600559149091  quad=1.600566558367
+neel 0.45  generic delta=0.807474965670  nearhalf GL=0.807469276829  quad=0.807474965668
+col 0.51  generic delta=0.529286251298  nearhalf GL=0.529274305251  quad=0.529286251290
+col 0.6  generic delta=0.296440341477  nearhalf GL=0.296430397168  quad=0.296440341483
