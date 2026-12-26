@@ -16,8 +16,8 @@
 
 ## 最近更新
 
+- [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) · 验证：结果一致；未经他人验证
 - [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) · 未经他人验证
 - [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · 验证：解决了该问题；未经他人验证
 - [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](../../../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.zh.md) · 验证：结果一致；未经他人验证
 - [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../../../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) · 验证：结果一致；未经他人验证
-- [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](../../../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.zh.md) · 验证：结果一致；未经他人验证

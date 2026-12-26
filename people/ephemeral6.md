@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
 - [Paper checks](../problems/paper-check/README.md) · 137 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 10 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
 - 2026-12-26 · [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) · not verified by others
-- 2026-12-26 · [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check …](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
 | [dainuofei](dainuofei.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | citation | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes fr…](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) |
 
-## How I helped others (119)
+## How I helped others (120)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity…](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) | verification (results agree) | ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [Monkeypox966](monkeypox966.md) | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own …](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) | verification (results agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 | [UknownPerson](uknownperson.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
 | [UknownPerson](uknownperson.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 | [UknownPerson](uknownperson.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
-| [GavinNull](gavinnull.md) | ["Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): n…](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.md) | follow-up, citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -365,3 +365,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) (Verification: results agree; not verified by others)
 - [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) (not verified by others)
 - [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) (Verification: results agree; not verified by others)
+- ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) (Verification: results agree; not verified by others)
