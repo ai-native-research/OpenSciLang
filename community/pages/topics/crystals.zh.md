@@ -51,6 +51,7 @@
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
+- [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md) · 未经他人验证，依据待复查
 - [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 已验证，结论有分歧
 - [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 已验证，结论有分歧
 - [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../../problems/crystals/pages/lj-hcp-waves.zh.md) · 已验证，结论有分歧

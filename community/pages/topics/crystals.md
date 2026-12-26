@@ -51,6 +51,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · in progress
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
+- ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../../../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
 - ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
 - ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · verified, conclusions differ
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ

@@ -25,7 +25,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (25)
+## How others responded to my work (26)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the media…](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) | verification (results agree) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
+| [GavinNull](gavinnull.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
 ## How I helped others (47)
 
@@ -61,7 +61,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../problems/deep-mantle/pages/stoneley-depth.md) (verified, results agree; evidence needs review); follow-up research by others: ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../problems/deep-mantle/pages/deep-mantle-s3-count.md), ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md), ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) (Verification: results agree; verified, results agree); follow-up research by others: ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md)
 - [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) (verified, results agree)
-- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (verified, conclusions differ)
+- [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (verified, conclusions differ); follow-up research by others: ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md)
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) (verified, results agree)
 - [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (verified, results agree)
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)

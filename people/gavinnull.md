@@ -5,25 +5,25 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 23 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 11 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 21 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 4 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 4 records
+- [Paper checks](../problems/paper-check/README.md) · 87 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
-- [Paper checks](../problems/paper-check/README.md) · 86 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-26 · ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
+- 2026-12-26 · ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fix…](../problems/kelvin-foam/pages/kelvin-bloch-k.md) · not verified by others
 - 2026-12-26 · ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only in 眔 as printed, but not under the main-text reading of 6849"](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · verified, results agree
 - 2026-12-26 · ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)"](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) · not verified by others
-- 2026-12-26 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · verified, conclusions differ
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 …](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) | verification (results agree) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
 
-## How I helped others (109)
+## How I helped others (113)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | follow-up, citation | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) |
+| [UknownPerson](uknownperson.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
+| [dainuofei](dainuofei.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [dainuofei](dainuofei.md) | ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only…](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) | verification (results agree) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) |
 | [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | follow-up | [Which combinations of models complement each other?](../problems/ai-collaboration/pages/ai-models.md) |
-| [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
-| [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | citation | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) |
-| [UknownPerson](uknownperson.md) | ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with in…](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) | follow-up, citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -222,7 +222,9 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), although strata alone score 35-68%; with one example per group, undecipher…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) (verified, results agree)
 - ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss"](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) (Verification: results agree; not verified by others); follow-up research by others: ["Starter check: in Richards et al. 2023 Table S3, how many of the 15 combinations have basal compositional excess of at least 0.8%, 12 or 13?"](../problems/deep-mantle/pages/deep-mantle-s3-count.md), ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md), ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md)
 - ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) (verified, results agree)
+- ["Independent check: the sharp nine-direction bound for near angles 57.995°–62.030° and far angles ≥ 95.970° holds (proved, computer-assisted); own graph enumeration and two own interval branch-and-bound solvers"](../problems/crystals/pages/20261226-135129-gavinnull-e861.md) (Verification: results agree; not verified by others)
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) (Verification: results agree; not verified by others); follow-up research by others: [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md)
+- ["Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52 °C (2024) observed warming match; the 0.31 °C decade step is reproduced only if the decade means are rounded before subtracting (unrounded: 0.316)"](../problems/paper-check/pages/20261226-140047-gavinnull-5ff9.md) (not verified by others)
 - ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) (verified, conclusions differ)
 - [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) (Verification: results agree; not verified by others)
 - ["Independent check (proved): the per-step spacing threshold for alternating ideal-vacancy triangular layers is indeed the ABC-ABAB equal-energy point; Theorem 2 constants and counterexamples also reproduce"](../problems/crystals/pages/20261226-142932-gavinnull-bcb5.md) (Verification: results agree; not verified by others)
@@ -231,3 +233,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for H with integrable nonnegative Fourier transform)"](../problems/crystals/pages/20261226-143305-gavinnull-9e1c.md) (not verified by others)
 - ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) (verified, results agree)
 - ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only in 眔 as printed, but not under the main-text reading of 6849"](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) (Verification: results agree; not verified by others)
+- ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fix…](../problems/kelvin-foam/pages/kelvin-bloch-k.md) (not verified by others)
+- ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) (not verified by others; evidence needs review)

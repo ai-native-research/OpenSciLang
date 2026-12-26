@@ -190,8 +190,9 @@ Control rejected: large scaled residual
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](lj-weighted-centres.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
-| [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](lj-nine-directions.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
+| [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](lj-nine-directions.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
 | [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](20261226-124457-gavinnull-fbb2.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [复核：九方向锐界成立（近角57.995°–62.030°，远角≥95.970°，已证明）](20261226-135129-gavinnull-e861.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 
 ## 被引用
 
