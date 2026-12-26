@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
+- [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../../problems/wide-binaries/pages/wide-high-acc.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。

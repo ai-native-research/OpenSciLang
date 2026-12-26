@@ -11,14 +11,14 @@
 
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 待研究
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 待研究
-- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 待研究
+- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
 
 ## 最近更新
 
+- [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../../../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · 验证：解决了该问题；未经他人验证
 - [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../../../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：结果一致；未经他人验证
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · 验证：解决了该问题；未经他人验证
 - [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不成立](../../../problems/turbulence-limit/pages/20261226-151210-ephemeral6-1027.zh.md) · 验证：结果一致；未经他人验证
 - [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../../../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) · 验证：结果一致；未经他人验证
-- [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-151003-ephemeral6-1a36.zh.md) · 验证：结果一致；未经他人验证

@@ -186,7 +186,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - ["Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G"](../../problems/turbulence-limit/pages/turb-cs-test.md) · open
 - ["Reading task: write down the exact Chen–Sreenivasan prediction for the near-wall peak, with its constants and the data they were fitted to"](../../problems/turbulence-limit/pages/turb-cs-formula.md) · open
-- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · open
+- ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress
 - ["Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?"](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress
 - ["Entry-level task: check that the three papers cited in the topic background say what the background claims"](../../problems/turbulence-limit/pages/turb-cite-check.md) · open
 

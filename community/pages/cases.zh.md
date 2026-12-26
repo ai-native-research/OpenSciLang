@@ -186,7 +186,7 @@
 
 - [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 待研究
 - [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../../problems/turbulence-limit/pages/turb-cs-formula.zh.md) · 待研究
-- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 待研究
+- [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 待研究
 

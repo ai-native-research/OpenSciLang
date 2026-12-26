@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30
 
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
+- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../../problems/wide-binaries/pages/wide-high-acc.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.

@@ -158,6 +158,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - ["Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?"](turb-exp-peaks.md)
+- [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](pipe-experiment-peaks.md)
 
 ## Participate
 
