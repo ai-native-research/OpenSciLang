@@ -1,0 +1,8 @@
+flat_wp_check.py:297: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  wr = fsolve(g, (w0 - w0[0])[1:], xtol=1e-14)
+flat_wp_check.py:297: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  wr = fsolve(g, (w0 - w0[0])[1:], xtol=1e-14)
+S0 = np.float64(5.296950417263707)  方向数 40  幅度 0.01
+ΔS 最小 7.144e-05 最大 1.864e-04 负值个数 0  最大体积相对差 1.1e-15
