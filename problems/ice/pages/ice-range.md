@@ -28,6 +28,7 @@ Improve the comparison at any size, or add new sizes. The change may not happen 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165"](20261226-115759-gavinnull-f546.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:57 |
+| [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](ice-150-search.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:45 |
 
 ## Participate
 
