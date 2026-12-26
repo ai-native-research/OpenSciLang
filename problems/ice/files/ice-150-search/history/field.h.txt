@@ -1,0 +1,196 @@
+// dainuofei, CC BY 4.0. Include the unmodified repository implementation
+// for its input, model constants, geometric primitives and ice classifier.
+// The renamed main is never reached. Unlike main itself the C++ compiler
+// expects an explicit return from it.
+#if defined(__GNUC__)
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wreturn-type"
+#endif
+#define main stock_main
+#include "search.cpp"
+#undef main
+#if defined(__GNUC__)
+#pragma GCC diagnostic pop
+#endif
+#include <cstdint>
+#include <iomanip>
+#include <numeric>
+#include <stdexcept>
+using namespace std;
+using State = array<V,4>;
+using Vec = vector<double>;
+double sq(V x){ return dot(x,x); }
+State sites(const Mol& a) {
+    return {a.o,hydrogen(a,0),hydrogen(a,1),a.o+a.z*OM};
+}
+// Derivatives are with respect to positions, not forces.
+inline double pair4(const State& a, const State& b, State& da, State& db) {
+    V r=a[0]-b[0];
+    double u=1/sq(r), h=u*u*u, e=h*(LJA*h-LJC);
+    V w=r*(u*h*(6*LJC-12*LJA*h));
+    da[0]=da[0]+w;
+    db[0]=db[0]-w;
+    const double k=COULOMB*Q*Q;
+    for(int i=1;i<=3;i++) for(int j=1;j<=3;j++){
+        V d=a[i]-b[j];
+        double z=1/sqrt(sq(d));
+        double t=k*(i==3?-2:1)*(j==3?-2:1)*z;
+        V g=d*(t*z*z);
+        da[i]=da[i]-g;
+        db[j]=db[j]+g;
+        e+=t;
+    }
+    return e;
+}
+
+long long exact_calls=0, near_calls=0;
+const double SCALE=1.35; // a unit increment turns by SCALE radians
+double maxabs(const Vec& x){
+    double a=0;
+    for(double b:x) a=max(a,abs(b));
+    return a;
+}
+double inner(const Vec& x,const Vec& y){
+    return inner_product(x.begin(),x.end(),y.begin(),0.);
+}
+
+// With a positive cutoff only, first-order expansion of the distant site
+// energies around ref. No pair list changes during an individual line search.
+struct Field {
+    int n;
+    vector<State> p,ref,grad,far;
+    vector<pair<int,int>> pairs;
+    double offset;
+    bool exact;
+    explicit Field(int size):n(size),p(n),ref(n),grad(n),far(n){}
+    void build(const Cluster& m,double radius){
+        exact=(radius==0);
+        if(exact) return;
+        exact_calls++;
+        offset=0;
+        for(int i=0;i<n;i++) ref[i]=sites(m[i]);
+        fill(far.begin(),far.end(),State{});
+        pairs.clear();
+        for(int i=1;i<n;i++)for(int j=0;j<i;j++){
+            if(sq(m[i].o-m[j].o)<radius*radius) pairs.emplace_back(i,j);
+            else offset+=pair4(ref[i],ref[j],far[i],far[j]);
+        }
+    }
+    double value(const Cluster& m,Vec& g, double scale=SCALE) {
+        double e=0;
+        for(int i=0;i<n;i++) p[i]=sites(m[i]);
+        if(exact){
+            exact_calls++;
+            fill(grad.begin(),grad.end(),State{});
+            for(int i=1;i<n;i++)for(int j=0;j<i;j++)
+                e+=pair4(p[i],p[j],grad[i],grad[j]);
+        }else{
+            near_calls++;
+            e=offset;
+            grad=far;
+            for(int i=0;i<n;i++) for(int a=0;a<4;a++)
+                e+=dot(p[i][a]-ref[i][a],far[i][a]);
+            for(auto [i,j]:pairs) e+=pair4(p[i],p[j],grad[i],grad[j]);
+        }
+        g.resize(6*n);
+        for(int i=0;i<n;i++){
+            V t=grad[i][0],r{};
+            for(int a=1;a<=3;a++){
+                t=t+grad[i][a];
+                r=r+cross(p[i][a]-p[i][0],grad[i][a]);
+            }
+            double *q=&g[6*i];
+            q[0]=t.x; q[1]=t.y; q[2]=t.z;
+            q[3]=r.x*scale; q[4]=r.y*scale; q[5]=r.z*scale;
+        }
+        return e;
+    }
+};
+double exactFG(const Cluster& m, Vec& g){
+    Field f(int(m.size()));
+    f.build(m,0);
+    return f.value(m,g,1.);
+}
+Mol step6(const Mol& m, const double* u,double a) {
+    V w=V{u[3],u[4],u[5]}*(a*SCALE);
+    // Cayley rotation with rotation vector w to first order.
+    auto turn=[&](V v){ return v+cross(w,v+cross(w,v)*0.5)*(1/(1+sq(w)*0.25)); };
+    V z=unit(turn(m.z)), x=turn(m.x);
+    return {m.o+V{u[0],u[1],u[2]}*a,z,unit(x-z*dot(x,z))};
+}
+struct Min {
+    int n;
+    static constexpr int K=10;
+    Vec g,d,gn,s[K],y[K];
+    double rho[K],alpha[K];
+    Field f;
+    Cluster next;
+    explicit Min(int nat):n(6*nat),g(n),d(n),gn(n),f(nat),next(nat){
+        for(int k=0;k<K;k++) s[k].resize(n),y[k].resize(n);
+    }
+    // Incremental quasi-Newton steps in the lab frame. Returns the energy
+    // in the *last* field, which is approximate whenever radius > 0.
+    double solve(Cluster& m,int steps,double tol,double radius=0,int refresh=25){
+        double e=0;
+        int used=0;
+        for(int it=0;it<steps;it++){
+            if(!it || (radius>0 && it%refresh==0)){
+                f.build(m,radius);
+                e=f.value(m,g);
+            }
+            if(maxabs(g)<tol)break;
+            const int lo=max(0,used-K);
+            for(int i=0;i<n;i++)d[i]=-g[i];
+            for(int l=used-1;l>=lo;l--){
+                int k=l%K;
+                alpha[k]=rho[k]*inner(s[k],d);
+                for(int i=0;i<n;i++) d[i]-=alpha[k]*y[k][i];
+            }
+            if(used){
+                int k=(used-1)%K;
+                double h=1/(rho[k]*inner(y[k],y[k]));
+                for(double& a:d) a*=h;
+            }
+            for(int l=lo;l<used;l++){
+                int k=l%K;
+                double c=alpha[k]-rho[k]*inner(y[k],d);
+                for(int i=0;i<n;i++)d[i]+=c*s[k][i];
+            }
+            double dg=inner(g,d);
+            if(!(dg<0)){ used=0; continue; }
+            double a=min(1.,0.22/maxabs(d)),en=0;
+            bool ok=false;
+            for(int bt=0;bt<20;bt++){
+                for(int i=0;i<n/6;i++) next[i]=step6(m[i],&d[6*i],a);
+                en=f.value(next,gn);
+                if(en<=e+1e-4*a*dg+2e-10){ok=true;break;}
+                a*=0.45;
+            }
+            if(!ok){ if(!used)break; used=0; continue; }
+            double sy=0;
+            for(int i=0;i<n;i++)sy+=d[i]*a*(gn[i]-g[i]);
+            if(sy>1e-16){
+                int k=used%K;
+                for(int i=0;i<n;i++){
+                    s[k][i]=d[i]*a;
+                    y[k][i]=gn[i]-g[i];
+                }
+                rho[k]=1/sy;
+                used++;
+            }
+            e=en;g.swap(gn);m.swap(next);
+        }
+        return e;
+    }
+};
+double cpu(){return double(clock())/CLOCKS_PER_SEC;}
+void xyz(const string& path, const Cluster& m,const string& model,const string& label,double e){
+    ofstream out(path);
+    if(!out)throw runtime_error("cannot write "+path);
+    out<<3*m.size()<<"\nmodel="<<model<<" n="<<m.size()<<" "<<label<<" E="<<fixed<<setprecision(10)<<e<<" kJ/mol\n";
+    out<<fixed<<setprecision(12);
+    for(const Mol& a:m){
+        State r=sites(a);
+        for(int i=0;i<3;i++)out<<(i?"H ":"O ")<<r[i].x<<' '<<r[i].y<<' '<<r[i].z<<'\n';
+    }
+}

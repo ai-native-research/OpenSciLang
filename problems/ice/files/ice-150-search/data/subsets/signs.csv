@@ -1,0 +1,68 @@
+choice,field,threshold,signs_TVI,subsets,min_kept,witness
+free,core,10,+++,4096,0,
+free,core,10,-++,28672,1,H13i
+free,core,10,--+,268402688,1,H15i
+free,core,10,---,8321499136,1,D4i-i
+linked,core,10,+++,150,0,
+linked,core,10,-++,74,4,E1i H13i H7i H9i
+linked,core,10,--+,814,5,E1i H13i H15i H7i H9i
+linked,core,10,---,19401024,6,D4i-i E1i H13i H16i H7i H9i
+free,core,15,+++,4096,0,
+free,core,15,-++,28672,1,H13i
+free,core,15,--+,268402688,1,H15i
+free,core,15,---,8321499136,1,D4i-i
+linked,core,15,+++,150,0,
+linked,core,15,-++,74,4,E1i H13i H7i H9i
+linked,core,15,--+,814,5,E1i H13i H15i H7i H9i
+linked,core,15,---,19401024,6,D4i-i E1i H13i H16i H7i H9i
+free,core,20,+++,174049536,1,E1i
+free,core,20,++?,108288,2,H13i W1
+free,core,20,-++,310528,1,Z1
+free,core,20,-+?,4864,1,H13i
+free,core,20,--+,362248704,1,H16i
+free,core,20,---,8053063680,1,D4i-i
+free,core,20,--?,132608,1,D6i-i
+free,core,20,???,16384,0,
+linked,core,20,+++,445,1,E1i
+linked,core,20,-++,74,4,E1i H13i H7i H9i
+linked,core,20,--+,518,5,E1i H13i H15i H7i H9i
+linked,core,20,---,19401024,6,D4i-i E1i H13i H16i H7i H9i
+linked,core,20,???,1,0,
+free,core,22,+++,7964459008,1,W11
+free,core,22,++?,265289728,2,D4i-i H16i
+free,core,22,+??,132120576,2,D4i-i W2
+free,core,22,-++,62914560,2,W11 W2
+free,core,22,-+?,2097152,2,H16i W2
+free,core,22,--+,25690112,1,W6
+free,core,22,--?,1048576,1,H16i
+free,core,22,-??,2097152,1,W2
+free,core,22,???,134217728,0,
+linked,core,22,+++,18186240,8,D4i-i D5i-i E1i H13i H16i H7i H9i W11
+linked,core,22,++?,1215080,6,D4i-i E1i H13i H16i H7i H9i
+linked,core,22,--?,296,5,E1i H13i H16i H7i H9i
+linked,core,22,???,446,0,
+free,all4,10,+++,8192,0,
+free,all4,10,-++,24576,1,H13i
+free,all4,10,--+,268402688,1,H15i
+free,all4,10,---,8321499136,1,D4i-i
+linked,all4,10,+++,150,0,
+linked,all4,10,-++,74,4,E1i H13i H7i H9i
+linked,all4,10,--+,814,5,E1i H13i H15i H7i H9i
+linked,all4,10,---,19401024,6,D4i-i E1i H13i H16i H7i H9i
+free,all4,15,+++,167788544,0,
+free,all4,15,++-,1879048192,1,D4i-i
+free,all4,15,+-+,67108864,1,W2
+free,all4,15,+--,4294967296,1,D5i-i
+free,all4,15,-++,16384,1,H13i
+free,all4,15,-+-,1879048192,2,D4i-i D6i-i
+free,all4,15,--+,33521664,1,H15i
+free,all4,15,---,268435456,1,D6i-i
+linked,all4,15,+++,446,0,
+linked,all4,15,++-,2368,6,D4i-i E1i H13i H16i H7i H9i
+linked,all4,15,+--,19398656,7,D4i-i D5i-i E1i H13i H16i H7i H9i
+linked,all4,15,-++,74,4,E1i H13i H7i H9i
+linked,all4,15,--+,518,5,E1i H13i H15i H7i H9i
+free,all4,20,???,8589934592,0,
+linked,all4,20,???,19402062,0,
+free,all4,22,???,8589934592,0,
+linked,all4,22,???,19402062,0,

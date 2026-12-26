@@ -1,0 +1,4 @@
+source,tag,move,rank,reason,core,all4,out_first,in_first,out_last,in_last,missing,additional,sha256
+Y1,Tu,C-20-99-68-116-56,1,lower core10u core15u,0,0,2,2,2,2,,,dd2b02480ccb44d3380df2da6017123a9a46a7d1ddb78647d202cdd0ae535d3e
+Y2,Vu,C-20-99-68-116-56,1,lower core10u core15u all410u,0,0,2,2,2,2,,,db8fc091d3abfcfbb5aee465734e40f032798df6b4c324754999f9911bda20f4
+Y3,Iu,C-20-99-68-116-56,1,lower core10u core15u all410u all415u,0,0,2,2,2,2,,,7424d158c9d524e816040c90d616779149d3d853aa5876828fd10709dd51722e

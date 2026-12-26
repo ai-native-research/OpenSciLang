@@ -1,0 +1,313 @@
+ref,model,source,graphs,all4,ice_types,largest_component
+m1,T,b-mb-pol-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m2,T,b-mb-pol-n150,1,0,,
+m3,T,b-tip4p-2005-n150-ice,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m4,T,b-tip4p-2005-n150,1,0,,
+m5,T,b-tip4p-ice-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m6,T,b-tip4p-ice-n150,1,0,,
+m7,T,b-tip4p-n150-ice,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m8,T,b-tip4p-n150,1,0,,
+m9,T,x-tip4p-2005-n150-from-tip4p-ice,1,0,,
+m10,T,x-tip4p-2005-n150-ice-from-tip4p-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m11,T,x-tip4p-ice-n150-from-tip4p,1,0,,
+m12,T,x-tip4p-ice-n150-ice-from-tip4p,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m13,T,x-tip4p-n150-from-tip4p-ice,1,0,,
+m14,T,x-tip4p-n150-ice-from-tip4p-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m15,T,q43,1,0,,
+m16,T,q44,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m17,T,q45,1,0,,
+m18,T,q46,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m19,T,g-tip4p-2005-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m20,T,g-tip4p-2005-n150,1,0,,
+m21,T,g-tip4p-ice-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m22,T,g-tip4p-ice-n150,1,0,,
+m23,T,g-tip4p-n150-from-n175,1,0,,
+m24,T,g-tip4p-n150-from-si-hydrate,1,0,,
+m25,T,g-tip4p-n150-from-sii-hydrate,1,0,,
+m26,T,g-tip4p-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m27,T,g-tip4p-n150,1,0,,
+m28,T,Si,1,7,4:Ih 31:Ih 33:Ih 44:Ih 77:Ih 83:Ih 110:Ih 125:Ih,4 33 44 77 83 110 125
+m29,T,Su,1,0,,
+m30,T,H1i,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m31,T,H1u,1,0,,
+m32,T,H2i,1,6,4:Ih 26:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 26 44 77 83 125
+m33,T,H2u,1,0,,
+m34,T,H3i,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 129:Ih,0 10 12 13 25 42 46 54 105 129
+m35,T,H3u,1,0,,
+m36,T,H4i,1,10,4:Ih 5:Ih 6:Ih 11:Ih 15:Ih 22:Ih 24:Ih 40:Ih 116:Ih 135:Ih,4 5 6 11 15 22 24 40 116 135
+m37,T,H4u,1,0,,
+m38,T,D1i-u,1,5,4:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 44 77 83 125
+m39,T,D1i-i,1,6,4:Ih 26:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 26 44 77 83 125
+m40,T,D1u-u,1,0,,
+m41,T,H5i,1,10,4:Ih 6:Ih 15:Ih 23:Ih 32:Ih 44:Ih 77:Ih 83:Ih 87:Ih 125:Ih,4 6 15 23 32 44 77 83 87 125
+m42,T,H5u,1,0,,
+m43,T,H6i,1,7,4:Ih 31:Ih 33:Ih 44:Ih 77:Ih 83:Ih 110:Ih 125:Ih,4 33 44 77 83 110 125
+m44,T,H6u,1,0,,
+m45,T,E1i,1,19,0:Ih 1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 9:Ih 28:Ih 31:Ih 33:Ih 40:Ih 46:Ih 50:Ih 57:Ih 59:Ih 65:Ih 85:Ih 90:Ih 110:Ih 115:Ih 135:Ih,0 1 2 3 4 6 28 31 33 40 46 50 57 59 85 90 110 115 135
+m46,T,E1u,1,0,,
+m47,T,H7i,1,13,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 22:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 22 24 40 53 59 90 135
+m48,T,H7u,1,0,,
+m49,T,H8i,1,13,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 22:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 22 24 40 53 59 90 135
+m50,T,H8u,1,0,,
+m51,T,H9i,1,13,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 22:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 22 24 40 53 59 90 135
+m52,T,H9u,1,0,,
+m53,T,H10i,1,13,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 6 7 9 10 12 22 24 40 53 59 90
+m54,T,H10u,1,0,,
+m55,T,D2i-u,1,10,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 6 10 12 22 40 53 59 90
+m56,T,D2i-i,1,13,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 6 7 9 10 12 22 24 40 53 59 90
+m57,T,D2u-u,1,0,,
+m58,T,H11i,1,10,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 24:Ih 25:Ih 40:Ih 51:Ih 116:Ih 117:Ih,4 11 15 19 22 24 25 40 51 116
+m59,T,H11u,1,0,,
+m60,T,E2i,1,15,2:Ih 3:Ih 6:Ih 23:Ih 28:Ih 31:Ih 35:Ih 39:Ih 47:Ic 49:Ih 52:Ih 61:Ih 85:Ih 93:Ih 116:Ih 135:Ih,2 3 6 23 28 31 35 39 49 52 61 85 93 116 135
+m61,T,E2u,1,0,,
+m62,T,H12i,1,9,2:Ih 3:Ih 6:Ih 7:Ih 10:Ih 23:Ih 25:Ih 28:Ih 39:Ih 61:Ih 85:Ih 135:Ih,2 6 7 10 23 25 39 61 135
+m63,T,H12u,1,0,,
+m64,T,D3i-u,1,10,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 6 10 12 22 40 53 59 90
+m65,T,D3i-i,1,9,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 24 40 53 59 90
+m66,T,D3u-u,1,0,,
+m67,T,H13i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 90:Ih 100:Ic 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 49 53 59 90 110 135
+m68,T,H13u,1,0,,
+m69,T,H14i,1,13,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 6 7 9 10 12 22 24 40 53 59 90
+m70,T,H14u,1,10,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 6 10 12 22 40 53 59 90
+m71,T,H15i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 90:Ih 100:Ic 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 59 90 110 135
+m72,T,H15u,1,0,,
+m73,T,H16i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 111:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 111 135
+m74,T,H16u,1,0,,
+m75,T,H17i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 90:Ih 100:Ic 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 59 90 110 135
+m76,T,H17u,1,0,,
+m77,T,D4i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m78,T,D4u-u,1,0,,
+m79,T,D5i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m80,T,D5u-u,1,0,,
+m81,T,D6i-i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 111:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 111 115 135
+m82,T,D6u-u,1,0,,
+m83,T,D7i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m84,T,D7u-u,1,0,,
+m85,T,D8i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m86,T,D8u-u,1,0,,
+m87,V,b-mb-pol-n150-ice,1,9,4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 20 22 25 116 120
+m88,V,b-mb-pol-n150,1,0,,
+m89,V,b-tip4p-2005-n150-ice,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m90,V,b-tip4p-2005-n150,1,0,,
+m91,V,b-tip4p-ice-n150-ice,1,9,4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 20 22 25 116 120
+m92,V,b-tip4p-ice-n150,1,0,,
+m93,V,b-tip4p-n150-ice,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m94,V,b-tip4p-n150,1,0,,
+m95,V,x-tip4p-2005-n150-from-tip4p-ice,1,0,,
+m96,V,x-tip4p-2005-n150-ice-from-tip4p-ice,1,9,4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 20 22 25 116 120
+m97,V,x-tip4p-ice-n150-from-tip4p,1,0,,
+m98,V,x-tip4p-ice-n150-ice-from-tip4p,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m99,V,x-tip4p-n150-from-tip4p-ice,1,0,,
+m100,V,x-tip4p-n150-ice-from-tip4p-ice,1,9,4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 20 22 25 116 120
+m101,V,q43,1,0,,
+m102,V,q44,1,11,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 54 105 127 129
+m103,V,q45,1,0,,
+m104,V,q46,1,9,4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 20 22 25 116 120
+m105,V,g-tip4p-2005-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m106,V,g-tip4p-2005-n150,1,0,,
+m107,V,g-tip4p-ice-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m108,V,g-tip4p-ice-n150,1,0,,
+m109,V,g-tip4p-n150-from-n175,1,0,,
+m110,V,g-tip4p-n150-from-si-hydrate,1,0,,
+m111,V,g-tip4p-n150-from-sii-hydrate,1,0,,
+m112,V,g-tip4p-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m113,V,g-tip4p-n150,1,0,,
+m114,V,Si,1,7,4:Ih 31:Ih 33:Ih 44:Ih 77:Ih 83:Ih 110:Ih 125:Ih,4 33 44 77 83 110 125
+m115,V,Su,1,1,33:Ih,33
+m116,V,H1i,1,9,4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 20 22 25 116 120
+m117,V,H1u,1,0,,
+m118,V,H2i,1,6,4:Ih 26:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 26 44 77 83 125
+m119,V,H2u,1,0,,
+m120,V,H3i,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 129:Ih,0 10 12 13 25 42 46 54 105 129
+m121,V,H3u,1,0,,
+m122,V,H4i,1,10,4:Ih 5:Ih 6:Ih 11:Ih 15:Ih 22:Ih 24:Ih 40:Ih 116:Ih 135:Ih,4 5 6 11 15 22 24 40 116 135
+m123,V,H4u,1,0,,
+m124,V,D1i-u,1,5,4:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 44 77 83 125
+m125,V,D1i-i,1,6,4:Ih 26:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 26 44 77 83 125
+m126,V,D1u-u,1,0,,
+m127,V,H5i,1,10,4:Ih 6:Ih 23:Ih 32:Ih 44:Ih 77:Ih 83:Ih 87:Ih 110:Ih 125:Ih,4 6 23 32 44 77 83 87 110 125
+m128,V,H5u,1,0,,
+m129,V,H6i,1,7,4:Ih 31:Ih 33:Ih 44:Ih 77:Ih 83:Ih 110:Ih 125:Ih,4 33 44 77 83 110 125
+m130,V,H6u,1,0,,
+m131,V,E1i,1,18,0:Ih 1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 9:Ih 28:Ih 33:Ih 40:Ih 46:Ih 50:Ih 57:Ih 59:Ih 65:Ih 85:Ih 90:Ih 110:Ih 115:Ih 135:Ih,0 1 2 3 4 6 28 33 40 46 50 57 59 85 90 110 115 135
+m132,V,E1u,1,0,,
+m133,V,H7i,1,13,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 22:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 22 24 40 53 59 90 135
+m134,V,H7u,1,0,,
+m135,V,H8i,1,15,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 22:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 10 12 22 24 40 53 59 90 135
+m136,V,H8u,1,0,,
+m137,V,H9i,1,13,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 22:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 22 24 40 53 59 90 135
+m138,V,H9u,1,0,,
+m139,V,H10i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m140,V,H10u,1,0,,
+m141,V,D2i-u,1,6,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 40 53 59 90
+m142,V,D2i-i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m143,V,D2u-u,1,0,,
+m144,V,H11i,1,7,4:Ih 15:Ih 19:Ih 24:Ih 25:Ih 40:Ih 51:Ih 116:Ih 117:Ih,15 19 24 25 40 51 116
+m145,V,H11u,1,0,,
+m146,V,E2i,1,14,2:Ih 3:Ih 4:Ih 6:Ih 28:Ih 31:Ih 35:Ih 39:Ih 47:Ic 49:Ih 52:Ih 61:Ih 85:Ih 93:Ih 135:Ih,2 3 4 6 28 31 35 39 49 52 61 85 93 135
+m147,V,E2u,1,0,,
+m148,V,H12i,1,8,2:Ih 3:Ih 6:Ih 7:Ih 10:Ih 25:Ih 28:Ih 39:Ih 85:Ih 93:Ih 135:Ih,2 6 7 10 25 39 93 135
+m149,V,H12u,1,0,,
+m150,V,D3i-u,1,6,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 40 53 59 90
+m151,V,D3i-i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m152,V,D3u-u,1,0,,
+m153,V,H13i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 90:Ih 100:Ic 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 49 53 59 90 110 135
+m154,V,H13u,1,0,,
+m155,V,H14i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m156,V,H14u,1,6,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 40 53 59 90
+m157,V,H15i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 90:Ih 100:Ic 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 43 49 53 59 90 110 135
+m158,V,H15u,1,0,,
+m159,V,H16i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 111:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 111 135
+m160,V,H16u,1,0,,
+m161,V,H17i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 90:Ih 100:Ic 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 43 49 53 59 90 110 135
+m162,V,H17u,1,0,,
+m163,V,D4i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m164,V,D4u-u,1,0,,
+m165,V,D5i-i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 115 135
+m166,V,D5u-u,1,0,,
+m167,V,D6i-i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 111:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 111 115 135
+m168,V,D6u-u,1,0,,
+m169,V,D7i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m170,V,D7u-u,1,0,,
+m171,V,D8i-i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m172,V,D8u-u,1,0,,
+m173,I,b-mb-pol-n150-ice,1,10,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 116 120
+m174,I,b-mb-pol-n150,1,0,,
+m175,I,b-tip4p-2005-n150-ice,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 105 127 129
+m176,I,b-tip4p-2005-n150,1,0,,
+m177,I,b-tip4p-ice-n150-ice,1,10,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 116 120
+m178,I,b-tip4p-ice-n150,1,0,,
+m179,I,b-tip4p-n150-ice,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 105 127 129
+m180,I,b-tip4p-n150,1,0,,
+m181,I,x-tip4p-2005-n150-from-tip4p-ice,1,0,,
+m182,I,x-tip4p-2005-n150-ice-from-tip4p-ice,1,10,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 116 120
+m183,I,x-tip4p-ice-n150-from-tip4p,1,0,,
+m184,I,x-tip4p-ice-n150-ice-from-tip4p,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 105 127 129
+m185,I,x-tip4p-n150-from-tip4p-ice,1,0,,
+m186,I,x-tip4p-n150-ice-from-tip4p-ice,1,10,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 116 120
+m187,I,q43,1,0,,
+m188,I,q44,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 105:Ih 127:Ih 129:Ih,0 10 12 13 25 42 46 105 127 129
+m189,I,q45,1,0,,
+m190,I,q46,1,10,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 116 120
+m191,I,g-tip4p-2005-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m192,I,g-tip4p-2005-n150,1,0,,
+m193,I,g-tip4p-ice-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m194,I,g-tip4p-ice-n150,1,0,,
+m195,I,g-tip4p-n150-from-n175,1,0,,
+m196,I,g-tip4p-n150-from-si-hydrate,1,0,,
+m197,I,g-tip4p-n150-from-sii-hydrate,1,0,,
+m198,I,g-tip4p-n150-ice,1,8,4:Ih 11:Ih 15:Ih 19:Ih 22:Ih 25:Ih 116:Ih 120:Ih,4 11 15 19 22 25 116 120
+m199,I,g-tip4p-n150,1,0,,
+m200,I,Si,1,7,4:Ih 31:Ih 33:Ih 44:Ih 77:Ih 83:Ih 110:Ih 125:Ih,4 33 44 77 83 110 125
+m201,I,Su,1,1,33:Ih,33
+m202,I,H1i,1,10,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 116 120
+m203,I,H1u,1,0,,
+m204,I,H2i,1,8,4:Ih 23:Ih 26:Ih 32:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 23 26 32 44 77 83 125
+m205,I,H2u,1,0,,
+m206,I,H3i,1,10,0:Ih 10:Ih 12:Ih 13:Ih 25:Ih 42:Ih 46:Ih 54:Ih 105:Ih 129:Ih,0 10 12 13 25 42 46 54 105 129
+m207,I,H3u,1,0,,
+m208,I,H4i,1,10,4:Ih 5:Ih 6:Ih 11:Ih 15:Ih 22:Ih 24:Ih 40:Ih 116:Ih 135:Ih,4 5 6 11 15 22 24 40 116 135
+m209,I,H4u,1,0,,
+m210,I,D1i-u,1,5,4:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 44 77 83 125
+m211,I,D1i-i,1,8,4:Ih 23:Ih 26:Ih 32:Ih 44:Ih 77:Ih 83:Ih 125:Ih,4 23 26 32 44 77 83 125
+m212,I,D1u-u,1,0,,
+m213,I,H5i,1,10,4:Ih 6:Ih 23:Ih 32:Ih 44:Ih 77:Ih 83:Ih 87:Ih 110:Ih 125:Ih,4 6 23 32 44 77 83 87 110 125
+m214,I,H5u,1,0,,
+m215,I,H6i,1,7,4:Ih 31:Ih 33:Ih 44:Ih 77:Ih 83:Ih 110:Ih 125:Ih,4 33 44 77 83 110 125
+m216,I,H6u,1,0,,
+m217,I,E1i,1,18,0:Ih 1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 9:Ih 28:Ih 33:Ih 40:Ih 46:Ih 50:Ih 57:Ih 59:Ih 65:Ih 85:Ih 90:Ih 110:Ih 115:Ih 135:Ih,0 1 2 3 4 6 28 33 40 46 50 57 59 85 90 110 115 135
+m218,I,E1u,1,0,,
+m219,I,H7i,1,14,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 21:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 21 24 40 49 53 59 90 135
+m220,I,H7u,1,0,,
+m221,I,H8i,1,18,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 41:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 10 12 21 24 40 41 49 53 59 65 90 135
+m222,I,H8u,1,0,,
+m223,I,H9i,1,12,1:Ih 2:Ih 3:Ih 4:Ih 6:Ih 7:Ih 9:Ih 24:Ih 28:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 82:Ih 90:Ih 135:Ih,1 2 4 6 7 9 24 40 53 59 90 135
+m224,I,H9u,1,0,,
+m225,I,H10i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m226,I,H10u,1,0,,
+m227,I,D2i-u,1,6,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 40 53 59 90
+m228,I,D2i-i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m229,I,D2u-u,1,0,,
+m230,I,H11i,1,7,4:Ih 15:Ih 19:Ih 24:Ih 25:Ih 31:Ih 40:Ih 51:Ih 116:Ih 117:Ih,15 19 24 25 40 51 116
+m231,I,H11u,1,0,,
+m232,I,E2i,1,14,2:Ih 3:Ih 4:Ih 6:Ih 28:Ih 31:Ih 35:Ih 39:Ih 47:Ic 49:Ih 52:Ih 61:Ih 85:Ih 93:Ih 135:Ih,2 3 4 6 28 31 35 39 49 52 61 85 93 135
+m233,I,E2u,1,0,,
+m234,I,H12i,1,8,2:Ih 3:Ih 6:Ih 7:Ih 10:Ih 25:Ih 28:Ih 39:Ih 85:Ih 93:Ih 135:Ih,2 6 7 10 25 39 93 135
+m235,I,H12u,1,0,,
+m236,I,D3i-u,1,6,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 40 53 59 90
+m237,I,D3i-i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m238,I,D3u-u,1,0,,
+m239,I,H13i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 49 53 59 90 110 135
+m240,I,H13u,1,0,,
+m241,I,H14i,1,11,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 21:Ih 24:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 7 9 21 24 40 49 53 59 90
+m242,I,H14u,1,6,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 12:Ih 28:Ih 40:Ih 49:Ih 53:Ih 59:Ih 82:Ih 90:Ih,2 4 40 53 59 90
+m243,I,H15i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 43 49 53 59 90 110 135
+m244,I,H15u,1,0,,
+m245,I,H16i,1,14,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 135
+m246,I,H16u,1,0,,
+m247,I,H17i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 10:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 59:Ih 65:Ih 90:Ih 110:Ih 135:Ih,2 4 6 7 9 10 15 24 40 43 49 53 59 90 110 135
+m248,I,H17u,1,0,,
+m249,I,D4i-i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 115 135
+m250,I,D4u-u,1,0,,
+m251,I,D5i-i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 115 135
+m252,I,D5u-u,1,0,,
+m253,I,D6i-i,1,16,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 111:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 111 115 135
+m254,I,D6u-u,1,0,,
+m255,I,D7i-i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 115 135
+m256,I,D7u-u,1,0,,
+m257,I,D8i-i,1,15,2:Ih 4:Ih 6:Ih 7:Ih 9:Ih 15:Ih 24:Ih 40:Ih 43:Ih 46:Ih 49:Ih 53:Ih 57:Ih 90:Ih 110:Ih 115:Ih 135:Ih,2 4 6 7 9 15 24 40 43 49 53 90 110 115 135
+m258,I,D8u-u,1,0,,
+s1,T,n150-ice-A-s2,1,10,4:Ih 11:Ih 17:Ih 19:Ih 20:Ih 32:Ih 69:Ih 81:Ih 102:Ih 134:Ih,4 11 17 19 20 32 69 81 102 134
+s2,T,n150-ice-B-s2,1,4,0:Ih 1:Ih 11:Ih 57:Ih 78:Ih 82:Ih 84:Ih,0 11 57 78
+s3,T,n150-ice-C-s2,1,7,9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 28:Ih 51:Ih 84:Ih,9 12 14 16 18 51 84
+s4,T,n150-ice-D-s2,1,8,0:Ih 16:Ih 22:Ih 25:Ih 26:Ih 49:Ih 50:Ih 54:Ih 71:Ih 79:Ih,0 16 22 26 49 50 54 79
+s5,T,n150-noice-A-s2,1,0,,
+s6,T,n150-noice-B-s2,1,1,3:Ih,3
+s7,T,n150-noice-C-s2,1,0,,
+s8,T,n150-noice-D-s2,1,0,,
+s9,T,tip4p-2005-n150-ice-from-tip4p,1,18,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 19 22 25 26 27 28 34 38 59 65 89 91 111
+s10,T,tip4p-2005-n150-noice-from-tip4p,1,0,,
+s11,T,tip4p-ice-n150-ice-from-tip4p,1,18,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 19 22 25 26 27 28 34 38 59 65 89 91 111
+s12,T,tip4p-ice-n150-noice-from-tip4p,1,0,,
+s13,T,tip4p-n150-ice,1,18,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 19 22 25 26 27 28 34 38 59 65 89 91 111
+s14,T,tip4p-n150-noice,1,0,,
+s15,T,P1i,1,10,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 23:Ih 51:Ih 53:Ih 84:Ih,3 9 12 14 16 18 23 51 53 84
+s16,T,P1u,1,0,,
+s17,T,P2i,1,2,0:Ih 11:Ih 78:Ih 82:Ih,0 78
+s18,T,P2u,1,0,,
+s19,V,n150-ice-A-s2,1,9,4:Ih 11:Ih 17:Ih 19:Ih 32:Ih 69:Ih 81:Ih 102:Ih 134:Ih,4 11 17 19 32 69 81 102 134
+s20,V,n150-ice-B-s2,1,5,0:Ih 1:Ih 11:Ih 57:Ih 78:Ih 82:Ih 94:Ih,0 11 57 78 94
+s21,V,n150-ice-C-s2,1,7,9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 28:Ih 51:Ih 84:Ih,9 12 14 16 18 51 84
+s22,V,n150-ice-D-s2,1,8,0:Ih 16:Ih 22:Ih 25:Ih 26:Ih 49:Ih 50:Ih 54:Ih 71:Ih 79:Ih,0 16 22 26 49 50 54 79
+s23,V,n150-noice-A-s2,1,1,117:Ih,117
+s24,V,n150-noice-B-s2,1,1,3:Ih,3
+s25,V,n150-noice-C-s2,1,0,,
+s26,V,n150-noice-D-s2,1,0,,
+s27,V,tip4p-2005-n150-ice-from-tip4p,1,19,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 18 19 22 25 26 27 28 34 38 59 65 89 91 111
+s28,V,tip4p-2005-n150-noice-from-tip4p,1,0,,
+s29,V,tip4p-ice-n150-ice-from-tip4p,1,19,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 18 19 22 25 26 27 28 34 38 59 65 89 91 111
+s30,V,tip4p-ice-n150-noice-from-tip4p,1,0,,
+s31,V,tip4p-n150-ice,1,19,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 18 19 22 25 26 27 28 34 38 59 65 89 91 111
+s32,V,tip4p-n150-noice,1,0,,
+s33,V,P1i,1,10,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 23:Ih 51:Ih 53:Ih 84:Ih,3 9 12 14 16 18 23 51 53 84
+s34,V,P1u,1,0,,
+s35,V,P2i,1,1,11:Ih 82:Ih,11
+s36,V,P2u,1,0,,
+s37,I,n150-ice-A-s2,1,9,4:Ih 11:Ih 17:Ih 19:Ih 32:Ih 69:Ih 81:Ih 102:Ih 134:Ih,4 11 17 19 32 69 81 102 134
+s38,I,n150-ice-B-s2,1,5,0:Ih 1:Ih 11:Ih 20:Ih 57:Ih 78:Ih 82:Ih 94:Ih,0 11 57 78 94
+s39,I,n150-ice-C-s2,1,7,9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 28:Ih 51:Ih 84:Ih,9 12 14 16 18 51 84
+s40,I,n150-ice-D-s2,1,8,0:Ih 16:Ih 22:Ih 25:Ih 26:Ih 49:Ih 50:Ih 54:Ih 71:Ih 79:Ih,0 16 22 26 49 50 54 79
+s41,I,n150-noice-A-s2,1,1,117:Ih,117
+s42,I,n150-noice-B-s2,1,1,3:Ih,3
+s43,I,n150-noice-C-s2,1,0,,
+s44,I,n150-noice-D-s2,1,0,,
+s45,I,tip4p-2005-n150-ice-from-tip4p,1,19,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 18 19 22 25 26 27 28 34 38 59 65 89 91 111
+s46,I,tip4p-2005-n150-noice-from-tip4p,1,0,,
+s47,I,tip4p-ice-n150-ice-from-tip4p,1,19,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 18 19 22 25 26 27 28 34 38 59 65 89 91 111
+s48,I,tip4p-ice-n150-noice-from-tip4p,1,0,,
+s49,I,tip4p-n150-ice,1,19,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 26:Ih 27:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 1 2 4 6 18 19 22 25 26 27 28 34 38 59 65 89 91 111
+s50,I,tip4p-n150-noice,1,0,,
+s51,I,P1i,1,10,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 23:Ih 51:Ih 53:Ih 84:Ih,3 9 12 14 16 18 23 51 53 84
+s52,I,P1u,1,0,,
+s53,I,P2i,1,1,11:Ih 82:Ih,11
+s54,I,P2u,1,0,,

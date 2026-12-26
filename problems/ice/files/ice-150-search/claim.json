@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "statement": "150 分子、默认近邻与团大小下限 10。固定非 E1i 的 110 份，E1i 的 33 份按输入编号任选。对 T、V、I 各有 21、18、5 份达标候选构成决定符号的集合。保留其中至少一份时有冰减无冰严格为负，全不保留时严格为正。三组的最坏区间端点分别满足同一个双侧严格分离判据。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/files/ice-150-search/data/subsets/separation.csv",
+    "version": "ice-150-search，143 份更新样本。separation.csv 的 SHA-256 为 8cffbb50b8ab814d2b1c4e508597a2ec1cb5a3498d379074a049cae868594df9",
+    "locator": "本记录「从同一条裁切路径保留哪些结果会换号」及 separation.csv 第 2–4 行的 hit_hi、u_lo、u_hi、rest_lo 四列。各集合见同目录 membership.csv，按 source 跨势对应。"
+  },
+  "assumptions": [
+    "逐个模型计算。各候选能量与类别固定。采用原表中各局部极小值的包围区间，端点不另舍入。所有数值均以每摩尔团簇的 kJ/mol 为单位。",
+    "指定集合只含可选的达标候选，非空。固定部分中达标和未达标两类都非空。可选输入的保留不改变其他输入的坐标、区间或类别。",
+    "T、V、I 为真实数据。其余是合成端点的正反对照、等号边界或无效区间。"
+  ],
+  "falsifier": "在任一势下找到保留了本势指定集合中的候选而差值非负的子集，或未保留其中任何候选而差值非正的子集。若原表任何一行的实际包围端点违背严格分离，端点判据也失败。",
+  "limitations": [
+    "重跑仅判定给定四端点能否保证两侧严格分离。返回假也可能来自区间太宽。",
+    "方法不读取坐标，不验证局部极小值、归属关系或集合大小。另见 subsets.py 和 check_subsets.py。不能外推到未搜索结构或将子集数当作概率。"
+  ],
+  "method": {
+    "name": "固定对照与可选候选之间的双侧能量分离",
+    "description": "第一项检查任一命中者都低于所有未达标者。第二项检查其余达标者都高于某个固定未达标者。两条均要求闭区间严格分离。",
+    "variables": {
+      "hit_hi": {
+        "type": "rational",
+        "unit": "kJ/mol",
+        "description": "指定集合中，各达标候选能量上端的最大值"
+      },
+      "u_lo": {
+        "type": "rational",
+        "unit": "kJ/mol",
+        "description": "全部未达标候选能量下端的最小值"
+      },
+      "u_hi": {
+        "type": "rational",
+        "unit": "kJ/mol",
+        "description": "固定保留的未达标候选能量上端的最小值"
+      },
+      "rest_lo": {
+        "type": "rational",
+        "unit": "kJ/mol",
+        "description": "指定集合外，各达标候选能量下端的最小值"
+      }
+    },
+    "domain": "u_lo <= u_hi",
+    "expression": "hit_hi < u_lo and u_hi < rest_lo",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "T",
+      "kind": "example",
+      "inputs": {
+        "hit_hi": "-7439.201726188741",
+        "u_lo": "-7437.685132537903",
+        "u_hi": "-7437.685132462097",
+        "rest_lo": "-7436.881217930461"
+      },
+      "expected": true
+    },
+    {
+      "name": "V",
+      "kind": "example",
+      "inputs": {
+        "hit_hi": "-8216.143914190043",
+        "u_lo": "-8215.627433330998",
+        "u_hi": "-8215.627433269002",
+        "rest_lo": "-8215.368080832119"
+      },
+      "expected": true
+    },
+    {
+      "name": "I",
+      "kind": "example",
+      "inputs": {
+        "hit_hi": "-8984.407031762178",
+        "u_lo": "-8984.370328217036",
+        "u_hi": "-8984.370328182964",
+        "rest_lo": "-8984.251340841099"
+      },
+      "expected": true
+    },
+    {
+      "name": "apart",
+      "kind": "positive",
+      "inputs": {
+        "hit_hi": "-5",
+        "u_lo": "-3",
+        "u_hi": "-2",
+        "rest_lo": "1"
+      },
+      "expected": true
+    },
+    {
+      "name": "hit-in-rival",
+      "kind": "negative",
+      "inputs": {
+        "hit_hi": "-2.5",
+        "u_lo": "-3",
+        "u_hi": "-2",
+        "rest_lo": "1"
+      },
+      "expected": false
+    },
+    {
+      "name": "other-in-rival",
+      "kind": "negative",
+      "inputs": {
+        "hit_hi": "-5",
+        "u_lo": "-3",
+        "u_hi": "-2",
+        "rest_lo": "-2.5"
+      },
+      "expected": false
+    },
+    {
+      "name": "left-touches",
+      "kind": "boundary",
+      "inputs": {
+        "hit_hi": "-3",
+        "u_lo": "-3",
+        "u_hi": "-2",
+        "rest_lo": "1"
+      },
+      "expected": false
+    },
+    {
+      "name": "right-touches",
+      "kind": "boundary",
+      "inputs": {
+        "hit_hi": "-5",
+        "u_lo": "-3",
+        "u_hi": "-2",
+        "rest_lo": "-2"
+      },
+      "expected": false
+    },
+    {
+      "name": "point",
+      "kind": "boundary",
+      "inputs": {
+        "hit_hi": "-5",
+        "u_lo": "-3",
+        "u_hi": "-3",
+        "rest_lo": "1"
+      },
+      "expected": true
+    },
+    {
+      "name": "all-equal",
+      "kind": "boundary",
+      "inputs": {
+        "hit_hi": "0",
+        "u_lo": "0",
+        "u_hi": "0",
+        "rest_lo": "0"
+      },
+      "expected": false
+    },
+    {
+      "name": "reversed",
+      "kind": "invalid",
+      "inputs": {
+        "hit_hi": "-5",
+        "u_lo": "-2",
+        "u_hi": "-3",
+        "rest_lo": "1"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "upper-for-lower",
+      "expression": "hit_hi < u_hi and u_hi < rest_lo"
+    },
+    {
+      "name": "lower-for-upper",
+      "expression": "hit_hi < u_lo and u_lo < rest_lo"
+    },
+    {
+      "name": "miss-rest",
+      "expression": "hit_hi < u_lo"
+    },
+    {
+      "name": "miss-hit",
+      "expression": "u_hi < rest_lo"
+    },
+    {
+      "name": "compare-ice-only",
+      "expression": "hit_hi < rest_lo"
+    }
+  ]
+}
