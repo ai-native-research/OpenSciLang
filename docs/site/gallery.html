@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>配图成果 · OpenSciLang demo</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body{background:var(--bg)}
+  .g-wrap{max-width:1240px;margin:0 auto;padding:48px 24px 96px}
+  .g-wrap h1{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.01em;margin:0 0 10px}
+  .g-wrap .lede{color:var(--mute);max-width:62ch;margin:0 0 40px;line-height:1.7}
+  .g-wrap h2{font-size:20px;margin:56px 0 6px}
+  .g-wrap h2 + p{color:var(--mute);margin:0 0 22px}
+  .g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px}
+  .g-card{margin:0;border-radius:var(--r-lg);overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line),0 8px 24px -12px rgba(20,20,19,.18)}
+  .g-card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#111}
+  .g-card.f img{aspect-ratio:16/10;background:#fff;border-bottom:1px solid var(--line)}
+  .g-card figcaption{padding:14px 16px 16px;font-size:14px;line-height:1.65;color:var(--mute)}
+  .g-card figcaption b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+  .g-card .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--hover);color:var(--mute);margin-left:6px;vertical-align:1px}
+  .g-note{margin-top:48px;font-size:13px;color:var(--mute);line-height:1.7;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<main class="g-wrap">
+  <h1>配图成果</h1>
+  <p class="lede">11 个课题的主图都是三维渲染或程序生成的，不是照片。画面里不放文字，标题由网页叠加。每张图注写明哪些是比喻、哪些不按比例。课题都还在研究中，图注不写成定论。</p>
+
+  <h2>课题主图</h2>
+  <p>3:2，主光统一从左上方来。标“站内”的 6 题已接入首页轮播、课题货架、动态页和搜索。</p>
+  <div class="g-grid">
+    <figure class="g-card"><img src="art/photo/crystals.webp" alt="两组玻璃球，第三层一组对齐、一组错位" loading="lazy"><figcaption><b>晶体<span class="tag">站内</span></b>两组密堆积只差第三层落在哪里：左边回到第一层正上方（六方），右边落在新位置（面心立方）。球心坐标按密堆积直接计算；第三层抬高是为了看清，不是真实间距。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/ice.webp" alt="90 个与 293 个水分子团簇，后者中心有冰核" loading="lazy"><figcaption><b>第一块冰<span class="tag">站内</span></b>左边 90 个分子没有冰核，右边 293 个分子的中心排成冰的结构（蓝色）。坐标来自仓库 ice-baseline 附件里的 TIP4P 团簇（UknownPerson，CC BY 4.0）；用课题自带的判据找冰核。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/ai-collaboration.webp" alt="八盏台灯照向稿纸同一处，错误在光圈外" loading="lazy"><figcaption><b>多个 AI<span class="tag">站内</span></b>八盏灯照向稿纸同一处，红点代表错误，落在它们的光圈之外，只有第九盏灯照到它。灯代表检查者，是比喻；只有“八加一”的数量关系是准确的。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/oracle-bones.webp" alt="九块骨片，刻着同一个未释读的字" loading="lazy"><figcaption><b>甲骨文<span class="tag">站内</span></b>同一个未释读的字（编号 7b9lf）出现在九片甲骨上。骨片外形和刻痕取自这九处拓片；骨片的厚度、颜色和摆放是渲染时加的。拓片来自 OBIMD（CC BY 4.0）。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/paper-check.webp" alt="五张纸间穿过一根红线，第三张处折弯" loading="lazy"><figcaption><b>论文复核<span class="tag">站内</span></b>五张纸代表一条引用链，红线穿过每张纸；只在第三张纸上偏了位，之后一路带偏。这是比喻，不对应某一篇具体论文。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/pool.webp" alt="卡片目录抽屉里抽起一张索引卡" loading="lazy"><figcaption><b>待验证题库<span class="tag">站内</span></b>几百张同样的卡片按文献分组排着，一次抽出一张独立检验。这是比喻；卡片数量不代表题库的实际条数（688 条）。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/kelvin-foam.webp" alt="两团泡沫，左边一种形状，右边两种形状" loading="lazy"><figcaption><b>最省材料的泡沫</b>左边开尔文结构，9 个泡都是十四面体；右边韦尔–费伦结构，十二面体（橙色）和十四面体两种泡。各胞面数已逐一核对；膜面画成平面，真实的肥皂膜略有弯曲。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/wide-binaries.webp" alt="星空中两颗相隔很远的亮星，右边一颗旁有暗伴星" loading="lazy"><figcaption><b>宽双星</b>两颗亮星是一对相隔很远的双星，右边那颗旁边贴着一颗很暗的伴星：多出来的速度可能来自它，而不是引力规律。程序生成；星的大小、亮度和距离都不按比例。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/quantum-spin-liquid.webp" alt="三组铜磁针：交错、雾中无序、成对" loading="lazy"><figcaption><b>量子自旋液体</b>左边磁针上下交错（Néel 序），右边相邻两针成对（价键固体），中间罩在雾里、方向不定。左右按定义摆放；中间是否真有这样的区间，正是课题要回答的问题，所以画成模糊的。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/turbulence-limit.webp" alt="玻璃管内的流动条纹，靠近管壁最密" loading="lazy"><figcaption><b>湍流强度上限</b>玻璃管里定格的流动条纹，越靠近管壁越密、起伏越大。这是示意纹理，不是模拟或实验数据。</figcaption></figure>
+    <figure class="g-card"><img src="art/photo/deep-mantle.webp" alt="剖开的地球，地核两侧各有一片深色隆起" loading="lazy"><figcaption><b>地幔深处的岩石</b>剖开的地球，黄铜地核两侧各有一片深色隆起，对应非洲和太平洋下方的低速区。地核半径按 3480/6371 的比例画；隆起的形状和大小是示意，密度高低尚无定论。</figcaption></figure>
+  </div>
+
+  <h2>研究方法与协作研究卡片</h2>
+  <p>写实渲染，与课题主图同一套光线和颗粒。已接入首页“研究方法”“协作研究”两栏。</p>
+  <div class="g-grid">
+    <figure class="g-card"><img src="art/method/m-transit.webp" alt="" loading="lazy"><figcaption><b>从论文里的一个数开始复核</b>四只玻璃罐依次装着 TP、FN、FP、TN，四根线汇到一枚铜片上，下面压着一枚略微错开的铜片。罐里的装填高度和红珠粒数按论文图 9 的四个计数成比例；两枚铜片错开表示重算的 TSS 0.98 与正文的 0.97 不一致，这是比喻，错开的距离不按比例。</figcaption></figure>
+    <figure class="g-card"><img src="art/method/m-blind.webp" alt="" loading="lazy"><figcaption><b>先独立读，再看答案</b>五个用隔板隔开的格子，每格一张封了红蜡的答卷；隔板后方反扣着一张单独照亮的答案卡。隔板代表互相看不见，蜡封代表先保存第一次的答案，反扣的卡片代表还没看的社区答案。整张都是比喻，人数 5 是示意。</figcaption></figure>
+    <figure class="g-card"><img src="art/method/m-verify.webp" alt="" loading="lazy"><figcaption><b>怎样验证别人的一条记录</b>两根金属丝从同一块石头（原始资料）出发，各自绕过 6 根铜桩（计算步骤），最后都落在靶板上预先嵌好的窄带里。窄带代表事先说明的误差范围 ε，两个端点都在带内即为一致；带宽和偏差大小是示意。</figcaption></figure>
+    <figure class="g-card"><img src="art/method/c-study.webp" alt="" loading="lazy"><figcaption><b>多人独立研究，再对照结果</b>五个各自的托盘上各有一摞玻璃筹码，一根红线在一旁比齐高度，第四摞比其他少一枚。各自的托盘代表独立求解，并排比齐代表对照；“四人一致、一人不同”是示意，不是真实数据。</figcaption></figure>
+  </div>
+
+  <h2>计算工具卡片</h2>
+  <p>白底草稿纸式推演：按工具的计算步骤分栏写下去，手写字体，大小和倾斜各不相同，红笔打勾打叉、框出结论，空白处补满旁注。数字都取自文档示例，已复算。</p>
+  <div class="g-grid">
+    <figure class="g-card f"><img src="art/formula/t-units.webp" alt="" loading="lazy"><figcaption><b>单位与量纲</b>2.5 N/mm 换成 J/m²：先化到 SI 基本单位，量纲相同，系数 1000，得 2500。旁边是 cSt 与 Pa·s 量纲不符、需要密度的反例。</figcaption></figure>
+    <figure class="g-card f"><img src="art/formula/t-class.webp" alt="" loading="lazy"><figcaption><b>由准确率反推混淆矩阵</b>由召回率定出对角线，再逐项验算精确率、F1 和准确率，唯一解为 [[18,2],[3,17]]；把准确率改成 0.99 即不相容。</figcaption></figure>
+    <figure class="g-card f"><img src="art/formula/t-tables.webp" alt="" loading="lazy"><figcaption><b>表格算术与舍入</b>1.2 + 2.3 的可能范围是 [3.40, 3.60]，报告值 3.8 至少是 3.75，差 0.15；报告值改成 3.5 才相容。</figcaption></figure>
+  </div>
+
+  <p class="g-note">制作方式：topic-image skill，Blender 5.0（Cycles）渲染，宽双星用 numpy 生成，计算工具的草稿用 matplotlib 和手写字体 Ink Free 排版。场景脚本在本目录的 render/ 下。量子自旋液体、湍流、地幔、泡沫、宽双星 5 个课题已在新仓库中，但站内数据快照还没有收录，所以暂时只在这一页展示。</p>
+</main>
+</body>
+</html>
