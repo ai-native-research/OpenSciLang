@@ -1,0 +1,12 @@
+mb-pol-n90.xyz n 90 bonds 164 DDAA 58 core 0 classes {'DAA': 16, 'DDA': 16, 'DDAA': 58}
+mb-pol-n90-ice.xyz n 90 bonds 162 DDAA 55 core 10 classes {'DA': 1, 'DAA': 17, 'DDA': 17, 'DDAA': 55}
+mb-pol-n123.xyz n 123 bonds 223 DDAA 74 core 1 classes {'AA': 1, 'DA': 3, 'DAA': 18, 'DD': 1, 'DDA': 22, 'DDAA': 74, 'DDAAA': 4}
+mb-pol-n123-ice.xyz n 123 bonds 225 DDAA 76 core 12 classes {'DA': 5, 'DAA': 16, 'DDA': 21, 'DDAA': 76, 'DDAAA': 5}
+mb-pol-n150.xyz n 150 bonds 278 DDAA 103 core 1 classes {'DA': 3, 'DAA': 19, 'DDA': 22, 'DDAA': 103, 'DDAAA': 3}
+mb-pol-n150-ice.xyz n 150 bonds 277 DDAA 99 core 15 classes {'DA': 3, 'DAA': 20, 'DDA': 24, 'DDAA': 99, 'DDAAA': 4}
+mb-pol-n175.xyz n 175 bonds 323 DDAA 120 core 0 classes {'AA': 1, 'DA': 4, 'DAA': 21, 'DDA': 26, 'DDAA': 120, 'DDAAA': 3}
+mb-pol-n175-ice.xyz n 175 bonds 328 DDAA 127 core 21 classes {'A': 1, 'DAA': 20, 'DDA': 24, 'DDAA': 127, 'DDAAA': 3}
+mb-pol-n200.xyz n 200 bonds 373 DDAA 144 core 1 classes {'D': 1, 'DA': 2, 'DAA': 24, 'DDA': 26, 'DDAA': 144, 'DDAAA': 3}
+mb-pol-n200-ice.xyz n 200 bonds 371 DDAA 134 core 32 classes {'DA': 4, 'DAA': 25, 'DDA': 31, 'DDAA': 134, 'DDAAA': 6}
+mb-pol-n293.xyz n 293 bonds 548 DDAA 202 core 0 classes {'AA': 1, 'DA': 4, 'DAA': 32, 'DDA': 44, 'DDAA': 202, 'DDAAA': 10}
+mb-pol-n293-ice.xyz n 293 bonds 545 DDAA 210 core 84 classes {'D': 1, 'DA': 5, 'DAA': 35, 'DDA': 38, 'DDAA': 210, 'DDAAA': 4}

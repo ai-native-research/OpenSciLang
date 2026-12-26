@@ -1,0 +1,12 @@
+xyz/mb-pol-n90.xyz: mb-pol  n = 90  E = -4412.2385 kJ/mol  per molecule -49.0249  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.0473
+xyz/mb-pol-n90-ice.xyz: mb-pol  n = 90  E = -4360.5698 kJ/mol  per molecule -48.4508  Ih 10  Ic 0  largest group 10  ice core: yes  largest force 0.0453
+xyz/mb-pol-n123.xyz: mb-pol  n = 123  E = -6042.2110 kJ/mol  per molecule -49.1237  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0439
+xyz/mb-pol-n123-ice.xyz: mb-pol  n = 123  E = -6013.8541 kJ/mol  per molecule -48.8931  Ih 11  Ic 2  largest group 12  ice core: yes  largest force 0.0446
+xyz/mb-pol-n150.xyz: mb-pol  n = 150  E = -7413.8835 kJ/mol  per molecule -49.4259  Ih 2  Ic 0  largest group 1  ice core: no  largest force 0.0404
+xyz/mb-pol-n150-ice.xyz: mb-pol  n = 150  E = -7417.4355 kJ/mol  per molecule -49.4496  Ih 14  Ic 2  largest group 15  ice core: yes  largest force 0.0443
+xyz/mb-pol-n175.xyz: mb-pol  n = 175  E = -8715.2828 kJ/mol  per molecule -49.8016  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.0383
+xyz/mb-pol-n175-ice.xyz: mb-pol  n = 175  E = -8760.9778 kJ/mol  per molecule -50.0627  Ih 23  Ic 0  largest group 21  ice core: yes  largest force 0.0476
+xyz/mb-pol-n200.xyz: mb-pol  n = 200  E = -9960.7911 kJ/mol  per molecule -49.8040  Ih 1  Ic 0  largest group 1  ice core: no  largest force 0.0461
+xyz/mb-pol-n200-ice.xyz: mb-pol  n = 200  E = -10055.8991 kJ/mol  per molecule -50.2795  Ih 34  Ic 0  largest group 32  ice core: yes  largest force 0.0452
+xyz/mb-pol-n293.xyz: mb-pol  n = 293  E = -14663.9285 kJ/mol  per molecule -50.0475  Ih 0  Ic 0  largest group 0  ice core: no  largest force 0.048
+xyz/mb-pol-n293-ice.xyz: mb-pol  n = 293  E = -15038.2016 kJ/mol  per molecule -51.3249  Ih 84  Ic 0  largest group 84  ice core: yes  largest force 0.0449
