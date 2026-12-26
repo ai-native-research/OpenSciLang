@@ -19,8 +19,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Flat equal-volume optima of 12 more TCP topologies (μ, δ, K7Cs6, Phys25, E11, N53, …): none beats flat σ, and the flat ranking matches the curved catalog ranking (numer…](../../../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.md) · not verified by others
 - ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equal-volume power diagram stretched along c (numerical)"](../../../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) · not verified by others
 - [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../../../problems/kelvin-foam/pages/kelvin-contact-bound.md) · not verified by others
 - ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](../../../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) · Verification: results agree; not verified by others
 - ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](../../../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.md) · Verification: results agree; not verified by others
-- ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up"](../../../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) · Verification: results agree; not verified by others
