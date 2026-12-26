@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **617 条相关记录**，其中本课题 33 条，另有 584 条来自待验证题库。
+共 **618 条相关记录**，其中本课题 34 条，另有 584 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：0"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：0"]
-  e4["论文复核<br/>后续记录：33"]
+  e4["论文复核<br/>后续记录：34"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：0"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：0"]
@@ -178,11 +178,13 @@ graph LR
 | [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](pages/jmse-sst-2100-horizon.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:59 |
 | [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](pages/20261226-181322-ephemeral6-9821.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
 | [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](pages/20261226-182520-ephemeral6-fa0d.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
+| [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](pages/20261226-184028-ephemeral6-7db6.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](pages/20261226-184028-ephemeral6-7db6.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:40 |
 | [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](pages/20261226-182520-ephemeral6-fa0d.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:25 |
 | [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](pages/20261226-181322-ephemeral6-9821.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
 | [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](pages/jmse-sst-2100-horizon.zh.md) | 未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:59 |
@@ -202,7 +204,6 @@ graph LR
 | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](pages/20261226-102005-gavinnull-44cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](pages/20261226-100741-gavinnull-604a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
-| [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 
 ## 参与
 

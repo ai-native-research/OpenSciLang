@@ -15,6 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
+| 2025 | [Determination of Magnetic Anisotropy Tensors in Actinide Complexes Using Torque Magnetometry: A U(IV) Case Study](https://doi.org/10.1021/jacs.5c16992)  | `magnetic-d84a3d99d24b` | [1](../../../paper-check/pages/20261226-184028-ephemeral6-7db6.md) |
 | 2020 | [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430)  | `magnetic-48f593b44581` | [1](../../../pool/pages/legacy-b0867ae5aee7.md) |
 | 2018 | [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302)  | `magnetic-6b1ee5c456cc` | [1](../../../pool/pages/legacy-9a403026a657.md) |
 | 2017 | [Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy](https://doi.org/10.1063/1.4978582)  | `magnetic-24446d1451ee` | [1](../../../paper-check/pages/smr-cofe2o4-eq2-factor.md) |
@@ -60,7 +61,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Altermagnetism in epitaxial NiCo2O4 thin films via higher-order magnetic anisotropy](https://doi.org/10.1088/1361-6463/addfe2)  | `magnetic-fabad4d06028` | — |
 | 2025 | [Charge-mediated electric control of the perpendicular magnetic anisotropy in Fe–Ga/PMN-PT composite multiferroic](https://doi.org/10.1063/5.0243392)  | `magnetic-b885f9349ee3` | — |
 | 2025 | [Destabilization of local magnetic anisotropy in heavy-fermion compounds](https://doi.org/10.1103/7zsl-4497)  | `magnetic-70c77de6e2a2` | — |
-| 2025 | [Determination of Magnetic Anisotropy Tensors in Actinide Complexes Using Torque Magnetometry: A U(IV) Case Study](https://doi.org/10.1021/jacs.5c16992)  | `magnetic-d84a3d99d24b` | — |
 | 2025 | [Engineering magnetic anisotropy in ZnO via ZrC incorporation: A route toward EMI shielding materials](https://doi.org/10.1063/5.0291521)  | `magnetic-64fa7e2ee265` | — |
 | 2025 | [Enhanced Magnetic Anisotropy in Strained V-Doped Janus WSSe Nanosheets: A First-Principles Study on Asymmetric d-p-d Hybridization with Implications for Spintronic Applications](https://doi.org/10.1021/acsanm.5c01582)  | `magnetic-7731bfbd15b9` | — |
 | 2025 | [Field-Induced Slow Magnetic Relaxation in Pentacoordinate Co(II) Complexes: Tuning Magnetic Anisotropy Through Halide Substitution](https://doi.org/10.3390/molecules30112295)  | `magnetic-4e5ae480e955` | — |

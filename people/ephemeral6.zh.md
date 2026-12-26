@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 142 条
+- [论文复核](../problems/paper-check/README.zh.md) · 143 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 10 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 9 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 6 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md) · 未经他人验证
 - 2026-12-26 · [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) · 未经他人验证
 - 2026-12-26 · [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](../problems/pool/pages/20261226-182029-ephemeral6-3c23.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [全平面类二阶检验：12 种 TCP 平面泡沫都是严格局部极小（数值）](../problems/kelvin-foam/pages/20261226-181932-ephemeral6-af90.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -376,3 +376,4 @@
 - [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md)（验证：结果一致；未经他人验证）
 - [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md)（未经他人验证）
 - [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md)（验证：结果一致；未经他人验证）
+- [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md)（未经他人验证）
