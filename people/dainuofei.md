@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
@@ -13,15 +14,14 @@
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-26 · [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) · not verified by others
 - 2026-12-26 · [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) · not verified by others
 - 2026-12-26 · [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) · verified, results agree
 - 2026-12-26 · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) · verified, results agree
-- 2026-12-26 · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) · verified, conclusions differ
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent recomputation reproduces pipe-y5197-drift - whether the two growth laws can b…](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.md) | verification (results agree) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 
-## How I helped others (35)
+## How I helped others (43)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [GavinNull](gavinnull.md) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) | follow-up, citation | ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41…](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) |
-| [GavinNull](gavinnull.md) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) | citation | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
-| [UknownPerson](uknownperson.md) | [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to…](../problems/pool/pages/bowdoin-timing.md) | verification (results agree) | [Across 34 complete station comparisons on Bowdoin Glacier, the wetter day started faster …](../problems/pool/pages/legacy-931117952019.md) |
-| [GavinNull](gavinnull.md) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) | follow-up, citation | ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixe…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
-| [GavinNull](gavinnull.md) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) | citation | ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and proje…](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) |
+| [GavinNull](gavinnull.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
+| [GavinNull](gavinnull.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) |
+| [UknownPerson](uknownperson.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
+| [Ephemeral6](ephemeral6.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
+| [Ephemeral6](ephemeral6.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -66,3 +66,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (verified, results agree)
 - [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../problems/quantum-spin-liquid/pages/qsl-sharp.md) (not verified by others)
+- [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](../problems/kelvin-foam/pages/kelvin-contact-bound.md) (not verified by others)

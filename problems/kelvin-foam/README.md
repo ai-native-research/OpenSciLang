@@ -62,21 +62,23 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 4"]
+  e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 5"]
   e1["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ,…<br/>Follow-up records: 1"]
-  e2["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 2"]
+  e2["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 3"]
   e3["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 4"]
   e4["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 2"]
-  e5["What kind of foam uses the least material?<br/>Follow-up records: 16"]
-  e6["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 2"]
-  e7["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 5"]
+  e5["What kind of foam uses the least material?<br/>Follow-up records: 17"]
+  e6["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 1"]
+  e7["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 2"]
+  e8["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 5"]
   e5 --> e0
   e4 --> e1
   e0 --> e2
   e5 --> e3
-  e7 --> e4
-  e3 --> e6
-  e5 --> e7
+  e8 --> e4
+  e2 --> e6
+  e3 --> e7
+  e5 --> e8
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -84,6 +86,10 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
+- [Verified: for periodic equal-volume convex foams with every cell S_i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound re-derived and re-certified independently](pages/20261226-150822-ephemeral6-e57b.md) (citing records: 1)
+- ["Independent recomputation: the flat equal-volume Weaire–Phelan value S = 5.296950417… holds; C15, sigma and Z data also check out"](pages/20261226-151253-ephemeral6-a2d5.md) (citing records: 1)
+- ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up"](pages/20261226-151307-ephemeral6-a731.md) (citing records: 1)
+- ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](pages/20261226-153004-ephemeral6-4399.md) (citing records: 1)
 - ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](pages/kelvin-curved-tcp.md) (citing records: 1)
 
 ## Follow-up research
@@ -94,10 +100,15 @@ The following results are cited by other records but have not been verified by o
 | [Can sixteen cells save area by a deformation forbidden with eight?](pages/kelvin-double.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [How small can the mean surface area of equal-volume cells be?](pages/kelvin-bound.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
+## Cited by
+
+- [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](pages/kelvin-contact-bound.md)
+
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](pages/kelvin-contact-bound.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:53 |
 | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296950417263704482…, and the exact closed form holds"](pages/20261226-153004-ephemeral6-4399.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:30 |
 | ["Independent second-variation check on explicit 16- and 64-bubble supercells (m ＜= 4): no area-saving direction, values match the Bloch-sector results"](pages/20261226-151308-ephemeral6-c142.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |
 | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for periodic equal-volume convex foams with at most 271 cells per period holds up"](pages/20261226-151307-ephemeral6-a731.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:13 |

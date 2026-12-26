@@ -19,8 +19,8 @@
 
 ## 最近更新
 
+- [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../../../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md) · 未经他人验证
 - [复核：平面等体积韦尔–费伦泡沫 S = 5.2969504172637…，精确式成立](../../../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.zh.md) · 验证：结果一致；未经他人验证
 - [显式超胞独立复算（m ≤ 4）：十六泡与六十四泡周期均无省膜方向，数值与原记录一致](../../../problems/kelvin-foam/pages/20261226-151308-ephemeral6-c142.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S ≥ 5.0393，证明成立](../../../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.zh.md) · 验证：结果一致；未经他人验证
 - [独立复算确认平面等体积韦尔–费伦 S = 5.29695…，C15、σ、Z 也一致](../../../problems/kelvin-foam/pages/20261226-151253-ephemeral6-a2d5.zh.md) · 验证：结果一致；未经他人验证
-- [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 未经他人验证

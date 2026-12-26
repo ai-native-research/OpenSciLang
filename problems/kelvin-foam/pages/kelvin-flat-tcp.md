@@ -97,6 +97,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](kelvin-dihedral-bound.md)
+- [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without periodicity or cellwise bounds](kelvin-contact-bound.md)
 
 ## Participate
 
