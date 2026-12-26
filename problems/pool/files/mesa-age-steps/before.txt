@@ -1,0 +1,125 @@
+IOP bytes 1289007 SHA256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+Track | n | physical lines | age down | flat | repeated keys | mass up
+1.0 547 23-569 0 0 0 0
+1.5 797 570-1366 1 0 1 1
+  backwards 625->626 dt=-219134000 yr
+2.0 1508 1367-2874 0 0 0 0
+2.5 1554 2875-4428 0 0 0 0
+3.0 1909 4429-6337 0 0 0 0
+5.0 2481 6338-8818 0 0 0 0
+7.0 2575 8819-11393 0 0 0 0
+10.0 2702 11394-14095 0 0 0 0
+15.0 2426 14096-16521 0 5 5 0
+20.0 3011 16522-19532 0 0 0 0
+total rows 19510 within-track pairs 19500
+Age collisions. Track, yr, (file, data, track) rows, first - second in logL, logg, logT, M, beta
+1.5 2328205000 [(625, 603, 56), (630, 608, 61)] -0.008079 +0.000934 -0.001797 +0.000146 +0.002864
+15.0 10953440 [(16100, 16078, 2005), (16101, 16079, 2006)] -0.003932 +0.005164 +0.000307 +0.000015 +0.000230
+15.0 10953510 [(16108, 16086, 2013), (16109, 16087, 2014)] -0.003847 +0.005253 +0.000352 +0.000015 +0.000684
+15.0 10953550 [(16113, 16091, 2018), (16114, 16092, 2019)] -0.004042 +0.005524 +0.000371 +0.000017 -0.000328
+15.0 10953590 [(16118, 16096, 2023), (16119, 16097, 2024)] -0.003798 +0.005675 +0.000469 +0.000018 -0.000476
+15.0 10953640 [(16124, 16102, 2029), (16125, 16103, 2030)] -0.003614 +0.005609 +0.000498 +0.000019 -0.000994
+1.5: beta values and signed relative gap (denominator = later row) 0.319193 0.316329 0.00905386
+1.5: printed ages [yr] around the conflict 2054287000 2328205000 2109071000 2163854000 2218638000 2273421000 2328205000 2350407000
+After omitting the first collision row: non-increasing ages, mass increases 0 0
+brackets of the first row in the remaining sequence (individual columns)
+mass [(629, 630)] linear age between last neighbor and second row 2322499961.5
+grav [(629, 630)] linear age between last neighbor and second row 2323420237.0
+lum [(629, 630), (697, 698), (758, 759)] linear age between last neighbor and second row 2306029543.5
+temp [(628, 629), (629, 630), (675, 676)] linear age between last neighbor and second row 2287541287.5
+beta [(626, 627), (629, 630), (676, 677)] linear age between last neighbor and second row 2283247585.7
+all earlier/later inversions [(625, 626), (625, 627), (625, 628), (625, 629)]
+steps in file order around the collision: lines, dt [yr], mass lost [1e-6 Msun]
+623 624 342396000 7835
+624 625 273918000 6655
+625 626 -219134000 -5324
+626 627 54783000 1342
+627 628 54784000 1355
+628 629 54783000 1371
+629 630 54784000 1402
+630 631 22202000 603
+
+eta (one decimal selected on 1.0) = 8.7
+reference / unaffected 1.5: track rule n passes at eta, max lower, min upper
+1.0 start 546 546 8.698829805 8.702171990
+1.0 end 546 437 8.637888572 8.039873467
+1.0 trapezoid 546 480 8.652341241 8.358895994
+1.5 start 787 787 8.698353353 8.701327868
+1.5 end 787 725 8.865283074 7.984458928
+1.5 trapezoid 787 741 8.772600852 8.357401952
+full-panel failures (inclusive runs of starting lines), number with equal printed mass
+1.5 625 625 1 0
+5.0 8458 8817 360 360
+7.0 11220 11392 173 173
+total failed 534
+length of geometric age prefix 1.0 51
+length of geometric age prefix 1.5 55
+length of geometric age prefix 2.0 24
+length of geometric age prefix 2.5 23
+length of geometric age prefix 3.0 1
+length of geometric age prefix 5.0 19
+length of geometric age prefix 7.0 1
+length of geometric age prefix 10.0 2
+length of geometric age prefix 15.0 1
+length of geometric age prefix 20.0 2
+omit one intermediate 1.5 row, both losses >= 0 micro-Msun: 785 detected 64
+omit one intermediate 1.5 row, both losses >= 100 micro-Msun: 60 detected 52
+omit one intermediate 1.5 row, both losses >= 1000 micro-Msun: 8 detected 8
+
+step, observed loss and estimate from left endpoint [micro-Msun], eta bounds
+624->625 6655 6655.00234 8.6986199 8.7013740
+624->626 1331 1331.01019 8.6932003 8.7066668
+626->627 1342 1341.78958 8.6946837 8.7080452
+627->628 1355 1354.84136 8.6944006 8.7076371
+628->629 1371 1371.88234 8.6878663 8.7009430
+629->630 1402 1401.91051 8.6941528 8.7069582
+630->631 603 602.52323 8.6920154 8.7217544
+624->630 6801 6655.00234 8.8894823 8.8922395
+629->625 1256 1401.91051 7.7881240 7.8008884
+625->630 146 0.00000 47410.1983245 Infinity
+625->631 749 590.75265 11.0152335 11.0457776
+
+allowance 0.5 last digit. 1.5 eta 8.698353353..8.701327868
+if inserted 629->625->630, t625 <= 2322552186.212, >= 2322678792.943 yr
+incompatibility margin [yr] 126606.731
+625->630 required minimum time [yr] 5448616.469
+625 if reached directly from 624 [yr] 2328120251.961 2328299623.508
+
+allowance 1 last digit. 1.5 eta 8.696866130..8.702815160
+if inserted 629->625->630, t625 <= 2322600395.309, >= 2322639727.402 yr
+incompatibility margin [yr] 39332.093
+625->630 required minimum time [yr] 5410091.408
+625 if reached directly from 624 [yr] 2328030611.375 2328389354.497
+
+55-row prefix, allowed first dt [yr] 18144.3682229632..18144.3687442941, trial 18144.3684650606
+counterfactual first dt without halving, first printed age 36288.7369 18144.37
+large dt 273917090.6513, reset dt 54783418.1303 yr
+extrapolated from prefix only (scenario selected after inspection): line min max error [yr]
+625 2328204517.629 2328204584.524 -451.306
+626 2109070848.032 2109070908.630 -123.827
+627 2163854265.431 2163854327.604 +294.303
+628 2218637682.830 2218637746.577 -287.567
+629 2273421100.230 2273421165.550 +130.563
+630 2328204517.629 2328204584.524 -451.306
+next after second / preceding small dt 0.40527685
+prefix-compatible first mass offsets [micro-Msun] -0.32
+joint witness: line, M offset, log L/log g offset, age offset [last digits]
+624 +0.1124251 +0.2756871 +0.4580424
+625 +0.1179089 +0.2021136 -0.4513063
+626 +0.1135219 +0.2816416 -0.1238273
+627 +0.3107561 -0.1423781 +0.2943029
+628 +0.4856285 +0.0584500 -0.2875668
+629 -0.4073732 +0.0143002 +0.1305634
+630 -0.3035492 +0.0785856 -0.4513063
+631 +0.1604638 -0.2622108 +0.0000000
+maxima over 62 rows 0.49256542 0.40176878 0.46699790
+large-step minus small-step final mass [micro-Msun] 146.421458
+relax eta on the two edges of 629->625->630, keep witness masses and endpoint ages: eta=8.665223647, fractional change=-0.00399728, t625=2322679578.39
+
+15 Msun: file lines, allowed step (outer), example step, yr
+16100 16101 8.43419 9.64286 9.03894
+16108 16109 7.46605 8.53597 8.00136
+16113 16114 7.89512 8.88550 8.39069
+16118 16119 7.74263 8.65693 8.20018
+16124 16125 7.42839 8.25700 7.84307
+joint 16099-16126 shift -3.576227, peak error 4.633725 yr
