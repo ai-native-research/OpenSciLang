@@ -1,0 +1,156 @@
+$ python virial_cert.py
+min q over differences of ideal-HCP points (expect 12): 12
+shells with q <= 12*80^2: 14436, points 3033444
+
+configuration          (S - 2e_low) enclosure               W enclosure
+ideal R=80             [2.9550879459e-05, 2.9550879459e-05]  [-0.0362767, -0.0362767]
+shift c=0.0005 R=40    [-7.2823411378e-03, -7.2823411378e-03]  [0.6417519, 0.6417519]
+shift c=0.001 R=40     [-1.4422482837e-02, -1.4422482837e-02]  [1.3145321, 1.3145321]
+shift c=0.0015 R=40    [-2.1201637071e-02, -2.1201637071e-02]  [1.9809587, 1.9809587]
+shift c=0.002 R=40     [-2.7623452208e-02, -2.7623452208e-02]  [2.6410837, 2.6410837]
+shift c=0.003 R=40     [-3.9409497910e-02, -3.9409497910e-02]  [3.9426340, 3.9426340]
+shift c=0.004 R=40     [-4.9809167783e-02, -4.9809167783e-02]  [5.2195896, 5.2195896]
+shift c=0.006 R=40     [-6.6561070504e-02, -6.6561070504e-02]  [7.7013103, 7.7013103]
+shift c=0.008 R=40     [-7.8097661078e-02, -7.8097661078e-02]  [10.0893687, 10.0893687]
+shift c=0.010 R=40     [-8.4629821158e-02, -8.4629821158e-02]  [12.3867874, 12.3867874]
+shift c=0.012 R=40     [-8.6361076562e-02, -8.6361076562e-02]  [14.5964916, 14.5964916]
+shift c=0.016 R=40     [-7.6199711684e-02, -7.6199711684e-02]  [18.7639920, 18.7639920]
+shift c=0.020 R=40     [-4.9104081251e-02, -4.9104081251e-02]  [22.6134508, 22.6134508]
+lam >= 0: max over lam of min_k upper(S_k + lam W_k) - 2e_low = -3.616584444e-04 at lam = 0.010784047 (ideal R=80)
+lam <= 0: max over lam of min_k upper(S_k + lam W_k) - 2e_low = -8.636107656e-02 at lam = 0.000000000 (shift c=0.012 R=40)
+PROVED: for every real lam, L_lam(607/625)/2 <= e_low - 1.808292222e-04
+
+$ python virial_cert.py --margin 0.000181
+min q over differences of ideal-HCP points (expect 12): 12
+shells with q <= 12*80^2: 14436, points 3033444
+
+configuration          (S - 2e_low) enclosure               W enclosure
+ideal R=80             [2.9550879459e-05, 2.9550879459e-05]  [-0.0362767, -0.0362767]
+shift c=0.0005 R=40    [-7.2823411378e-03, -7.2823411378e-03]  [0.6417519, 0.6417519]
+shift c=0.001 R=40     [-1.4422482837e-02, -1.4422482837e-02]  [1.3145321, 1.3145321]
+shift c=0.0015 R=40    [-2.1201637071e-02, -2.1201637071e-02]  [1.9809587, 1.9809587]
+shift c=0.002 R=40     [-2.7623452208e-02, -2.7623452208e-02]  [2.6410837, 2.6410837]
+shift c=0.003 R=40     [-3.9409497910e-02, -3.9409497910e-02]  [3.9426340, 3.9426340]
+shift c=0.004 R=40     [-4.9809167783e-02, -4.9809167783e-02]  [5.2195896, 5.2195896]
+shift c=0.006 R=40     [-6.6561070504e-02, -6.6561070504e-02]  [7.7013103, 7.7013103]
+shift c=0.008 R=40     [-7.8097661078e-02, -7.8097661078e-02]  [10.0893687, 10.0893687]
+shift c=0.010 R=40     [-8.4629821158e-02, -8.4629821158e-02]  [12.3867874, 12.3867874]
+shift c=0.012 R=40     [-8.6361076562e-02, -8.6361076562e-02]  [14.5964916, 14.5964916]
+shift c=0.016 R=40     [-7.6199711684e-02, -7.6199711684e-02]  [18.7639920, 18.7639920]
+shift c=0.020 R=40     [-4.9104081251e-02, -4.9104081251e-02]  [22.6134508, 22.6134508]
+lam >= 0: max over lam of min_k upper(S_k + lam W_k) - 2e_low = -3.616584444e-04 at lam = 0.010784047 (ideal R=80)
+lam <= 0: max over lam of min_k upper(S_k + lam W_k) - 2e_low = -8.636107656e-02 at lam = 0.000000000 (shift c=0.012 R=40)
+NOT PROVED with these lines and margin 181/1000000
+
+$ python virial_cert.py --only-ideal
+min q over differences of ideal-HCP points (expect 12): 12
+shells with q <= 12*80^2: 14436, points 3033444
+
+configuration          (S - 2e_low) enclosure               W enclosure
+ideal R=80             [2.9550879459e-05, 2.9550879459e-05]  [-0.0362767, -0.0362767]
+lam >= 0: max over lam of min_k upper(S_k + lam W_k) - 2e_low = 2.955087946e-05 at lam = 0.000000000 (ideal R=80)
+lam <= 0: no line with W of the needed sign -> NOT covered
+NOT PROVED with these lines
+
+$ python virial_cert.py --only-shift
+min q over differences of ideal-HCP points (expect 12): 12
+shells with q <= 12*80^2: 14436, points 3033444
+
+configuration          (S - 2e_low) enclosure               W enclosure
+shift c=0.0005 R=40    [-7.2823411378e-03, -7.2823411378e-03]  [0.6417519, 0.6417519]
+shift c=0.001 R=40     [-1.4422482837e-02, -1.4422482837e-02]  [1.3145321, 1.3145321]
+shift c=0.0015 R=40    [-2.1201637071e-02, -2.1201637071e-02]  [1.9809587, 1.9809587]
+shift c=0.002 R=40     [-2.7623452208e-02, -2.7623452208e-02]  [2.6410837, 2.6410837]
+shift c=0.003 R=40     [-3.9409497910e-02, -3.9409497910e-02]  [3.9426340, 3.9426340]
+shift c=0.004 R=40     [-4.9809167783e-02, -4.9809167783e-02]  [5.2195896, 5.2195896]
+shift c=0.006 R=40     [-6.6561070504e-02, -6.6561070504e-02]  [7.7013103, 7.7013103]
+shift c=0.008 R=40     [-7.8097661078e-02, -7.8097661078e-02]  [10.0893687, 10.0893687]
+shift c=0.010 R=40     [-8.4629821158e-02, -8.4629821158e-02]  [12.3867874, 12.3867874]
+shift c=0.012 R=40     [-8.6361076562e-02, -8.6361076562e-02]  [14.5964916, 14.5964916]
+shift c=0.016 R=40     [-7.6199711684e-02, -7.6199711684e-02]  [18.7639920, 18.7639920]
+shift c=0.020 R=40     [-4.9104081251e-02, -4.9104081251e-02]  [22.6134508, 22.6134508]
+lam >= 0: no line with W of the needed sign -> NOT covered
+NOT PROVED with these lines
+
+$ python firstorder.py
+points 535920  dH 0.971182718428  S(trunc) -17.221983898
+sum V' -15.336576   sum (V'+rV'') 1364.0905   sum r^2 V'' 1240.0007
+lam_r = -sum V'/sum(V'+rV'') = 0.011243  ->  u 0.927662, rho 0.987563, d' = dH/rho 0.983413, kappa 1.005260
+dW/da along the curve (interlayer distance fixed) at the optimum: 637.903
+
+$ python problems/crystals/tools/crystal.py energy hcp
+c/a = 1.632763 (ideal: 1.632993)
+energy per atom = -8.611070459 at scale 0.971273861 (floating point, not a proof)
+
+$ python problems/crystals/tools/crystal.py energy hcp-ideal
+energy per atom = -8.611069732 at scale 0.971228276 (floating point, not a proof)
+
+# relax.py runs (remote Linux, 2 cores): python relax.py LAM SHIFT 3.2 12 OUT.json, for LAM in 0.004,0.008,0.011,0.014 (SHIFT 0,0.005,0.01) and 0.017,0.02,0.025,0.03 (SHIFT 0,0.003,0.006)
+lam 0.004 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.214942
+lam 0.004 shift 0.005 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.359874 W 8.67077  S+lam*W -17.325191
+lam 0.004 shift 0.01 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.446424 W 16.12199  S+lam*W -17.381936
+lam 0.008 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.215262
+lam 0.008 shift 0.005 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.359872 W 8.67045  S+lam*W -17.290509
+lam 0.008 shift 0.01 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.439733 W 15.16760  S+lam*W -17.318392
+lam 0.011 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.215502
+lam 0.011 shift 0.005 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.357704 W 8.46677  S+lam*W -17.264570
+lam 0.011 shift 0.01 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.420359 W 13.16802  S+lam*W -17.275511
+lam 0.014 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.215742
+lam 0.014 shift 0.005 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.349009 W 7.81863  S+lam*W -17.239548
+lam 0.014 shift 0.01 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.380529 W 10.03932  S+lam*W -17.239979
+lam 0.017 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.215982
+lam 0.017 shift 0.003 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.287008 W 3.90943  S+lam*W -17.220547
+lam 0.017 shift 0.006 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.301783 W 4.84479  S+lam*W -17.219422
+lam 0.02 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.216221
+lam 0.02 shift 0.003 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.212939 W -0.08759  S+lam*W -17.214691
+lam 0.02 shift 0.006 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.211260 W -0.09766  S+lam*W -17.213213
+lam 0.025 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.216621
+lam 0.025 shift 0.003 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.212939 W -0.08759  S+lam*W -17.215129
+lam 0.025 shift 0.006 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.211260 W -0.09766  S+lam*W -17.213701
+lam 0.03 shift 0 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.214622 W -0.07997  S+lam*W -17.217021
+lam 0.03 shift 0.003 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.212939 W -0.08759  S+lam*W -17.215567
+lam 0.03 shift 0.006 RF 3.2 RM 12  n 11126 free 208  min dist/D 1.00000100  S -17.211260 W -0.09766  S+lam*W -17.214190
+
+# search.py runs (remote Linux server, Intel Xeon Gold 6530, single thread): for LAM in 0.02 0.04 0.06: search.py LAM pert 0.05 3 3.2 10; search.py LAM pert 0.15 3 3.2 10; search.py LAM ico 0.03 2 3.2 10; search.py LAM fcc 0.03 2 3.2 10
+lam 0.02 type pert amp 0.05  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.211564
+  seed 0  n_core 208  min dist/D 1.000001  sum V_lam -17.211564  minus ideal -3.635e-10
+  seed 1  n_core 208  min dist/D 1.000001  sum V_lam -17.211564  minus ideal -3.664e-10
+  seed 2  n_core 208  min dist/D 1.000001  sum V_lam -17.211564  minus ideal -3.654e-10
+lam 0.02 type pert amp 0.15  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.211564
+  seed 0  n_core 208  min dist/D 0.051460  sum V_lam -10.626405  minus ideal 6.585e+00
+  seed 1  n_core 208  min dist/D 0.113069  sum V_lam -22.650024  minus ideal -5.438e+00
+  seed 2  n_core 208  min dist/D 0.178206  sum V_lam -6.070232  minus ideal 1.114e+01
+lam 0.02 type ico amp 0.03  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.211564
+  seed 0  n_core 208  min dist/D 1.000001  sum V_lam -17.211564  minus ideal -3.666e-10
+  seed 1  n_core 208  min dist/D 1.000001  sum V_lam -17.211564  minus ideal -3.654e-10
+lam 0.02 type fcc amp 0.03  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.211564
+  seed 0  n_core 200  min dist/D 0.000000  sum V_lam 0.362697  minus ideal 1.757e+01
+  seed 1  n_core 200  min dist/D 0.152333  sum V_lam -7.340878  minus ideal 9.871e+00
+lam 0.04 type pert amp 0.05  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.213799
+  seed 0  n_core 208  min dist/D 1.000001  sum V_lam -17.213799  minus ideal -2.133e-09
+  seed 1  n_core 208  min dist/D 1.000001  sum V_lam -17.213799  minus ideal -2.134e-09
+  seed 2  n_core 208  min dist/D 1.000001  sum V_lam -17.213799  minus ideal -2.133e-09
+lam 0.04 type pert amp 0.15  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.213799
+  seed 0  n_core 208  min dist/D 0.100853  sum V_lam -6.827985  minus ideal 1.039e+01
+  seed 1  n_core 208  min dist/D 0.114898  sum V_lam -2.776798  minus ideal 1.444e+01
+  seed 2  n_core 208  min dist/D 0.093770  sum V_lam -5.268367  minus ideal 1.195e+01
+lam 0.04 type ico amp 0.03  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.213799
+  seed 0  n_core 208  min dist/D 1.000001  sum V_lam -17.213799  minus ideal -2.133e-09
+  seed 1  n_core 208  min dist/D 1.000001  sum V_lam -17.213799  minus ideal -2.132e-09
+lam 0.04 type fcc amp 0.03  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.213799
+  seed 0  n_core 200  min dist/D 0.026057  sum V_lam -1.567407  minus ideal 1.565e+01
+  seed 1  n_core 200  min dist/D 0.149026  sum V_lam -3.059295  minus ideal 1.415e+01
+lam 0.06 type pert amp 0.05  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.216033
+  seed 0  n_core 208  min dist/D 1.000001  sum V_lam -17.216033  minus ideal -8.277e-09
+  seed 1  n_core 208  min dist/D 1.000001  sum V_lam -17.216033  minus ideal -8.266e-09
+  seed 2  n_core 208  min dist/D 1.000001  sum V_lam -17.216033  minus ideal -8.260e-09
+lam 0.06 type pert amp 0.15  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.216033
+  seed 0  n_core 208  min dist/D 0.063984  sum V_lam -8.989484  minus ideal 8.227e+00
+  seed 1  n_core 208  min dist/D 0.044300  sum V_lam -4.400919  minus ideal 1.282e+01
+  seed 2  n_core 208  min dist/D 0.000000  sum V_lam -8.168594  minus ideal 9.047e+00
+lam 0.06 type ico amp 0.03  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.216033
+  seed 0  n_core 208  min dist/D 1.000001  sum V_lam -17.216033  minus ideal -8.278e-09
+  seed 1  n_core 208  min dist/D 1.000001  sum V_lam -17.216033  minus ideal -8.266e-09
+lam 0.06 type fcc amp 0.03  ideal HCP (RM 10, 6528 pts) sum V_lam = -17.216033
+  seed 0  n_core 200  min dist/D 0.285158  sum V_lam -0.248530  minus ideal 1.697e+01
+  seed 1  n_core 200  min dist/D 0.120959  sum V_lam -11.401064  minus ideal 5.815e+00
