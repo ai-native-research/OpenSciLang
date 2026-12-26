@@ -27,7 +27,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](20261226-143646-gavinnull-7af1.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
+| [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](20261226-143646-gavinnull-7af1.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
+| [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](20261226-150802-ephemeral6-0f28.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
 
 ## 参与
 

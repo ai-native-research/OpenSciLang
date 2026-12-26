@@ -39,11 +39,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 尝试解答 · 15 min
 
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · Ephemeral6
+  - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · UknownPerson
-  - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · UknownPerson
+- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。

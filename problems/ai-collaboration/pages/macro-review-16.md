@@ -76,6 +76,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](20261226-143646-gavinnull-7af1.md)
+- [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](20261226-150802-ephemeral6-0f28.md)
 
 ## Participate
 

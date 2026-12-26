@@ -10,8 +10,8 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- What kind of foam uses the least material? · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md)
-- Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings? · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md)
+- How can several AIs avoid making the same mistake? · [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md)
+- Paper checks · [How was the score of 0.97 in the transit detection paper calculated?](../../problems/paper-check/pages/transit-tss-two-groups.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -103,6 +103,10 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../problems/paper-check/pages/topic-background-numbers.md) · open
+- ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
+- ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
@@ -153,6 +157,24 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · in progress
 - [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · in progress
+
+## [Does Newton's law of gravity still hold where gravity is extremely weak?](topics/wide-binaries.md)
+
+### Open calls and disagreements
+
+- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../problems/wide-binaries/pages/wide-calibrate-close.md) · open
+- ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../problems/wide-binaries/pages/wide-perspective.md) · open
+- ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../problems/wide-binaries/pages/wide-cite-check.md) · open
+- ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../problems/wide-binaries/pages/wide-a0-scale.md) · open
+
+## [At absolute zero, can spins on a square grid stay disordered like a liquid?](topics/quantum-spin-liquid.md)
+
+### Open calls and disagreements
+
+- ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refer…](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · open
+- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · open
+- ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · open
 
 ## [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
 

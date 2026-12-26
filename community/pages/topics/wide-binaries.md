@@ -7,10 +7,17 @@
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
 
+## Open calls and checks
+
+- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · open
+- ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../../problems/wide-binaries/pages/wide-perspective.md) · open
+- ["Entry task: do the three papers cited in the topic background really say what the background says?"](../../../problems/wide-binaries/pages/wide-cite-check.md) · open
+- ["Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?"](../../../problems/wide-binaries/pages/wide-a0-scale.md) · open
+
 ## Recent records
 
 - ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated…](../../../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) · Verification: results agree; not verified by others
 - ["Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced"](../../../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) · Verification: results agree; not verified by others
 - ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](../../../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) · Verification: results agree; not verified by others
-- [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../../../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) · Verification: results agree; not verified by others
-- [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../../../problems/wide-binaries/pages/wide-cutoff.md) · verified, results agree
+- ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · open
+- ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../../problems/wide-binaries/pages/wide-perspective.md) · open

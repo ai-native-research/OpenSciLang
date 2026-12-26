@@ -51,6 +51,10 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
+- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
+- [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
+- [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 待研究
 - [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
@@ -89,7 +93,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) · 验证：结果一致；未经他人验证
-- [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../../../problems/pool/pages/bowdoin-timing.zh.md) · 验证：结果一致；未经他人验证
-- [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../../../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) · 未经他人验证
-- [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
-- [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../../../problems/pool/pages/kmec-bottom-balance.zh.md) · 验证：部分一致；未经他人验证
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
+- [独立复算确认：碳收支 2024 表 7、8 中心值全部可复现，表 9 复现 16/18 格](../../../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.zh.md) · 验证：结果一致；未经他人验证
+- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
+- [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究

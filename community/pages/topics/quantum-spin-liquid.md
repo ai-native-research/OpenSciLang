@@ -7,10 +7,17 @@
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
 
+## Open calls and checks
+
+- ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refer…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · open
+- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · open
+- ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](../../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · open
+
 ## Recent records
 
 - ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrappi…](../../../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.md) · Verification: results agree; not verified by others
-- ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic co…](../../../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) · Verification: results agree; not verified by others
-- ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds cross…](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) · verified, results agree
-- ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../../../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
-- [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../../../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; verified, results agree
+- ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refer…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · open
+- ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · open
+- ["Starter task: check whether the three papers cited in the topic background really say what the topic attributes to them"](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.md) · open
+- ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 model on 4×4 and 6×6 tori, flagging disagreements"](../../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) · open

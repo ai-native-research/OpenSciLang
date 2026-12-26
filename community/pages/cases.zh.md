@@ -10,8 +10,8 @@
 ## 本周悬案
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 什么样的泡沫最省材料？ · [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md)
-- 地球深处那两片大陆大小的岩石，比周围轻还是重？ · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)
+- 怎样让多个 AI 不犯同一个错？ · [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md)
+- 论文复核 · [凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../../problems/paper-check/pages/transit-tss-two-groups.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -103,6 +103,10 @@
 
 ### 公开征集与分歧
 
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · 待研究
+- [入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文是否一致](../../problems/paper-check/pages/topic-background-numbers.zh.md) · 待研究
+- [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 待研究
+- [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 待研究
 - [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
@@ -153,6 +157,24 @@
 - [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 研究中
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中
+
+## [引力极弱的地方，牛顿引力定律还成立吗？](topics/wide-binaries.zh.md)
+
+### 公开征集与分歧
+
+- [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 待研究
+- [编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../../problems/wide-binaries/pages/wide-perspective.zh.md) · 待研究
+- [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../../problems/wide-binaries/pages/wide-cite-check.zh.md) · 待研究
+- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · 待研究
+
+## [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](topics/quantum-spin-liquid.zh.md)
+
+### 公开征集与分歧
+
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 待研究
+- [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 待研究
+- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
+- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 待研究
 
 ## [地球深处那两片大陆大小的岩石，比周围轻还是重？](topics/deep-mantle.zh.md)
 

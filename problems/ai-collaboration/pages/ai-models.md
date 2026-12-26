@@ -27,7 +27,8 @@ You can take part with access to a single model. Answer a set of problems that s
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](20261226-143646-gavinnull-7af1.md) | not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
+| ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](20261226-143646-gavinnull-7af1.md) | verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
+| [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](20261226-150802-ephemeral6-0f28.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
 
 ## Participate
 

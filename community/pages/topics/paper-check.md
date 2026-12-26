@@ -51,6 +51,10 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
+- ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../../problems/paper-check/pages/topic-background-numbers.md) · open
+- ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open
+- ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · open
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
@@ -89,7 +93,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a soluti…](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
-- [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../../../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
-- ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../../../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · not verified by others
-- [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
-- [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../../../problems/pool/pages/kmec-bottom-balance.md) · Verification: results partly agree; not verified by others
+- ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
+- [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](../../../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.md) · Verification: results agree; not verified by others
+- ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../../problems/paper-check/pages/topic-background-numbers.md) · open
+- ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the …](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · open

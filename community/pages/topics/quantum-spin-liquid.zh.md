@@ -7,10 +7,17 @@
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
 
+## 正在征集和待核查的问题
+
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 待研究
+- [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 待研究
+- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
+- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 待研究
+
 ## 最近更新
 
 - [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../../../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md) · 验证：结果一致；未经他人验证
-- [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../../../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) · 验证：结果一致；未经他人验证
-- [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) · 已验证，结果一致
-- [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../../../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) · 验证：结果一致；未经他人验证
-- [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../../../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) · 验证：结果一致；已验证，结果一致
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 待研究
+- [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 待研究
+- [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
+- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 待研究

@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**593 related records** including 18 in this topic and 575 from the verification pool.
+**598 related records** including 23 in this topic and 575 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -122,13 +122,29 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
-  e1["Paper checks<br/>Follow-up records: 18"]
-  e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
-  e1 --> e0
-  e1 --> e2
+  e0["Global Carbon Budget 2024: historical central values of Tables 7 and…<br/>Follow-up records: 1"]
+  e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
+  e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
+  e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
+  e4["Paper checks<br/>Follow-up records: 23"]
+  e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
+  e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
+  e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
+  e4 --> e0
+  e4 --> e1
+  e4 --> e2
+  e0 --> e3
+  e4 --> e5
+  e4 --> e6
+  e4 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Verification needed most
+
+The following results are cited by other records but have not been verified by others.
+
+- ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -147,13 +163,22 @@ graph LR
 | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
-| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
+| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
+| ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](pages/tree-co2-22kg-source.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
+| ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
+| ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values"](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
+| ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values"](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+| [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
+| ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the decade"](pages/gcb-growth-window-other-editions.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
+| ["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source"](pages/tree-co2-22kg-source.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
+| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](pages/20261226-100741-gavinnull-604a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
@@ -168,9 +193,6 @@ graph LR
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | verified, results agree | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
-| ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
-| ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
-| [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | verified, results agree | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
 
 ## Participate
 
