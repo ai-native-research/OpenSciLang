@@ -92,8 +92,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../../../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) · not verified by others
 - [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../../../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) · Verification: results agree; not verified by others
 - [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../../../problems/paper-check/pages/scalar-era-gw-benchmark.md) · not verified by others
 - [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../../../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 - [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../../../problems/paper-check/pages/lens-epl-einstein-convention.md) · not verified by others
-- [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
