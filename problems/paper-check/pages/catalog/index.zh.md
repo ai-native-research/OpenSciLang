@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **474** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **475** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -53,7 +53,7 @@
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [超导](superconductivity.zh.md) | 210 | 5 | [1](superconductivity.zh.md#pending) |
-| [铁电性](ferro.zh.md) | 181 | 4 | [3](ferro.zh.md#pending) |
+| [铁电性](ferro.zh.md) | 181 | 5 | [4](ferro.zh.md#pending) |
 | [声子](phonon.zh.md) | 286 | 6 | [5](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [4](entropy.zh.md#pending) |
 | [光子晶体](crystal.zh.md) | 285 | 8 | [7](crystal.zh.md#pending) |

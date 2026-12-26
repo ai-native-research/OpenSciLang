@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 138 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 11 条
-- [论文复核](../problems/paper-check/README.zh.md) · 137 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 8 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) · 未经他人验证
 - 2026-12-26 · [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -367,3 +367,4 @@
 - [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md)（未经他人验证）
 - [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md)（验证：结果一致；未经他人验证）
+- [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md)（未经他人验证）

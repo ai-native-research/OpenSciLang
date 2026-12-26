@@ -16,6 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2025 | [Direct Imaging of Nanoscale Ferroelectric Domains and Polarization Reversal in Ferroelectric Capacitors](https://doi.org/10.1021/acs.nanolett.5c05032)  | `ferro-e425fe618ff7` | [1](../../../pool/pages/legacy-2d8bccab471a.zh.md) |
+| 2024 | [Ferroelectric Domain Modulation with Tip-Poling Engineering in BiFeO3 Films](https://doi.org/10.3390/mi15111352)  | `ferro-ecbb2d41bbf3` | [1](../../../paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) |
 | 2022 | [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126)  | `ferro-65c0749c1367` | [1](../../../pool/pages/legacy-b224ee15004c.zh.md) |
 | 2017 | [Phase Transition Behavior of the Layered Perovskite CsBi0.6La0.4Nb2O7: A Hybrid Improper Ferroelectric](https://doi.org/10.3390/cryst7050135)  | `ferro-8dec1e932152` | [1](../../../pool/pages/legacy-3496ce4d25a0.zh.md) |
 
@@ -94,7 +95,6 @@
 | 2024 | [Comparative study on the stability of ferroelectric polarization of HfZrO2 and AlScN thin films over the depolarization effect](https://doi.org/10.1063/5.0214909)  | `ferro-3019febaba5c` | — |
 | 2024 | [Domain reorientation due to smectic layer instability in high tilt angle-based surface stabilized ferroelectric liquid crystal cell](https://doi.org/10.1063/5.0198434)  | `ferro-3fd79f4cdedb` | — |
 | 2024 | [Ferroelectric Domain Intrinsic Radiation Resistance of Lithium Niobate Ferroelectric Single−Crystal Film](https://doi.org/10.3390/cryst14060537)  | `ferro-4e94a5f95c44` | — |
-| 2024 | [Ferroelectric Domain Modulation with Tip-Poling Engineering in BiFeO3 Films](https://doi.org/10.3390/mi15111352)  | `ferro-ecbb2d41bbf3` | — |
 | 2024 | [Ferroelectric Phase Transition in Barium Titanate Revisited with Ab Initio Molecular Dynamics](https://doi.org/10.3390/ma17051023)  | `ferro-75078b2d7501` | — |
 | 2024 | [Giant electro-optic response in transparent rhombohedral ferroelectric Sm-PIN-PMN-PT crystal based on domain engineering](https://doi.org/10.1063/5.0230598)  | `ferro-096e633354bf` | — |
 | 2024 | [Improved Energy Storage Performance of Composite Films Based on Linear/Ferroelectric Polarization Characteristics](https://doi.org/10.3390/polym16081058)  | `ferro-51d09ed1d73a` | — |

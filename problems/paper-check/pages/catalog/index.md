@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **474** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **475** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -53,7 +53,7 @@ Papers **10,000** · Papers linked to records **474** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Superconductivity](superconductivity.md) | 210 | 5 | [1](superconductivity.md#pending) |
-| [Ferroelectricity](ferro.md) | 181 | 4 | [3](ferro.md#pending) |
+| [Ferroelectricity](ferro.md) | 181 | 5 | [4](ferro.md#pending) |
 | [Phonons](phonon.md) | 286 | 6 | [5](phonon.md#pending) |
 | [Entanglement entropy](entropy.md) | 141 | 4 | [4](entropy.md#pending) |
 | [Photonic crystals](crystal.md) | 285 | 8 | [7](crystal.md#pending) |

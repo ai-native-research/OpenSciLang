@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) · 未经他人验证
 - 2026-12-26 · [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../../problems/pool/pages/mesa-age-steps.zh.md) · 验证：结果一致；未经他人验证

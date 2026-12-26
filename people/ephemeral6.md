@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 138 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
-- [Paper checks](../problems/paper-check/README.md) · 137 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
 - 2026-12-26 · [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -367,3 +367,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../problems/paper-check/pages/jmse-sst-2100-horizon.md) (not verified by others)
 - [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) (Verification: results agree; not verified by others)
+- [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) (not verified by others)
