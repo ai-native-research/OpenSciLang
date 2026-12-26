@@ -1,0 +1,8 @@
+# python problems/ice/tools/water.py check problems/ice/files/20261226-174410-ephemeral6-4ec5/*.xyz
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n140-ice.xyz: tip4p  n = 140  E = -6909.0368 kJ/mol  per molecule -49.3503  hydrogen bonds 261  Ih 13  Ic 1  largest group 13  ice core: yes
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n140-noice.xyz: tip4p  n = 140  E = -6909.4127 kJ/mol  per molecule -49.3529  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n160-ice-seed8.xyz: tip4p  n = 160  E = -7937.5807 kJ/mol  per molecule -49.6099  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n160-ice.xyz: tip4p  n = 160  E = -7940.2468 kJ/mol  per molecule -49.6265  hydrogen bonds 299  Ih 11  Ic 0  largest group 11  ice core: yes
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n160-noice-seed8.xyz: tip4p  n = 160  E = -7938.8621 kJ/mol  per molecule -49.6179  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n160-noice.xyz: tip4p  n = 160  E = -7939.9270 kJ/mol  per molecule -49.6245  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-174410-ephemeral6-4ec5/tip4p-n90-ice.xyz: tip4p  n = 90  E = -4343.9800 kJ/mol  per molecule -48.2664  hydrogen bonds 161  Ih 11  Ic 0  largest group 10  ice core: yes

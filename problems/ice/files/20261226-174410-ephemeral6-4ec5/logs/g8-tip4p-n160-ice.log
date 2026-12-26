@@ -1,0 +1,19 @@
+start tip4p-n160-ice.xyz E relaxed -7936.1618
+  round 0 best of 10: -7935.3312 (+0.831) ('ring', 12) 13s
+  round 1 best of 10: -7934.7311 (+1.431) ('ring', 7) 27s
+  round 2 best of 10: -7934.6285 (+1.533) ('chain', 4) 43s
+  round 3 best of 10: -7936.1508 (+0.011) ('ring', 6) 54s
+  round 4 best of 10: -7937.0482 (-0.886) ('ring', 6) 78s
+  round 5 best of 10: -7936.1618 (+0.886) ('ring', 6) 122s
+  round 6 best of 10: -7936.1618 (+0.886) ('ring', 6) 163s
+  round 7 best of 10: -7936.8148 (+0.233) ('ring', 6) 201s
+  round 8 best of 10: -7936.6738 (+0.374) ('ring', 5) 247s
+  round 9 best of 10: -7933.2058 (+3.842) ('ring', 6) 286s
+  round 10 best of 10: -7932.7973 (+4.251) ('ring', 6) 325s
+  round 11 best of 10: -7937.0482 (+0.000) ('chain', 2) 364s
+  round 12 best of 10: -7935.0274 (+2.021) ('ring', 6) 402s
+  round 13 best of 10: -7935.5922 (+1.456) ('ring', 7) 444s
+  round 14 best of 10: -7936.9170 (+0.131) ('ring', 5) 485s
+  round 15 best of 10: -7936.1618 (+0.886) ('ring', 6) 526s
+  round 16 best of 10: -7937.5807 (-0.533) ('ring', 5) 570s
+  round 17 best of 10: -7932.6880 (+4.893) ('ring', 6) 612s
