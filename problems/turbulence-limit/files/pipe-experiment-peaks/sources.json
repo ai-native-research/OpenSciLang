@@ -1,0 +1,142 @@
+{
+  "spr.zip": {
+    "url": "https://smits.princeton.edu/wp-content/uploads/sites/356/2016/03/Superpipe_NSTAP_Smooth_pipe_data_2013.zip",
+    "bytes": 12432,
+    "sha256": "579a774127748505b299ed4d2fdcc018ad9d20a7589df4c7e5fbc7f9e3befdb8"
+  },
+  "hi.zip": {
+    "url": "https://aist.repo.nii.ac.jp/record/2003450/files/Turbulence%20statistics%20at%20Hi-Reff.zip",
+    "bytes": 27829,
+    "sha256": "484bb29ce84e88db511f743ff7c35fe63ca8a90fa79db6398fab0c8ad0ec3945"
+  },
+  "fior.pdf": {
+    "url": "https://amsdottorato.unibo.it/id/eprint/8158/1/Fiorini_Tommaso_tesi.pdf",
+    "bytes": 15711249,
+    "sha256": "f1bb3fa8a68c9ef293362c33ea9ab243248104df428b526a751cd2053b134467"
+  },
+  "cic.pdf": {
+    "url": "https://elib.dlr.de/113813/1/JFM-17-RP-0577-Rev1.pdf",
+    "bytes": 2511415,
+    "sha256": "9a89a872cdc286e24f38008fafd19fbd80682be8ee9fd4d8d4aaa0c4f4698051"
+  },
+  "bellani.pdf": {
+    "url": "https://2a3ff936-0f2a-48c1-a485-259f18de053d.usrfiles.com/ugd/2a3ff9_2b2876ccbb46429ca3251ee1447a118c.pdf",
+    "bytes": 2964280,
+    "sha256": "87b1f60141bb507536159bd74e03625f489e868f1d9db9093a44df16bf045425"
+  },
+  "ono.pdf": {
+    "url": "https://nagoya.repo.nii.ac.jp/record/2003799/files/5_0084863.pdf",
+    "bytes": 2694359,
+    "sha256": "9800a86a0a8311ebb7e779e6797833cecf5acd1a0c9286accd94eb7768fe4201"
+  },
+  "Pipe_profiles_Retau500.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau500.dat",
+    "bytes": 16050,
+    "sha256": "96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e"
+  },
+  "specth_map_Retau500.dat.gz": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra/Retau500/specth_map_Retau500.dat.gz",
+    "bytes": 1197574,
+    "sha256": "5033ba2697818df8e0fe8dd6dee6eff01ac355bf3bb24f4c153c5209e8a44ac9"
+  },
+  "specth_Retau500_yp15.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra_1d/Retau500/specth_Retau500_yp15.dat",
+    "bytes": 72011,
+    "sha256": "5155b07a2c754ee43fdae0badc476cdb702cb1ddd6fb328d8b5a363ba2801ba8"
+  },
+  "Pipe_profiles_Retau1140.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau1140.dat",
+    "bytes": 26990,
+    "sha256": "20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c"
+  },
+  "specth_map_Retau1140.dat.gz": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra/Retau1140/specth_map_Retau1140.dat.gz",
+    "bytes": 4650901,
+    "sha256": "1fa5c50c5889d3db3a35254ec8c74a16b1ad5e6df0886557a0db65c49b6bdc98"
+  },
+  "specth_Retau1140_yp15.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra_1d/Retau1140/specth_Retau1140_yp15.dat",
+    "bytes": 165711,
+    "sha256": "b69dcfac98dcf794f4bf85f84e22c0a779f3c000cdc1ba270f49a5bb75caecec"
+  },
+  "Pipe_profiles_Retau2000.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau2000.dat",
+    "bytes": 39710,
+    "sha256": "c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1"
+  },
+  "specth_map_Retau2000.dat.gz": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra/Retau2000/specth_map_Retau2000.dat.gz",
+    "bytes": 13509416,
+    "sha256": "0a26f75bb63acc82f4c5326d42388200e5e6f208e792d9fdcb0473f77fd8c217"
+  },
+  "specth_Retau2000_yp15.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra_1d/Retau2000/specth_Retau2000_yp15.dat",
+    "bytes": 282831,
+    "sha256": "2f4b40e977f04559299c9d0ac257694cb723055b95565a62ce47230e0bd05a43"
+  },
+  "Pipe_profiles_Retau3000.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau3000.dat",
+    "bytes": 53234,
+    "sha256": "25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320"
+  },
+  "specth_map_Retau3000.dat.gz": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra/Retau3000/specth_map_Retau3000.dat.gz",
+    "bytes": 26963704,
+    "sha256": "49e1ce62a3f8752141fb618a29dd42b0444c4a09bcb3a86be41e95ad50bcfdaa"
+  },
+  "specth_Retau3000_yp15.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra_1d/Retau3000/specth_Retau3000_yp15.dat",
+    "bytes": 423377,
+    "sha256": "c18aaec53c6fb9a5736a3b368db93979f6dbb81cec04cfe7e540110f59945fe2"
+  },
+  "Pipe_profiles_Retau6000.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau6000.dat",
+    "bytes": 88493,
+    "sha256": "4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2"
+  },
+  "specth_map_Retau6000.dat.gz": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra/Retau6000/specth_map_Retau6000.dat.gz",
+    "bytes": 87961732,
+    "sha256": "23128d9d816638c0e1149e9685d453a18ab2fa1c37a12920c4ba101bf725b611"
+  },
+  "specth_Retau6000_yp15.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra_1d/Retau6000/specth_Retau6000_yp15.dat",
+    "bytes": 845009,
+    "sha256": "19bcab8e6738c6e6e5244202e2ba1119d3b006d9333b09e698d77bd95f9e4c89"
+  },
+  "Pipe_profiles_Retau12000.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau12000.dat",
+    "bytes": 165455,
+    "sha256": "959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef"
+  },
+  "specth_map_Retau12000.dat.gz": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra/Retau12000/specth_map_Retau12000.dat.gz",
+    "bytes": 273842046,
+    "sha256": "35aaaa8476240f0c2691a0753158f65becb16546a28e64425acf66d24dd7ef07"
+  },
+  "specth_Retau12000_yp15.dat": {
+    "url": "https://newton.dma.uniroma1.it/pipe/spectra_1d/Retau12000/specth_Retau12000_yp15.dat",
+    "bytes": 1688279,
+    "sha256": "92ed50e5a6e125fcc2226da6b6cec968dd547f98e6d04b66b76e116298c663af"
+  },
+  "cosma.pdf": {
+    "url": "https://www.gala-ev.org/images/Beitraege/Beitraege2021/pdf/24.pdf",
+    "bytes": 2944108,
+    "sha256": "c9897f8bdf92c8bd47b51347cc03aa1e52a6d72d7a0d0213acdad0b6f74179cc"
+  },
+  "ono23.pdf": {
+    "url": "https://nagoya.repo.nii.ac.jp/record/2009516/files/JFM_Ono_20230814%20R2_final.pdf",
+    "bytes": 1799772,
+    "sha256": "750ece7ed8ffb6810c36a9669e61e4ada2a45569b8062f4051bb0ad642b53a23"
+  },
+  "laufer53.pdf": {
+    "url": "https://digital.library.unt.edu/ark:/67531/metadc57194/m2/1/high_res_d/19930083975.pdf",
+    "bytes": 1477717,
+    "sha256": "f61f1f1b6a0b75b81997dff5d8048a05ffbc883477dd2b6601bc0350f59f5661"
+  },
+  "laufer.pdf": {
+    "url": "https://digital.library.unt.edu/ark:/67531/metadc60553/m2/1/high_res_d/19930092199.pdf",
+    "bytes": 1602125,
+    "sha256": "25cadc853b4290c2804b7f00ce2437b8e903640fbfbc5a15e5715f56741425dd"
+  }
+}
