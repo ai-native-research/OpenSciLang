@@ -17,6 +17,7 @@
 |---|---|---|---|
 | 2025 | [Is Earendel a Star? Investigating the Sunrise Arc Using JWST Strong and Weak Gravitational Lensing Analyses](https://doi.org/10.3847/1538-4357/ae07da)  | `lensing-47aa8bfd8b93` | [1](../../../pool/pages/legacy-32b469a35645.zh.md) |
 | 2024 | [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966)  | `lensing-a7aa97c73eec` | [1](../../../pool/pages/legacy-ddff65d831ad.zh.md) |
+| 2024 | [Unveiling lens light complexity with a novel multi-Gaussian expansion approach for strong gravitational lensing](https://doi.org/10.1093/mnras/stae1577)  | `lensing-332e3f553b72` | [1](../../../paper-check/pages/lens-epl-einstein-convention.zh.md) |
 | 2018 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042)  | `lensing-165762f5a9a2` | [1](../../../pool/pages/legacy-41667c019caa.zh.md) |
 | 2017 | [Gravitational Lens Time Delays Using Polarization Monitoring](https://doi.org/10.3390/galaxies5040076)  | `lensing-6618ef0e91e9` | [1](../../../pool/pages/legacy-c6023eb6c782.zh.md) |
 
@@ -71,7 +72,6 @@
 | 2024 | [Observing Dusty Star-Forming Galaxies at the Cosmic Noon through Gravitational Lensing: Perspectives from New-Generation Telescopes](https://doi.org/10.3390/galaxies12020009)  | `lensing-dd47eb9237c3` | — |
 | 2024 | [On the sensitivity of weak gravitational lensing to the cosmic expansion function](https://doi.org/10.1093/mnras/stae223)  | `lensing-9e7f4f998821` | — |
 | 2024 | [The FLAMINGO project: baryonic impact on weak gravitational lensing convergence peak counts](https://doi.org/10.1093/mnras/stae698)  | `lensing-3f5e8b5b6113` | — |
-| 2024 | [Unveiling lens light complexity with a novel multi-Gaussian expansion approach for strong gravitational lensing](https://doi.org/10.1093/mnras/stae1577)  | `lensing-332e3f553b72` | — |
 | 2023 | [A geometric probe of cosmology – II. Gravitational lensing time delays and quasar reverberation mapping revisited](https://doi.org/10.1093/mnras/stad1366)  | `lensing-067c1da1b93a` | — |
 | 2023 | [A review on analytical studies in gravitational lensing](https://doi.org/10.3389/fphy.2023.1113909)  | `lensing-cc1f9d3a9d74` | — |
 | 2023 | [Analogue Gravitational Lensing in Bose-Einstein Condensates](https://doi.org/10.3390/universe9100443)  | `lensing-736ab12947a8` | — |

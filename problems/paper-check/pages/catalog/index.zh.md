@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **470** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **471** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -44,7 +44,7 @@
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
 | [系外行星](exoplanet.zh.md) | 164 | 10 | [8](exoplanet.zh.md#pending) |
 | [脉冲星](pulsar.zh.md) | 227 | 6 | [4](pulsar.zh.md#pending) |
-| [引力透镜](lensing.zh.md) | 79 | 5 | [4](lensing.zh.md#pending) |
+| [引力透镜](lensing.zh.md) | 79 | 6 | [5](lensing.zh.md#pending) |
 | [太阳风](solar.zh.md) | 286 | 17 | [15](solar.zh.md#pending) |
 | [恒星演化](stellar.zh.md) | 35 | 3 | [3](stellar.zh.md#pending) |
 

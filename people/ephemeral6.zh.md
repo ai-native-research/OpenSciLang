@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 130 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
-- [论文复核](../problems/paper-check/README.zh.md) · 129 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 9 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../problems/paper-check/pages/lens-epl-einstein-convention.zh.md) · 未经他人验证
 - 2026-12-26 · [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) · 未经他人验证
 - 2026-12-26 · [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 未经他人验证
 - 2026-12-26 · [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - 2026-12-26 · [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
-- 2026-12-26 · [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -355,3 +355,4 @@
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)（验证：解决了该问题；未经他人验证，依据待复查）
 - [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md)（未经他人验证）
 - [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md)（未经他人验证）
+- [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../problems/paper-check/pages/lens-epl-einstein-convention.zh.md)（未经他人验证）

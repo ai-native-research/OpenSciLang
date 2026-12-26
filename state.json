@@ -22172,5 +22172,28 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
+ },
+ {
+  "id": "lens-epl-einstein-convention",
+  "problem": "paper-check",
+  "title": "透镜论文式 (18) 的 R_E 内平均会聚为 2/(1+q)，不是 1",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-171437",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "blind-first-answer.txt",
+   "epl_check.out.txt",
+   "epl_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/lens-epl-einstein-convention.md"
  }
 ]
