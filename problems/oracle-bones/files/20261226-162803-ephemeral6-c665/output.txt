@@ -1,0 +1,130 @@
+== Part 1: yo5h3 vs tq26t ==
+[yo5h3] n= 19 pieces= 15 HD tokens= 2
+  pieces: H7956 H8043 H8046 H8048 H8051 H8052 H8054 H8057 H8058 H8059 H16986 H32299 H33134 HD206 HD455
+  prev: {'在': 11, '于': 4, '□': 3, '^': 1}
+  next: {'$': 11, '□': 3, '禱': 1, '一月': 1, '用': 1, '焚': 1, '[yhwcw]': 1}
+  line-final: 11  of which 在X line-final: 8
+  top co-occurring in same line: [('在', 11), ('貞', 8), ('亡', 5), ('癸', 5), ('旬', 5), ('于', 4), ('肩', 3), ('庚', 2), ('用', 2), ('勿', 2), ('王', 2), ('祸', 2)]
+[tq26t] n= 26 pieces= 14 HD tokens= 21
+  pieces: H8121 H8122 H8123 H18451 H33176 HD109 HD146 HD173 HD217 HD264 HD363 HD437 HD451 HD480
+  prev: {'在': 13, '于': 6, '往': 4, '□': 3}
+  next: {'$': 10, '巳': 3, '用': 2, '若': 2, '□': 1, '止': 1, '殺': 1, '歲': 1, '侃': 1, '其': 1, '狩': 1, '來': 1, '丁': 1}
+  line-final: 10  of which 在X line-final: 6
+  top co-occurring in same line: [('卜', 18), ('在', 15), ('用', 11), ('丁', 11), ('巳', 10), ('于', 8), ('[yhwcw]', 7), ('往', 7), ('其', 7), ('乎', 5), ('丙', 5), ('申', 5)]
+shared pieces: []
+HD tokens yo5h3 2/19, tq26t 21/26, Fisher p=3.11e-06
+HD pieces yo5h3 2/15, tq26t 9/14, Fisher p=0.00778
+corpus HD token share 0.091
+line-final 在X, HD: [('入', 8), ('[2bcus]', 6), ('[tq26t]', 5), ('[xdimp]', 4), ('□', 3), ('吕', 3), ('𫻨', 2), ('柚', 1), ('[yo5h3]', 1)]
+line-final 在X, H : [('□', 37), ('十一月', 11), ('十二月', 8), ('[yo5h3]', 7), ('[eadbe]', 5), ('五月', 5), ('誖', 4), ('鯀', 3), ('[yncus]', 3), ('[s9pcb]', 3)]
+
+== Part 2: Heji-number clustering ==
+chars with >=5 H pieces: 664 ; clustered (>=5 pieces and >=half within 30 numbers): 89
+  芻         Hpieces= 34 inwindow= 19 start=H104    prev在/于/往 (H only, known prev) 0/33
+  寇         Hpieces= 33 inwindow= 17 start=H549    prev在/于/往 (H only, known prev) 1/27
+  妾         Hpieces= 10 inwindow=  5 start=H657    prev在/于/往 (H only, known prev) 0/9
+  妻         Hpieces= 11 inwindow=  7 start=H686    prev在/于/往 (H only, known prev) 0/7
+  妌         Hpieces= 18 inwindow= 11 start=H2724   prev在/于/往 (H only, known prev) 0/12
+  [l79u9]   Hpieces=  5 inwindow=  5 start=H2783   prev在/于/往 (H only, known prev) 0/5
+  漁         Hpieces= 26 inwindow= 19 start=H2972   prev在/于/往 (H only, known prev) 0/19
+  央         Hpieces= 17 inwindow= 15 start=H3007   prev在/于/往 (H only, known prev) 0/12
+  畫         Hpieces= 25 inwindow= 15 start=H3030   prev在/于/往 (H only, known prev) 0/18
+  [bbf56]   Hpieces= 11 inwindow=  8 start=H3108   prev在/于/往 (H only, known prev) 0/10
+  [a0xx5]   Hpieces=  8 inwindow=  6 start=H3151   prev在/于/往 (H only, known prev) 0/7
+  [dd5w0]   Hpieces=  7 inwindow=  5 start=H3205   prev在/于/往 (H only, known prev) 0/5
+  去         Hpieces= 22 inwindow= 12 start=H5128   prev在/于/往 (H only, known prev) 0/20
+  [gx21n]   Hpieces= 35 inwindow= 23 start=H5250   prev在/于/往 (H only, known prev) 0/28
+  燕         Hpieces= 12 inwindow= 11 start=H5280   prev在/于/往 (H only, known prev) 0/7
+  聽         Hpieces= 13 inwindow=  9 start=H5303   prev在/于/往 (H only, known prev) 0/11
+  小臣        Hpieces= 17 inwindow=  9 start=H5575   prev在/于/往 (H only, known prev) 1/14
+  [cc3pk]   Hpieces= 14 inwindow=  8 start=H6557   prev在/于/往 (H only, known prev) 0/12
+  周         Hpieces= 10 inwindow=  5 start=H6817   prev在/于/往 (H only, known prev) 0/9
+  𰀒         Hpieces= 12 inwindow=  7 start=H6846   prev在/于/往 (H only, known prev) 0/10
+  徏         Hpieces= 12 inwindow= 10 start=H6881   prev在/于/往 (H only, known prev) 0/11
+  [70yhy]   Hpieces= 12 inwindow= 12 start=H6922   prev在/于/往 (H only, known prev) 0/11
+  羴         Hpieces=  8 inwindow=  6 start=H6996   prev在/于/往 (H only, known prev) 0/7
+  [yo5h3]   Hpieces= 13 inwindow=  9 start=H8043   prev在/于/往 (H only, known prev) 13/14
+  徹         Hpieces=  8 inwindow=  5 start=H8072   prev在/于/往 (H only, known prev) 2/5
+  休         Hpieces= 13 inwindow= 12 start=H8154   prev在/于/往 (H only, known prev) 10/11
+  [xyp0n]   Hpieces=  6 inwindow=  5 start=H8221   prev在/于/往 (H only, known prev) 4/6
+  𦣦         Hpieces=  8 inwindow=  7 start=H9383   prev在/于/往 (H only, known prev) 0/8
+  水         Hpieces= 22 inwindow= 11 start=H10149  prev在/于/往 (H only, known prev) 0/15
+  虎         Hpieces= 24 inwindow= 13 start=H10201  prev在/于/往 (H only, known prev) 0/12
+  狐         Hpieces=  6 inwindow=  5 start=H10253  prev在/于/往 (H only, known prev) 0/2
+  麋         Hpieces= 27 inwindow= 20 start=H10351  prev在/于/往 (H only, known prev) 0/17
+  麑         Hpieces= 11 inwindow=  6 start=H10381  prev在/于/往 (H only, known prev) 0/5
+  兕         Hpieces= 35 inwindow= 18 start=H10400  prev在/于/往 (H only, known prev) 0/43
+  魚         Hpieces= 23 inwindow= 13 start=H10471  prev在/于/往 (H only, known prev) 0/15
+  敢         Hpieces= 21 inwindow= 11 start=H10704  prev在/于/往 (H only, known prev) 2/15
+  [rp1zj]   Hpieces=  7 inwindow=  7 start=H10728  prev在/于/往 (H only, known prev) 2/9
+  [aelrb]   Hpieces=  5 inwindow=  5 start=H12641  prev在/于/往 (H only, known prev) 0/4
+  云         Hpieces= 10 inwindow=  7 start=H13386  prev在/于/往 (H only, known prev) 2/9
+  雷         Hpieces= 11 inwindow=  8 start=H13406  prev在/于/往 (H only, known prev) 0/10
+  彗         Hpieces= 30 inwindow= 15 start=H13422  prev在/于/往 (H only, known prev) 2/24
+  陰         Hpieces= 15 inwindow=  8 start=H13448  prev在/于/往 (H only, known prev) 1/9
+  寢         Hpieces= 12 inwindow=  6 start=H13570  prev在/于/往 (H only, known prev) 0/9
+  兇         Hpieces= 29 inwindow= 15 start=H14655  prev在/于/往 (H only, known prev) 20/27
+  𰥏         Hpieces= 10 inwindow=  6 start=H14684  prev在/于/往 (H only, known prev) 3/8
+  䖵         Hpieces=  8 inwindow=  6 start=H14698  prev在/于/往 (H only, known prev) 7/9
+  季         Hpieces=  9 inwindow=  8 start=H14710  prev在/于/往 (H only, known prev) 6/9
+  恒         Hpieces=  5 inwindow=  5 start=H14762  prev在/于/往 (H only, known prev) 0/5
+  族         Hpieces=  5 inwindow=  5 start=H14913  prev在/于/往 (H only, known prev) 0/5
+  陟         Hpieces= 13 inwindow=  7 start=H15364  prev在/于/往 (H only, known prev) 0/11
+  [5i4ba]   Hpieces= 19 inwindow= 10 start=H17222  prev在/于/往 (H only, known prev) 0/14
+  鑿         Hpieces= 11 inwindow=  8 start=H17269  prev在/于/往 (H only, known prev) 0/10
+  由         Hpieces=  8 inwindow=  5 start=H17322  prev在/于/往 (H only, known prev) 0/3
+  夢         Hpieces= 32 inwindow= 18 start=H17398  prev在/于/往 (H only, known prev) 0/32
+  多子        Hpieces=  8 inwindow=  5 start=H17996  prev在/于/往 (H only, known prev) 0/4
+  委         Hpieces=  8 inwindow=  8 start=H20201  prev在/于/往 (H only, known prev) 0/3
+  罗         Hpieces=  7 inwindow=  5 start=H21392  prev在/于/往 (H only, known prev) 0/6
+  中丁        Hpieces= 10 inwindow=  6 start=H22854  prev在/于/往 (H only, known prev) 2/8
+  妣庚        Hpieces= 23 inwindow= 15 start=H23361  prev在/于/往 (H only, known prev) 4/13
+  母辛        Hpieces= 18 inwindow= 14 start=H23424  prev在/于/往 (H only, known prev) 3/6
+  兄庚        Hpieces= 10 inwindow=  8 start=H23489  prev在/于/往 (H only, known prev) 1/3
+  勞         Hpieces= 23 inwindow= 15 start=H24282  prev在/于/往 (H only, known prev) 2/22
+  鬼         Hpieces= 15 inwindow=  8 start=H24986  prev在/于/往 (H only, known prev) 0/12
+  龠         Hpieces= 13 inwindow= 10 start=H25750  prev在/于/往 (H only, known prev) 0/9
+  旦         Hpieces=  6 inwindow=  5 start=H29773  prev在/于/往 (H only, known prev) 2/5
+  晵         Hpieces= 14 inwindow= 11 start=H30189  prev在/于/往 (H only, known prev) 0/24
+  [bh6mq]   Hpieces=  8 inwindow=  6 start=H30266  prev在/于/往 (H only, known prev) 2/7
+  門         Hpieces= 16 inwindow=  9 start=H30282  prev在/于/往 (H only, known prev) 1/13
+  升         Hpieces= 27 inwindow= 14 start=H30348  prev在/于/往 (H only, known prev) 4/25
+  𮁧         Hpieces=  8 inwindow=  6 start=H30674  prev在/于/往 (H only, known prev) 0/9
+  舊         Hpieces=  9 inwindow=  5 start=H30677  prev在/于/往 (H only, known prev) 0/9
+  歷         Hpieces=  7 inwindow=  7 start=H32817  prev在/于/往 (H only, known prev) 0/7
+  召         Hpieces= 17 inwindow= 10 start=H33015  prev在/于/往 (H only, known prev) 0/17
+  沈         Hpieces= 11 inwindow=  6 start=H33276  prev在/于/往 (H only, known prev) 0/11
+  匸乙        Hpieces= 14 inwindow=  8 start=H35441  prev在/于/往 (H only, known prev) 0/9
+  匸丙        Hpieces= 14 inwindow=  8 start=H35444  prev在/于/往 (H only, known prev) 0/11
+  匸丁        Hpieces= 11 inwindow=  7 start=H35459  prev在/于/往 (H only, known prev) 0/7
+  示壬        Hpieces= 13 inwindow=  8 start=H35468  prev在/于/往 (H only, known prev) 0/7
+  外丙        Hpieces=  7 inwindow=  5 start=H35549  prev在/于/往 (H only, known prev) 0/5
+  小甲        Hpieces= 18 inwindow= 12 start=H35574  prev在/于/往 (H only, known prev) 0/17
+  大戊        Hpieces= 13 inwindow=  9 start=H35598  prev在/于/往 (H only, known prev) 0/8
+  雍己        Hpieces= 16 inwindow= 13 start=H35612  prev在/于/往 (H only, known prev) 0/8
+  [33cdl]   Hpieces= 19 inwindow= 13 start=H35641  prev在/于/往 (H only, known prev) 0/15
+  南庚        Hpieces= 15 inwindow= 11 start=H35722  prev在/于/往 (H only, known prev) 0/9
+  [40egr]   Hpieces= 23 inwindow= 12 start=H35741  prev在/于/往 (H only, known prev) 0/15
+  武丁        Hpieces= 25 inwindow= 16 start=H35816  prev在/于/往 (H only, known prev) 0/17
+  祖己        Hpieces=  9 inwindow=  9 start=H35862  prev在/于/往 (H only, known prev) 0/9
+  祖庚        Hpieces=  9 inwindow=  7 start=H35866  prev在/于/往 (H only, known prev) 0/8
+  康         Hpieces= 34 inwindow= 21 start=H35975  prev在/于/往 (H only, known prev) 0/22
+pooled clustered: 97/1059 ; non-clustered: 1965/66921
+band H7900-H8299: tokens preceded by 在/于/往 157/975 = 0.161
+band H8000-H8199: tokens preceded by 在/于/往 84/547 = 0.154
+band H0-H39999: tokens preceded by 在/于/往 2209/66914 = 0.033
+null 400-wide bands (n>=300 tokens): 182 bands, median 0.022, 95th pct 0.106, max 0.185; share >= H7900-8299: 3/182
+most frequent after 在/于/往 in H7900-8299: [('敦', 11), ('休', 10), ('[yo5h3]', 7), ('砓', 5), ('沚', 4), ('尋', 4), ('琮', 4), ('[xyp0n]', 4), ('[npykx]', 4), ('出', 3), ('誖', 3), ('唐', 3), ('京', 3), ('𰕣', 2), ('敢', 2)]
+
+== Part 3: robustness ==
+excluding yo5h3,tq26t; 在/于/往; H7900-H8299: 149/966 = 0.154
+excluding yo5h3,tq26t; 在/于/往; H0-H39999: 2194/66898 = 0.033
+excluding yo5h3,tq26t; 在/往; H7900-H8299: 58/966 = 0.060
+excluding yo5h3,tq26t; 在/往; H0-H39999: 495/66898 = 0.007
+top 400-wide bands by 在/于/往 ratio (of 58 bands with >=300 tokens): ['H8000-8399 152/906=0.168', 'H1600-1999 134/1169=0.115', 'H14400-14799 101/942=0.107', 'H1200-1599 104/998=0.104', 'H24000-24399 69/925=0.075']
+top 400-wide bands by 在/往 ratio (of 58 bands with >=300 tokens): ['H24000-24399 68/925=0.074', 'H8000-8399 66/906=0.073', 'H4800-5199 18/563=0.032', 'H10400-10799 21/800=0.026', 'H35200-35599 42/1643=0.026']
+tq26t H piece numbers: [8121, 8122, 8123, 18451, 33176]
+yo5h3 H piece numbers: [7956, 8043, 8046, 8048, 8051, 8052, 8054, 8057, 8058, 8059, 16986, 32299, 33134]
+W=15 clustered chars with ratio>=0.5: ['䖵@H14698 7/9', '[yo5h3]@H8043 13/14', '休@H8154 10/11', '[xyp0n]@H8221 4/6', '季@H14710 6/9', '母辛@H23440 3/6']
+W=30 clustered chars with ratio>=0.5: ['兇@H14655 20/27', '䖵@H14698 7/9', '[yo5h3]@H8043 13/14', '休@H8154 10/11', '[xyp0n]@H8221 4/6', '季@H14710 6/9', '母辛@H23424 3/6']
+W=60 clustered chars with ratio>=0.5: ['兇@H14650 20/27', '䖵@H14698 7/9', '[yo5h3]@H8043 13/14', '休@H8154 10/11', '[xyp0n]@H8221 4/6', '季@H14710 6/9', '母辛@H23411 3/6']
