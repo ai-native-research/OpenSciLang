@@ -1,0 +1,60 @@
+Python 3.12.16 NumPy 2.5.5 SciPy 1.18.1 python-flint 0.9.0
+Field SHA-256 77a0d39dac7bacc75f266d97e55eae8ffe05f1985d56d50948393d082ae590f1
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.00025956557144187186 0.3368076525167413
+Whole means: 368 exact, segment mismatches 5200 relaxed quotient 1.108612805
+Local lower form F1, n, negatives, margin 1242 1 5.660813808e-08
+Local lower form F2, n, negatives, margin 1242 1 5.80159216e-08
+Local lower form F3, n, negatives, margin 1241 0 5.757517288e-08
+High +++ edges, pressure, negative pivots, margin 76 3 3 5.96027737e-08
+High ++- edges, pressure, negative pivots, margin 78 1 2 5.960397022e-08
+High +-+ edges, pressure, negative pivots, margin 74 0 1 5.960429015e-08
+High +-- edges, pressure, negative pivots, margin 68 0 0 5.960442532e-08
+PASS: fifth, debit, loss, continuous lower 0.02199551405 0.006907716422 3.628281992
+Local lower form F1, n, negatives, margin 1241 1 5.671836065e-08
+Local lower form F2, n, negatives, margin 1241 1 5.773585934e-08
+Local lower form F3, n, negatives, margin 1240 0 5.802082729e-08
+Five integer congruences agree with full 240-chart assembly
+PASS: 74 coordinates, zero negative pivots, margin, continuous lower 5.960434628e-08 1.123452716
+X ++- CR coordinates 18180 pressure [0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 0, 0, 0, 0, -1, 1]
+P1 lift: 240 charts, 3024 + 4704 knot tests, broken sign: 1 failure
+Reference M(T) and (T,W) 0.9982507658 1.00167401 -0.004149067032 0.004108034294
+Reference M(W), E upper pooled / separate 25.61699681 25.61699681 1.319437577 1.367530899
+True |flux|, |correction|, mass lower, curvature lower 0.004159512213 0.0001623734749 0.998248032 0.03610734043
+Robin: step at T, integrated gap cost, material charge, upper -0.1878940616 0.001459960488 3.945292728e-05 -0.1862710263
+Rayleigh upper pooled / separate 1.098987322 1.147165148
+CR gains G, J and anchor bulk upper 0.03515260457 0.02027430044 0.05290969597
+All segments, no gains, finite quotient 0.9421531075
+Bulk at T, bulk gain, total gain, scalar diagonal 0.07938271108 0.02088211779 0.0763090228 -1.287874203
+LDL size, lower nnz, negative pivots, products, margin 18194 97355 14 8668933 5.960276734e-08
+k G D B^2 f d, finite threshold, continuum lower 0.0005496477925 1.061982489 0.001062582682 0.001062725603 0.0303532492 0.004605144281 1.01 1.00360587
+PASS ++- 1 < first eigenvalue < 1.10
+X +-+ CR coordinates 18140 pressure [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+P1 lift: 240 charts, 3024 + 4704 knot tests, broken sign: 1 failure
+Reference M(T) and (T,W) 0.9976047022 1.002355912 0 0
+Reference M(W), E upper pooled / separate 0 0 1.21900139 1.253724092
+True |flux|, |correction|, mass lower, curvature lower 0 0 0.9976026451 0.05142559756
+Robin: step at T, integrated gap cost, material charge, upper 0.1430192044 0.001289288465 3.739638805e-05 0.1443458892
+Rayleigh upper pooled / separate 1.315076901 1.349883118
+CR gains G, J and anchor bulk upper 0.02595710291 0.02567111892 0.07850644823
+All segments, no gains, finite quotient 1.13728058
+Bulk at T, bulk gain, total gain, scalar diagonal 0.1112250999 0.02573528523 0.07736350706 -1.382458026
+LDL size, lower nnz, negative pivots, products, margin 18153 87394 13 9137911 5.960326879e-08
+k G D B^2 f d, finite threshold, continuum lower 0.0005496477925 1.061982489 0.001062582682 0.001062725603 0 0 1.2125 1.210480974
+PASS +-+ 1.21 < first eigenvalue < 1.316
+PASS: two disjoint doublets, conditional on the cited inputs.
