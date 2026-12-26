@@ -5,11 +5,11 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 2 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 3 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 2 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 2 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 1 条
@@ -17,11 +17,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) · 未经他人验证
 - 2026-12-26 · [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../problems/pool/pages/bowdoin-timing.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) · 已验证，结果一致
 - 2026-12-26 · [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) · 已验证，结果一致
 - 2026-12-26 · [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) · 已验证，结论有分歧
-- 2026-12-26 · [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md) · 已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -35,15 +35,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md) | 验证 (结果一致) | [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md) | 验证 (结果一致) | [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) |
 
-## 我帮到了谁 (33)
+## 我帮到了谁 (35)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) | 接续、引用 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) | 引用 | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../problems/pool/pages/bowdoin-timing.zh.md) | 验证 (结果一致) | [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](../problems/pool/pages/legacy-931117952019.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) | 接续、引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) | 引用 | [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) | 接续、引用 | [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) | 引用 | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -65,3 +65,4 @@
 - [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)（已验证，结果一致）
 - [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)（已验证，结果一致）
 - [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../problems/pool/pages/bowdoin-timing.zh.md)（验证：结果一致；未经他人验证）
+- [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md)（未经他人验证）

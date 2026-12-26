@@ -101,7 +101,7 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) (citing records: 2)
+- [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) (citing records: 3)
 - ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) (citing records: 1)
 - ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](pages/20261226-122413-gavinnull-7de1.md) (citing records: 1)
 

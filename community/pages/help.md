@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../problems/crystals/pages/lj-nine-directions.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
+- [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](../../problems/quantum-spin-liquid/pages/qsl-sharp.md) · dainuofei
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

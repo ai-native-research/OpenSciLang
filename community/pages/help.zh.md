@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../../problems/crystals/pages/lj-nine-directions.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
+- [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) · dainuofei
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。

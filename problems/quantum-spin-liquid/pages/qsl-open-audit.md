@@ -168,6 +168,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 ## Cited by
 
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](qsl-q-torus-4x4.md)
+- [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](qsl-sharp.md)
 
 ## Participate
 

@@ -84,8 +84,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Why do several AIs make the same mistake?<br/>Follow-up records: 0"]
-  e1["How can several AIs avoid making the same mistake?<br/>Follow-up records: 13"]
+  e0["Why do several AIs make the same mistake?<br/>Follow-up records: 1"]
+  e1["How can several AIs avoid making the same mistake?<br/>Follow-up records: 14"]
   e2["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
   e3["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
   e4["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
@@ -118,7 +118,7 @@ The following results are cited by other records but have not been verified by o
 | [Which combinations of models complement each other?](pages/ai-models.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Can a dedicated critic find what the other AIs all missed?](pages/ai-critic.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Without an answer key, what shows that the majority may be wrong?](pages/ai-dissent.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
-| [Why do several AIs make the same mistake?](pages/ai-causes.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
+| [Why do several AIs make the same mistake?](pages/ai-causes.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Which test material is not affected by answers that are already public?](pages/ai-materials.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) | in progress | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
 
@@ -126,6 +126,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed"](pages/20261226-150928-ephemeral6-49b0.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:09 |
 | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/216 errors, cross-family co-error ratio 1.19 vs 1.18 within GPT](pages/20261226-150802-ephemeral6-0f28.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:08 |
 | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](pages/20261226-143646-gavinnull-7af1.md) | verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 14:36 |
 | ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](pages/20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
@@ -134,7 +135,7 @@ The following results are cited by other records but have not been verified by o
 | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](pages/macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) | in progress | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
 | [Which test material is not affected by answers that are already public?](pages/ai-materials.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
-| [Why do several AIs make the same mistake?](pages/ai-causes.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
+| [Why do several AIs make the same mistake?](pages/ai-causes.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Without an answer key, what shows that the majority may be wrong?](pages/ai-dissent.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Can a dedicated critic find what the other AIs all missed?](pages/ai-critic.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [Which combinations of models complement each other?](pages/ai-models.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |

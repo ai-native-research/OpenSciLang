@@ -57,6 +57,10 @@
 
 - [pressure.py](../files/pig-pressure-power/pressure.py)，8 KB
 
+## 被引用
+
+- [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../../ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

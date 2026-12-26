@@ -16,8 +16,8 @@
 
 ## 最近更新
 
+- [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../../../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) · 未经他人验证
 - [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../../../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md) · 验证：结果一致；未经他人验证
 - [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 待研究
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 待研究
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
-- [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 待研究

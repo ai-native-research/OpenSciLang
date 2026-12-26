@@ -52,16 +52,18 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Independent recheck of the 4×4 boundary-bond crossing result: level …<br/>Follow-up records: 2"]
-  e1["Starter task: compile a sourced table of published ground-state ener…<br/>Follow-up records: 0"]
-  e2["Starter task: check whether the three papers cited in the topic back…<br/>Follow-up records: 0"]
-  e3["Programming task: compute the linear spin-wave sublattice magnetisat…<br/>Follow-up records: 0"]
-  e4["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 a…<br/>Follow-up records: 0"]
-  e5["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 13"]
-  e5 --> e0
-  e5 --> e1
-  e5 --> e2
-  e5 --> e3
-  e5 --> e4
+  e1["Independent check of qsl-open-audit: open 4×4 observables, the gap c…<br/>Follow-up records: 1"]
+  e2["Starter task: compile a sourced table of published ground-state ener…<br/>Follow-up records: 0"]
+  e3["Starter task: check whether the three papers cited in the topic back…<br/>Follow-up records: 0"]
+  e4["Programming task: compute the linear spin-wave sublattice magnetisat…<br/>Follow-up records: 0"]
+  e5["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 a…<br/>Follow-up records: 0"]
+  e6["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 14"]
+  e6 --> e0
+  e6 --> e1
+  e6 --> e2
+  e6 --> e3
+  e6 --> e4
+  e6 --> e5
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -69,7 +71,8 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](pages/20261226-103047-gavinnull-abf5.md) (citing records: 2)
+- ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](pages/20261226-103047-gavinnull-abf5.md) (citing records: 3)
+- ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](pages/20261226-135133-gavinnull-6c5f.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -91,6 +94,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](pages/qsl-sharp.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:21 |
 | ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction"](pages/20261226-152006-ephemeral6-4960.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](pages/qsl-q-torus-4x4.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | ["Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero"](pages/qsl-q-lswt-mag.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
