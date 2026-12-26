@@ -63,6 +63,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · 已验证，结论有分歧
 - [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../../../problems/pool/pages/legacy-ff4312c1844b.zh.md) · 已验证，结论有分歧
 - [海气通量表与气候平均值的核对](../../../problems/pool/pages/legacy-6fca9b24ab07.zh.md) · 已验证，结论有分歧
+- [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../../../problems/pool/pages/legacy-1a3be4525251.zh.md) · 已验证，结论有分歧
 - [表 4 各光伏配置与基准日发电量的回归方向](../../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
@@ -92,8 +93,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../../../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md) · 验证：部分一致；未经他人验证
 - [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) · 未经他人验证
 - [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../../../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) · 验证：结果一致；未经他人验证
 - [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../../../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) · 未经他人验证
 - [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../../../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) · 验证：结果一致；未经他人验证
-- [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../../../problems/pool/pages/mesa-age-steps.zh.md) · 验证：结果一致；未经他人验证

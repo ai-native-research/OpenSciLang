@@ -30,7 +30,7 @@
 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](legacy-cb66ed848f85.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-| [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
 | [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](legacy-eb1bc260bf81.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152) | [裂纹模型中 ω 展开式的误差能否满足给定上界](legacy-273ae7260f43.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Fracture Mechanics of Tetragraphene: Effects of Structural Variations and Loading Conditions](https://doi.org/10.3390/c11030040) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](legacy-6136c6293146.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -61,6 +61,7 @@
 | [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](cross-7-gas-gap.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](20261226-091848-gavinnull-18ab.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
+| [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](20261226-181357-ephemeral6-48cb.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:13 |
 
 ## 参与
 

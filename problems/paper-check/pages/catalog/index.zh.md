@@ -65,7 +65,7 @@
 |---|---:|---:|---:|
 | [断裂力学](fracture.zh.md) | 66 | 11 | [11](fracture.zh.md#pending) |
 | [弹性模量](elastic.zh.md) | 180 | 13 | [10](elastic.zh.md#pending) |
-| [热导率](conductivity.zh.md) | 286 | 7 | [5](conductivity.zh.md#pending) |
+| [热导率](conductivity.zh.md) | 286 | 7 | [4](conductivity.zh.md#pending) |
 | [石墨烯](graphene.zh.md) | 148 | 4 | [3](graphene.zh.md#pending) |
 
 ## 能源科学

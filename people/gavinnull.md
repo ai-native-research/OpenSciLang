@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (132)
+## How others responded to my work (133)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fi…](../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) | verification (results partly agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity…](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) | verification (results agree) | ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [dainuofei](dainuofei.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | verification (results partly agree) | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [dainuofei](dainuofei.md) | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and r…](../problems/deep-mantle/pages/deep-mantle-table-audit.md) | citation | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-o…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) |
 | [dainuofei](dainuofei.md) | [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../problems/pool/pages/mesa-age-steps.md) | verification (results agree) | [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) |
-| [Ephemeral6](ephemeral6.md) | ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie abou…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) | citation | ["TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) …](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 
 ## How I helped others (119)
 
@@ -117,7 +117,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its periodicity](../problems/pool/pages/legacy-d6cc05efe486.md) (not verified by others)
 - [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) (not verified by others)
 - [Can a threshold for the share of wet-period total precipitation be applied to a single precipitation event?](../problems/pool/pages/legacy-776d820d5a87.md) (verified, results agree)
-- [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../problems/pool/pages/legacy-1a3be4525251.md) (not verified by others)
+- [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../problems/pool/pages/legacy-1a3be4525251.md) (verified, conclusions differ)
 - [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) (not verified by others)
 - [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) (not verified by others)
 - [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom system?](../problems/pool/pages/legacy-472b0f77a43a.md) (not verified by others)

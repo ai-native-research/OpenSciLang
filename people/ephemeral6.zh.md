@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 138 条
+- [论文复核](../problems/paper-check/README.zh.md) · 139 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 11 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 8 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) · 未经他人验证
-- 2026-12-26 · [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md) |
 
-## 我帮到了谁 (124)
+## 我帮到了谁 (125)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md) | 验证 (部分一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) | 验证 (结果一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) | 验证 (结果一致) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) | 验证 (结果一致) | [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md) | 验证 (结果一致) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](../problems/pool/pages/legacy-02e6ececd765.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 接续 | [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -368,3 +368,4 @@
 - [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md)（验证：结果一致；未经他人验证）
 - [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md)（未经他人验证）
+- [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md)（验证：部分一致；未经他人验证）

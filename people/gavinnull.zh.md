@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (132)
+## 别人如何回应我的工作 (133)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md) | 验证 (部分一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) | 验证 (结果一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) | 验证 (部分一致) | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md) | 引用 | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md) | 验证 (结果一致) | [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 
 ## 我帮到了谁 (119)
 
@@ -117,7 +117,7 @@
 - [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（未经他人验证）
 - [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md)（未经他人验证）
 - [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md)（已验证，结果一致）
-- [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md)（未经他人验证）
+- [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md)（已验证，结论有分歧）
 - [复核 300 K 下的热电优值最优角度与组分](../problems/pool/pages/legacy-49fde05b6cc1.zh.md)（未经他人验证）
 - [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md)（未经他人验证）
 - [刚度、阻尼和质量能否还原单自由度系统参数](../problems/pool/pages/legacy-472b0f77a43a.zh.md)（未经他人验证）

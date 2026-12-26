@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation confirms 02e1: exact ε(x), its bounds and the tail sensitivity all hold; tail percentages agree within the original sampling noise"](../../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](../../problems/deep-mantle/pages/deep-mantle-table-audit.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../../problems/pool/pages/20261226-180043-ephemeral6-688a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
-- 2026-12-26 · [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others

@@ -63,6 +63,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../../../problems/pool/pages/legacy-d39ada33bbbb.md) · verified, conclusions differ
 - [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../../../problems/pool/pages/legacy-ff4312c1844b.md) · verified, conclusions differ
 - [Checking a table of air–sea fluxes against climatological means](../../../problems/pool/pages/legacy-6fca9b24ab07.md) · verified, conclusions differ
+- [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../../../problems/pool/pages/legacy-1a3be4525251.md) · verified, conclusions differ
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
 - [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
@@ -92,8 +93,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../../../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) · Verification: results partly agree; not verified by others
 - [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) · not verified by others
 - [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../../../problems/pool/pages/20261226-180043-ephemeral6-688a.md) · Verification: results agree; not verified by others
 - [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../../../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
 - [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../../../problems/pool/pages/20261226-175357-ephemeral6-9105.md) · Verification: results agree; not verified by others
-- [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](../../../problems/pool/pages/mesa-age-steps.md) · Verification: results agree; not verified by others
