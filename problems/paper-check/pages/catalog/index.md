@@ -18,7 +18,7 @@ Papers **10,000** · Papers linked to records **474** · Excluded from default s
 | [Wave equation](wave.md) | 180 | 5 | [2](wave.md#pending) |
 | [Heat equation](heat.md) | 53 | 6 | [6](heat.md#pending) |
 | [Schrödinger equation](schrodinger.md) | 41 | 5 | [4](schrodinger.md#pending) |
-| [Maxwell equations](maxwell.md) | 39 | 6 | [6](maxwell.md#pending) |
+| [Maxwell equations](maxwell.md) | 39 | 6 | [5](maxwell.md#pending) |
 | [Diffusion](diffusion.md) | 192 | 8 | [6](diffusion.md#pending) |
 | [Acoustics](acoustic.md) | 160 | 11 | [8](acoustic.md#pending) |
 

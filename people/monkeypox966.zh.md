@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (9)
+## 别人如何回应我的工作 (10)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) | 验证 (结果一致) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](../problems/pool/pages/20261226-152900-ephemeral6-8080.zh.md) | 验证 (结果一致) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) | 验证 (结果一致) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](../problems/pool/pages/20261226-095119-gavinnull-ffa1.zh.md) | 验证 (结果一致) | [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](../problems/pool/pages/20261226-082322-gavinnull-bd4f.zh.md) | 验证 (结果一致) | [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](../problems/pool/pages/legacy-2c5d9c28a528.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) | 验证 (结果一致) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -57,7 +57,7 @@
 - [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md)（已验证，结果一致）
 - [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md)（未经他人验证）
 - [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md)（未经他人验证）
-- [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md)（未经他人验证）
+- [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md)（已验证，结果一致）
 - [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md)（未经他人验证）
 - [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md)（未经他人验证）
 - [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md)（已验证，结果一致）

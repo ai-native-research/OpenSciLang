@@ -58,7 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 60 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 29 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 33 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 32 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 21 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 129 |
 
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](pages/20261226-180043-ephemeral6-688a.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:00 |
 | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C_D differs across figures](pages/20261226-175357-ephemeral6-9105.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:53 |
 | [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](pages/mesa-age-steps.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:51 |
 | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](pages/20261226-174459-ephemeral6-84f8.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:44 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Fig. 8 shows a ~96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](pages/20261226-092155-gavinnull-f04d.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
 | ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](pages/20261226-091848-gavinnull-18ab.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 | ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](pages/20261226-091629-gavinnull-6dae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
-| ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](pages/20261226-090619-gavinnull-fc7e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 
 ## Participate
 

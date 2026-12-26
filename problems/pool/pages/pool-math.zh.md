@@ -41,7 +41,7 @@
 | [Long-Term Residual Stress Monitoring via Surface Acoustic Waves Using Piezoelectric Patch Transducers](https://doi.org/10.3390/app152011132) | [钢材载荷与应力对应 100 mm²](legacy-b139045a4671.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641) | [先将场变换到介质共动系，应用本构关系再变回实验室系](legacy-eb0363e24647.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
-| [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
 | [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997) | [归一化测点信号不足以检验能流守恒](legacy-b7313845244b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](legacy-088c445a756d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Nondestructive Evaluation of Thermal Aging in Al6061 Alloy by Measuring Acoustic Nonlinearity of Laser-Generated Surfac…](https://doi.org/10.3390/met10010038) | [三种收发方式都在 20 分钟、2 小时和 100 小时出现局部谷值](legacy-6ac615011cf3.zh.md) | 复核 | 未经他人验证 | UknownPerson |
@@ -73,6 +73,7 @@
 | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 | [复核一致：原文孤子仅当 k1+k2=3 时成立，不是原文写的 k2=k1−3](20261226-152900-ephemeral6-8080.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 15:29 |
 | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](20261226-173413-ephemeral6-83f5.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
+| [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](20261226-180043-ephemeral6-688a.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 18:00 |
 
 ## 参与
 
