@@ -1,0 +1,13 @@
+m=1 signs=- h-fraction=0.000 ideal=-8.6102001567 relaxed=-8.610200156653 relaxed-HCP=+8.703e-04
+m=2 signs=-+ h-fraction=1.000 ideal=-8.6110697322 relaxed=-8.611070459387 relaxed-HCP=-1.558e-11
+m=3 signs=--+ h-fraction=0.667 ideal=-8.6107795329 relaxed=-8.610779879200 relaxed-HCP=+2.906e-04
+m=4 signs=---+ h-fraction=0.500 ideal=-8.6106346877 relaxed=-8.610634923606 relaxed-HCP=+4.355e-04
+m=4 signs=--++ h-fraction=0.500 ideal=-8.6106344355 relaxed=-8.610634616516 relaxed-HCP=+4.358e-04
+m=5 signs=----+ h-fraction=0.400 ideal=-8.6105477811 relaxed=-8.610547958993 relaxed-HCP=+5.225e-04
+m=5 signs=---++ h-fraction=0.400 ideal=-8.6105475791 relaxed=-8.610547712184 relaxed-HCP=+5.227e-04
+m=5 signs=--+-+ h-fraction=0.800 ideal=-8.6108956124 relaxed=-8.610896103702 relaxed-HCP=+1.744e-04
+m=6 signs=-----+ h-fraction=0.333 ideal=-8.6104898435 relaxed=-8.610489985723 relaxed-HCP=+5.805e-04
+m=6 signs=----++ h-fraction=0.333 ideal=-8.6104896751 relaxed=-8.610489779729 relaxed-HCP=+5.807e-04
+m=6 signs=---+-+ h-fraction=0.667 ideal=-8.6107797020 relaxed=-8.610780085181 relaxed-HCP=+2.904e-04
+m=6 signs=---+++ h-fraction=0.333 ideal=-8.6104896749 relaxed=-8.610489779068 relaxed-HCP=+5.807e-04
+m=6 signs=--+-++ h-fraction=0.667 ideal=-8.6107795334 relaxed=-8.610779880447 relaxed-HCP=+2.906e-04

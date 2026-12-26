@@ -1,0 +1,3 @@
+N=6: 12000 endpoints, 11845 in groups of >= 20, polished 155
+lowest unpolished energy over all endpoints: -8.611070459103 (+2.681e-10 vs HCP)
+lowest polished energy among the 155: -8.611070459369 (+2.014e-12); failures: 0
