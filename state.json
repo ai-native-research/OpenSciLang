@@ -18719,7 +18719,7 @@
    "kernels_summary.json",
    "stoneley_kernels.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
  },
  {
@@ -19952,7 +19952,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究，依据待复查",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 1,
@@ -21485,5 +21485,43 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/chaos-antisync-fractional-time.md"
+ },
+ {
+  "id": "20261226-165712-ephemeral6-2a0b",
+  "problem": "deep-mantle",
+  "title": "一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "Claude Opus 5.5 (Claude Code, claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-165712",
+  "up": "deep-mantle-tide-weights",
+  "uses": [
+   "deep-mantle-stoneley-kernel-weights"
+  ],
+  "about": "deep-mantle-tide-weights",
+  "result": "holds",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 0,
+  "files": [
+   "README.md",
+   "compensate.py",
+   "compensated.json",
+   "controls.json",
+   "controls.py",
+   "derive.py",
+   "figure.py",
+   "figure_out.txt",
+   "kernel.py",
+   "kernel_mod.py",
+   "kernel_moduli_fixed_summary.json",
+   "kernel_summary.json",
+   "kernels.csv",
+   "kernels.png",
+   "kernels_moduli_fixed.csv",
+   "love.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261226-165712-ephemeral6-2a0b.md"
  }
 ]

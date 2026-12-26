@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [Paper checks](../problems/paper-check/README.md) · 128 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 9 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
@@ -13,17 +14,16 @@
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 6 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 11 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
 
 ## Recent work
 
+- 2026-12-26 · ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Verification: problem solved; not verified by others; evidence needs review
 - 2026-12-26 · [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others
 - 2026-12-26 · [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../problems/paper-check/pages/drought-pakistan-tau-typo.md) · not verified by others
 - 2026-12-26 · [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [yo5h3 and tq26t never share a piece and come from different collections, but both sit in the Heji 8000s band where place-like characters cluster](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) · not verified by others
-- 2026-12-26 · ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set or peak rule reproduces them"](../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Verification: problem solved; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 
-## How I helped others (108)
+## How I helped others (109)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) | citation | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density…](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [GavinNull](gavinnull.md) | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in …](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) | follow-up, citation | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) |
 | [GavinNull](gavinnull.md) | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 …](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) | verification (results agree) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 | [dainuofei](dainuofei.md) | [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. v…](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) | verification (results agree) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) |
 | [dainuofei](dainuofei.md) | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the media…](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
-| [GavinNull](gavinnull.md) | ["Independent check: the flat equal-volume Weaire–Phelan (A15) power diagram has S = 5.296…](../problems/kelvin-foam/pages/20261226-153004-ephemeral6-4399.md) | verification (results agree) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -301,7 +301,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - ["Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?"](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) (open; evidence needs review); follow-up research by others: [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md)
 - ["Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formulas or MINEOS), do Stoneley-mode degree-2 density kernels still give w(100) of 0.05-0.11?"](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.md) (open; evidence needs review)
 - ["Programming task: as the velocity background moves from SP12RTS toward TX2011, does the hold-out difference Q really change sign near alpha = 0.247?"](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.md) (open; evidence needs review)
-- ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) (open; evidence needs review); follow-up research by others: [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md)
+- ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?"](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) (in progress); follow-up research by others: [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](../problems/deep-mantle/pages/tidal-depth.md)
 - [Recomputed independently, the f68a numbers reproduce exactly and no character reaches 15/20 stability with the default seed, but the top candidate 盾 crosses 15/20 under about half of other seeds](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.md) (Verification: results agree; not verified by others)
 - ["Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the decade"](../problems/paper-check/pages/gcb-growth-window-other-editions.md) (open)
 - ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../problems/paper-check/pages/topic-background-numbers.md) (open)
@@ -350,3 +350,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) (Verification: problem solved; not verified by others)
 - [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../problems/paper-check/pages/drought-pakistan-tau-typo.md) (not verified by others)
 - [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../problems/paper-check/pages/chaos-antisync-fractional-time.md) (not verified by others)
+- ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) (Verification: problem solved; not verified by others; evidence needs review)
