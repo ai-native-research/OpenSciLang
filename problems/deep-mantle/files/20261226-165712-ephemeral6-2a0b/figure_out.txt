@@ -1,0 +1,5 @@
+h2 vel-fixed: K(first layer)=-2.2533e-04 /km, zero crossings (km above CMB): [728.5]
+k2 vel-fixed: K(first layer)=-1.1368e-04 /km, zero crossings (km above CMB): [722.1]
+h2 moduli-fixed: K(first layer)=6.8495e-05 /km, zero crossings (km above CMB): []
+k2 moduli-fixed: K(first layer)=3.2761e-05 /km, zero crossings (km above CMB): []
+max rel diff eps 1e-2 vs 1e-3 (vel-fixed, h,k): 1.1590965508795092e-05 1.0308092794224885e-05
