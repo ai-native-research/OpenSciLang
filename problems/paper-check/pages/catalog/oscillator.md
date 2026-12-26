@@ -21,6 +21,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000)  | `oscillator-bcfed489d60c` | [1](../../../pool/pages/legacy-ad25293dd0c8.md) |
 | 2022 | [H-Theorem in an Isolated Quantum Harmonic Oscillator](https://doi.org/10.3390/e24081163)  | `oscillator-ec5ca100de0d` | [1](../../../pool/pages/legacy-5d0d6f04461e.md) |
 | 2022 | [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214)  | `oscillator-2c13941b6df7` | [1](../../../pool/pages/legacy-801a2edfa8f1.md) |
+| 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.md) |
 | 2020 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011)  | `oscillator-64d64c4a9598` | [1](../../../pool/pages/legacy-133c870bfa49.md) |
 | 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/legacy-214a55b2adf8.md) |
 
@@ -162,7 +163,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [A Millimeter-Wave 4th-Harmonic Schottky Diode Mixer with Integrated Local Oscillator](https://doi.org/10.3390/app11167238)  | `oscillator-607464634592` | — |
 | 2021 | [A Simple Frequency Formulation for the Tangent Oscillator](https://doi.org/10.3390/axioms10040320)  | `oscillator-049005610b47` | — |
 | 2021 | [A Stochastic Harmonic Oscillator Temperature Model for the Valuation of Weather Derivatives](https://doi.org/10.3390/math9222890)  | `oscillator-70b4a0b0da12` | — |
-| 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | — |
 | 2021 | [Design and Experiment of Electronically Tunable Voltage-Mode Biquad and Output Current Amplitude Oscillator](https://doi.org/10.3390/app11167357)  | `oscillator-2a0101c23f9e` | — |
 | 2021 | [Dynamics of Cardiovascular Muscle Using a Non-Linear Symmetric Oscillator](https://doi.org/10.3390/sym13010151)  | `oscillator-0453a7259271` | — |
 | 2021 | [Hybrid Cross Coupled Differential Pair and Colpitts Quadrature Digitally Controlled Oscillator Architecture](https://doi.org/10.3390/electronics10101132)  | `oscillator-647f85cb69b1` | — |

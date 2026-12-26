@@ -5,7 +5,7 @@
 
 以下是研究线索，不计入正式研究成果。选择方向，再按题名打开原文。盲读时只给新会话发送题面。
 
-候选论文 **10,000** · 已有记录关联的论文 **475** · 默认抽样排除 **13**
+候选论文 **10,000** · 已有记录关联的论文 **476** · 默认抽样排除 **13**
 
 [全部研究记录（含结论）](records.zh.md)
 
@@ -97,6 +97,6 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [振子](oscillator.zh.md) | 191 | 9 | [8](oscillator.zh.md#pending) |
+| [振子](oscillator.zh.md) | 191 | 10 | [9](oscillator.zh.md#pending) |
 | [混沌动力学](chaos.zh.md) | 85 | 4 | [4](chaos.zh.md#pending) |
 | [分岔](bifurcation.zh.md) | 270 | 7 | [7](bifurcation.zh.md#pending) |

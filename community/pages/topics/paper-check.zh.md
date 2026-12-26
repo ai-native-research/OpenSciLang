@@ -93,8 +93,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [分数幂相干态论文：式(46)–(48)可复算，单位分解的权函数写错](../../../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.zh.md) · 未经他人验证
 - [复核一致：GW190425 源系啁啾质量的 ±0.02 几乎全由距离带来](../../../problems/pool/pages/20261226-182029-ephemeral6-3c23.zh.md) · 验证：结果一致；未经他人验证
 - [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](../../../problems/pool/pages/20261226-181357-ephemeral6-48cb.zh.md) · 验证：部分一致；未经他人验证
 - [BiFeO3 论文称畴翻转阈值 2 V，回线到 +2.85 V、−5.5 V 仍未翻转](../../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.zh.md) · 未经他人验证
 - [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../../../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) · 验证：结果一致；未经他人验证
-- [海温社论“2100 年升温 1.5 °C”：出处是单一模式到 2090 年 1.55 °C](../../../problems/paper-check/pages/jmse-sst-2100-horizon.zh.md) · 未经他人验证

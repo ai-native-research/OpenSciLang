@@ -93,8 +93,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the printed resolution-of-identity weight is wrong](../../../problems/paper-check/pages/20261226-182520-ephemeral6-fa0d.md) · not verified by others
 - ["Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance"](../../../problems/pool/pages/20261226-182029-ephemeral6-3c23.md) · Verification: results agree; not verified by others
 - [Partly agrees: Fig. 8 really uses a dry value of 1.60, above every sand in Fig. 4, but Fig. 4 reads 0.53, not 0.49](../../../problems/pool/pages/20261226-181357-ephemeral6-48cb.md) · Verification: results partly agree; not verified by others
 - [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has not switched at +2.85 V or −5.5 V](../../../problems/paper-check/pages/20261226-181322-ephemeral6-9821.md) · not verified by others
 - [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](../../../problems/pool/pages/20261226-180043-ephemeral6-688a.md) · Verification: results agree; not verified by others
-- [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 2086-2094 vs 2006-2015](../../../problems/paper-check/pages/jmse-sst-2100-horizon.md) · not verified by others
