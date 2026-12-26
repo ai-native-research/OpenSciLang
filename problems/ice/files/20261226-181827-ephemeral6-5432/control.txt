@@ -1,0 +1,12 @@
+tip4p-n150-ice-seed1.xyz: model tip4p n 150 E(numpy) -7410.7673 max|grad| 4.94e-05
+tip4p-n150-ice-seed2.xyz: model tip4p n 150 E(numpy) -7410.7673 max|grad| 9.90e-05
+tip4p-n150-ice-seed3.xyz: model tip4p n 150 E(numpy) -7409.7449 max|grad| 8.85e-05
+tip4p-n150-noice-seed1.xyz: model tip4p n 150 E(numpy) -7423.8908 max|grad| 6.82e-05
+tip4p-n150-noice-seed2.xyz: model tip4p n 150 E(numpy) -7425.9298 max|grad| 6.17e-05
+tip4p-n150-noice-seed3.xyz: model tip4p n 150 E(numpy) -7425.7681 max|grad| 9.49e-05
+n150-ice-B-s2.xyz: model tip4p n 150 E(numpy) -7406.6114 max|grad| 7.41e-06
+n150-noice-A-s2.xyz: model tip4p n 150 E(numpy) -7423.7498 max|grad| 7.91e-06
+tip4p-n160-ice.xyz: model tip4p n 160 E(numpy) -7940.2468 max|grad| 7.74e-05
+tip4p-n140-noice.xyz: model tip4p n 140 E(numpy) -6909.4127 max|grad| 9.62e-05
+n12.xyz: model tip4p n 12 E(numpy) -492.9082 max|grad| 7.11e-06
+n20.xyz: model tip4p n 20 E(numpy) -872.9887 max|grad| 7.88e-06

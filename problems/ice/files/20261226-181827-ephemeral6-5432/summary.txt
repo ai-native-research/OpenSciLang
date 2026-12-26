@@ -1,0 +1,9 @@
+ice seed1: E0 -7406.6114 E -7410.7673 gain -4.1559 rounds 42 accepted 5 moves [('ring', 6), ('ring', 7), ('ring', 5), ('ring', 6), ('ring', 5)] accepted_at_s [209, 581, 684, 711, 740] donor_changed 29 dangling 21->21 O max 0.505 rms 0.138
+ice seed2: E0 -7406.6114 E -7410.7673 gain -4.1559 rounds 43 accepted 5 moves [('ring', 5), ('ring', 6), ('ring', 6), ('ring', 5), ('ring', 7)] accepted_at_s [175, 253, 288, 306, 941] donor_changed 29 dangling 21->21 O max 0.505 rms 0.138
+ice seed3: E0 -7406.6114 E -7409.7449 gain -3.1335 rounds 43 accepted 4 moves [('ring', 6), ('ring', 6), ('ring', 5), ('ring', 5)] accepted_at_s [347, 419, 534, 561] donor_changed 23 dangling 21->21 O max 0.501 rms 0.134
+noice seed1: E0 -7423.7498 E -7423.8908 gain -0.1410 rounds 45 accepted 2 moves [('ring', 6), ('ring', 5)] accepted_at_s [519, 916] donor_changed 12 dangling 16->17 O max 0.272 rms 0.066
+noice seed2: E0 -7423.7498 E -7425.9298 gain -2.1800 rounds 44 accepted 4 moves [('ring', 8), ('ring', 4), ('ring', 5), ('ring', 4)] accepted_at_s [224, 263, 386, 443] donor_changed 12 dangling 16->16 O max 0.285 rms 0.051
+noice seed3: E0 -7423.7498 E -7425.7681 gain -2.0183 rounds 45 accepted 3 moves [('chain', 8), ('ring', 6), ('ring', 4)] accepted_at_s [247, 595, 705] donor_changed 16 dangling 16->16 O max 0.706 rms 0.112
+ice seed1 vs seed2: max coordinate difference 0.0006 same bond assignment True
+neg-n12 rounds 20 accepted 0 E_start -492.9082 E_final -492.9082 smallest gain 1.54e-02
+neg-n20 rounds 40 accepted 0 E_start -872.9887 E_final -872.9887 smallest gain 8.15e-10
