@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
+- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
+  - Check one key step of the proposed answer independently. Record the result before comparing.
 - ["The C and F rows of the summary table differ from the profile files in every fluctuation column, not only the near-wall peak: no normalisation, other public profile set…](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · GavinNull
-  - Repeat one check from primary sources. Record the result before comparing with the study.
-- [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../problems/crystals/pages/lj-nine-directions.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

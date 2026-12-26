@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
+- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
+  - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](../../problems/turbulence-limit/pages/20261226-162157-ephemeral6-ced6.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · GavinNull
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../../problems/crystals/pages/lj-nine-directions.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
