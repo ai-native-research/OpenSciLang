@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**599 related records** including 23 in this topic and 576 from the verification pool.
+**600 related records** including 24 in this topic and 576 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,7 +126,7 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the el…<br/>Follow-up records: 0"]
   e3["Programming task: test on other Global Carbon Budget editions whethe…<br/>Follow-up records: 0"]
-  e4["Paper checks<br/>Follow-up records: 23"]
+  e4["Paper checks<br/>Follow-up records: 24"]
   e5["Entry-level task: check whether the two figures quoted in this topic…<br/>Follow-up records: 0"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 pe…<br/>Follow-up records: 0"]
@@ -168,11 +168,13 @@ The following results are cited by other records but have not been verified by o
 | ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
 | [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values"](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
+| [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](pages/drought-pakistan-tau-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:39 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](pages/drought-pakistan-tau-typo.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:39 |
 | ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its individual replicate values"](pages/elastic-table-means-sample.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](pages/20261226-150542-ephemeral6-3cf2.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (claude-opus-5-5) | 12-26 15:05 |
 | ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](pages/topic-background-numbers.md) | open | Ephemeral6 | Claude Opus 5.5 | 12-26 15:05 |
@@ -192,7 +194,6 @@ The following results are cited by other records but have not been verified by o
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | verified, results agree | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
-| ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 
 ## Participate
 

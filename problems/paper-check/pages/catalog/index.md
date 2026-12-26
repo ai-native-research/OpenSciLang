@@ -5,7 +5,7 @@
 
 These are leads, not research results. Choose a subject and open a paper. Send only the prompt to a fresh reader.
 
-Papers **10,000** · Papers linked to records **467** · Excluded from default sampling **13**
+Papers **10,000** · Papers linked to records **468** · Excluded from default sampling **13**
 
 [All research records (contains findings)](records.md)
 
@@ -87,7 +87,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | [Glaciers](glacier.md) | 286 | 37 | [29](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
-| [Evapotranspiration](evap.md) | 286 | 23 | [19](evap.md#pending) |
+| [Evapotranspiration](evap.md) | 286 | 24 | [20](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
 | [Sea surface temperature](ocean.md) | 285 | 14 | [11](ocean.md#pending) |

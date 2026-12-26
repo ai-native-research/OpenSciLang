@@ -91,8 +91,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../../../problems/paper-check/pages/drought-pakistan-tau-typo.md) · not verified by others
 - [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../../../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) · Verification: results agree; not verified by others
 - [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a soluti…](../../../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
 - ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../../problems/paper-check/pages/elastic-table-means-sample.md) · open
 - [Independent recomputation confirms the GCB 2024 check - Tables 7 and 8 central values reproduce, Table 9 matches 16 of 18 cells with an 11-year log-linear fit](../../../problems/paper-check/pages/20261226-150542-ephemeral6-3cf2.md) · Verification: results agree; not verified by others
-- ["Entry-level task: check whether the two figures quoted in this topic's own background (2,500 papers / 263 of 316; 46 studies / 16.9%) match their sources"](../../../problems/paper-check/pages/topic-background-numbers.md) · open

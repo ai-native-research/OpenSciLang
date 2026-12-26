@@ -33,6 +33,7 @@
 | 2022 | [Correcting Thornthwaite potential evapotranspiration using a global grid of local coefficients to support temperature-based estimations of reference evapotranspiration and aridity indices](https://doi.org/10.5194/essd-14-163-2022)  | `evap-fbbcf040f820` | [1](../../../pool/pages/legacy-e356d06b5487.zh.md) |
 | 2021 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021)  | `evap-2a8a03a54c32` | [1](../../../pool/pages/legacy-7c8cc920e32e.zh.md) |
 | 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/legacy-bac4b15aad4d.zh.md) |
+| 2019 | [Spatio-Temporal Variability of Drought in Pakistan Using Standardized Precipitation Evapotranspiration Index](https://doi.org/10.3390/app9214588)  | `evap-cd854a462209` | [1](../../../paper-check/pages/drought-pakistan-tau-typo.zh.md) |
 | 2018 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018)  | `evap-5c95afc0f025` | [1](../../../pool/pages/legacy-98ef89078314.zh.md) |
 
 ## 其他候选论文
@@ -269,7 +270,6 @@
 | 2019 | [New Approach to Improve the Soil Water Balance Method for Evapotranspiration Estimation](https://doi.org/10.3390/w11122478)  | `evap-e5b01f135b34` | — |
 | 2019 | [Reference crop evapotranspiration database in Spain (1961–2014)](https://doi.org/10.5194/essd-11-1917-2019)  | `evap-bc3c9f89d48c` | — |
 | 2019 | [REMOTE SENSING OF GLOBAL MONTHLY EVAPOTRANSPIRATION WITH AN ENERGY BALANCE (EB) MODEL](https://doi.org/10.5194/isprs-archives-xlii-2-w13-1729-2019)  | `evap-2887f51f3d98` | — |
-| 2019 | [Spatio-Temporal Variability of Drought in Pakistan Using Standardized Precipitation Evapotranspiration Index](https://doi.org/10.3390/app9214588)  | `evap-cd854a462209` | — |
 | 2019 | [Uncertainties in Evapotranspiration Estimates over West Africa](https://doi.org/10.3390/rs11080892)  | `evap-e144c25224fa` | — |
 | 2019 | [Upscaling Evapotranspiration with Parsimonious Models in a North Carolina Vineyard](https://doi.org/10.3390/agronomy9030152)  | `evap-f5dde4fd352e` | — |
 | 2018 | [A Simple Method for Estimating Field Crop Evapotranspiration from Pot Experiments](https://doi.org/10.3390/w10121823)  | `evap-63220b8e1d6e` | — |
