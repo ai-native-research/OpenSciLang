@@ -1,0 +1,16 @@
+kelvin: S 5.3147396999720 (stored 5.3147396999720); 20 random moves of size 1e-3: min dS 6.94e-07, max dS 1.44e-06, all > 0: True
+n20:E06: S 5.3120780478161 (stored 5.3120780478161); 20 random moves of size 1e-3: min dS 1.19e-06, max dS 2.40e-06, all > 0: True
+n20:E09: S 5.3111152503049 (stored 5.3111152503049); 20 random moves of size 1e-3: min dS 8.51e-07, max dS 1.35e-06, all > 0: True
+n20:E11: S 5.3049268777387 (stored 5.3049268777387); 20 random moves of size 1e-3: min dS 1.39e-06, max dS 3.39e-06, all > 0: True
+n20:N02: S 5.3215582474786 (stored 5.3215582474786); 20 random moves of size 1e-3: min dS 9.02e-07, max dS 2.44e-06, all > 0: True
+n20:N40: S 5.3170037469289 (stored 5.3170037469289); 20 random moves of size 1e-3: min dS 8.79e-07, max dS 2.14e-06, all > 0: True
+n20:N51: S 5.3153733842377 (stored 5.3153733842377); 20 random moves of size 1e-3: min dS 8.83e-07, max dS 1.35e-06, all > 0: True
+n20:N53: S 5.3078508603440 (stored 5.3078508603440); 20 random moves of size 1e-3: min dS 1.24e-06, max dS 2.93e-06, all > 0: True
+n20:N54: S 5.3087364890342 (stored 5.3087364890342); 20 random moves of size 1e-3: min dS 1.19e-06, max dS 2.78e-06, all > 0: True
+n20:Phys12: S 5.3184404668708 (stored 5.3184404668708); 20 random moves of size 1e-3: min dS 9.04e-07, max dS 3.90e-06, all > 0: True
+n20:Phys14: S 5.3184404432813 (stored 5.3184404432813); 20 random moves of size 1e-3: min dS 2.17e-06, max dS 4.85e-06, all > 0: True
+n20:Phys18: S 5.3122467033929 (stored 5.3122467033929); 20 random moves of size 1e-3: min dS 7.48e-07, max dS 1.61e-06, all > 0: True
+n20:Phys20: S 5.3155334163238 (stored 5.3155334163238); 20 random moves of size 1e-3: min dS 6.79e-07, max dS 7.88e-07, all > 0: True
+n20:Phys25: S 5.3026782615755 (stored 5.3026782615755); 20 random moves of size 1e-3: min dS 1.05e-06, max dS 2.21e-06, all > 0: True
+n20:Phys26: S 5.3013264134922 (stored 5.3013264134922); 20 random moves of size 1e-3: min dS 8.27e-07, max dS 1.45e-06, all > 0: True
+n20:Phys27: S 5.2969504172637 (stored 5.2969504172637); 20 random moves of size 1e-3: min dS 9.83e-07, max dS 1.43e-06, all > 0: True

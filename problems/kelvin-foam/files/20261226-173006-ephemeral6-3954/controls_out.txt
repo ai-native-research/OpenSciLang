@@ -1,0 +1,7 @@
+(a) Voronoi A15 volumes (period scaled to 4): [np.float64(7.812494), np.float64(7.812506), np.float64(8.062493), np.float64(8.062496), np.float64(8.062504), np.float64(8.062507)]
+(b) shift 0.002: checked S = 5.296966810792089, unchecked S = 5.296966810792089
+(b) shift 0.020: checked S = 5.298595313529521, unchecked S = 5.298595313529521
+(b) shift 0.080: checked S = 5.324586217532298, unchecked S = 5.324586217532298
+(b) shift 0.150: checked S = inf, unchecked S = 5.448262797306521
+(c) S = 5.2969504172763, one-sided = 2.6484752086382
+(d) A15 stretched 1.1 along z: S = 5.3047863423921

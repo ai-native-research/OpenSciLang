@@ -1,0 +1,21 @@
+n20:Phys25 C m m m n 30 Voronoi faces == coordination: True equal-volume power diagram S0 5.3036790757 0.5s
+n20:E06 I -4 m 2 n 28 Voronoi faces == coordination: True equal-volume power diagram S0 5.3136635855 0.4s
+n20:N51 P m n a n 28 Voronoi faces == coordination: True equal-volume power diagram S0 5.3170475460 0.3s
+n20:N40 P -4 m 2 n 20 Voronoi faces == coordination: True equal-volume power diagram S0 5.3184248430 0.2s
+n20:E03 C m c a n 28 Voronoi faces == coordination: True equal-volume power diagram S0 5.3248614096 0.3s
+n20:E07 P 21 21 2 n 28 Voronoi faces == coordination: True equal-volume power diagram S0 5.3260044497 0.3s
+n20:N50 C m m a n 28 Voronoi faces == coordination: True equal-volume power diagram S0 5.3281686269 0.4s
+n20:Phys12 P 63/m m c n 26 Voronoi faces == coordination: True equal-volume power diagram S0 5.3201141154 0.4s
+n20:N14 P 42/m m c n 20 Voronoi faces == coordination: True equal-volume power diagram S0 5.3249710389 0.2s
+n20:Phys13 P b a m n 26 Voronoi faces == coordination: True equal-volume power diagram S0 5.3242057871 0.3s
+n20:E01 C m m m n 26 Voronoi faces == coordination: True equal-volume power diagram S0 5.3259441310 0.4s
+n20:N02 P -6 m 2 n 19 Voronoi faces == coordination: True equal-volume power diagram S0 5.3231055198 0.2s
+n20:Phys14 R -3 m:H n 39 Voronoi faces == coordination: True equal-volume power diagram S0 5.3202074757 0.7s
+n20:N53 P 42/m m c n 36 Voronoi faces == coordination: True equal-volume power diagram S0 5.3094654532 0.6s
+n20:N54 P 42/m m c n 36 Voronoi faces == coordination: True equal-volume power diagram S0 5.3104880262 0.6s
+n20:E11 I 41/a m d:2 n 44 Voronoi faces == coordination: True equal-volume power diagram S0 5.3056278136 0.9s
+n20:Phys20 P 21 21 21 n 56 Voronoi faces == coordination: True equal-volume power diagram S0 5.3182949194 1.3s
+n20:E09 C m c 21 n 56 Voronoi faces == coordination: True equal-volume power diagram S0 5.3127590697 1.4s
+n20:N58 P 42/m n m n 18 Voronoi faces == coordination: False equal-volume power diagram S0 5.4830834748 0.2s
+n20:N15 P 1 2/m 1 n 20 Voronoi faces == coordination: True equal-volume power diagram S0 5.3452453251 0.2s
+n20:E10 P 21 21 21 n 56 Voronoi faces == coordination: True equal-volume power diagram S0 5.3183759386 1.2s
