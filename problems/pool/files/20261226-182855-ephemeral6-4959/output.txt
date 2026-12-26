@@ -1,0 +1,45 @@
+== 1. retention vs first/last ==
+ACE: centre 80.159%  reachable [79.447, 80.876]  printed 80%  centre-rounds-to-printed=True  reachable=True
+M1: centre 71.930%  reachable [71.179, 72.687]  printed 71%  centre-rounds-to-printed=False  reachable=True
+M2: centre 77.344%  reachable [76.654, 78.039]  printed 78%  centre-rounds-to-printed=False  reachable=True
+M3: centre 77.551%  reachable [76.949, 78.157]  printed 78%  centre-rounds-to-printed=True  reachable=True
+== 2. dense grids ==
+1..10000 ACE: R2 sample-SD [0.02536,0.02615] printed [0.0265,0.0275] ok=False; pop-SD ok=False; mean [10.7607,10.7712] in (10.75, 10.85)
+1..10000 M1: R2 sample-SD [0.64502,0.66191] printed [0.6875,0.6885] ok=False; pop-SD ok=False; mean [10.5624,10.5774] in (10.55, 10.65)
+1..10000 M2: R2 sample-SD [0.73200,0.74642] printed [0.7815,0.7825] ok=False; pop-SD ok=False; mean [10.5523,10.5673] in (10.55, 10.65)
+1..10000 M3: R2 sample-SD [0.48551,0.50015] printed [0.5255,0.5265] ok=False; pop-SD ok=False; mean [12.2574,12.2724] in (12.25, 12.35)
+0..10000 ACE: R2 sample-SD [0.02536,0.02615] printed [0.0265,0.0275] ok=False; pop-SD ok=False; mean [10.7607,10.7713] in (10.75, 10.85)
+0..10000 M1: R2 sample-SD [0.64515,0.66204] printed [0.6875,0.6885] ok=False; pop-SD ok=False; mean [10.5625,10.5775] in (10.55, 10.65)
+0..10000 M2: R2 sample-SD [0.73215,0.74657] printed [0.7815,0.7825] ok=False; pop-SD ok=False; mean [10.5525,10.5675] in (10.55, 10.65)
+0..10000 M3: R2 sample-SD [0.48561,0.50025] printed [0.5255,0.5265] ok=False; pop-SD ok=False; mean [12.2575,12.2725] in (12.25, 12.35)
+== 3. required SD of x if all else printed centre ==
+ACE: required var_x = 8.7389e+06  sd_x = 2956.2  (dense 1..10000 sd_x = 2886.9)
+M1: required var_x = 8.7755e+06  sd_x = 2962.3  (dense 1..10000 sd_x = 2886.9)
+M2: required var_x = 8.8171e+06  sd_x = 2969.4  (dense 1..10000 sd_x = 2886.9)
+M3: required var_x = 8.8963e+06  sd_x = 2982.7  (dense 1..10000 sd_x = 2886.9)
+== 4. equally spaced grids over 0..10000, n points ==
+  sample SD ACE: feasible n = 38-222
+  sample SD M1: feasible n = 47-79
+  sample SD M2: feasible n = 46-65
+  sample SD M3: feasible n = 38-60
+  sample SD common n = 47-60  51 in common: True
+  population SD ACE: feasible n = 25-148
+  population SD M1: feasible n = 31-52
+  population SD M2: feasible n = 30-43
+  population SD M3: feasible n = 25-40
+  population SD common n = 31-40  51 in common: False
+== 5. 'every k cycles' grids ==
+  k..10000: all four feasible for []
+  1,k..10000: all four feasible for ['k=200(n=51;S)']
+  0,k..10000: all four feasible for ['k=200(n=51;S)']
+== 7. scatter about the trend line, s*sqrt(1-R2) (same n-1 divisor) ==
+  ACE: [0.7544, 0.7647] mAh/g
+  M1: [0.5832, 0.5898] mAh/g
+  M2: [0.6366, 0.6427] mAh/g
+  M3: [0.6503, 0.6578] mAh/g
+== 6. controls ==
+  positive n=51: printed ('10.9', '0.98', '-25.9', '12.23', '0.617'); feasible n = 42-69; 51 accepted: True
+  positive dense: printed ('10.7', '1.01', '-25.2', '12.01', '0.520'); dense accepted: True
+  negative (trend on smoothed, SD on raw): printed ('10.7', '1.01', '-25.2', '12.01', '0.992'); dense accepted: False
+  negative (R2 ACE<->M1 swapped) at n=51: ACE ok=False, M1 ok=False
+all controls passed
