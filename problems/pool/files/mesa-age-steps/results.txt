@@ -1,0 +1,434 @@
+Claret & Torres (2025), Table 1 revision1. Independent numerical checks.
+Original work by dainuofei with OpenAI Codex (GPT-6). CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Journal DOI 10.3847/2515-5172/ae244d. MESA r7385 DOI 10.5281/zenodo.2630724.
+Approximate displayed limits. No stellar evolution or beta calculation.
+
+== Table 1 and first pass ==
+rows, tracks, repeated age pairs 19510 10 [(625, 630), (16100, 16101), (16108, 16109), (16113, 16114), (16118, 16119), (16124, 16125)]
+age decreases [(625, 626)] mass increases [(625, 626)]
+625 and 630: printed age [yr] 2328205000 betas 0.319193 0.316329 difference 0.002864
+printed losses [micro-Msun] [6655, 1331, 1342, 1355, 1371, 1402]
+plan.md, audit.py and before.txt SHA-256 OK. First-pass output matches.
+
+== comparison after first pass ==
+original.json: 9 x 6 numeric cells (lines 623-631) match
+signed differences 625 minus 630: Teff [K] -25.26705209
+arXiv v1 Table 1: 5/5 ages match. Of 25 other cells: {'ROUND_DOWN': 25, 'ROUND_HALF_UP': 15}
+K r7385=-10.608628319492 nominal=-10.607238694440 nominal-r7385=0.001389625052
+Track: count beta > 1, maximum beta and line
+1.0 0 0.416266 36
+1.5 0 0.399107 739
+2.0 0 0.960035 1395
+2.5 0 0.999991 2875
+3.0 310 1.005820 4899
+5.0 509 1.005424 7522
+7.0 866 1.003518 10047
+10.0 646 1.005787 13215
+15.0 1565 1.007770 15763
+20.0 2426 1.013809 18760
+total beta > 1 6322
+K values at 5 decimals -10.60863
+max |error| [dex], line 2.9699286905e-6 391
+max |error| on nine rows 1.6560619708e-6
+signed errors at 625 and 630 -1.1774598796e-6 -5.6219869073e-7
+age -5000 yr and beta +0.1 leave the invariant unchanged
+log g +1e-5 violates the 6e-6 bound
+15 Msun joint example, min/max step ratios 0.922576547 1.092931054
+
+== growth ceiling without a wind law ==
+Omit 625. Track, rows, adjacent step ratios checked jointly, minimum trial step [yr]
+row 23: rejected 99999.9500001 which prints as 9.999995E+4 using 1.000000E+5
+1.0 547 545 119999.99826620
+1.5 796 794 21773.24187744
+2.0 1508 1506 21213.20454545
+2.5 1554 1552 900.00000000
+3.0 1909 1907 4880.78000000
+5.0 2481 2479 790.00000000
+7.0 2575 2573 160.00000000
+10.0 2702 2700 30.00000000
+15.0 2426 2424 5.58867362
+20.0 3011 3009 17.00000000
+joint count, local lower bound on cap, center line, violations at 1.19 19489 1.199999434315 1368 370
+1.5 unaffected triples, min loss [micro-Msun], n, rate ratio envelope 2 776 0.277777160 3.333337969
+1.5 unaffected triples, min loss [micro-Msun], n, rate ratio envelope 10 766 0.833331947 1.296298470
+1.5 unaffected triples, min loss [micro-Msun], n, rate ratio envelope 100 60 0.956611005 1.099572867
+Insert 625 between 629 and 630, with age unconstrained.
+allowance, age bounds [yr], min 625->630 [yr], max rate ratio then min ratio 0.5 2298322318.182 2309704666.667 18500833.333 0.229720351 3.412391004
+allowance, age bounds [yr], min 625->630 [yr], max rate ratio then min ratio 1.0 2298321818.182 2309706000.000 18500000.000 0.231489633 3.383399387
+minimum growth after sorted tie 22201.0
+if setting exact interpolated age mass 2322499961.48 growth at least 3.89113139
+if setting exact interpolated age grav 2323420236.96 growth at least 4.63945238
+797 ages fit at endpoint with closed bins [yr] 25281545500/11
+797 ages fit at endpoint with closed bins [yr] 6929114000/3
+797 ages fit at midpoint with open bins [yr] 76032445250/33
+
+== parents ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+tolerance 1/2 order by decreasing mass 623 624 626 627 628 629 625 630 631
+sibling triples 84 within tolerance 1
+e_min (624, 626, 625) 1331/280573 0.004743863451
+e_min (624, 626, 627) 120791/44896 2.690462401996
+sibling survivor (623, 624, 626, 627, 628, 624, 629, 625) growth lower bound 0.999981746 (628, 629, 630) passes cap screen True
+sibling survivor (623, 624, 626, 627, 628, 624, 629, 630) growth lower bound 0.999981746 (628, 629, 630) passes cap screen True
+sibling survivor (623, 624, 626, 627, 628, 624, 625, 629) growth lower bound 1.405246057 (628, 629, 631) passes cap screen False
+sibling survivor (623, 624, 626, 627, 628, 624, 625, 630) growth lower bound 22201.000000000 (625, 630, 631) passes cap screen False
+sibling survivor (623, 624, 626, 627, 628, 629, 625, 630) growth lower bound 22201.000000000 (625, 630, 631) passes cap screen False
+total / cap screen / slope screen / both 40320 15641 5 2
+sibling spread needed for other tree, lower bound 1.003749245174 parent vector (623, 624, 624, 627, 628, 624, 629, 625) sibling pairs 3
+sibling spread needed for other tree, lower bound 1.008382890213 parent vector (623, 623, 624, 626, 627, 628, 625, 629) sibling pairs 1
+joint witness, parent of 631 625 max age error [kyr] 2/5 step ratio 0.081053454 outer interval 0.081049507336 0.081057400599 possible halvings []
+joint witness, parent of 631 630 max age error [kyr] 2/5 step ratio 0.405267270 outer interval 0.405238660217 0.405289962215 possible halvings [1]
+exchanged endpoints pass timing only; sibling rate factor 6801/6655 1.021938392
+latest age from <=623 with 11 prior steps [yr] 2107516120.826845 vs 2109070500
+whole track: initial edges, vectors, time screen, both screens 5572 5040 359 [(624, 624, 626, 627, 628, 629, 625), (624, 624, 626, 627, 628, 629, 630)]
+611..635, relaxed e [kyr and micro-Msun] 1/2 trees before pruning 620448401733239439360000 eligible triples [(624, 626, 625)]
+survivors (necessary screens only) 20
+child 624 candidate parents [623]
+child 625 candidate parents [624]
+child 626 candidate parents [624]
+child 627 candidate parents [626]
+child 628 candidate parents [627]
+child 629 candidate parents [628]
+child 630 candidate parents [629]
+child 631 candidate parents [625, 630]
+child 632 candidate parents [625, 630, 631]
+child 633 candidate parents [625, 630, 631, 632]
+child 634 candidate parents [625, 630, 631, 632, 633]
+child 635 candidate parents [625, 630, 632, 633, 634]
+tolerance 1 order by decreasing mass 623 624 626 627 628 629 625 630 631
+sibling triples 84 within tolerance 1
+e_min (624, 626, 625) 1331/280573 0.004743863451
+e_min (624, 626, 627) 120791/44896 2.690462401996
+sibling survivor (623, 624, 626, 627, 628, 624, 629, 625) growth lower bound 0.999945240 (628, 629, 630) passes cap screen True
+sibling survivor (623, 624, 626, 627, 628, 624, 629, 630) growth lower bound 0.999945240 (628, 629, 630) passes cap screen True
+sibling survivor (623, 624, 626, 627, 628, 624, 625, 629) growth lower bound 1.405202154 (628, 629, 631) passes cap screen False
+sibling survivor (623, 624, 626, 627, 628, 624, 625, 630) growth lower bound 11100.000000000 (625, 630, 631) passes cap screen False
+sibling survivor (623, 624, 626, 627, 628, 629, 625, 630) growth lower bound 11100.000000000 (625, 630, 631) passes cap screen False
+total / cap screen / slope screen / both 40320 15641 5 2
+sibling spread needed for other tree, lower bound 1.003364433058 parent vector (623, 624, 624, 627, 628, 624, 629, 625) sibling pairs 3
+sibling spread needed for other tree, lower bound 1.008251276000 parent vector (623, 623, 624, 626, 627, 628, 625, 629) sibling pairs 1
+joint witness, parent of 631 625 max age error [kyr] 2/5 step ratio 0.081053454 outer interval 0.081045560748 0.081061347274 possible halvings []
+joint witness, parent of 631 630 max age error [kyr] 2/5 step ratio 0.405267270 outer interval 0.405213010623 0.405315614618 possible halvings [1]
+exchanged endpoints pass timing only; sibling rate factor 6801/6655 1.021938392
+latest age from <=623 with 11 prior steps [yr] 2107516736.378742 vs 2109070000
+whole track: initial edges, vectors, time screen, both screens 5572 5040 359 [(624, 624, 626, 627, 628, 629, 625), (624, 624, 626, 627, 628, 629, 630)]
+611..635, relaxed e [kyr and micro-Msun] 1 trees before pruning 620448401733239439360000 eligible triples [(624, 626, 625)]
+survivors (necessary screens only) 20
+child 624 candidate parents [623]
+child 625 candidate parents [624]
+child 626 candidate parents [624]
+child 627 candidate parents [626]
+child 628 candidate parents [627]
+child 629 candidate parents [628]
+child 630 candidate parents [629]
+child 631 candidate parents [625, 630]
+child 632 candidate parents [625, 630, 631]
+child 633 candidate parents [625, 630, 631, 632]
+child 634 candidate parents [625, 630, 631, 632, 633]
+child 635 candidate parents [625, 630, 632, 633, 634]
+
+== free_eta ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+targets 625 626 627 628 629 630 631 possible edges before signs 5572
+tolerance 1/2 rule start survivors after each target 59 1 1 1 1 1 1
+sign-admissible counts 59 55 56 57 58 60 61 vectors 2198804731200
+parents 624 624 626 627 628 629 630 common eta outer limits (approx.) 8.698619873373 8.700943017887
+lower bound on eta_max/eta_min for any other vector (approx.) 1.001213833202
+tolerance 1/2 rule gravity survivors after each target 59 1 1 1 1 1 1
+parents 624 624 626 627 628 629 630 common eta outer limits (approx.) 8.698625160986 8.700919427251
+tolerance 1/2 rule end survivors after each target 59 0 0 0 0 0 0
+tolerance 1/2 rule mean survivors after each target 59 0 0 0 0 0 0
+tolerance 1 rule start survivors after each target 59 2 1 1 1 1 1
+sign-admissible counts 59 55 56 57 58 60 61 vectors 2198804731200
+parents 624 624 626 627 628 629 630 common eta outer limits (approx.) 8.697242821975 8.702751157472
+lower bound on eta_max/eta_min for any other vector (approx.) 1.001157070606
+tolerance 1 rule gravity survivors after each target 59 2 1 1 1 1 1
+parents 624 624 626 627 628 629 630 common eta outer limits (approx.) 8.697269623668 8.702691862285
+tolerance 1 rule end survivors after each target 59 1 0 0 0 0 0
+tolerance 1 rule mean survivors after each target 59 0 0 0 0 0 0
+
+== erased ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+erased 625 age, tolerance 1/2 partial sizes absent A constraints 1 55 3 1 1 2 4
+age-free parents (624, 624, 626, 627, 628, 629, 630) age 625 necessary outer [yr] 2328132363.856 2328415271.931
+age-free parents (629, 624, 626, 627, 628, 629, 630) age 625 necessary outer [yr] 2322457986.457 2322572922.106
+vectors before A edges, shared age, history, growth 236 59 5 2
+erased 625 age, tolerance 1 partial sizes absent A constraints 1 55 4 1 1 2 4
+age-free parents (624, 624, 626, 627, 628, 629, 630) age 625 necessary outer [yr] 2327883901.041 2328668968.163
+age-free parents (629, 624, 626, 627, 628, 629, 630) age 625 necessary outer [yr] 2322381403.655 2322650562.706
+vectors before A edges, shared age, history, growth 236 60 6 2
+
+== hidden ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+last split among first four: required/available >= 1.5276941174 1.5277498905 1.5276941174 1.5277498905
+eta lower from 614..619 8.699862878506 min product [yr^2] 6.71250e+14
+628..632, allowed extra, required extra, excess [micro-Msun] 0.1342983199 0.1510347247 0.0167364048
+
+== mixture ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+e 1/2 through 625 vectors 59
+e 1/2 through 626 vectors 2540
+e 1/2 through 627 vectors 749
+e 1/2 through 628 vectors 394
+e 1/2 through 629 vectors 16
+e 1/2 through 630 vectors 2
+  parents (624, 624, 626, 627, 628, 629) lambda outer 0.000000000000 0.009003386174
+  parents (628, 596, 598, 606, 580, 622) lambda outer 0.617861789771 0.618428495862
+e 1/2 through 631 vectors 1
+  parents (624, 624, 626, 627, 628, 629, 630) lambda outer 0.000000000000 0.009003386174
+e 1/2 through 632 vectors 1
+  parents (624, 624, 626, 627, 628, 629, 630, 631) lambda outer 0.000000000000 0.009003386174
+shared paths through 631 e 1/2 using Teff vectors 1 standard branch lambda upper 0.002043441329
+shared paths through 631 e 1/2 using g vectors 1 standard branch lambda upper 0.001973702062
+certified e 1/2 parents (624, 624, 626, 627, 628, 629, 630, 631) lambda .0016 eta 8.69866 max mass offset [last digit, approx.] 0.45705384
+certified e 1/2 parents (628, 596, 598, 606, 580, 622) lambda .6181874 eta 8.0211907 max mass offset [last digit, approx.] 0.25119545
+proved joint counts (wind mixture only) through 631, 632: 1 1
+e 1 through 625 vectors 59
+e 1 through 626 vectors 2540
+e 1 through 627 vectors 1381
+e 1 through 628 vectors 1471
+e 1 through 629 vectors 215
+e 1 through 630 vectors 12
+e 1 through 631 vectors 6
+  parents (624, 624, 626, 627, 628, 629, 630) lambda outer 0.000000000000 0.019863862596
+  parents (628, 589, 594, 605, 581, 622, 628) lambda outer 0.615329111787 0.616013904794
+  parents (628, 593, 594, 605, 581, 622, 628) lambda outer 0.615329111787 0.616013904794
+  parents (628, 596, 598, 606, 580, 622, 628) lambda outer 0.617578535017 0.618711947244
+  parents (628, 600, 601, 607, 579, 622, 628) lambda outer 0.620368628707 0.620594558136
+  parents (628, 602, 603, 586, 572, 622, 628) lambda outer 0.622759113042 0.622785426312
+e 1 through 632 vectors 1
+  parents (624, 624, 626, 627, 628, 629, 630, 631) lambda outer 0.000000000000 0.019863862596
+shared paths through 631 e 1 using Teff vectors 5 standard branch lambda upper 0.004444860747
+shared paths through 631 e 1 using g vectors 5 standard branch lambda upper 0.004284942786
+certified e 1 parents (628, 589, 594, 605, 581, 622, 628) lambda .615622 eta 8.025947 max mass offset [last digit, approx.] 0.92142544
+certified e 1 parents (628, 593, 594, 605, 581, 622, 628) lambda .615622 eta 8.025947 max mass offset [last digit, approx.] 0.92142544
+certified e 1 parents (628, 596, 598, 606, 580, 622, 628) lambda .618286 eta 8.020775 max mass offset [last digit, approx.] 0.55462810
+certified e 1 parents (628, 600, 601, 607, 579, 622, 628) lambda .6204382 eta 8.0180888 max mass offset [last digit, approx.] 0.96998639
+proved joint counts (wind mixture only) through 631, 632: 5 1
+
+== rounding ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+truncated ages 1.0 37 38 39 max first 1540703 min next 1848846 excess [yr] 12/5 growth >= 1.200001557730
+truncated ages 1.0 50 51 52 max first 16484480 min next 19781390 excess [yr] 14 growth >= 1.200000849284
+truncated ages 1.0 62 63 64 max first 146977200 min next 176373000 excess [yr] 360 growth >= 1.200002449359
+truncated ages 1.5 581 582 583 max first 1617771/10 min next 1941327/10 excess [yr] 9/50 growth >= 1.200001112642
+truncated ages 1.5 606 607 608 max first 15432930 min next 18519520 excess [yr] 4 growth >= 1.200000259186
+truncated ages 1.5 619 620 621 max first 165121800 min next 198146400 excess [yr] 240 growth >= 1.200001453473
+truncated ages 3.0 4442 4443 4444 max first 291789/25 min next 1400589/100 excess [yr] 9/500 growth >= 1.200001542210
+failing centers [38, 51, 63, 582, 607, 620, 4443]
+K (r7385 constants) -10.608628319492130
+NNN K offsets [micro-dex] max lower -0.0714194015 17651 min upper 0.1889335666 17826 miss r7385 0 on 1.5 0
+NNZ K offsets [micro-dex] max lower -2.0714194015 17651 min upper -1.8110664334 17826 miss r7385 4292 on 1.5 117
+NZN K offsets [micro-dex] max lower 0.4285805985 17651 min upper -0.1344046498 19494 miss r7385 47 on 1.5 1
+NZZ K offsets [micro-dex] max lower -1.5714194015 17651 min upper -2.1344046498 19494 miss r7385 2201 on 1.5 42
+ZNN K offsets [micro-dex] max lower 0.4285805985 17651 min upper 0.2828297519 41 miss r7385 48 on 1.5 1
+ZNZ K offsets [micro-dex] max lower -1.5714194015 17651 min upper -1.7171702481 41 miss r7385 2126 on 1.5 42
+ZZN K offsets [micro-dex] max lower 0.9285805985 17651 min upper 0.3655953502 19494 miss r7385 567 on 1.5 18
+ZZZ K offsets [micro-dex] max lower -1.0714194015 17651 min upper -1.6344046498 19494 miss r7385 659 on 1.5 6
+NNN offset range 976 -0.489380736922 6.121800205338
+NNN offset range 770 -6.078620895221 0.527552975329
+20 Msun, Z gravity, ANY common K: positive gap [micro-dex] 0.562985248222 at 17651 19494
+
+== bands ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+row 23 negative control 99999.9500001 at 7 significant figures 9.999995E+4 normalized lower edge [yr] 19999999/200
+exception to no-halving band 623 624 626 0.159998481295 0.160005257086 ()
+exception to no-halving band 629 630 631 0.405238660217 0.405289962215 (1,)
+exception to no-halving band 630 631 632 0.425347925956 0.425476329895 (1,)
+exception to no-halving band 8336 8337 8338 0.539735099338 0.544850498339 (1,)
+exception to no-halving band 11104 11105 11106 0.493631669535 0.494660695832 (1,)
+pointwise outer tests at half-unit tolerance [((), 1), ((0,), 19140), ((0, 1), 224), ((0, 1, 2), 120), ((1,), 4)]
+row 23 normalized reprinted 100000.0
+joint 1.0 states 547 ratios on main path 545 min dt [yr] 120000.0017502
+large-step multiplier 0.800000000000000
+joint 1.5 states 797 ratios on main path 794 min dt [yr] 21773.2418774
+joint 2.0 states 1508 ratios on main path 1506 min dt [yr] 21213.2045455
+joint 2.5 states 1554 ratios on main path 1552 min dt [yr] 900.0000000
+joint 3.0 states 1909 ratios on main path 1907 min dt [yr] 4880.7800000
+joint 5.0 states 2481 ratios on main path 2479 min dt [yr] 790.0000000
+joint 7.0 states 2575 ratios on main path 2573 min dt [yr] 160.0000000
+joint 10.0 states 2702 ratios on main path 2700 min dt [yr] 30.0000000
+joint 15.0 states 2426 ratios on main path 2424 min dt [yr] 5.9523810
+joint 20.0 states 3011 ratios on main path 3009 min dt [yr] 17.0000000
+insertion e 1/2 halvings [1] [0] [0] bounds [yr] 2300450750 20734713500/9 2300450750.000000 2303857055.555555
+rate ratio upper, lower 147/1004 697976/155421 0.146414342629 4.490873176726
+verified 797 ages at 2300450750 other bins 1/2
+verified 797 ages at 20734713500/9 other bins 1/2
+verified 797 ages at 20719385125/9 other bins 499999/1000000
+insertion e 1 halvings [1] [0] [0] bounds [yr] 2300449000 20734718000/9 2300449000.000000 2303857555.555555
+infeasible cap 1.199999998254481 normalized False fixed f False rows 570 580 621 shortfall [yr] 1.63318065725e-05
+row 23 symmetric control only reprinted 99999.95
+joint 1.0 states 547 ratios on main path 545 min dt [yr] 120000.0057128
+large-step multiplier 0.800004171160165
+joint 1.5 states 797 ratios on main path 794 min dt [yr] 21773.2428570
+joint 2.0 states 1508 ratios on main path 1506 min dt [yr] 21213.2045623
+joint 2.5 states 1554 ratios on main path 1552 min dt [yr] 900.0000000
+joint 3.0 states 1909 ratios on main path 1907 min dt [yr] 4880.7800000
+joint 5.0 states 2481 ratios on main path 2479 min dt [yr] 790.0000000
+joint 7.0 states 2575 ratios on main path 2573 min dt [yr] 160.0000000
+joint 10.0 states 2702 ratios on main path 2700 min dt [yr] 30.0000000
+joint 15.0 states 2426 ratios on main path 2424 min dt [yr] 6.5174897
+joint 20.0 states 3011 ratios on main path 3009 min dt [yr] 17.0000000
+feasible cap 1.199999998254482 normalized False fixed f False
+infeasible cap 1.199999998333517 normalized True fixed f False rows 23 30 64 shortfall [yr] 2.65731434637e-05
+row 23 normalized reprinted 100000.0
+joint 1.0 states 547 ratios on main path 545 min dt [yr] 120000.0025538
+feasible cap 1.199999998333518 normalized True fixed f False
+infeasible cap 1.199999998751378 normalized True fixed f True rows 570 580 630 shortfall [yr] 4.23329345375e-06
+large-step multiplier 0.800000000000000
+joint 1.5 states 797 ratios on main path 794 min dt [yr] 21773.2428036
+feasible cap 1.199999998751379 normalized True fixed f True
+
+== earlier joint solution with the growth ceiling alone ==
+before fitting late ages: out-of-bin masses 87
+track, states, distinct edges 1.0 547 546
+growth-only witness outside ordinary halving bands 79 80 0.799998170562
+growth-only witness outside ordinary halving bands 81 82 0.799995712137
+growth-only witness outside ordinary halving bands 82 83 0.799992541828
+growth-only witness outside ordinary halving bands 85 86 0.799952337111
+growth-only witness outside ordinary halving bands 87 88 0.799900703480
+growth-only witness outside ordinary halving bands 89 90 0.799844854006
+age max error [last digit], file line 0.4998926613 60
+mass max error [last digit], file line 0.4995036173 568
+logs max error [last digit], file line 0.4739538648 41
+rejected within-bin age and mass changes separately at 160
+before fitting late ages: out-of-bin masses 43
+track, states, distinct edges 1.5 797 796
+growth-only witness outside ordinary halving bands 624 626 0.160000000000
+growth-only witness outside ordinary halving bands 633 634 0.799974459747
+growth-only witness outside ordinary halving bands 635 636 0.799840360285
+growth-only witness outside ordinary halving bands 638 639 0.799688248411
+growth-only witness outside ordinary halving bands 641 642 0.799086792662
+age max error [last digit], file line 0.4990117590 1362
+mass max error [last digit], file line 0.4982119871 1125
+logs max error [last digit], file line 0.4713676109 976
+rejected within-bin age and mass changes separately at 708
+625 minus 630 [micro-Msun] 146.421458013
+
+== zams ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+zams_z2m2_y28.data SHA-256 650794df6cfffbd062febab080963e3aedd40eec1337e6ca6cb56c23f6804fea
+one hidden H, necessary wH/w629 0.998009792691 1.002368265988 min geometric midpoint 1.029806605716 min log-linear in time 1.027060593976
+ZAMS 1.0 surface lines 11418 12957 L R step(yr) loss(micro-Msun) 0.733658891183 0.897270579147 100000.000000000000 0.229085107290
+ZAMS 1.5 surface lines 14526 15463 L R step(yr) loss(micro-Msun) 5.327435718996 1.422977692402 18144.368465060579 0.319114215938
+ZAMS 2.0 surface lines 16516 17574 L R step(yr) loss(micro-Msun) 16.546342624148 1.625432271694 17677.669529663688 0.827265951762
+direct 2.0 within half 100 of 100 max 0.4907864710 at 1465
+ZAMS 2.5 surface lines 16516 17574 L R step(yr) loss(micro-Msun) 41.386939361129 1.835640205903 10119.288512538814 1.070138738944
+direct 2.5 within half 100 of 100 max 0.4922880786 at 2938
+ZAMS 3.0 surface lines 17574 18668 L R step(yr) loss(micro-Msun) 90.900524436511 2.032649385456 6415.002990995842 1.374939897313
+direct 3.0 within half 100 of 100 max 0.4815544045 at 4459
+ZAMS 5.0 surface lines 19765 20868 L R step(yr) loss(micro-Msun) 572.514872829670 2.688652870427 1788.854381999832 1.916486377145
+direct 5.0 within half 100 of 100 max 0.4856347201 at 6396
+ZAMS 7.0 surface lines 21972 23094 L R step(yr) loss(micro-Msun) 1951.007560927141 3.233709146380 771.356067365770 2.419335017017
+direct 7.0 within half 100 of 100 max 0.4957901614 at 8840
+ZAMS 10.0 surface lines 23094 24237 L R step(yr) loss(micro-Msun) 5873.470403965622 3.945091284182 316.227766016838 2.549946597756
+direct 10.0 within half 100 of 100 max 0.4969634425 at 11476
+ZAMS 15.0 surface lines 25395 26555 L R step(yr) loss(micro-Msun) 20643.129837290138 4.939007831271 114.755062109849 2.714407809626
+direct 15.0 within half 100 of 100 max 0.4953397389 at 14172
+ZAMS 20.0 surface lines 27737 28932 L R step(yr) loss(micro-Msun) 45075.283728603233 5.831391434346 55.901699437495 2.556730326293
+direct 20.0 within half 100 of 100 max 0.4991727925 at 16593
+linear direct, 2 to 20 Msun 800 / 800 max error [micro-Msun] 0.4991727925 at 16593
+linear 2..20 first 100 prefixes 800 miss eta=8.7 0 max lower 8.699956713357 at 11491 min upper 8.700037410645 at 16593
+logL direct, 2 to 20 Msun 761 / 800 max error [micro-Msun] 0.6649165060 at 8840
+logL 2..20 first 100 prefixes 800 miss eta=8.7 38 max lower 8.775256801141 at 8825 min upper 8.700043032091 at 11476
+first_L_T direct, 2 to 20 Msun 632 / 800 max error [micro-Msun] 0.9249717203 at 8840
+first_L_T 2..20 first 100 prefixes 800 miss eta=8.7 157 max lower 9.198474644276 at 11394 min upper 8.700217556934 at 1465
+max relative initial rate change in zone-weight test 4.924861E-9
+ten main paths prefixes 19509 miss eta=8.7 533 max lower 8.699963655809 at 7280 min upper 5.726970396601 at 8818
+failure range incl. 5.0 8459 8818
+tail 5.0 steps 360 previous eta >= 8.4635983612 next eta <= 0.0746892633 min drop factor 113.3174701
+tail 5.0 min loss at eta=8.7 [Msun] 0.270756983253 weighted mean eta upper 0.0000321321352287
+failure range incl. 7.0 11221 11393
+tail 7.0 steps 173 previous eta >= 8.5836745221 next eta <= 0.0474231559 min drop factor 181.0017565
+tail 7.0 min loss at eta=8.7 [Msun] 0.131117113202 weighted mean eta upper 0.0000663528946567
+side branch prefixes 1 miss eta=8.7 0 max lower 8.699885607227 at 625 min upper 8.700155719359 at 625
+all except two tails, incl. side branch prefixes 18977 miss eta=8.7 0 max lower 8.699963655809 at 7280 min upper 8.700035756922 at 16894
+
+== joint_bands ==
+dainuofei | OpenAI Codex (GPT-6) | CC BY 4.0
+Table 1 SHA-256 998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+zams_z2m2_y28.data SHA-256 650794df6cfffbd062febab080963e3aedd40eec1337e6ca6cb56c23f6804fea
+alternating factors 1.19, 1/1.19; 9 interior pairs require span 9.394751636 vs available 8.525643213
+soft limits, edges 19500 Teff only exceedance 623->624 range 1.2923..1.2925
+max upper ratio logL, logT (other), logM 0.421670000 0.935300000 0.464774709
+first printed mass from ZAMS 1.0 0.999999770914893
+track 1.0 states 547 edges 546 normal 545 halved [] reset []
+scalar controller proposals 546 input range 0.08772481 18.34146177 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4998926613 0.4980027026 0.4725723809
+also passed eta=8.69999999 and 8.70000001 at the same times
+first printed mass from ZAMS 1.5 1.499999680885784
+track 1.5 states 797 edges 796 normal 792 halved [(630, 631), (631, 632)] reset [(624, 626)]
+scalar controller proposals 796 input range 0.03063491 10.52224840 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4983849386 0.4712355737
+t630-t625 [yr] 0 p/D 0.800000000000 m625-m630 [micro-Msun] 146.421457971
+E624 from Teff only 1.2924084384 requires E623 >= 1.5748869740 example E623 3.1624343073
+with E623=1, predicted factor 0.8961113315 cannot give 0.8 alternative E624 (other constraint) 10.5222484038
+FREE AGE ONLY: 629 -> (625,630), age625 [yr] 2322482678.49023428 factor after 629 0.8955547062 difference from printed [yr] -5722321.510
+independent continuation from 624: supplied dt [yr] 54783418.130259 first four scalar inputs 1 no backup hold, max factor residual < 1e-10
+hidden-row scalar controller after backup 741 max factor residual < 1e-10
+ONE hidden row: 629 -> H -> 630. No change to printed states.
+H age [yr], mass [Msun], logL, logg, logT 2300812839.628558 1.454407645436 0.716314460321 3.974857163004 3.784278448490
+H logL minus 629 [dex] -0.000125554024 successive step ratios 0.5000000000 1.0000000000 0.8105471440
+witness 623 age [yr] 1711891094.72827214 mass [Msun] 1.4683428323411
+witness 624 age [yr] 2054287458.04239163 mass [Msun] 1.4605081133208
+witness 625 age [yr] 2328204548.69368723 mass [Msun] 1.4538531188062
+witness 626 age [yr] 2109070876.17265075 mass [Msun] 1.4591771144179
+witness 627 age [yr] 2163854294.30290987 mass [Msun] 1.4578353116524
+witness 628 age [yr] 2218637712.43316899 mass [Msun] 1.4564804865252
+witness 629 age [yr] 2273421130.56342811 mass [Msun] 1.4551085935238
+witness 630 age [yr] 2328204548.69368723 mass [Msun] 1.4537066973483
+witness 631 age [yr] 2350406820.24456522 mass [Msun] 1.4531041662396
+track 1.5 states 797 edges 796 normal 792 halved [(630, 631), (631, 632)] reset [(624, 626)]
+scalar controller proposals 796 input range 0.03063491 10.52224840 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4983380629 0.4712379549
+t630-t625 [yr] -30 p/D 0.800000000000 m625-m630 [micro-Msun] 146.420690277
+track 1.5 states 797 edges 796 normal 792 halved [(630, 631), (631, 632)] reset [(624, 626)]
+scalar controller proposals 796 input range 0.03063491 7.85099548 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4984699549 0.4712312550
+t630-t625 [yr] 30 p/D 0.800000438089 m625-m630 [micro-Msun] 146.422187981
+also passed eta=8.69999999 and 8.70000001 at the same times
+first printed mass from ZAMS 2.0 1.999999172734048
+track 2.0 states 1508 edges 1507 normal 1506 halved [] reset []
+scalar controller proposals 1507 input range 0.08343605 5.14743138 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4980038590 0.4756045073
+first printed mass from ZAMS 2.5 2.499998929861261
+track 2.5 states 1554 edges 1553 normal 1552 halved [] reset []
+scalar controller proposals 1553 input range 0.11607118 17.90166125 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4987529290 0.4671145619
+first printed mass from ZAMS 3.0 2.999998625060103
+track 3.0 states 1909 edges 1908 normal 1907 halved [] reset []
+scalar controller proposals 1908 input range 0.03778018 13.45817434 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4980005011 0.4806490080
+first printed mass from ZAMS 5.0 4.999998083513623
+track 5.0 states 2481 edges 2480 normal 2478 halved [(8337, 8338)] reset []
+scalar controller proposals 2480 input range 0.06721458 8.54959913 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4980000363 0.4721456475
+also passed with tail eta 1E-8 loss [Msun] 3.1128192200E-10
+first printed mass from ZAMS 7.0 6.999997580664983
+track 7.0 states 2575 edges 2574 normal 2572 halved [(11105, 11106)] reset []
+scalar controller proposals 2574 input range 0.05432971 20.62229739 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4998259990 0.4769734044
+also passed with tail eta 1E-8 loss [Msun] 1.5071270777E-10
+first printed mass from ZAMS 10.0 9.999997450053402
+track 10.0 states 2702 edges 2701 normal 2700 halved [] reset []
+scalar controller proposals 2701 input range 0.03944160 14.19132093 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4980007197 0.4642611965
+first printed mass from ZAMS 15.0 14.999997285592190
+track 15.0 states 2426 edges 2425 normal 2424 halved [] reset []
+scalar controller proposals 2425 input range 0.02742582 33.82105020 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4980085269 0.4678107964
+first printed mass from ZAMS 20.0 19.999997443269674
+track 20.0 states 3011 edges 3010 normal 3009 halved [] reset []
+scalar controller proposals 3010 input range 0.05518979 5.74416305 max factor residual < 1e-10
+max |offset| in age, mass and logs [last digit] 0.4980000000 0.4988959075 0.4901795984
+matched IOP bytes 6..56 on every base row; fields, bytes 97550 995010
+distinct printed states, edges, zero-loss edges 19510 19500 533

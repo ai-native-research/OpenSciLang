@@ -1,0 +1,7 @@
+NumPy 2.5.5 afcbc6d21a88a7b59c5bfe115198e24ed51b3dae
+Deliberate violation: one decreasing age step
+raw 628 alone, 624 then 628 0.322182000000 0.316323805237
+omit 625 628 alone, 624 then 628 0.322182000000 0.322182000000
+probe count, overlapping-bracket probes, preceding inputs 2386 12 1593
+two-query comparisons 19116 max error < 2e-15
+all branch tests passed for this implementation, this track
