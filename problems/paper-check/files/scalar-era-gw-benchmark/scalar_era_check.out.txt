@@ -1,0 +1,12 @@
+b = 1.0227656721131688  c (analytic, positive control) = 1.073
+quoted    {'TRD': 54000.0, 'TSD': 170000000.0, 'D': 0.079, 'fRD': 0.0016, 'fSD': 0.49}
+closed    {'TRD': '5.605e+04', 'TSD': '1.708e+08', 'eta': '1.076e-07', 'D': '0.07882', 'fRD': '0.001703', 'fSD': '0.5115'}
+closed fRD,fSD with TRD=5.4e4: 0.001640947825802043 0.492795798617607
+numeric   {'TSD': '1.63e+08', 'TRD': '5.409e+04', 'D': '0.07858', 'fSD': '0.4791', 'fRD': '0.001617', 'Gt_RD': '1.054', 'Ht_RD': '0.6113'}
+implied c=Gamma t_RD, alpha=H t_RD -> Eq.9 with these: 54087.10426487058
+-- error injection (closed form) --
+non-reduced MPl 1.22e19    {'TRD': '1.25e+05', 'TSD': '1.53e+07', 'D': '0.23', 'fRD': '0.00381', 'fSD': '0.134'} flagged(>10%): ['TRD', 'TSD', 'D', 'fRD', 'fSD']
+g*=10.75                   {'TRD': '9.95e+04', 'TSD': '3.03e+08', 'D': '0.0788', 'fRD': '0.00206', 'fSD': '0.619'} flagged(>10%): ['TRD', 'TSD', 'fRD', 'fSD']
+drop factor 2 in Eq.9      {'TRD': '6.67e+04', 'TSD': '1.71e+08', 'D': '0.0788', 'fRD': '0.00203', 'fSD': '0.608'} flagged(>10%): ['TRD', 'fRD', 'fSD']
+phi_ini=1e17               {'TRD': '5.61e+04', 'TSD': '1.71e+06', 'D': '0.366', 'fRD': '0.0017', 'fSD': '0.0237'} flagged(>10%): ['TSD', 'D', 'fSD']
+Gamma=10 keV               {'TRD': '1.77e+06', 'TSD': '1.71e+08', 'D': '0.249', 'fRD': '0.0539', 'fSD': '1.62'} flagged(>10%): ['TRD', 'D', 'fRD', 'fSD']
