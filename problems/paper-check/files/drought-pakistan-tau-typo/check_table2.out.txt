@@ -1,0 +1,18 @@
+zone 1 16 November 1999 -> 16 May 2001       D=19 inclusive=19  S/D=-1.101 I=-1.10  peak<=I:True
+zone 1 16 August 1920   -> 16 May 1921       D=11 inclusive=10  S/D=-1.362 I=-1.36  peak<=I:True  <-- CHECK
+zone 2 16 July 1940     -> 16 October 1941   D=16 inclusive=16  S/D=-0.994 I=-0.99  peak<=I:True
+zone 2 16 July 1920     -> 16 June 1921      D=12 inclusive=12  S/D=-1.463 I=-1.46  peak<=I:True
+zone 2 16 January 1952  -> 16 December 1952  D=12 inclusive=12  S/D=-1.056 I=-1.06  peak<=I:True
+zone 2 16 December 1945 -> 16 September 1946 D=10 inclusive=10  S/D=-1.037 I=-1.04  peak<=I:True
+zone 3 16 January 1918  -> 16 October 1918   D=10 inclusive=10  S/D=-1.071 I=-1.07  peak<=I:True
+zone 4 16 April 1968    -> 16 May 1969       D=14 inclusive=14  S/D=-1.076 I=-1.08  peak<=I:True
+zone 4 16 December 1970 -> 16 November 1971  D=12 inclusive=12  S/D=-1.289 I=-1.29  peak<=I:True
+zone 4 16 August 1987   -> 16 June 1988      D=11 inclusive=11  S/D=-1.025 I=-1.02  peak<=I:True
+zone 4 16 December 1999 -> 16 September 2000 D=10 inclusive=10  S/D=-0.975 I=-0.97  peak<=I:True
+zone 4 15 February 2004 -> 16 November 2004  D=10 inclusive=10  S/D=-1.227 I=-1.23  peak<=I:True
+zone 5 16 April 1968    -> 16 January 1970   D=22 inclusive=22  S/D=-1.051 I=-1.05  peak<=I:True
+zone 5 16 September 2001-> 16 November 2002  D=15 inclusive=15  S/D=-1.053 I=-1.05  peak<=I:True
+zone 5 15 February 2000 -> 16 March 2001     D=14 inclusive=14  S/D=-1.027 I=-1.03  peak<=I:True
+zone 5 16 July 1920     -> 16 June 1921      D=12 inclusive=12  S/D=-1.135 I=-1.13  peak<=I:True
+zone 5 16 July 1987     -> 16 June 1988      D=12 inclusive=12  S/D=-1.237 I=-1.24  peak<=I:True
+rows flagged: 1 of 17
