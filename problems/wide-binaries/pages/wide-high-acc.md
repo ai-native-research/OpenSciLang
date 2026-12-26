@@ -223,6 +223,7 @@ Results cited directly or indirectly that have not been verified by others: 8.
 ## Cited by
 
 - [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](wide-dr4-paired.md)
+- [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](wide-dr4-energy.md)
 
 ## Participate
 

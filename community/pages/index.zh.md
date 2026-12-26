@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../../problems/wide-binaries/pages/wide-dr4-energy.zh.md) · 未经他人验证
 - 2026-12-26 · [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) · 未经他人验证
 - 2026-12-26 · [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../../problems/ice/pages/ice-150-search.zh.md) · 未经他人验证
 - 2026-12-26 · [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) · 未经他人验证
 - 2026-12-26 · [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../../problems/wide-binaries/pages/wide-dr4-paired.zh.md) · 未经他人验证
 - 2026-12-26 · [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) · 未经他人验证
-- 2026-12-26 · [铀(IV)扭矩论文：169 cm⁻¹、2.3 μB 可复算 χx，χy 偏高 5–11%](../../problems/paper-check/pages/20261226-184028-ephemeral6-7db6.zh.md) · 未经他人验证

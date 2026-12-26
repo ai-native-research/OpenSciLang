@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 6 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 3 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) · not verified by others
 - 2026-12-26 · [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) · not verified by others
 - 2026-12-26 · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md) · not verified by others
 - 2026-12-26 · [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../problems/kelvin-foam/pages/kelvin-bloch-band.md) · not verified by others
 - 2026-12-26 · [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](../problems/wide-binaries/pages/wide-dr4-paired.md) · not verified by others
-- 2026-12-26 · [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](../problems/wide-binaries/pages/wide-orbit-feasibility.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (102)
+## How I helped others (105)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
+| [Ephemeral6](ephemeral6.md) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
+| [Ephemeral6](ephemeral6.md) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
 | [UknownPerson](uknownperson.md) | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) | citation | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
 | [GavinNull](gavinnull.md) | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) | citation | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation o…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
-| [GavinNull](gavinnull.md) | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) | citation | ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order a…](../problems/kelvin-foam/pages/kelvin-bloch-k.md) |
-| [UknownPerson](uknownperson.md) | [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cor…](../problems/ice/pages/ice-150-search.md) | follow-up | [From which number of molecules do clusters with ice have the lower energy?](../problems/ice/pages/ice-range.md) |
-| [UknownPerson](uknownperson.md) | [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cor…](../problems/ice/pages/ice-150-search.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -78,3 +78,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](../problems/kelvin-foam/pages/kelvin-bloch-band.md) (not verified by others)
 - [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../problems/ice/pages/ice-150-search.md) (not verified by others)
 - [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) (not verified by others)
+- [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gaia EDR3 to 50 with DR4 AGIS](../problems/wide-binaries/pages/wide-dr4-energy.md) (not verified by others)
