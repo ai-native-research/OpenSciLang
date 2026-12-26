@@ -1,0 +1,10 @@
+G orbit amplitudes 153 spin dimension 31 multiplier 32
+B orbit amplitudes 130 spin dimension 27 multiplier 16
+M orbit amplitudes 122 spin dimension 35 multiplier 32
+X orbit amplitudes 225 spin dimension 60 multiplier 64
+43 grid rows, incl. all outward enclosures PASS
+M B 0.40780125748543398289 crossing signs PASS
+M X 0.55560540895780699884 crossing signs PASS
+B X 1.24675527836966583748 crossing signs PASS
+normalized gap and derivative signs PASS
+PASS
