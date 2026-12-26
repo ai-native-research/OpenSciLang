@@ -1,0 +1,35 @@
+Y549 peak3 7.59121 grid 7.58689 s_file 0.02168 y+ 15.104
+Y998 peak3 7.96943 grid 7.96887 s_file 0.01841 y+ 15.023
+Y2001 peak3 8.52247 grid 8.52203 s_file 0.02162 y+ 15.032
+Y5197 peak3 9.11501 grid 9.11494 s_file 0.01969 y+ 15.495
+B-G                S1   pbest +0.097 chi2min  36.21/3 chi2(0)  79.62 chi2(1/4) 131.51 CI [+0.068,+0.126] dchi0 43.40 dchi4 95.29
+C-G                S1   pbest +0.278 chi2min   2.95/2 chi2(0)  67.42 chi2(1/4)   3.57 CI [+0.209,+0.348] dchi0 64.47 dchi4 0.62
+D-G                S1   pbest +0.401 chi2min   0.08/1 chi2(0)  25.95 chi2(1/4)   3.56 CI [+0.243,+0.566] dchi0 25.86 dchi4 3.48
+C-G+Y998..         S1   pbest +0.280 chi2min   2.99/4 chi2(0)  81.26 chi2(1/4)   3.83 CI [+0.217,+0.345] dchi0 78.27 dchi4 0.85
+B-G+Yall           S1   pbest +0.091 chi2min  47.19/6 chi2(0)  89.14 chi2(1/4) 161.66 CI [+0.063,+0.118] dchi0 41.95 dchi4 114.47
+B-G                S2   pbest +0.092 chi2min  10.04/3 chi2(0)  21.24 chi2(1/4)  37.99 CI [+0.038,+0.148] dchi0 11.20 dchi4 27.94
+C-G                S2   pbest +0.276 chi2min   0.81/2 chi2(0)  18.15 chi2(1/4)   0.96 CI [+0.145,+0.413] dchi0 17.34 dchi4 0.15
+D-G                S2   pbest +0.401 chi2min   0.02/1 chi2(0)   6.96 chi2(1/4)   0.96 CI [+0.100,+0.729] dchi0 6.94 dchi4 0.94
+C-G+Y998..         S2   pbest +0.283 chi2min   0.85/4 chi2(0)  29.33 chi2(1/4)   1.21 CI [+0.177,+0.392] dchi0 28.48 dchi4 0.35
+B-G+Yall           S2   pbest +0.076 chi2min  19.87/6 chi2(0)  30.00 chi2(1/4)  67.92 CI [+0.029,+0.123] dchi0 10.13 dchi4 48.04
+B-G                S2b  pbest +0.119 chi2min   4.45/3 chi2(0)  12.30 chi2(1/4)  13.07 CI [+0.036,+0.205] dchi0 7.86 dchi4 8.63
+C-G                S2b  pbest +0.289 chi2min   0.36/2 chi2(0)   9.83 chi2(1/4)   0.52 CI [+0.104,+0.481] dchi0 9.48 dchi4 0.17
+D-G                S2b  pbest +0.397 chi2min   0.01/1 chi2(0)   3.82 chi2(1/4)   0.52 CI [-0.001,+0.832] dchi0 3.81 dchi4 0.50
+C-G+Y998..         S2b  pbest +0.290 chi2min   0.37/4 chi2(0)  15.98 chi2(1/4)   0.64 CI [+0.144,+0.443] dchi0 15.61 dchi4 0.28
+B-G+Yall           S2b  pbest +0.109 chi2min   8.52/6 chi2(0)  17.12 chi2(1/4)  21.89 CI [+0.036,+0.183] dchi0 8.60 dchi4 13.37
+B-G                S3   pbest +0.141 chi2min   0.82/3 chi2(0)   2.93 chi2(1/4)   2.03 CI [-0.049,+0.337] dchi0 2.11 dchi4 1.20
+C-G                S3   pbest +0.299 chi2min   0.06/2 chi2(0)   2.18 chi2(1/4)   0.12 CI [-0.104,+0.723] dchi0 2.12 dchi4 0.06
+D-G                S3   pbest +0.393 chi2min   0.00/1 chi2(0)   0.84 chi2(1/4)   0.11 CI [-0.454,+1.348] dchi0 0.84 dchi4 0.11
+C-G+Y998..         S3   pbest +0.297 chi2min   0.06/4 chi2(0)   3.63 chi2(1/4)   0.15 CI [-0.010,+0.629] dchi0 3.57 dchi4 0.08
+B-G+Yall           S3   pbest +0.134 chi2min   1.55/6 chi2(0)   4.16 chi2(1/4)   3.37 CI [-0.028,+0.304] dchi0 2.60 dchi4 1.81
+Y only pbest 0.049 chi2min 6.622703149976422 chi0 7.463029024446491 chi4 21.050817658893624 CI -0.056 0.153
+local ['B', 'C', 'D'] -0.167
+local ['C', 'D', 'E'] 0.043
+local ['D', 'E', 'F'] 0.442
+local ['E', 'F', 'G'] 0.355
+local ['Y549', 'Y998', 'Y2001'] -0.352
+local ['Y998', 'Y2001', 'Y5197'] 0.302
+C-F                S1   pbest +0.235 chi2min   1.83/1 chi2(0)  21.22 chi2(1/4)   1.91 CI [+0.130,+0.341] dchi0 19.39 dchi4 0.08
+B-E                S1   pbest -0.105 chi2min   1.06/1 chi2(0)   8.16 chi2(1/4)  77.05 CI [-0.180,-0.028] dchi0 7.09 dchi4 75.99
+C-F                S2   pbest +0.233 chi2min   0.51/1 chi2(0)   5.81 chi2(1/4)   0.53 CI [+0.035,+0.438] dchi0 5.30 dchi4 0.03
+B-E                S2   pbest -0.106 chi2min   0.30/1 chi2(0)   2.37 chi2(1/4)  22.07 CI [-0.245,+0.039] dchi0 2.07 dchi4 21.77

@@ -1,0 +1,41 @@
+log coef [3.028   0.70634] Y5197abs 9.07131 err 0.04370 IYpred 1.14244 IY 1.08731 eY -0.05514 eF -0.08152 eG -0.26159 D -0.20645  offsetpred 9.17015
+inv4 coef [10.86388 16.39664] Y5197abs 8.93273 err 0.18228 IYpred 0.98757 IY 1.08731 eY +0.09974 eF +0.09067 eG +0.10496 D +0.00522  offsetpred 9.01527
+B q=1 interval 7.37505 7.47667 ncand 2
+C q=1 interval 7.92096 8.03023 ncand 2
+D q=1 interval 8.32917 8.44857 ncand 2
+E q=1 interval 8.64439 8.76202 ncand 2
+F q=1 interval 9.02832 9.15976 ncand 2
+G q=1 interval 9.33440 9.47534 ncand 2
+Y549 q=1 interval 7.56521 7.61821 ncand 3
+Y998 q=1 interval 7.95046 7.99125 ncand 3
+Y2001 q=1 interval 8.50041 8.54896 ncand 4
+Y5197 q=1 interval 9.09525 9.13888 ncand 5
+B-G+Yall q1 log K=0.04527 | q1 inv4 K=0.05022 | q2 log K=0.00000 | q2 inv4 K=0.01811
+C-G+Y998.. q1 log K=0.04527 | q1 inv4 K=0.00000 | q2 log K=0.00000 | q2 inv4 K=0.00000
+D-G+Y2001.. q1 log K=0.00000 | q1 inv4 K=0.00000 | q2 log K=0.00000 | q2 inv4 K=0.00000
+Y998->Y2001 min per-doubling 0.50734, E->G max 0.41679, half diff 0.04527
+B-G+Yall K=0 : log qmin~1.854 inv4 qmin~2.563
+C-G+Y998.. K=0 : log qmin~1.854 inv4 qmin~0.327
+D-G+Y2001.. K=0 : log qmin~0.791 inv4 qmin~0.236
+20000 0 log [9.85474,9.89684] inv4 [9.49458,9.77937] gap +0.07537
+20000 0.01 log [9.80026,9.91145] inv4 [9.46554,9.79117] gap +0.00909
+24000 0 log [9.97665,10.02282] inv4 [9.56073,9.85610] gap +0.12055
+24000 0.01 log [9.91690,10.04269] inv4 [9.52759,9.87201] gap +0.04490
+550 31 |urut|/sqrt(urur*utut) 0.000-0.001
+1K 34 |urut|/sqrt(urur*utut) 1.496-5.056
+2K 46 |urut|/sqrt(urur*utut) 0.000-0.000
+5K 52 |urut|/sqrt(urur*utut) 0.000-0.001
+fdb2747c23acba2018309f6a41353f801d7a7db18615f71662c1ad464a6a457f *Retau_1K.zip
+037a041d25ebcb5274afaa376c1f8dd973355d552a8e300d1f4614d91902dfde *Retau_2K.zip
+37da70eceef0d0bbd0cb1da4c19f339bc2ad26f4d906cec62eb9ca603271e573 *Retau_550.zip
+18614831b5de16c8e515566b8777c96493a2cc8b915139c7ff503ad34b73a349 *Retau_5K.zip
+789f2bc3ab002c14e39062dca655f2b9c41987d10c3782f725f447ce9fa4a2d0 *PIPE_Re1K_RMS.dat
+83684a37ea16813f0bb3d4caab27326357a05addfca7e199a6131bd51b16f46d *PIPE_Re1K_RMS_stdev.dat
+96507aee28acf78aa22a33967e08d7304e6e07a0f30d41d9595eea9683f4f212 *PIPE_Re2K_RMS.dat
+986ac92defe311ef6f1d84f7874f2be21f15c8772b5906e0a84478d775fefa21 *PIPE_Re2K_RMS_stdev.dat
+31861fba9a0f56a6b8934140a40bfc80fc520f512616e6e4f11590b4ca4a3c1e *PIPE_Re550_RMS.dat
+4132a4feecca0f42bdfcda4e7b2b535d1efc891b4aa62db86ba58a1cb952a4ab *PIPE_Re550_RMS_stdev.dat
+31457019a25e3aed95582749463bfe17c3ec41774f24ad5e5ca16a95c7e44f91 *PIPE_Re5K_RMS.dat
+92d02e037fef9f5c835694bbc59517e85d2c5c12a024022c239d5ec6350855ae *PIPE_Re5K_RMS_stdev.dat
+log min eta for K=0,q=0: 0.3803%
+inv4 min eta for K=0,q=0: 0.0808%
