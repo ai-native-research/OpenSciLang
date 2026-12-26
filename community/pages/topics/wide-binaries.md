@@ -16,8 +16,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are rep…](../../../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) · Verification: results agree; not verified by others
 - ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated…](../../../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) · Verification: results agree; not verified by others
 - ["Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced"](../../../problems/wide-binaries/pages/20261226-152232-ephemeral6-205d.md) · Verification: results agree; not verified by others
 - ["Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)"](../../../problems/wide-binaries/pages/20261226-152231-ephemeral6-9934.md) · Verification: results agree; not verified by others
 - ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · open
-- ["Programming task: how large is the perspective effect relative to the circular velocity, as a function of separation, distance and systemic velocity?"](../../../problems/wide-binaries/pages/wide-perspective.md) · open

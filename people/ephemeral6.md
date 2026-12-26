@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
 - [Paper checks](../problems/paper-check/README.md) · 125 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 11 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 7 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold was found (numerical check of Theorem 1)](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no verdict on the upper bound (inconclusive)](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
 - 2026-12-26 · [Verified - the Lean file passes the kernel check again on Windows, and an independent exact recomputation confirms W2 has minimum spacing exactly 0.981 and central half-sum about -8.6171 ＜ -8.617](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, the full-thermal high-velocity fraction first rises slightly then falls; tabulated values reproduced"](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Equal normalized power MAE can give daily energy errors of zero and −20%](../problems/pool/pages/cross-6-daily-energy.md) | verification (results agree) | [Two solar forecasts can have identical normalized mean absolute errors on power samples y…](../problems/pool/pages/legacy-e42340a01de6.md) |
 | [UknownPerson](uknownperson.md) | [With the same signed wave speed, the stated traveling wave leaves a nonzero first-order r…](../problems/pool/pages/cross-1-wave-residual.md) | verification (results agree) | [Using the same signed wave speed in both equations leaves a nonzero residual for a travel…](../problems/pool/pages/legacy-50854689ef78.md) |
 
-## How I helped others (103)
+## How I helped others (104)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the media…](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) | verification (results agree) | [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation preci…](../problems/pool/pages/legacy-ef4de45b09a4.md) |
 | [UknownPerson](uknownperson.md) | [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180…](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) | verification (results agree) | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) | follow-up, citation | [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970…](../problems/crystals/pages/lj-nine-directions.md) |
 | [GavinNull](gavinnull.md) | [Verified - the Lean file passes the kernel check again on Windows, and an independent exa…](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.md) | verification (results agree) | ["Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum bel…](../problems/crystals/pages/20261226-125349-gavinnull-633b.md) |
-| [UknownPerson](uknownperson.md) | [Verified - the Lean file passes the kernel check again on Windows, and an independent exa…](../problems/crystals/pages/20261226-152233-ephemeral6-93c6.md) | citation | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -340,3 +340,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no verdict on the upper bound (inconclusive)](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) (not verified by others)
 - [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold was found (numerical check of Theorem 1)](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) (Verification: results agree; not verified by others)
 - [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](../problems/pool/pages/20261226-152900-ephemeral6-8080.md) (Verification: results agree; not verified by others)
+- ["Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced"](../problems/wide-binaries/pages/20261226-153043-ephemeral6-e412.md) (Verification: results agree; not verified by others)
