@@ -68,8 +68,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- ["No arrangement below HCP in 18,000 searches with 5 or 6 atoms per cell (numerical only)"](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.md) · not verified by others
 - [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (proved)](../../../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) · not verified by others
 - [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180723305425144792... at a=0.96, and no numerical counterexample to the threshold w…](../../../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) · Verification: results agree; not verified by others
 - [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, but the ten-point exclusion was only re-run with the author's program, so no ver…](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) · not verified by others
 - [Verified - the Lean file passes the kernel check again on Windows, and an independent exact recomputation confirms W2 has minimum spacing exactly 0.981 and central half-…](../../../problems/crystals/pages/20261226-152233-ephemeral6-93c6.md) · Verification: results agree; not verified by others
-- ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in small supercells; the rigorous proof was not re-derived"](../../../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) · Verification: results partly agree; not verified by others

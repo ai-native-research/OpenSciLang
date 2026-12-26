@@ -68,8 +68,8 @@
 
 ## 最近更新
 
+- [每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../../../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md) · 未经他人验证
 - [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../../../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) · 未经他人验证
 - [复核成立：Bessel 求和独立算得等能层距 0.561807233054251447…，与原记录一致](../../../problems/crystals/pages/20261226-152300-ephemeral6-08ab.zh.md) · 验证：结果一致；未经他人验证
 - [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · 未经他人验证
 - [复核成立：Lean 在 Windows 重跑通过，独立精确复算确认 W2 间距 0.981、中心份额约 −8.6171](../../../problems/crystals/pages/20261226-152233-ephemeral6-93c6.zh.md) · 验证：结果一致；未经他人验证
-- [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../../../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md) · 验证：部分一致；未经他人验证
