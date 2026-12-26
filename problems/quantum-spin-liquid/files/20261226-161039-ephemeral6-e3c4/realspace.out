@@ -1,0 +1,20 @@
+L=4 g=0.0 h=0.05: realspace <n>=0.258606584789  ksum=0.258606584789  diff=-2.8e-14
+L=4 g=0.0 h=0.3: realspace <n>=0.091677433796  ksum=0.091677433796  diff=-1.9e-15
+L=4 g=0.2 h=0.05: realspace <n>=0.286522190798  ksum=0.286522190798  diff=-2.8e-14
+L=4 g=0.2 h=0.3: realspace <n>=0.108082436565  ksum=0.108082436565  diff=-2.3e-15
+L=4 g=0.35 h=0.05: realspace <n>=0.344361768556  ksum=0.344361768556  diff=-3.0e-14
+L=4 g=0.35 h=0.3: realspace <n>=0.134321125394  ksum=0.134321125394  diff=-2.9e-15
+L=6 g=0.0 h=0.05: realspace <n>=0.170295818759  ksum=0.170295818759  diff=-1.4e-14
+L=6 g=0.0 h=0.3: realspace <n>=0.078927959141  ksum=0.078927959141  diff=-1.5e-15
+L=6 g=0.2 h=0.05: realspace <n>=0.209030595268  ksum=0.209030595268  diff=-1.4e-14
+L=6 g=0.2 h=0.3: realspace <n>=0.098456277718  ksum=0.098456277718  diff=-1.7e-15
+L=6 g=0.35 h=0.05: realspace <n>=0.277012490781  ksum=0.277012490781  diff=-1.8e-14
+L=6 g=0.35 h=0.3: realspace <n>=0.124747650308  ksum=0.124747650308  diff=-2.5e-15
+L=8 g=0.0 h=0.05: realspace <n>=0.147688131542  ksum=0.147688131542  diff=-9.1e-15
+L=8 g=0.0 h=0.3: realspace <n>=0.077308299824  ksum=0.077308299824  diff=-1.2e-15
+L=8 g=0.2 h=0.05: realspace <n>=0.191678067604  ksum=0.191678067604  diff=-1.0e-14
+L=8 g=0.2 h=0.3: realspace <n>=0.097578746393  ksum=0.097578746393  diff=-1.7e-15
+L=8 g=0.35 h=0.05: realspace <n>=0.264256520983  ksum=0.264256520983  diff=-1.5e-14
+L=8 g=0.35 h=0.3: realspace <n>=0.123844170388  ksum=0.123844170388  diff=-2.5e-15
+dup bond: realspace 0.09946407763895782 ksum 0.09845627771825927
+wrong-sign J (ferro around Neel): Cholesky fails -> classical state not a minimum: Matrix is not positive definite

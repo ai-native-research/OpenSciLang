@@ -1,0 +1,8 @@
+midpoint 400x400 g=0: 0.3043070990886295
+wrong(J2 in B) g= 0.0 0.30357984759497014  correct 0.3033980351571359
+wrong(J2 in B) g= 0.1 0.2949497163928393  correct 0.26872706895114984
+wrong(J2 in B) g= 0.2 0.2661678909538898  correct 0.21713922655502282
+drop -1 at g=0: -0.19660196484282966
+delta(eps): {np.float64(0.01): np.float64(1.600567), np.float64(0.003): np.float64(2.386939), np.float64(0.001): np.float64(3.241288), np.float64(0.0003): np.float64(4.322714), np.float64(0.0001): np.float64(5.439656), np.float64(3e-05): np.float64(6.805099), np.float64(1e-05): np.float64(8.179566), np.float64(3e-06): np.float64(9.826452), np.float64(1e-06): np.float64(11.457435)}
+fit c2,c1,c0= [ 0.0513748   0.12461492 -0.06725521] resid 0.004412930235973889
+check 1/pi^2 = 0.10132118364233778
