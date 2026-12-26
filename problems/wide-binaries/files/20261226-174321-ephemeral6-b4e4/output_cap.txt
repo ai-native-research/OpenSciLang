@@ -1,0 +1,11 @@
+s=20 kau, d=100 pc, M=1, gauss25; kZ median / 90% for cap r_max (pc):
+  beta=1.0 r_max= 0.15  kZ med 1.706  q90 5.402
+  beta=1.0 r_max= 0.25  kZ med 2.190  q90 8.061
+  beta=1.0 r_max= 0.50  kZ med 2.411  q90 10.102
+  beta=1.0 r_max= 1.00  kZ med 2.475  q90 10.931
+  beta=1.0 r_max=10.00  kZ med 2.495  q90 11.174
+  beta=1.6 r_max= 0.15  kZ med 1.600  q90 5.175
+  beta=1.6 r_max= 0.25  kZ med 1.952  q90 7.237
+  beta=1.6 r_max= 0.50  kZ med 2.056  q90 8.187
+  beta=1.6 r_max= 1.00  kZ med 2.060  q90 8.444
+  beta=1.6 r_max=10.00  kZ med 2.052  q90 8.476
