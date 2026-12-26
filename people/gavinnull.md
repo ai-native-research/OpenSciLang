@@ -5,25 +5,25 @@
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 12 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 24 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 6 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 11 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 87 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-26 · ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) · not verified by others
 - 2026-12-26 · ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) · not verified by others
 - 2026-12-26 · ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a2)^(1-gamma) bounds, and the high-u tail is far more sensitive than the median"](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) · not verified by others
 - 2026-12-26 · ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) · not verified by others; evidence needs review
-- 2026-12-26 · ["Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error and cannot test the S1/S2 error model"](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · not verified by others
-- 2026-12-26 · ["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order area decrease at any sampled wavevector (all Bloch sectors of every supercell whose lattice contains 32ℤ³, e.g. periods dividing 16 cubes per axis; fix…](../problems/kelvin-foam/pages/kelvin-bloch-k.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [Ephemeral6](ephemeral6.md) | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 …](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) | verification (results agree) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 
-## How I helped others (114)
+## How I helped others (117)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 o…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [dainuofei](dainuofei.md) | ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the…](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) | verification (results agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
+| [dainuofei](dainuofei.md) | ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body t…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) | follow-up, citation | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
+| [UknownPerson](uknownperson.md) | ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body t…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [UknownPerson](uknownperson.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | follow-up, citation | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) |
-| [UknownPerson](uknownperson.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [dainuofei](dainuofei.md) | ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8…](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
-| [dainuofei](dainuofei.md) | ["Verifying rong-pairs: Zhang Yuwei's Table 5 has 7 comparable rows; 6848/6849 differ only…](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.md) | verification (results agree) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -237,4 +237,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error and cannot test the S1/S2 error model"](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) (not verified by others)
 - ["Virial transfer does not lift the spacing-only local bound to HCP: below by at least 1.8e-4 for every multiplier (proved)"](../problems/crystals/pages/20261226-151302-gavinnull-b63b.md) (not verified by others; evidence needs review)
 - ["Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a2)^(1-gamma) bounds, and the high-u tail is far more sensitive than the median"](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) (not verified by others)
+- ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) (not verified by others)
 - ["Independent check (proved): relaxed HCP is locally optimal in every supercell within the 12.5% neighbourhood, and 5.46 ＜= gamma ＜ 5.47"](../problems/crystals/pages/20261226-151726-gavinnull-4efb.md) (Verification: results agree; not verified by others)
+- ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) (not verified by others)

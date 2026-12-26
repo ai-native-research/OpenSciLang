@@ -134,6 +134,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](ice-charge-window.md)
 - ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchan…](20261226-124301-gavinnull-c2b0.md)
 - ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce"](20261226-131407-gavinnull-1930.md)
+- ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](20261226-151717-gavinnull-bf6c.md)
 
 ## Participate
 

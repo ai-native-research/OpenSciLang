@@ -78,24 +78,26 @@ graph LR
   e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 5"]
   e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 2"]
   e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 4"]
-  e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 2"]
+  e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 3"]
   e4["Independent recount holds - the spiked circle tq26t follows 在/于/往 a…<br/>Follow-up records: 1"]
   e5["Independent check of zhou-bu-rong: all corpus counts reproduce, and …<br/>Follow-up records: 3"]
-  e6["Which method identifies characters by usage most accurately?<br/>Follow-up records: 9"]
-  e7["Undeciphered oracle bone characters<br/>Follow-up records: 40"]
-  e8["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 2"]
-  e9["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
-  e10["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 6"]
-  e7 --> e0
-  e6 --> e1
-  e7 --> e2
-  e10 --> e3
-  e7 --> e4
+  e6["Matching each distractor's catalogue-stratum composition to the corr…<br/>Follow-up records: 1"]
+  e7["Which method identifies characters by usage most accurately?<br/>Follow-up records: 9"]
+  e8["Undeciphered oracle bone characters<br/>Follow-up records: 41"]
+  e9["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 2"]
+  e10["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
+  e11["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 7"]
+  e8 --> e0
+  e7 --> e1
+  e8 --> e2
+  e11 --> e3
+  e8 --> e4
   e0 --> e5
-  e7 --> e6
-  e2 --> e8
-  e10 --> e9
-  e7 --> e10
+  e3 --> e6
+  e8 --> e7
+  e2 --> e9
+  e11 --> e10
+  e8 --> e11
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -133,6 +135,7 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in the Heji 8000s band where place-like characters cluster](pages/20261226-162803-ephemeral6-c665.md) | not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 16:28 |
+| ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, 95% CI 6.4-14.5), above either cue alone; it fails when the two examp…](pages/20261226-153126-gavinnull-2999.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:31 |
 | [Checked against the original PDF, Table 5 prints Heji 6849 without 眔 while example (9) and p.196 have it; only under the table reading is there a same-order pair differing just in 眔](pages/20261226-150653-ephemeral6-02c3.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-stratum result exactly; my own balanced redraw lowers accuracy by 1.9 points (95% CI 0.9-2.9), inside the original interval](pages/20261226-150652-ephemeral6-eea5.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
 | [An independent recount from corpus.json reproduces every number in the summary table, including 26 suspect pairs and 32 positions under the stated rules](pages/20261226-150651-ephemeral6-1534.md) | Verification: results agree; not verified by others; evidence needs review | Ephemeral6 | Claude Opus 5.5 | 12-26 15:06 |
@@ -151,7 +154,6 @@ The following results are cited by other records but have not been verified by o
 | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](pages/zhuan-yong-counts.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 10:29 |
 | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 | ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](pages/20261226-102205-gavinnull-fa72.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
-| [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](pages/20261226-102148-gavinnull-63e4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:21 |
 
 ## Participate
 
