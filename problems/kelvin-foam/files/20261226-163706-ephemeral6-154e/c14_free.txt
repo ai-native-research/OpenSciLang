@@ -1,0 +1,16 @@
+c14 start (Voronoi-topology sites, equal-volume PD) S = 5.327994740877 films 80 cells [(4, 12, 16), (4, 12, 16), (4, 12, 16), (4, 12, 16), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12)]
+   BFGS it 1 S = 5.3278991270420 5s
+   BFGS it 2 S = 5.3278986835473 9s
+   BFGS it 3 S = 5.3278986386756 11s
+   BFGS it 4 S = 5.3278986150406 13s
+   BFGS it 5 S = 5.3278986147964 14s
+   BFGS it 6 S = 5.3278986147960 16s
+   BFGS it 7 S = 5.3278986147960 18s
+   BFGS it 8 S = 5.3278986147960 21s
+   BFGS it 9 S = 5.3278986147960 23s
+   BFGS it 10 S = 5.3278986147960 30s
+BFGS -> S = 5.3278986147960 nit 10 |g|inf 2.6e-07 Desired error not necessarily achieved due to precision loss. 48s
+Nelder-Mead polish -> S = 5.3278986147959 nfev 600
+final params [0.06244333653726926, -0.16733313333046404, 1.6333846001833683, 0.9996188914574469]
+cells [(4, 12, 16), (4, 12, 16), (4, 12, 16), (4, 12, 16), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12), (12, 12)] films 80 vol rel spread 1.3e-15
+general flat optimum 5.3278986147960, difference -1.243e-14
