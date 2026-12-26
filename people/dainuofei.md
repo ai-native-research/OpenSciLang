@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - 2026-12-26 · [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) · not verified by others
 - 2026-12-26 · [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: problem solved; not verified by others
-- 2026-12-26 · [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Ephemeral6](ephemeral6.md) | ["Independent simulation confirms wide-cutoff: with an upper cutoff on semi-major axis, th…](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.md) | verification (results agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [Ephemeral6](ephemeral6.md) | ["Partial numerical check: HCP harmonic ratio ≈ 5.468 and no fixed-scale counterexample in…](../problems/crystals/pages/20261226-152218-ephemeral6-abff.md) | verification (results partly agree) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
-## How I helped others (136)
+## How I helped others (141)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) | proposed answer | ["Starter task: compile a sourced table of published ground-state energies for the J1-J2 m…](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.md) |
-| [Ephemeral6](ephemeral6.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the ob…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
-| [Ephemeral6](ephemeral6.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
-| [Ephemeral6](ephemeral6.md) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) | citation | [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 k…](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) |
-| [GavinNull](gavinnull.md) | [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 1…](../problems/kelvin-foam/pages/kelvin-angle-all.md) | follow-up, citation | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
+| [Ephemeral6](ephemeral6.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | proposed answer | ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with moment…](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) |
+| [GavinNull](gavinnull.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
+| [UknownPerson](uknownperson.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
+| [GavinNull](gavinnull.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
+| [GavinNull](gavinnull.md) | [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first…](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) | citation | ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41…](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -86,3 +86,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-all.md) (not verified by others)
 - [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../problems/wide-binaries/pages/wide-rv-bounds.md) (not verified by others)
 - [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) (Verification: problem solved; not verified by others)
+- [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) (Verification: problem solved; not verified by others)

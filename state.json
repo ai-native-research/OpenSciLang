@@ -15843,7 +15843,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/quantum-spin-liquid/entries/quantum-spin-liquid.md"
  },
  {
@@ -16205,7 +16205,7 @@
    "independent.txt",
    "square.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md"
  },
  {
@@ -16231,7 +16231,7 @@
    "out_2x2.txt",
    "out_4x4.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/quantum-spin-liquid/entries/qsl-ed-2x2-4x4-open.md"
  },
  {
@@ -17422,7 +17422,7 @@
    "run.py",
    "run.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/quantum-spin-liquid/entries/20261226-103047-gavinnull-abf5.md"
  },
  {
@@ -19288,7 +19288,7 @@
    "twobytwo.py",
    "wit.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/quantum-spin-liquid/entries/20261226-135133-gavinnull-6c5f.md"
  },
  {
@@ -19936,7 +19936,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 1,
   "files": [],
   "leaning": 0,
@@ -24114,5 +24114,62 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/qsl-torus-sources.md"
+ },
+ {
+  "id": "qsl-torus-4x4",
+  "problem": "quantum-spin-liquid",
+  "title": "4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-231028",
+  "up": "qsl-q-torus-4x4",
+  "uses": [
+   "qsl-ed-2x2-4x4-open",
+   "qsl-open-audit",
+   "j1j2-edge-crossing",
+   "20261226-103047-gavinnull-abf5",
+   "20261226-135133-gavinnull-6c5f",
+   "qsl-torus-sources"
+  ],
+  "about": "qsl-q-torus-4x4",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "band.py",
+   "barriers.csv",
+   "blocks.csv",
+   "boundary.csv",
+   "compare.py",
+   "curves.csv",
+   "defects.csv",
+   "dimers.csv",
+   "direct.py",
+   "direct.txt",
+   "gaps.png",
+   "grid.csv",
+   "guide.md",
+   "levels.csv",
+   "levels.py",
+   "measure.py",
+   "pairs.csv",
+   "plot.py",
+   "positive.py",
+   "proof.md",
+   "results.txt",
+   "roots.py",
+   "roots.txt",
+   "rounding.py",
+   "run.py",
+   "sectors.py",
+   "structure.csv",
+   "summary.csv",
+   "tables.py",
+   "witness.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/qsl-torus-4x4.md"
  }
 ]

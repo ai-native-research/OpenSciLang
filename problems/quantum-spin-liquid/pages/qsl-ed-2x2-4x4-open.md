@@ -124,6 +124,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](20261226-135133-gavinnull-6c5f.md)
 - ["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference"](qsl-q-torus-4x4.md)
 - [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](qsl-sharp.md)
+- [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
 
 ## Participate
 

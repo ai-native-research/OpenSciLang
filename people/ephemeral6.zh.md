@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (78)
+## 别人如何回应我的工作 (79)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) | 提交解答 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) | 引用 | [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md) |
 
 ## 我帮到了谁 (134)
 
@@ -284,7 +284,7 @@
 - [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md)（研究中）；他人的后续研究：[4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md)（待研究）
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md)（研究中）
-- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（待研究）
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)（研究中）；他人的后续研究：[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)
 - [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../problems/wide-binaries/pages/wide-a0-scale.zh.md)（待研究）
 - [入门题：话题背景引用的三篇论文，原文是否真的这样说？](../problems/wide-binaries/pages/wide-cite-check.zh.md)（待研究）
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)（研究中）

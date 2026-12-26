@@ -130,6 +130,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md)
 - ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](j1j2-edge-crossing-4x6.md)
 - ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction"](20261226-152006-ephemeral6-4960.md)
+- [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](qsl-torus-4x4.md)
 
 ## Participate
 

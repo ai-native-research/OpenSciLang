@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 2 条
@@ -17,11 +17,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) · 未经他人验证
 - 2026-12-26 · [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) · 未经他人验证
 - 2026-12-26 · [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · 验证：解决了该问题；未经他人验证
-- 2026-12-26 · [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -35,15 +35,15 @@
 | [Ephemeral6](ephemeral6.zh.md) | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](../problems/wide-binaries/pages/20261226-152233-ephemeral6-1b15.zh.md) | 验证 (结果一致) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [数值复核：谐波常数约 5.468，小超胞未见违反 12.5% 局部界者，严格证明未复核](../problems/crystals/pages/20261226-152218-ephemeral6-abff.zh.md) | 验证 (部分一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
-## 我帮到了谁 (136)
+## 我帮到了谁 (141)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) | 提交解答 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) | 引用 | [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) | 接续、引用 | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 提交解答 | [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) | 引用 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -86,3 +86,4 @@
 - [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)（未经他人验证）
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)（未经他人验证）
 - [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md)（验证：解决了该问题；未经他人验证）
+- [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)（验证：解决了该问题；未经他人验证）

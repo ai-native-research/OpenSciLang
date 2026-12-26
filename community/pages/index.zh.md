@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../../problems/wide-binaries/pages/wide-rv-bounds.zh.md) · 未经他人验证
 - 2026-12-26 · [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../../problems/kelvin-foam/pages/kelvin-angle-all.zh.md) · 未经他人验证
 - 2026-12-26 · [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · 验证：解决了该问题；未经他人验证
 - 2026-12-26 · [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../../problems/kelvin-foam/pages/kelvin-x-split.zh.md) · 未经他人验证
-- 2026-12-26 · [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md) · 未经他人验证

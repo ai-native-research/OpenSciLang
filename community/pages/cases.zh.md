@@ -175,7 +175,7 @@
 
 ### 公开征集与分歧
 
-- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 待研究
+- [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 研究中
 - [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · 研究中
 - [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](../../problems/quantum-spin-liquid/pages/qsl-q-cite-check.zh.md) · 待研究
 - [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](../../problems/quantum-spin-liquid/pages/qsl-q-benchmark-table.zh.md) · 研究中

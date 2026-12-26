@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../problems/wide-binaries/pages/wide-rv-bounds.md) · not verified by others
 - 2026-12-26 · [Even all edge-angle tests together allow mean area to approach the sphere, with 5952 to 18109 cells needed to go below 5.0393](../../problems/kelvin-foam/pages/kelvin-angle-all.md) · not verified by others
 - 2026-12-26 · [Near-wall variance peaks in three pipe experiments do not reliably separate two growth laws](../../problems/turbulence-limit/pages/pipe-experiment-peaks.md) · Verification: problem solved; not verified by others
 - 2026-12-26 · [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan foam has multiplicity six](../../problems/kelvin-foam/pages/kelvin-x-split.md) · not verified by others
-- 2026-12-26 · [The leading excess over the sphere is 7.690771… n^(−2/5) under the aggregate dihedral-angle constraint alone](../../problems/kelvin-foam/pages/kelvin-angle-limit.md) · not verified by others

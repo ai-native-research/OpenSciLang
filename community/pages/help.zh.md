@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · dainuofei
+- [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](../../problems/turbulence-limit/pages/pipe-experiment-peaks.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
