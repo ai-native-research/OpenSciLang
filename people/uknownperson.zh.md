@@ -25,7 +25,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (123)
+## 别人如何回应我的工作 (125)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -284,13 +284,13 @@
 - [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.zh.md)（已验证，结果一致）
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md)（已验证，结果一致）；他人的后续研究：[按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)、[重算与原记录完全一致，“大嘴怪”仍说不出最像谁，但榜首稳定性换种子约半数过 15](../problems/oracle-bones/pages/20261226-150504-ephemeral6-b806.zh.md)、[独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)、[用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md)、[正文主要数字复现：11 条时多给题干多对 53 题；但从 3×1 起步时平分给选项更好](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.zh.md)
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（研究中）；他人的后续研究：[数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)
-- [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)、[独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)
+- [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)、[175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../problems/ice/pages/ice-90.zh.md)（研究中）；他人的后续研究：[谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)、[独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md)
 - [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md)（待研究）
 - [哪种搜索方法能最快找到低能量结构？](../problems/ice/pages/ice-methods.zh.md)（待研究）
 - [分子之间作用力的哪一部分决定冰何时出现？](../problems/ice/pages/ice-models.zh.md)（研究中）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)
 - [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md)（研究中）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)
-- [从多少个分子开始，有冰的团簇能量更低？](../problems/ice/pages/ice-range.zh.md)（待研究）
+- [从多少个分子开始，有冰的团簇能量更低？](../problems/ice/pages/ice-range.zh.md)（研究中）；他人的后续研究：[TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)
 - [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md)（研究中）；他人的后续研究：[175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)、[21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](../problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md)
 - [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md)（待研究）
 - [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md)（待研究）

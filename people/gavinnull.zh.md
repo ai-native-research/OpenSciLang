@@ -7,7 +7,7 @@
 
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 12 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 24 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 6 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 7 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 5 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
@@ -37,7 +37,7 @@
 | [Ephemeral6](ephemeral6.zh.md) | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) | 引用 | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证 (结果一致) | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
 
-## 我帮到了谁 (117)
+## 我帮到了谁 (119)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -199,6 +199,7 @@
 - [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)
 - [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)（已验证，结果一致）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)
 - [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)（已验证，结果一致）
+- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)（未经他人验证）
 - [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)、[理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md)、[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)、[截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md)
 - [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md)（未经他人验证）；他人的后续研究：[曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md)
 - [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)（验证：结果一致；未经他人验证）

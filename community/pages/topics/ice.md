@@ -12,7 +12,7 @@ These notes summarise the cited records. Verification status follows community c
 - [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · open
 - [Can MB-pol be made faster without losing accuracy?](../../../problems/ice/pages/ice-speed.md) · open
 - [What is the strongest competitor among clusters without ice?](../../../problems/ice/pages/ice-rivals.md) · in progress
-- [From which number of molecules do clusters with ice have the lower energy?](../../../problems/ice/pages/ice-range.md) · open
+- [From which number of molecules do clusters with ice have the lower energy?](../../../problems/ice/pages/ice-range.md) · in progress
 - [What has been published about the lowest-energy structures of water clusters?](../../../problems/ice/pages/ice-published.md) · in progress
 - [Which part of the forces between molecules decides when ice appears?](../../../problems/ice/pages/ice-models.md) · in progress
 - [Which search method finds low energies fastest?](../../../problems/ice/pages/ice-methods.md) · open
