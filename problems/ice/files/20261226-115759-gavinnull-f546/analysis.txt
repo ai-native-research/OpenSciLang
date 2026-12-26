@@ -1,0 +1,89 @@
+140 r1 ice   - E=-6875.7420 core4=12 strict=11 force=7.9e-06  tip4p-n140-ice-strict.xyz
+140 r1 ice   - E=-6892.9425 core4=10 strict=4 force=9.8e-06  tip4p-n140-ice.xyz
+140 r1 noice - E=-6898.2604 core4=0 strict=1 force=7.5e-06  tip4p-n140-noice.xyz
+150 r1 ice   - E=-7397.0664 core4=13 strict=18 force=5.3e-06  tip4p-n150-ice.xyz
+150 r1 noice - E=-7415.1426 core4=1 strict=0 force=8.2e-06  tip4p-n150-noice.xyz
+155 r1 ice   - E=-7649.6921 core4=11 strict=12 force=1.0e-05  tip4p-n155-ice-strict.xyz
+155 r1 ice   - E=-7649.7834 core4=12 strict=9 force=9.7e-06  tip4p-n155-ice.xyz
+155 r1 noice - E=-7672.5661 core4=0 strict=0 force=5.3e-06  tip4p-n155-noice.xyz
+160 r1 ice   - E=-7936.1618 core4=13 strict=5 force=9.2e-06  tip4p-n160-ice.xyz
+160 r1 noice - E=-7937.6459 core4=0 strict=0 force=5.9e-06  tip4p-n160-noice.xyz
+165 r1 ice   - E=-8170.2230 core4=11 strict=4 force=9.8e-06  tip4p-n165-ice.xyz
+165 r1 noice - E=-8162.4485 core4=0 strict=0 force=8.7e-06  tip4p-n165-noice.xyz
+170 r1 ice   - E=-8438.8769 core4=24 strict=19 force=1.1e-05  tip4p-n170-ice-strict.xyz
+170 r1 ice   - E=-8439.0416 core4=15 strict=5 force=9.6e-06  tip4p-n170-ice.xyz
+170 r1 noice - E=-8417.2059 core4=0 strict=0 force=1.1e-05  tip4p-n170-noice.xyz
+140 r2 ice   A E=-6852.7884 core4=11 strict=4 force=1.1e-05  r2/n140-ice-A-s2.xyz
+140 r2 ice   B E=-6903.9782 core4=11 strict=9 force=7.7e-06  r2/n140-ice-B-s2.xyz
+140 r2 ice   C E=-6859.7820 core4=11 strict=4 force=1.1e-05  r2/n140-ice-C-s2.xyz
+140 r2 ice   D E=-6889.8142 core4=10 strict=10 force=7.7e-06  r2/n140-ice-D-s2.xyz
+140 r2 noice A E=-6863.8134 core4=0 strict=0 force=7.6e-06  r2/n140-noice-A-s2.xyz
+140 r2 noice B E=-6877.0005 core4=0 strict=0 force=7.7e-06  r2/n140-noice-B-s2.xyz
+140 r2 noice C E=-6882.4559 core4=0 strict=0 force=7.4e-06  r2/n140-noice-C-s2.xyz
+140 r2 noice D E=-6907.2875 core4=0 strict=1 force=1.1e-05  r2/n140-noice-D-s2.xyz
+150 r2 ice   A E=-7397.7252 core4=13 strict=10 force=7.7e-06  r2/n150-ice-A-s2.xyz
+150 r2 ice   B E=-7406.6114 core4=11 strict=4 force=7.4e-06  r2/n150-ice-B-s2.xyz
+150 r2 ice   C E=-7399.1613 core4=10 strict=7 force=1.1e-05  r2/n150-ice-C-s2.xyz
+150 r2 ice   D E=-7393.6743 core4=13 strict=8 force=8.2e-06  r2/n150-ice-D-s2.xyz
+150 r2 noice A E=-7423.7498 core4=1 strict=0 force=7.9e-06  r2/n150-noice-A-s2.xyz
+150 r2 noice B E=-7404.4918 core4=1 strict=1 force=5.9e-06  r2/n150-noice-B-s2.xyz
+150 r2 noice C E=-7408.7215 core4=0 strict=0 force=1.0e-05  r2/n150-noice-C-s2.xyz
+150 r2 noice D E=-7368.0245 core4=0 strict=0 force=9.6e-06  r2/n150-noice-D-s2.xyz
+155 r2 ice   B E=-7661.4391 core4=14 strict=13 force=1.1e-05  r2/n155-ice-B-s2.xyz
+155 r2 ice   C E=-7647.3450 core4=10 strict=7 force=1.0e-05  r2/n155-ice-C-s2.xyz
+155 r2 ice   D E=-7675.7305 core4=10 strict=12 force=8.8e-06  r2/n155-ice-D-s2.xyz
+155 r2 noice B E=-7647.9622 core4=0 strict=0 force=4.6e-06  r2/n155-noice-B-s2.xyz
+155 r2 noice C E=-7662.8700 core4=0 strict=0 force=9.7e-06  r2/n155-noice-C-s2.xyz
+155 r2 noice D E=-7620.8413 core4=1 strict=1 force=9.7e-06  r2/n155-noice-D-s2.xyz
+160 r2 ice   A E=-7907.8114 core4=15 strict=11 force=7.8e-06  r2/n160-ice-A-s2.xyz
+160 r2 ice   B E=-7911.0522 core4=20 strict=15 force=9.2e-06  r2/n160-ice-B-s2.xyz
+160 r2 ice   C E=-7911.7577 core4=10 strict=10 force=7.9e-06  r2/n160-ice-C-s2.xyz
+160 r2 ice   D E=-7902.0726 core4=20 strict=9 force=1.0e-05  r2/n160-ice-D-s2.xyz
+160 r2 noice A E=-7907.8962 core4=1 strict=0 force=6.0e-06  r2/n160-noice-A-s2.xyz
+160 r2 noice B E=-7901.2505 core4=0 strict=1 force=1.1e-05  r2/n160-noice-B-s2.xyz
+160 r2 noice C E=-7894.0303 core4=1 strict=1 force=6.8e-06  r2/n160-noice-C-s2.xyz
+160 r2 noice D E=-7889.5860 core4=1 strict=0 force=1.0e-05  r2/n160-noice-D-s2.xyz
+
+== Convention core4: ice = core4 core >= 10, all structures of both rounds ==
+140 no ice -6907.2875 (r2 D, core4 0, r2/n140-noice-D-s2.xyz) | ice -6903.9782 (r2 B, core4 11, r2/n140-ice-B-s2.xyz) | ice - no ice +3.3093
+150 no ice -7423.7498 (r2 A, core4 1, r2/n150-noice-A-s2.xyz) | ice -7406.6114 (r2 B, core4 11, r2/n150-ice-B-s2.xyz) | ice - no ice +17.1384
+155 no ice -7672.5661 (r1 -, core4 0, tip4p-n155-noice.xyz) | ice -7675.7305 (r2 D, core4 10, r2/n155-ice-D-s2.xyz) | ice - no ice -3.1644
+160 no ice -7937.6459 (r1 -, core4 0, tip4p-n160-noice.xyz) | ice -7936.1618 (r1 -, core4 13, tip4p-n160-ice.xyz) | ice - no ice +1.4841
+165 no ice -8162.4485 (r1 -, core4 0, tip4p-n165-noice.xyz) | ice -8170.2230 (r1 -, core4 11, tip4p-n165-ice.xyz) | ice - no ice -7.7745
+170 no ice -8417.2059 (r1 -, core4 0, tip4p-n170-noice.xyz) | ice -8439.0416 (r1 -, core4 15, tip4p-n170-ice.xyz) | ice - no ice -21.8356
+-- round 2 only, by start-size group (A/C start smaller, B/D larger): min ice - min no ice
+140 AC +22.6739  BD +3.3093  ABCD +3.3093
+150 AC +24.5885  BD -2.1196  ABCD +17.1384
+155 AC +15.5250  BD -27.7683  ABCD -12.8605
+160 AC -3.8615  BD -9.8016  ABCD -3.8615
+165 AC n/a  BD n/a  ABCD n/a
+170 AC n/a  BD n/a  ABCD n/a
+
+== Convention strict: ice = strict core >= 10, all structures of both rounds ==
+140 no ice -6907.2875 (r2 D, strict 1, r2/n140-noice-D-s2.xyz) | ice -6889.8142 (r2 D, strict 10, r2/n140-ice-D-s2.xyz) | ice - no ice +17.4733
+150 no ice -7423.7498 (r2 A, strict 0, r2/n150-noice-A-s2.xyz) | ice -7397.7252 (r2 A, strict 10, r2/n150-ice-A-s2.xyz) | ice - no ice +26.0246
+155 no ice -7672.5661 (r1 -, strict 0, tip4p-n155-noice.xyz) | ice -7675.7305 (r2 D, strict 12, r2/n155-ice-D-s2.xyz) | ice - no ice -3.1644
+160 no ice -7937.6459 (r1 -, strict 0, tip4p-n160-noice.xyz) | ice -7911.7577 (r2 C, strict 10, r2/n160-ice-C-s2.xyz) | ice - no ice +25.8882
+165 no ice -8170.2230 (r1 -, strict 4, tip4p-n165-ice.xyz) | ice none | ice - no ice n/a
+170 no ice -8439.0416 (r1 -, strict 5, tip4p-n170-ice.xyz) | ice -8438.8769 (r1 -, strict 19, tip4p-n170-ice-strict.xyz) | ice - no ice +0.1646
+-- round 2 only, by start-size group (A/C start smaller, B/D larger): min ice - min no ice
+140 AC n/a  BD +17.4733  ABCD +17.4733
+150 AC +26.0246  BD n/a  ABCD +26.0246
+155 AC n/a  BD -27.7683  ABCD -12.8605
+160 AC -3.8615  BD -8.9796  ABCD -3.8615
+165 AC n/a  BD n/a  ABCD n/a
+170 AC n/a  BD n/a  ABCD n/a
+
+== Round 2: spread of the 4 chains of each search kind (max - min) ==
+140 noice -6907.2875..-6863.8134 spread 43.4740 | ice -6903.9782..-6852.7884 spread 51.1898
+150 noice -7423.7498..-7368.0245 spread 55.7253 | ice -7406.6114..-7393.6743 spread 12.9372
+155 noice -7662.8700..-7620.8413 spread 42.0286 | ice -7675.7305..-7647.3450 spread 28.3855
+160 noice -7907.8962..-7889.5860 spread 18.3102 | ice -7911.7577..-7902.0726 spread 9.6851
+165 noice n/a | ice n/a
+170 noice n/a | ice n/a
+
+== Round 2: same chain letter (same start, machine and time for both kinds): ice search - no-ice search ==
+140 A +11.0250  B -26.9776  C +22.6739  D +17.4733
+150 A +26.0246  B -2.1196  C +9.5602  D -25.6497
+155 B -13.4769  C +15.5250  D -54.8891
+160 A +0.0848  B -9.8016  C -17.7275  D -12.4866
