@@ -1,0 +1,81 @@
+$ python check.py
+mu_oil = 843.6*26.192e-6 = 0.0220955712 Pa s
+X from printed rho_eff = 0.071028406; Xm = 0.983351873
+rho_eff with X=0.07 exactly = 60.0676 kg/m3 (printed 60.934)
+C1 reachable mu_eff interval >= 0.001935; printed mu_eff interval [0.001105,0.001115]
+C1 disjoint: True  -> printed mu_eff violates eq.(2) bound
+   eq.(2) with printed inputs, Xm(implied) -> 0.01883736275 Pa s
+C2 exponent scan (mu_air = 1.94 x 10^k):
+   k=-3: Xm=implied/0.98/0.975/0.985 -> ['0.01884', '0.01829', '0.01754', '0.01912']; rounds to 1.11e-3: [False, False, False, False]
+   k=-4: Xm=implied/0.98/0.975/0.985 -> ['0.007673', '0.006782', '0.005781', '0.008204']; rounds to 1.11e-3: [False, False, False, False]
+   k=-5: Xm=implied/0.98/0.975/0.985 -> ['0.001108', '0.00093', '0.0007503', '0.001223']; rounds to 1.11e-3: [True, False, False, False]
+   k=-6: Xm=implied/0.98/0.975/0.985 -> ['0.0001159', '9.658e-05', '7.734e-05', '0.0001286']; rounds to 1.11e-3: [False, False, False, False]
+   mu_air needed for mu_eff=1.11e-3 (implied Xm): 1.944e-05 Pa s; for [1.105,1.115]e-3: [1.953e-05,1.935e-05]
+   Sutherland air at 50 C: 1.953e-05 Pa s
+   mu_air=1.94e-5, Xm=0.975: mu_eff=0.0007503
+   mu_air=1.94e-5, Xm=0.98: mu_eff=0.00093
+   mu_air=1.94e-5, Xm=0.985: mu_eff=0.001223
+gamma = 0.23596; n_c = 3438.2 rpm (printed 3438); n_b = 18009.6 rpm (printed 18,009); n_b with gamma=0.236: 18005.8
+N*dm = 8.01e+05 (printed 8.01e5)
+V_c = 16.02212 m/s (with n_c=3438: 16.02118)
+C3 Re (printed mu_eff 1.11e-3) = 18469; matches 1.85e4 at 3 s.f.: True
+C3 Re (eq.(2) with printed inputs) = 1088.3; matches 1.85e4 at 3 s.f.: False
+C3 Re (mu_air=1.94e-5) = 18505; matches 1.85e4 at 3 s.f.: True
+A(t_c=6.98 mm) = 1.9978e-04 m2
+A(t_c=3.50 mm) = 2.7286e-04 m2
+A(t_c=7.00 mm) = 1.9936e-04 m2
+A(t_c=10.00 mm) = 1.3636e-04 m2
+C4 C_D(t_c=3.5 mm) = 0.1101; Fig.18 digitised 0.1107; |diff| = 0.0006 -> agree
+     alternatives: 2F -> 0.2201; rho(X=0.07)=60.068 -> 0.1117
+C4 C_D(t_c=7.0 mm) = 0.1382; Fig.18 digitised 0.1373; |diff| = 0.0009 -> agree
+     alternatives: 2F -> 0.2763; rho(X=0.07)=60.068 -> 0.1401
+C4 ratio C_D(7)/C_D(3.5) = 1.255105; exact 11739/9353 = 1.255105; Fig.18 ratio 1.2403
+C5 Table 7 (f~0.52, L/Db=1.66): 0.1870
+C5 Table 8 (cage #1, t_c=6.98 mm): 0.1870
+C5 Fig.13 digitised at L/Db=1.66: 0.1692
+C5 Fig.19 digitised at N.dm=0.801e6: 0.1690
+C5 Fig.18 digitised at t_c=7.0 mm: 0.1373
+C5 eq.(3) from printed F=0.215 N, A=1.99e-4: 0.1382
+C5 spread max-min = 0.0497 -> inconsistent (>0.01)
+   Table 6 (L/Db=2.0) 0.250 vs Fig.13 linear interp between 1.90 (0.2176) and 2.219 (0.3006): 0.2436
+--- controls ---
+PASS pos: harmonic mean with Xm=0.5 is exact
+PASS pos: realistic inputs -> in bound
+PASS pos: endpoints Xm=0 / 1
+PASS neg: mu_eff = 0.5*min flagged out of bound
+PASS neg: printed 1.11e-3 vs printed inputs flagged
+PASS neg: Xm passed as 98 (percent) rejected
+PASS neg: rpm used as V_c gives C_D far from Fig.18
+
+$ python digitize.py dynamics-04-00018-g018.png 2,4,6,8,10,12 0,0.04,0.08,0.12,0.16,0.20 3.5,7.0,10.0
+# xticks [317, 720, 1126, 1533, 1940, 2344] yticks [1467, 1210, 960, 706, 456, 204]
+# axes row=1467 col=317; tick fit residual max x=1.45px y=2.14px
+# px per y unit = -6311.1
+x=3.5: marker centre px=(616,766.5) -> y=0.1107
+x=7.0: marker centre px=(1324,598.5) -> y=0.1373
+x=10.0: marker centre px=(1936,418.5) -> y=0.1658
+$ python digitize.py dynamics-04-00018-g013.png 1.2,1.4,1.6,1.8,2.0,2.2,2.4 0,0.1,0.2,0.3,0.4 1.331,1.479,1.66,1.90,2.219
+# xticks [290, 670, 1051, 1434, 1818, 2198, 2582] yticks [1402, 1064, 730, 396, 62]
+# axes row=1402 col=290; tick fit residual max x=1.61px y=1.80px
+# px per y unit = -3349.0
+x=1.331: marker centre px=(522,1141.5) -> y=0.0772
+x=1.479: marker centre px=(804,971.5) -> y=0.1280
+x=1.66: marker centre px=(1159,833.5) -> y=0.1692
+x=1.9: marker centre px=(1614,671.5) -> y=0.2176
+x=2.219: marker centre px=(2220,393.5) -> y=0.3006
+$ python digitize.py dynamics-04-00018-g019.png 0.5,1.0,1.5,2.0,2.5 0.12,0.14,0.16,0.18,0.20 0.801,1.0,1.2,1.5,2.0
+# xticks [778, 1216, 1654, 2090, 2528] yticks [1478, 1122, 770, 418, 64]
+# axes row=1478 col=346; tick fit residual max x=0.40px y=1.40px
+# px per y unit = -17660.0
+x=0.801: marker centre px=(1042,611.5) -> y=0.1690
+x=1.0: marker centre px=(1216,673.5) -> y=0.1655
+x=1.2: marker centre px=(1388,655.5) -> y=0.1665
+x=1.5: marker centre px=(1650,681.5) -> y=0.1651
+x=2.0: marker centre px=(2090,639.5) -> y=0.1674
+$ python synth_plot.py synth.png && python digitize.py synth.png 2,4,6,8,10,12 0,0.04,0.08,0.12,0.16,0.20 3.5,7.0,10.0   # truth: 0.1234, 0.1500, 0.0420
+# xticks [303, 680, 1060, 1440, 1820, 2200] yticks [1454, 1200, 950, 700, 450, 200]
+# axes row=1454 col=303; tick fit residual max x=1.67px y=1.67px
+# px per y unit = -6262.5
+x=3.5: marker centre px=(581,678.0) -> y=0.1236
+x=7.0: marker centre px=(1246,512.0) -> y=0.1502
+x=10.0: marker centre px=(1816,1187.0) -> y=0.0424
