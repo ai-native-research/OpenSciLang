@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "statement": "四面体顶点的平锥上，四条臂按相同弧长取位移，满足纵向投影等于公共平均的规范。四个位移的六个两两差的平方和，至多为六个差在各自共同面法向投影的平方和的 2 倍。非零纯斜对称模式达到 2。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/files/kelvin-moving-lattice/gauge.md",
+    "version": "kelvin-moving-lattice",
+    "locator": "第 3 节式 (G3) 及尖锐常数段，直接坐标核对见同目录 check.py 的 arms。"
+  },
+  "assumptions": [
+    "正四面体的四条单位方向为符号乘积为正的三元符号向量除以根号 3。四个位移已减去平均，写成同一线性映射乘这四条方向。",
+    "映射分为无迹对角部分和斜对称部分。用 q 表示待检验的倍数。以单腔体积的立方根为长度单位，不做舍入。"
+  ],
+  "falsifier": "一组满足纵向规范且位移差非零的四元组，使直接计算的比值大于 2，或使下式对某个倍数的判定与六对直接求和结果不同。",
+  "limitations": [
+    "程序用分解后的两范数判定一个指定模式是否满足指定倍数。全称推论还需正文中的线性代数。",
+    "只用于端点的平锥，真实弯边须另加迹和法向变化估计。未加纵向规范时不适用。"
+  ],
+  "method": {
+    "name": "四臂平锥给定模式的倍数检验",
+    "description": "对差不全零的模式，用法向差平方和归一化六对位移的总差平方，再与给定倍数比较。纯平移时两者均为零，比值无定义。",
+    "variables": {
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "对角无迹矩阵的 Frobenius 范数平方"
+      },
+      "k": {
+        "type": "rational",
+        "unit": "1",
+        "description": "斜对称矩阵的 Frobenius 范数平方"
+      },
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "拟取的非负倍数"
+      }
+    },
+    "domain": "d >= 0 and k >= 0 and q >= 0 and d + k > 0",
+    "expression": "(d + k) * 4 / (d * 3 + k * 2) <= q",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "skew-tight",
+      "kind": "example",
+      "inputs": {
+        "d": 0,
+        "k": 2,
+        "q": 2
+      },
+      "expected": true
+    },
+    {
+      "name": "skew-lower",
+      "kind": "negative",
+      "inputs": {
+        "d": 0,
+        "k": 2,
+        "q": "199/100"
+      },
+      "expected": false
+    },
+    {
+      "name": "diag-tight",
+      "kind": "boundary",
+      "inputs": {
+        "d": 2,
+        "k": 0,
+        "q": "4/3"
+      },
+      "expected": true
+    },
+    {
+      "name": "diag-under",
+      "kind": "negative",
+      "inputs": {
+        "d": 2,
+        "k": 0,
+        "q": "13/10"
+      },
+      "expected": false
+    },
+    {
+      "name": "mixed-tight",
+      "kind": "boundary",
+      "inputs": {
+        "d": 2,
+        "k": 2,
+        "q": "8/5"
+      },
+      "expected": true
+    },
+    {
+      "name": "mixed-under",
+      "kind": "negative",
+      "inputs": {
+        "d": 2,
+        "k": 2,
+        "q": "31/20"
+      },
+      "expected": false
+    },
+    {
+      "name": "mixed-softer",
+      "kind": "positive",
+      "inputs": {
+        "d": 2,
+        "k": 2,
+        "q": "17/10"
+      },
+      "expected": true
+    },
+    {
+      "name": "mixed-higher",
+      "kind": "positive",
+      "inputs": {
+        "d": 6,
+        "k": 2,
+        "q": "7/4"
+      },
+      "expected": true
+    },
+    {
+      "name": "skew-heavy",
+      "kind": "negative",
+      "inputs": {
+        "d": 2,
+        "k": 6,
+        "q": "17/10"
+      },
+      "expected": false
+    },
+    {
+      "name": "skew-small",
+      "kind": "positive",
+      "inputs": {
+        "d": 0,
+        "k": "1/2",
+        "q": "9/4"
+      },
+      "expected": true
+    },
+    {
+      "name": "translation",
+      "kind": "invalid",
+      "inputs": {
+        "d": 0,
+        "k": 0,
+        "q": 0
+      }
+    },
+    {
+      "name": "degenerate-bound",
+      "kind": "negative",
+      "inputs": {
+        "d": 2,
+        "k": 0,
+        "q": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "invalid-energy",
+      "kind": "invalid",
+      "inputs": {
+        "d": -1,
+        "k": 2,
+        "q": 1
+      }
+    },
+    {
+      "name": "invalid-threshold",
+      "kind": "invalid",
+      "inputs": {
+        "d": 2,
+        "k": 2,
+        "q": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "交换两类系数",
+      "expression": "4 * (d + k) <= q * (2 * d + 3 * k)"
+    },
+    {
+      "name": "错把轴向量平方当成矩阵范数平方",
+      "expression": "4 * (d + k/2) <= q * (3 * d + k)"
+    },
+    {
+      "name": "计算法向时未单位化",
+      "expression": "4 * (d + k) <= 8 * q * (3 * d + 2 * k) / 9"
+    }
+  ]
+}
