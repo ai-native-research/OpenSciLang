@@ -1,0 +1,125 @@
+Fixed EDR3 bins. RV source for main: DR4 gaia_source.
+
+EDR3
+group N none one both free V50 V50+diff remove add joint one_suffices main
+250-500 1297 154 302 841 2 2 21 0 19 2 0 21
+500-1000 2308 295 707 1306 7 20 36 2 16 18 11 34
+1000-1500 1157 87 410 660 3 13 19 1 6 12 9 18
+all 4762 536 1419 2807 12 35 76 3 41 32 20 73
+fast_old 147 22 67 58 12 34 37 2 3 32 20 35
+cap50 35 4 22 9 12 35 35 3 0 32 20 32
+n0 536 536 0 0 1 4 4 3 0 1 0 1
+n1 1419 0 1419 0 8 22 22 0 0 22 14 22
+n2 2807 0 0 2807 3 9 50 0 41 9 6 50
+beyond 41 0 0 41 0 0 41 0 41 0 0 41
+forced 7 0 0 7 0 0 0 0 0 0 0 0
+removed IDs 58246 287439 445339
+already excluded at V50 among 41
+model N excluded excluded_n0 excluded_n1 excluded_n2 lost_vs_main gained_vs_main
+main 4762 73 1 22 50 0 0
+left 4762 31 1 21 9 42 0
+right 4762 19 1 9 9 54 0
+delta 4762 53 1 8 44 20 0
+rho0 4762 68 1 8 59 20 15
+rho1 4762 322 1 8 313 19 268
+point 4762 1451 1 22 1428 0 1378
+e1 4762 311 1 22 288 0 238
+e3 4762 78 1 22 55 0 5
+e5 4762 55 1 22 32 18 0
+e5b 4762 54 1 22 31 19 0
+b1 4762 73 1 22 50 0 0
+single 4762 75 1 22 52 0 2
+centre 4762 74 1 22 51 0 1
+error 4762 73 1 22 50 0 0
+drop_bad 4762 73 1 22 50 0 0
+all_gamma 4762 73 1 22 50 0 0
+cap1000_rv 4762 75 3 22 50 0 2
+dr3 2257 34 0 0 34 8 24
+
+AGIS
+group N none one both free V50 V50+diff remove add joint one_suffices main
+250-500 1297 154 302 841 3 8 27 1 19 7 4 26
+500-1000 2308 295 707 1306 13 27 40 2 13 25 12 38
+1000-1500 1157 87 410 660 5 15 21 0 6 15 10 21
+all 4762 536 1419 2807 21 50 88 3 38 47 26 85
+fast_old 147 22 67 58 13 38 40 3 2 35 22 37
+cap50 50 5 29 16 21 50 50 3 0 47 26 47
+n0 536 536 0 0 2 5 5 3 0 2 0 2
+n1 1419 0 1419 0 13 29 29 0 0 29 16 29
+n2 2807 0 0 2807 6 16 54 0 38 16 10 54
+beyond 41 0 0 41 2 3 41 0 38 3 1 41
+forced 7 0 0 7 0 0 0 0 0 0 0 0
+removed IDs 58246 205511 1349878
+already excluded at V50 among 41 786043 923494 1405843
+model N excluded excluded_n0 excluded_n1 excluded_n2 lost_vs_main gained_vs_main
+main 4762 85 2 29 54 0 0
+left 4762 46 2 28 16 39 0
+right 4762 32 2 14 16 53 0
+delta 4762 60 2 13 45 25 0
+point 4762 1471 2 29 1440 0 1386
+single 4762 87 2 29 56 0 2
+cap1000_rv 4762 88 5 29 54 0 3
+
+EDR3 to AGIS: baseline both removed added final
+free 12 7 5 14 21
+cap50 35 23 12 27 50
+V50+diff 76 64 12 24 88
+main 73 63 10 22 85
+
+coverage both cover cancel forced out wide3 wide5 wide5big paired
+250-500 841 780 40 2 19 18 11 10 680
+500-1000 1306 1265 21 4 16 16 7 6 1049
+1000-1500 660 647 6 1 6 6 2 1 528
+all 2807 2692 67 7 41 40 20 17 2257
+fast_old 58 55 0 0 3 2 1 1 44
+V50 9 9 0 0 0 0 0 0 6
+beyond 41 0 0 0 41 40 20 17 12
+stage=direct 2666 2556 64 7 39 38 18 15 2145
+stage=filled 53 52 0 0 1 1 1 1 40
+stage=propagated 88 84 3 0 1 1 1 1 72
+faint=0 2485 2395 67 5 18 17 3 2 2257
+faint=1 322 297 0 2 23 23 17 15 0
+score=high 843 808 6 4 25 24 12 11 600
+score=low 806 791 11 1 3 3 2 0 699
+score=missing 1158 1093 50 2 13 13 6 6 958
+deblend=0 2267 2177 60 5 25 25 10 8 1841
+deblend=1 540 515 7 2 16 15 10 9 416
+variable=incomplete 2429 2378 6 7 38 37 19 16 1901
+variable=no 301 243 58 0 0 0 0 0 290
+variable=yes 77 71 3 0 3 3 1 1 66
+methods=11 81 44 37 0 0 0 0 0 79
+methods=12 192 180 11 0 1 1 0 0 180
+methods=22 2534 2468 19 7 40 39 20 17 1998
+astro_nss=0 2633 2525 64 7 37 36 16 14 2125
+astro_nss=1 174 167 3 0 4 4 4 3 132
+both_single=0 14 14 0 0 0 0 0 0 12
+both_single=1 2793 2678 67 7 41 40 20 17 2245
+errors_lt3=0 1050 1003 2 7 38 37 19 17 554
+errors_lt3=1 1757 1689 65 0 3 3 1 0 1703
+combined_screen 531 523 7 0 1 1 1 0 522
+combined_screen_complete 75 69 6 0 0 0 0 0 74
+n3=0 68 62 0 1 5 5 3 2 0
+n3=1 482 452 3 3 24 23 15 14 0
+n3=2 2257 2178 64 3 12 12 2 1 2257
+N3==0/1/2 among 41 5 24 12
+
+source entries distinct_stars distinct_pairs adopted disjoint adopted_both
+NSS 20 20 19 14 2 12
+LIA 5 5 5 3 0 2
+any 25 23 22 17 2 14
+
+stars N gap3 gap5 gap3_after_motion gap5_after_motion
+any 4996 30 13 30 13
+same 4004 30 13 30 13
+both_ccf 3657 30 13 30 13
+
+pair_contrasts N conflict3 conflict5 big3 big5 D3 D4 D3&D4 D_single D3&D_single
+both_releases 2257 12 4 7 3 28 12 4 13 5
+same_method 1510 9 1 4 1 21 6 2 6 2
+both_ccf 1332 7 1 3 1 19 6 2 6 2
+sign_flip 694 7 1 4 0 11 1 1 1 1
+D3&D4 4 1 1 1 0 4 4 4 4 4
+conflict3 12 12 4 7 3 12 1 1 1 1
+screen 522 1 0 0 0 2 1 1 1 1
+D3&D4 IDs 770635 888354 1367890 1469460
+all exclusions, including baseline: DR3, DR4 main, DR4 single 34 18 19
