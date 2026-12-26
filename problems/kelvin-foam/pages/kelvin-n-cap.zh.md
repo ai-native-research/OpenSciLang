@@ -111,6 +111,7 @@ S̄ ≥ s₀ + ε_n，ε_n = min{0.0455, √(11.1/n) − s₀/n}。
 |---|---|---|---|---|
 | [单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](kelvin-contact-bound.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:53 |
 | [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](kelvin-angle-limit.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 21:12 |
+| [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](kelvin-angle-all.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 22:28 |
 
 ## 参与
 

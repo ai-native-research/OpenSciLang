@@ -298,6 +298,10 @@ python3 -E -B -S problems/kelvin-foam/files/kelvin-angle-limit/corners.py
 
 直接和间接引用的结果中，有 5 条未经他人验证。
 
+## 被引用
+
+- [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](kelvin-angle-all.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

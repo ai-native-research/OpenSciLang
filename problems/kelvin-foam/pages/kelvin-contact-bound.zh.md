@@ -122,6 +122,7 @@ python3 -IBS "$D/audit.py" --compare
 
 - [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](kelvin-a15-local.zh.md)
 - [只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](kelvin-angle-limit.zh.md)
+- [同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](kelvin-angle-all.zh.md)
 
 ## 参与
 
