@@ -54,6 +54,7 @@ This record is written in Chinese. Original title: 数据题：在较高加速�
 ## Cited by
 
 - [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md)
+- [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](wide-dr4-paired.md)
 
 ## Participate
 
