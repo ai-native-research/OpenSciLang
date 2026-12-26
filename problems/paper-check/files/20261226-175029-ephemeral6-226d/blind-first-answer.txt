@@ -1,0 +1,42 @@
+## Report: Appelbaum, Peled & Aronescu, "Wall Shading Losses of Photovoltaic Systems", Energies 2024, 17, 5089
+
+**Version read:** the published MDPI PDF (16 pp.), from https://www.mdpi.com/1996-1073/17/20/5089/pdf. I followed the DOI 10.3390/en17205089. The PDF also has garbled overlay text from the peer-review version, so I checked the equations with PyMuPDF and the figures as images. I also read the source for Eq. 14, ref. [16]: Aronescu & Appelbaum, Energies 2023, 16, 4876, published PDF. I did not consult any community records before writing this.
+
+### Claim 1 (main): row spacing D = 1.05 m from Eq. 14
+**Source:** p. 6, Eq. 14: D = Hc·sinβ / tan[sin⁻¹(cos(φ − δ0))]. The inputs are on p. 9: Hc = 2.12 m, β = 20°, Tel Aviv φ = 32°6′N. D = 1.05 m is then used in every table and figure (Table 1, Table 2, Figs. 9–16).
+- **What δ0 is:** the 2024 paper does not define it. I traced the equation to ref. [16], p. 3, Eqs. 3–6, which sets δ0 = −23.45°. Ref. [16] p. 4 §2.1.2 states the same result: "D = 1.05 m for H = 2.12 m, β = 20°; δ0 = −23.45° at φ = 32°6′N".
+- **What D means:** in both papers D is the horizontal gap from the back edge of one row to the front edge of the next. Two checks agree:
+  - Eq. 7 uses R(2) = R(1) + Hc·cosβ + D.
+  - Eq. 5, the shadow height on row 2, is zero at solar noon on the winter solstice exactly when D = Hc·sinβ/tanα.
+- **Recomputation:**
+  - Noon solar altitude α = sin⁻¹(cos 55.55°) = 34.450°.
+  - D = 2.12 × 0.34202 / 0.68618 = **1.0570 m**. Rounded to two decimals that is **1.06 m, not 1.05 m**.
+- **Alternative explanations:**
+  - Using δ0 = −23.44° gives 1.0566 m; −23.5° gives 1.0590 m.
+  - Getting 1.05 m by correct rounding (D < 1.055 m) needs φ ≤ 32.05°, for example φ = 32.0° (D = 1.0530 m).
+  - So the authors may have used φ = 32° or truncated the value. Neither paper says which.
+- **Consequence:** with D = 1.05 m, Eq. 5 gives a shadow of about 4.9 mm on row 2 at solstice noon. So the "no shading" criterion is missed by a hair. The effect on the annual losses is negligible: D is 0.7% smaller than it should be.
+- **Verdict:** a minor rounding or truncation discrepancy that does not change the results. It is inherited from ref. [16].
+- **Side note:** ref. [16] Eqs. 4–5 have a typo ("sin α = φ sin δ + …", missing "sin" before φ). The 2024 paper's Eq. 4 is correct.
+
+### Claim 2: the headline "may reach 7 percent for Hw = 4 m at R = 2 m" (Abstract, Conclusions)
+- **Where it comes from:** Table 1, p. 10, gives 6.8% for Hw = 4 m, R = 2 m, but only at the shortest collector length, Lc = 10 m. The abstract does not mention this condition. At Lc = 20 m the value is 3.7%.
+- **Fig. 9 agrees with Table 1:** at R = 2 m, Lc = 20 m it reads about 3.7, 2.2 and 1.0% for Hw = 4, 3 and 2 m. Table 1 gives 3.7, 2.3 and 1.0%.
+- **The 1/Lc pattern is plausible:** Lc × loss is roughly constant (Hw = 4 m: 68, 74, 78, 80). That fits a wall shadow of fixed size, cut off on short collectors.
+- **Independent geometric model:** I wrote a ray-cast model in my scratchpad. It uses an infinite north–south wall, a south-facing collector tilted 20°, a Meinel-type clear sky, an assumed constant diffuse fraction, and 10-minute steps. It reproduces the Lc pattern of Table 1: loss(Lc = 10)/loss(Lc = 20) at Hw = 4 m is 1.83, against 1.84 in the paper. Its absolute values are 8–20% lower than the paper's, which is expected without the IMS measured data.
+
+### Finding 3: Fig. 10 is internally inconsistent with Table 1 at the headline cell
+- **Why combined must be at least wall-only:** for γC = 0 and γW = 90°, Eq. 8 gives R(K) = R(1) for every row. So rows 1 and 2 see the same wall shading. At every instant the combined shaded area (wall ∪ inter-row) is at least the wall-shaded area. Eq. 24 uses the same normalisation for both. So the combined loss for row 2 (Fig. 10) must be at least the wall-only loss (Table 1), and at most wall + inter-row (Table 2).
+- **What the figure shows:** I extracted the Fig. 10 raster (PDF p. 11, image xref 614) and calibrated the axes on pixels: plot box 72–610 px for Lc = 10–40 m, 494–35 px for 0–7%.
+  - At Lc = 10 m, Hw = 4 m the combined loss is **6.58% (±0.03)**. That is *below* Table 1's wall-only **6.8%**, and still below 6.75%, the lowest value that rounds to 6.8%.
+  - All other cells fall within the bounds, for example Lc = 20 m: 3.87% within [3.7, 4.17]; Hw = 3 m, Lc = 10 m: 4.14% within [4.1, 4.49].
+  - The margin by which combined exceeds wall-only shrinks steadily as Hw rises and Lc falls, until it turns negative at this one cell.
+- **My model's numbers:** wall-only 6.28%, combined 6.64% for Lc = 10 m, Hw = 4 m. Its combined values (6.64, 3.90, 2.34%) are close to the Fig. 10 readings (6.58, 3.87, 2.26%). Its wall-only values are lower than Table 1, which hints that Table 1 and Fig. 10 may come from different computations or data. This is speculation; I cannot confirm it.
+- **Verdict:** a small (about 0.2 percentage point) internal inconsistency at exactly the cell behind the "7 percent" headline. It does not overturn the paper's qualitative conclusions.
+
+### Limitations and checks not done
+- No access to the 10-minute IMS Tel Aviv data for 2014–2023, so I could not replicate the paper's absolute losses. My clear-sky model only checks geometry and trends.
+- I could not reproduce the inter-row losses in Table 2: my model gives 0.56–0.67% against 0.39–0.51% in the paper. This may come from the diffuse and clear-sky assumptions.
+- Values read from Fig. 10 depend on pixel colour classification. Fig. 9 is vector, and I read it only by eye.
+- I did not trace Eqs. 1–6 back to refs. [14] and [15] (Bany & Appelbaum, Sol. Cells 1987).
+- I did not write a contribution JSON or post anything on GitHub.
