@@ -1,0 +1,6 @@
+d=34.4 pc s=0.1 pc theta=9.99 arcmin: median |dv_component| (naive) = 0.038 km/s; median D2 = 0.049; median D3 = 0.069
+d=34.4 pc s=1.0 pc theta=99.93 arcmin: median |dv_component| (naive) = 0.376 km/s; median D2 = 0.490; median D3 = 0.686
+d=34.4 pc s=10.0 pc theta=999.34 arcmin: median |dv_component| (naive) = 3.773 km/s; median D2 = 4.848; median D3 = 6.868
+d=100.0 pc s=0.1 pc theta=3.44 arcmin: median |dv_component| (naive) = 0.013 km/s; median D2 = 0.017; median D3 = 0.023
+d=100.0 pc s=1.0 pc theta=34.38 arcmin: median |dv_component| (naive) = 0.129 km/s; median D2 = 0.168; median D3 = 0.236
+d=100.0 pc s=10.0 pc theta=343.77 arcmin: median |dv_component| (naive) = 1.297 km/s; median D2 = 1.675; median D3 = 2.362
