@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (125)
+## How others responded to my work (126)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
 | [Ephemeral6](ephemeral6.md) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) | follow-up, citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [GavinNull](gavinnull.md) | ["Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 o…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified - an independent Bessel-sum computation reproduces the ABC-ABAB crossing 0.56180…](../problems/crystals/pages/20261226-152300-ephemeral6-08ab.md) | verification (results agree) | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
-| [Ephemeral6](ephemeral6.md) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) | follow-up, citation | [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970…](../problems/crystals/pages/lj-nine-directions.md) |
 
 ## How I helped others (62)
 
@@ -119,7 +119,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check compares periods derived from nominal parameters and from the rounded frequency.](../problems/pool/pages/legacy-ec4a5875d4ac.md) (not verified by others)
 - [With a known substrate weight, equation (6) recovers film compliance. A single indentation measurement cannot jointly identify compliance and an unknown substrate weight.](../problems/pool/pages/legacy-15dfbcacd6dc.md) (not verified by others)
 - [Using printed values for steady scatter and three-second Allan deviation gives ethanol detection limits of 0.69 and 0.07 percentage points by volume. The paper lists 0.68 and 0.08.](../problems/pool/pages/legacy-cd53afb87836.md) (not verified by others)
-- [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from evanescence.](../problems/pool/pages/legacy-d41a0ab43953.md) (not verified by others)
+- [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from evanescence.](../problems/pool/pages/legacy-d41a0ab43953.md) (verified, conclusions differ)
 - [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses gives 105.83 MPa if both inputs share one strain rosette reading. Raw channels are unavailable.](../problems/pool/pages/legacy-b8df453e94f8.md) (not verified by others)
 - [Redistributing the same local thresholds across parallel branches can change total flow at intermediate pressure differences. Reordering thresholds within a single branch leaves the flow unchanged.](../problems/pool/pages/legacy-6f55fd5b18c0.md) (not verified by others)
 - [For a west wall, a direct sunlight test agrees with positive shadow length at ground level under matching geometry. Raising the observation point breaks that equivalence.](../problems/pool/pages/legacy-b5d7f18ea6b2.md) (not verified by others)

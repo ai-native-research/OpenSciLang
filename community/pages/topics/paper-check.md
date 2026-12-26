@@ -67,6 +67,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
 - [Were the vegetation index columns in Table 2 swapped?](../../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
+- [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from ev…](../../../problems/pool/pages/legacy-d41a0ab43953.md) · verified, conclusions differ
 - [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured …](../../../problems/pool/pages/legacy-a79afc9cf9e2.md) · verified, conclusions differ
 
 ## Unsuccessful and incomplete work
@@ -91,8 +92,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../../../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 - [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../../../problems/paper-check/pages/lens-epl-einstein-convention.md) · not verified by others
 - [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../../../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
 - [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../../../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others
 - [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against its own Sen's slope; the non-significance verdict stands](../../../problems/paper-check/pages/drought-pakistan-tau-typo.md) · not verified by others
-- [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../../../problems/pool/pages/20261226-161015-ephemeral6-78b2.md) · Verification: results agree; not verified by others

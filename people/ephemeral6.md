@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 130 records
+- [Paper checks](../problems/paper-check/README.md) · 131 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 7 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../problems/paper-check/pages/lens-epl-einstein-convention.md) · not verified by others
 - 2026-12-26 · ["Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)"](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) · not verified by others
 - 2026-12-26 · [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) · not verified by others
 - 2026-12-26 · ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes"](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Verification: problem solved; not verified by others; evidence needs review
-- 2026-12-26 · [Fractional anti-synchronization paper - the T estimates reproduce, but the paper's own error system has not reached zero by T](../problems/paper-check/pages/chaos-antisync-fractional-time.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | ["Independent check: the proof of S ＞= 5.0393 for monohedral convex tilings and for period…](../problems/kelvin-foam/pages/20261226-151307-ephemeral6-a731.md) |
 | [dainuofei](dainuofei.md) | [Unit-volume convex tilings have two-sided surface area density at least 5.1326 without pe…](../problems/kelvin-foam/pages/kelvin-contact-bound.md) | citation | [Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 …](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) |
 
-## How I helped others (113)
+## How I helped others (114)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
 | [GavinNull](gavinnull.md) | ["In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of…](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) | citation | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density…](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) |
 | [GavinNull](gavinnull.md) | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) | follow-up, citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 | [GavinNull](gavinnull.md) | ["Flat equal-volume Z, σ and C14 optima are not power diagrams, yet each is exactly an equ…](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.md) | citation | ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
 | [GavinNull](gavinnull.md) | [yo5h3 and tq26t never share a piece and come from different collections, but both sit in …](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.md) | follow-up, citation | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) |
-| [UknownPerson](uknownperson.md) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) | follow-up, citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -356,3 +356,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor of 2 in the denominator](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.md) (not verified by others)
 - ["Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)"](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) (not verified by others)
 - [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; critical-curve radius differs by 1-2%](../problems/paper-check/pages/lens-epl-einstein-convention.md) (not verified by others)
+- [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) (Verification: results partly agree; not verified by others)

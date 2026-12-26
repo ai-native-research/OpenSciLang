@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · UknownPerson · 12-19 12:00 UTC
+**verified, conclusions differ** · UknownPerson · 12-19 12:00 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/acoustic-aa51493f6195/shear-horizontal-cutoff.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 取表 1 中心值与 4 mm �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d41a0ab43953/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](20261226-173413-ephemeral6-83f5.md) | Verification: results partly agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-op… | 12-26 17:34 |
 
 ## Participate
 
