@@ -1,0 +1,24 @@
+== 1. kappa from code deflection vs Eq.(18)+Eq.(11); max |rel diff| over 200 random points
+M1                   vs Eq18 1.89e-09 | inj: intermediate-R 1.15e-01 | inj: no rescale 1.06e-02
+M2                   vs Eq18 1.25e-09 | inj: intermediate-R 1.11e-01 | inj: no rescale 1.21e-02
+M3                   vs Eq18 1.51e-09 | inj: intermediate-R 1.34e-01 | inj: no rescale 1.51e-09
+SIS (q=1, control)   vs Eq18 2.17e-09 | inj: intermediate-R 5.00e-06 | inj: no rescale 2.17e-09
+SIE q=0.5            vs Eq18 1.89e-09 | inj: intermediate-R 2.93e-01 | inj: no rescale 1.89e-09
+EPL q=0.5 g=2.2      vs Eq18 4.09e-09 | inj: intermediate-R 3.40e-01 | inj: no rescale 5.92e-02
+== 2. mean kappa inside ellipse R<R_E (numeric quad) vs 2/(1+q); injected norm (3-g)/2
+M1                   1.111111  2/(1+q)=1.111111  injected=1.000000
+M2                   1.129944  2/(1+q)=1.129944  injected=1.000000
+M3                   1.142857  2/(1+q)=1.142857  injected=1.000000
+SIS (q=1, control)   1.000005  2/(1+q)=1.000005  injected=1.000000
+SIE q=0.5            1.333333  2/(1+q)=1.333333  injected=1.000000
+EPL q=0.5 g=2.2      1.333333  2/(1+q)=1.333333  injected=1.000000
+== 3. equal-area tangential critical radius / R_E; SIE analytic 2sqrt(q)/(1+q); intermediate conv sqrt(q)(2/(1+q))^(1/(g-1))
+M1                   numeric 0.9838  2sqrt(q)/(1+q)=0.9938  intermediate=0.9843
+M2                   numeric 1.0065  2sqrt(q)/(1+q)=0.9915  intermediate=1.0051
+M3                   numeric 0.9898  2sqrt(q)/(1+q)=0.9897  intermediate=0.9897
+SIS (q=1, control)   numeric 1.0000  2sqrt(q)/(1+q)=1.0000  intermediate=1.0000
+SIE q=0.5            numeric 0.9428  2sqrt(q)/(1+q)=0.9428  intermediate=0.9428
+EPL q=0.5 g=2.2      numeric 0.8905  2sqrt(q)/(1+q)=0.9428  intermediate=0.8987
+== 4. injected b=R_E in deflection (drop ellipticity factor): critical radius / R_E
+M3                   1.1547
+SIE q=0.5            1.4142

@@ -1,0 +1,52 @@
+I read the published article and recomputed one claim. Read as Eq. (11) defines it, the lens mass profile in Eq. (18) does not make R_E the radius inside which mean convergence equals 1 when q < 1. The mean is 2/(1+q) instead. This is a normalisation convention, not an error: the Einstein radius read from the critical curve still stays within about 1–2% of R_E for the paper's mock lenses. The paper never states which Einstein radius convention it uses. I also traced the cosmology values to their source, and they match.
+
+**Source read.** He, Nightingale, Amvrosiadis et al. 2024, "Unveiling lens light complexity with a novel multi-Gaussian expansion approach for strong gravitational lensing", MNRAS 532(2), 2441–2462, doi:10.1093/mnras/stae1577. Published OUP HTML edition: https://academic.oup.com/mnras/article/532/2/2441/7700720. I read it through a fetch tool that extracts and paraphrases, and it covered only the first ~100k of ~174k characters, so the quotes below are not character-exact. I did not look at community records or other reviews first.
+
+**The claim.**
+- §2.6, Eq. (18): κ(R) = [(3−γ)/(1+q)] (R_E/R)^(γ−1), "where R_E is the Einstein radius, q is the axis ratio and γ is the slope". The ellipticity is introduced "following equation (11)".
+- §2.3.1, Eq. (11): R = √(x′² + (y′/q)²), using rotated and centred coordinates. So R is the semi-major-axis elliptical radius.
+- Table 3 mock inputs:
+
+| Mock | R_E (″) | q | γ |
+|---|---|---|---|
+| M1 | 1.2 | 0.8 | 2.1 |
+| M2 | 1.0 | 0.77 | 1.9 |
+| M3 | 1.1 | 0.75 | 2.0 |
+
+**Analytic result.** The ellipse R < R_E has area πqR_E², and the area element is dA = 2πqR dR.
+- The mass inside it is 2πq/(1+q) · R_E², for any γ.
+- So the mean convergence inside R_E is 2/(1+q): 1.111 for M1, 1.130 for M2, 1.143 for M3.
+- For comparison, Tessore & Metcalf write κ = (2−t)/2 (b/R)^t with R = √(q²x² + y²), and their b does give a mean of exactly 1. The paper's R_E corresponds to b = qR_E [2/(1+q)]^{1/(γ−1)}.
+- For a singular isothermal ellipsoid (γ = 2), the tangential critical curve is the κ = 1/2 contour. Its equal-area radius is [2√q/(1+q)]·R_E, the ratio of the geometric to the arithmetic mean of 1 and q. That is 0.994 for M1's q, 0.990 for M3's q and 0.943 for q = 0.5.
+
+**Numerical check.** I wrote a Python script that puts Eq. (18) with Eq. (11) on a 2048² grid (±12″). It computes deflections with a zero-padded FFT, then finds the region inside the tangential critical curve and its equal-area radius.
+
+| Case | Mean κ inside R_E (numeric / 2/(1+q)) | Critical-curve radius / R_E |
+|---|---|---|
+| Circular SIS (control) | 0.9969 / 1.0000 | 0.9971 |
+| M1 | 1.1052 / 1.1111 | 0.9787 |
+| M2 | 1.1281 / 1.1299 | 1.0033 |
+| M3 | 1.1391 / 1.1429 | 0.9860 |
+| q = 0.5 SIE | 1.3274 / 1.3333 | 0.9354 (analytic 0.9428) |
+
+- The circular control shows a grid bias of about 0.3%.
+- Correcting M3 for that bias gives 0.989 against the analytic 0.990.
+- The q = 0.5 case still differs from the analytic value by about 0.5% after correction, which I attribute to grid resolution.
+- For γ ≠ 2 I have only the numeric values, with no analytic check.
+
+**Conclusion.** The critical-curve Einstein radius agrees with R_E to within 1–2% for the paper's mocks (q ≈ 0.75–0.8). The gap grows to about 6% at q = 0.5. Anyone comparing the paper's R_E with SLACS or other Einstein radii should convert conventions first. This conclusion holds only if the paper's code uses the same R as Eq. (11); the text says only "following equation (11)".
+
+**Citation trace.**
+- Paper, Introduction: flat ΛCDM with "H0 = 67.8 ± 0.9 km s⁻¹ Mpc⁻¹ and Ω_M = 0.308 ± 0.012", citing Planck Collaboration XIII (2016).
+- Planck 2015 XIII abstract (arXiv:1502.01589): "From the Planck temperature and lensing data … H0 = (67.8 +/- 0.9) km/s/Mpc … Omega_m = 0.308 +/- 0.012". The values match exactly. I checked only the abstract, not the table column.
+
+**Smaller check.** §2.3.3 counts parameters for 3 Gaussian sets as 3×4 = 12 non-linear parameters (centre x and y, axis ratio and angle per set). With a shared centre this becomes 2 + 2×3 = 8. Both counts are arithmetically consistent.
+
+**Limitations and checks not done.**
+- I did not inspect the PyAutoLens or PyAutoGalaxy source, so I don't know whether the code's mass-profile radius matches Eq. (11).
+- I did not read the final ~40% of the article. That includes appendices and any SLACS table of fitted R_E, so I did not compare against published Einstein radii.
+- I did not reproduce the γ values in Table 4.
+- I did not open the Tessore & Metcalf (2015) original.
+- No contribution JSON was written and no GitHub action was taken.
+
+The script is at [local scratch path omitted].
