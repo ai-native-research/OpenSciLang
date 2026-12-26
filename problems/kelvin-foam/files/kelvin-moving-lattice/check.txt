@@ -1,0 +1,18 @@
+Cases checked by direct coordinates: 14
+Tetrahedral arms: 15 polarizations; sharp factor 2; free longitudinal motion (9, Fraction(0, 1))
+Cell stress: two frames, each with 36 polarizations plus a rotation; raw 4 -> constrained 0
+Trial scales (floors at 8 places): 1.00538013 0.99663450 0.97226005 0.99383578
+off
+  eta = [0.331853, 0.586838]  affine = [0.798730, 0.863945]
+  reduction (%) = [26.5286, 61.5886]
+  single C = [0.292492, 0.517234]  double 2C = [0.584984, 1.034468]  H = [1.169968, 2.068935]
+diagonal
+  eta = [0.355532, 0.645203]  affine = [0.704082, 0.801905]
+  reduction (%) = [8.3626, 55.6640]
+  single C = [0.313362, 0.568676]  double 2C = [0.626725, 1.137352]  H = [1.253450, 2.274704]
+Voigt
+  eta = [0.368919, 0.605966]  affine = [0.800000, 0.800000]
+  reduction (%) = [24.2542, 53.8851]
+  single C = [0.325161, 0.534093]  double 2C = [0.650322, 1.068186]  H = [1.300645, 2.136372]
+Jeong Table 2 (curved, eps=.002) 2*Voigt [0.868364800, 0.868364800]
+GavinNull (Bloch, n=24, pi/16) 2*Voigt [0.868289956, 0.868289956]
