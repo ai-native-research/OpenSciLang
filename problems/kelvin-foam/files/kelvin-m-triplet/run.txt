@@ -1,0 +1,120 @@
+Input hashes verified: four geometric JSON files, three arcs and moments
+Ordered 64-cell patches and stabilizers Counter({1: 384, 2: 384, 3: 192}) [[((0, 1, 2), (1, 1, 1), (0, 0, 0))], [((0, 1, 2), (1, 1, 1), (0, 0, 0))], [((0, 1, 2), (-1, 1, 1), (0, 0, 0)), ((0, 1, 2), (1, 1, 1), (0, 0, 0))]]
+Whole faces and side valences Counter({(2, 2): 192, (1, 2): 192, (3, 4): 48}) Counter({3: 896, 2: 576})
+M sectors: sign, nonzero patch orbits, traces per segment, pressures, CR coordinates
++++ 14 38 2 17000
+++- 16 36 0 19280
++-+ 14 37 1 16980
++-- 16 37 1 19300
+-++ 14 39 2 17020
+-+- 16 35 0 19260
+--+ 14 38 2 17000
+--- 16 36 0 19280
+Affine arm and seam transport including ordered parameter [('12', 192), ('24', 192), ('48', 384), ('8', 128), ('seam1', 192), ('seam2', 192), ('seam3', 192)]
+Regular receiver pieces, end receivers 112037 12
+Original integral checks 980 and negative-part controls 140
+Material J, gd, Lb, Le, eg, em 2.061196777688e-06 2.061197839822e-06 1.90949936561e-07 2.311769322957e-06 1.06238801607e-05 0.001208849268829
+Gauss-Bonnet: I and true F2 1.195967272679 1.195968784895 0.03091071543724 0.03163972154233
+F1 true half minima, welded half maxima 0.009096124076321 0.009460754108328
+F2 true half minima, welded half maxima 0.01545535771862 0.01581995624614
+Trial table SHA-256 15ecc68f5bed313eccc907d1531742a939973c3ab61d4add2b980593c0b0f875
+Two moments: min a, k, G, D, B^2 0.6631817234881 0.0002655352351247 1.06198248889 0.001062582681755 0.001062725603394
+count234 finite 2.35 penalty 6 lower threshold 2.340380015409 net [1, 1, 1, 1, 1, 1, 1, 1]
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-+ swap +-+ square +1, both copies verified
+Coarse trial E0, mass lower, edge upper, curvature lower, quotient upper 9.571228711016 3.981830379951 -0.8328894022463 0.1420901099845 2.158873712437
+M ++- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M --- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M ++- swap --- square +1, both copies verified
+Coarse trial E0, mass lower, edge upper, curvature lower, quotient upper 2.346127007533 0.998129868591 -0.09522798157731 0.03810097417224 2.216948875221
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M +-- swap +-- square +1, both copies verified
+Coarse trial E0, mass lower, edge upper, curvature lower, quotient upper 10.90709293895 3.97870458085 -1.581021324569 0.03337227421983 2.335614932387
+PASS coarse: positive ranks 13 through 24 are at the three M points
+count2099 finite 2.109 penalty 6 lower threshold 2.099672013554 net [0, 1, 1, 1, 0, 0, 0, 1]
+Coons subdivisions n,N 8 32
+edge 12 L upper, slack, q half widths 0.2933091266257 6.266256899455e-07 4.996063370854e-05
+12 tangent model residual, global, radial min, mean, max 6.884395350389e-13 5.430663364094e-06 1.298588466151e-05 0.0001165189835299 0.0002274881945784
+12 model chord, L1 averaged, L1 total, L2 0 0.2929422398084 -0.01242775814678 3.417608429447e-05 9.443097364944e-05 0.000110873449329
+edge 24 L upper, slack, q half widths 0.4157800753657 9.075365689016e-06 9.039335797573e-05
+24 tangent model residual, global, radial min, mean, max 6.953188067701e-13 0.0002480774138863 0.0003468551894835 0.0004497545660807 0.000626262755013
+24 model chord, L1 averaged, L1 total, L2 0 -0.207055 -0.360105 0.0001869989903811 0.0003400950451549 0.0003535224133457
+edge 48 L upper, slack, q half widths 0.4833758228678 3.822867751405e-06 7.535038072613e-05 4.213190597486e-05
+48 tangent model residual, global, radial min, mean, max 6.910993350662e-13 0.0002488470425245 0.004990542553807 0.006493553336024 0.01363635156645
+48 refined radial min, mean, max 0.001683925682884 0.002132125070225 0.004455352434457
+48 refined radial min, mean, max 0.001564725902499 0.001966270452752 0.003959032180001
+48 refined radial min, mean, max 0.00156104798985 0.001961193855136 0.003942331203353
+48 model chord, L1 averaged, L1 total, L2 0.408045 0.1150999999999 -0.2318499999999 0.0009479936965297 0.001042780226933 0.001380572499045
+G 1 integrated drift, components, max, area(model) 0.01322955892469 0.004892180655764 0.0006931502444 0.001232270661721 0.006411957362805 0.02791310303533 0.2186559864188
+G 2 integrated drift, components, max, area(model) 0.02408559718469 0.004258781027632 0.001244568759343 0.002218405663378 0.01636384173433 0.04962070595667 0.1522447158678
+G 3 integrated drift, components, max, area(model) 0.003181853636965 0.0020601023372 0.0004742737452825 0.0006474775544825 0 0.02372409259391 0.1381494880707
+Averaged trial E1, E2, E3, F1 and F2 curvature, quotient upper 4.562881651329 2.19358298411 2.570882727163 0.0850027735914 0.08771970493031 2.089931996281
+Restricted CR dimension, independent pressures 8500 0
+lower +-+ sector +-+ swap 1 finite 1.965 P 0 sigma_G, sigma_M, h, delta_b .2 1 8 .50
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.3367599930949 0.02905007706764 0.08612583876139 0.01110185418263 0.01151622624602 0.2049645821013 0.4228858318563
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.4669468222302 0.1407068469426 -0.09722769294402 -0.0470481103852 10.01576465403 -0.003568956386672
+order, aux, negative, net, continuous 393 13 13 0 1.961010802099
+Averaged trial E1, E2, E3, F1 and F2 curvature, quotient upper 1.190012673973 0.6404772518698 0.4905067009062 0.02985848533845 0.01404490582152 2.18595806875
+lower ++- sector ++- swap None finite 2.098 P 0 sigma_G, sigma_M, h, delta_b .14 .6 5 .52
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.09611454020125 0.007561141766216 0.01162156740801 0.004462029522839 0.00569875544537 0.05619705708362 0.1077361076093
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.1066953211741 0.03582485677225 -0.01608359693085 -0.009593979582278 1.562291798525 0.01014728025912
+order, aux, negative, net, continuous 745 25 25 0 2.093622308049
+Averaged trial E1, E2, E3, F1 and F2 curvature, quotient upper 5.298303748709 5.189928733966 0.3099467993467 0.009796902508046 0.04023183892977 2.304054321093
+Restricted CR dimension, independent pressures 9660 0
+lower +-- sector +-- swap -1 finite 2.160 P 0 sigma_G, sigma_M, h, delta_b .2 1 8 .50
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.5016579799535 0.04475615922492 0.0614640908917 0.02125319962426 0.009514965191357 0.1802659400535 0.5631220708452
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.3201389688558 0.0769246438834 -0.08271729051596 -0.0542879404805 9.17153915809 -0.06008058711306
+order, aux, negative, net, continuous 393 13 13 0 2.155432539664
+PASS triplet: ranks 13-15 in (1.960,2.090), all later ranks above 2.093
+Arc area vector, velocity error, area error 12 -0.0006561311303675 0 0 3.480270698442e-05 2.32827178927e-06
+Arc area vector, velocity error, area error 24 0.002146259866571 0 0 0.0001960743530701 2.08921095338e-05
+Arc area vector, velocity error, area error 48 -0.0006607642032008 -0.0005092658580227 -0.001421800118862 0.0009518165612811 0.0001285030095026
+Projected area lower F1, F2, joint 0.2184825435358 0.1520899294046 0.3708294789594
+Surplus upper F1, F2, joint 0.000526587017625 0.000534376482625 0.00080096350025
+count2295 finite 2.31 penalty 8 lower threshold 2.295409600236 net [0, 1, 1, 1, 1, 0, 0, 1]
+Area budget E reduction / gain, mass, bulk upper, potential, quotient 0.02742428963475 0.02715431065412 3.992213707137 0.3065060768817 0.1727224785217 2.077626844929
+strong lower +-+ sector +-+ swap 1 finite 1.978 P 0 sigma_G, sigma_M, h, delta_b .2 1 8 .50
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.3367599930949 0.02905007706764 0.08612583876139 0.01110185418263 0.01166910784218 0.2063205818811 0.4228858318563
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.4669468222302 0.1407068469426 -0.07034492539645 -0.02849791348038 10.01712065381 0.04186400806573
+order, aux, negative, net, continuous 393 13 13 0 1.973973947323
+Area budget E reduction / gain, mass, bulk upper, potential, quotient 0.004030931114661 0.004031858592909 0.9992326339067 0.06326265446612 0.04390339115997 2.17951158377
+strong lower ++- sector ++- swap None finite 2.105 P 0 sigma_G, sigma_M, h, delta_b .14 .6 5 .52
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.09611454020125 0.007561141766216 0.01162156740801 0.004462029522839 0.005736846805692 0.05638455918065 0.1077361076093
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.1066953211741 0.03582485677225 -0.01209205692387 -0.007652841808408 1.562479300622 0.01607995803997
+order, aux, negative, net, continuous 745 25 25 0 2.100601158519
+Area budget E reduction / gain, mass, bulk upper, potential, quotient 0.02014625675169 0.02037745466499 3.989674368003 0.2319749200467 0.05002874143782 2.292669611566
+strong lower +-- sector +-- swap -1 finite 2.1855 P 0 sigma_G, sigma_M, h, delta_b .28 1.7 11 .52
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.5016579799535 0.04473847809783 0.0614640908917 0.01518085687447 0.005729970707808 0.1823940796236 0.5631220708452
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.3180458664124 0.0774098617649 -0.05647126764784 -0.02446330322454 13.82763907212 -0.003524709107467
+order, aux, negative, net, continuous 393 13 13 0 2.180852890696
+M -++ uncorrected center. Nonzero flux coefficients 42336
+M -++ uncorrected center. Nonzero flux coefficients 42336
+M -++ swap -++ square +1, both copies verified
+strong lower -++ sector -++ swap None finite 2.31 P 8 sigma_G, sigma_M, h, delta_b .14 .6 5 .52
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.4580553193548 0.04164772961065 0.0755681902629 0.02817178141016 0.02403099756665 0.2293638517572 0.5336235096177
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.3514409377421 0.126211709936 -0.07808144607877 -0.03437406574037 6.103765509948 0.0137561981169
+order, aux, negative, net, continuous 807 27 27 0 2.295409600236
+PASS split: M multiplicities 1,2,1; 64-cell multiplicities 3,6,3; rank 25 > 2.295
+count3786 finite 3.8 penalty 7 lower threshold 3.786792945764 net [1, 1, 1, 1, 1, 1, 1, 1]
+M -++ swap +, flux bounds, W mass, delta, corrected mass, body / edge cost, quotient -0.01134565603224 0.01246662531092 52.15974023088 0.0002390085774151 3.994623510489 0.0001457358989588 0.002665107292409 2.451745667534
+M -+- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M -+- exact seam, reflection, translation and 64 x 1323 flux checks passed
+M -+- swap -+- square +1, both copies verified
+Coarse trial E0, mass lower, edge upper, curvature lower, quotient upper 9.230658041868 3.983853915535 1.325945451538 0.2470041930401 2.587850496671
+Averaged trial E1, E2, E3, F1 and F2 curvature, quotient upper 4.482500343935 2.504670388806 2.038617462711 0.02232777220733 0.2545735907876 2.528920765865
+Area budget E reduction / gain, mass, bulk upper, potential, quotient 0.02641719692732 0.02620138089624 3.993010810563 0.3933268345592 0.2769013629949 2.516505494348
+lower -+- sector -+- swap -1 finite 2.416 P 0 sigma_G, sigma_M, h, delta_b .2 .85 6 .46
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.344417552054 0.03016308901869 0.07669534968919 0.01209228282513 0.02301935706459 0.26551532019 0.4211129017432
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.5833988594708 0.1605589174883 -0.06284826542704 -0.04043449450628 9.177128211943 0.05727615755496
+order, aux, negative, net, continuous 373 13 13 0 2.410590646994
+M +++ uncorrected center. Nonzero flux coefficients 24696
+M --+ uncorrected center. Nonzero flux coefficients 24696
+M +++ swap --+ square +1, both copies verified
+lower +++ sector +++ swap None finite 2.470 P 8 sigma_G, sigma_M, h, delta_b .14 .6 5 .52
+G gain, kernel price, G deviation, G Young, M Young, M center, G center 0.1023297954771 0.008079586687586 0.009727095496005 0.00493005773079 0.008358402406159 0.06704370739886 0.1120568909731
+Bulk comparison, Cb, Cg, Cm, H(T), C 0.1303439305663 0.04224453522915 -0.01172520354173 -0.009776182215086 1.69923548702 0.02074314947234
+order, aux, negative, net, continuous 787 27 27 0 2.45481271772
+PASS full: ranks 25-30 at M; 25-27 below 2.452; 28-30 in (2.410,2.517)
+PASS stored certificate: all requested rows and matrix digests agree
