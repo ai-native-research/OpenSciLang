@@ -1,0 +1,13 @@
+P0.00 32 + 32 E = -11.228483208429 S(pi,pi) = 4.424434177812 residual 1.42e-14
+abs difference E S C D raw 0.00e+00 8.88e-16 2.22e-16 3.03e-15 3.00e-15
+duplicate (0,1) -11.643907246815
+P0.50 32 + 32 E = -8.457923351395 S(pi,pi) = 2.562438302458 residual 1.52e-14
+abs difference E S C D raw 0.00e+00 1.33e-15 5.00e-16 5.50e-15 5.33e-15
+P0.55 32 + 32 E = -8.377513082233 S(pi,pi) = 2.029821050614 residual 1.81e-14
+abs difference E S C D raw 0.00e+00 1.33e-15 1.28e-14 9.19e-15 1.57e-14
+O0.00 24 + 18 E = -9.189207065193 S(pi,pi) = 3.729441450274 residual 1.06e-14
+abs difference E S C D raw 0.00e+00 0.00e+00 3.33e-16 2.53e-15 2.39e-15
+O0.50 24 + 18 E = -7.505556950081 S(pi,pi) = 2.887058688316 residual 6.35e-15
+abs difference E S C D raw 0.00e+00 8.88e-16 3.33e-16 2.72e-15 2.83e-15
+O0.55 24 + 18 E = -7.365020972043 S(pi,pi) = 2.758649171051 residual 7.41e-15
+abs difference E S C D raw 8.88e-16 4.44e-16 2.78e-16 2.44e-15 2.41e-15
