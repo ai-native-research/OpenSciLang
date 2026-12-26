@@ -1,0 +1,39 @@
+Output of shell_stream.py / cross_stream.py (progress lines "rows k / N" removed).
+Source: https://newton.dma.uniroma1.it/pipe/ (downloaded 2026-12-26), gz files read as streams, never stored.
+
+== B  planes/Retau500/Uz_wallparallel_yp9_Retau500.q.gz  (f4)
+dims (769, 1, 768, 1)
+trailing bytes after record 2: 0 subrecords: 1
+theta-duplicate max |diff|: 0.0  U range: 1.491004228591919 18.293594360351562
+sha256(gz): 492d7047bd12bea2f3e4c18fba7b6ab83adc1f81e5e780a41bbc14f615fc79ab
+== C  planes/Retau1140/Uz_wallparallel_yp9_Retau1140.q.gz  (f4)
+dims (1793, 1, 1792, 1)
+trailing bytes after record 2: 0 subrecords: 1
+theta-duplicate max |diff|: 0.0  U range: 1.21919584274292 21.41411781311035
+sha256(gz): da3130e2afcf9f684d4ba5211885e9d92b2b257165ca0aa6a6609e94cb26e1c2
+== D  planes/Retau2000/Uz_wallparallel_yp9_Retau2000.q.gz  (f4)
+dims (3073, 1, 3072, 1)
+trailing bytes after record 2: 0 subrecords: 1
+theta-duplicate max |diff|: 0.0  U range: 0.31732216477394104 21.409818649291992
+sha256(gz): e02310ffab43cf65ae9b6245e835bd64fe937189a52647b4c7f55be4cb28637b
+== E  planes/Retau3000/Uz_wallparallel_yp9_Retau3000.q.gz  (f4)
+dims (4609, 1, 4608, 1)
+trailing bytes after record 2: 0 subrecords: 1
+theta-duplicate max |diff|: 0.0  U range: 0.9634881615638733 22.48959732055664
+sha256(gz): cb3cc91f235129fbddef2beacdebad5e1efa2c9b03139f3a77267c15f752da80
+== F  planes/Retau6000/Uz_wallparallel_yp9_Retau6000.q.gz  (f4)
+dims (9217, 1, 9216, 1)
+trailing bytes after record 2: 0 subrecords: 1
+theta-duplicate max |diff|: 0.0  U range: 0.09558518975973129 25.987163543701172
+sha256(gz): 4a86244b23c4f5cab22f3e37e254477307e6fedb092d35fbc2a13b219b98f623
+== G  planes/Retau12000/Uz_wallparallel_yp8_Retau12000_00137.q.gz  (f8, 2557426024 bytes)
+dims (18433, 1, 18432, 1)
+trailing bytes after record 2: 0 subrecords: 2
+theta-duplicate max |diff|: 0.0  U range: -1.1910900102830697 26.22151668954806
+sha256(gz): 478eb586ea69a3f39624bfead766599194ec65cc035c9ad87ce92786a3818a1d
+== G cross-section  planes/Retau12000/Uz_crosssection_Retau12000_00137.q.gz  (f8)
+dims 18433 1024 1 1
+dup 0.0 sha256(gz): 67e283de07536c3bf582172c6cf3820e570d0780a29d2d405033107f8356e5a9
+== profiles stat_new/Pipe_profiles_Retau{500,1140,2000,3000,6000,12000}.dat: SHA-256 identical to
+   those listed by records 20261226-075019-gavinnull-36cb and 20261226-084215-gavinnull-793e
+   (e.g. Retau500 96381405b310161e..., Retau12000 959fc0658232b929...).

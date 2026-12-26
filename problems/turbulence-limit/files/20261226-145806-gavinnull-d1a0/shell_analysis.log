@@ -1,0 +1,148 @@
+Single-snapshot analysis of near-wall shells (U_z/u_tau, one snapshot per case)
+Spectral estimator: S(0) ~ mean of periodogram of Q(z) over axial modes m=1..M; sigma1^2 = S(0)/L_z.  Q(z) = azimuthal mean of (U - shell mean)^2.
+
+== case B (Re_tau 495.6, T u_tau/R 192.90, grid 768 x 768, sha256 492d7047bd12bea2...)
+  shell y+ = (1-r)Re_tau = 8.7791 (README 8.78); nearest profile row y+ = 8.7791 (rel diff 4.6e-06)
+  snapshot shell mean U+ = 7.72666   profile U+ = 7.76980   diff -0.04314
+  snapshot variance v1 = 6.24746   profile <uz uz>+ = 6.15589   diff d = 0.09157 (1.487 %)
+  profile height matching snapshot U: y+ = 8.7176 ; matching snapshot variance: y+ = 8.9884 (shell 8.7791)
+  flatness of u_z' = 2.455 ; theta-duplicate max diff 0.0e+00
+  near-wall peak (3-pt quad, profile) y+ = 14.482, P = 7.42343
+  low axial modes: lambda_z/R, S_hat(m)/L_z (= single-snapshot sigma^2 if S flat):
+   m1: 15.00 1.661e-02  m2: 7.50 4.312e-03  m3: 5.00 2.099e-02  m4: 3.75 1.056e-03  m5: 3.00 1.740e-02  m6: 2.50 2.906e-02  m7: 2.14 3.183e-03  m8: 1.88 8.443e-03
+  M= 1: sigma1 = 0.1289  (chi2 95% [0.0671, 0.8100])  rel 2.063 %  -> time-avg bound sigma_P <= sigma1
+  M= 2: sigma1 = 0.1023  (chi2 95% [0.0613, 0.2939])  rel 1.637 %  -> time-avg bound sigma_P <= sigma1
+  M= 4: sigma1 = 0.1037  (chi2 95% [0.0700, 0.1986])  rel 1.659 %  -> time-avg bound sigma_P <= sigma1
+  M= 8: sigma1 = 0.1124  (chi2 95% [0.0837, 0.1711])  rel 1.799 %  -> time-avg bound sigma_P <= sigma1
+  M=16: sigma1 = 0.0935  (chi2 95% [0.0752, 0.1237])  rel 1.497 %  -> time-avg bound sigma_P <= sigma1
+  block estimator sqrt(var(block means)/nb): nb=3(l=5.0R): 0.1176  nb=5(l=3.0R): 0.0858  nb=6(l=2.5R): 0.0854  nb=10(l=1.5R): 0.1048  nb=15(l=1.0R): 0.1005  nb=30(l=0.5R): 0.0950
+  2-D check: S2D at (n,m)=(0,1),(1,0),(1,1),(1,-1) / (L_th L_z) = 1.661e-02, 2.440e-02, 1.351e-02, 4.028e-03 -> sigma1(first ring) = 0.1210
+
+== case C (Re_tau 1132.2, T u_tau/R 50.40, grid 1792 x 1792, sha256 da3130e2afcf9f68...)
+  shell y+ = (1-r)Re_tau = 8.8746 (README 8.87); nearest profile row y+ = 8.8693 (rel diff 6.0e-04)
+  snapshot shell mean U+ = 7.78732   profile U+ = 7.79442   diff -0.00710
+  snapshot variance v1 = 6.73180   profile <uz uz>+ = 6.70323   diff d = 0.02857 (0.426 %)
+  profile height matching snapshot U: y+ = 8.8635 ; matching snapshot variance: y+ = 8.9397 (shell 8.8746)
+  flatness of u_z' = 2.611 ; theta-duplicate max diff 0.0e+00
+  near-wall peak (3-pt quad, profile) y+ = 14.644, P = 7.97278
+  low axial modes: lambda_z/R, S_hat(m)/L_z (= single-snapshot sigma^2 if S flat):
+   m1: 15.00 9.672e-03  m2: 7.50 1.723e-04  m3: 5.00 3.854e-04  m4: 3.75 2.169e-02  m5: 3.00 5.360e-03  m6: 2.50 6.397e-03  m7: 2.14 5.327e-03  m8: 1.88 1.097e-02
+  M= 1: sigma1 = 0.0983  (chi2 95% [0.0512, 0.6181])  rel 1.461 %  -> time-avg bound sigma_P <= sigma1
+  M= 2: sigma1 = 0.0702  (chi2 95% [0.0420, 0.2016])  rel 1.042 %  -> time-avg bound sigma_P <= sigma1
+  M= 4: sigma1 = 0.0893  (chi2 95% [0.0603, 0.1711])  rel 1.327 %  -> time-avg bound sigma_P <= sigma1
+  M= 8: sigma1 = 0.0866  (chi2 95% [0.0645, 0.1318])  rel 1.286 %  -> time-avg bound sigma_P <= sigma1
+  M=16: sigma1 = 0.0723  (chi2 95% [0.0581, 0.0956])  rel 1.074 %  -> time-avg bound sigma_P <= sigma1
+  block estimator sqrt(var(block means)/nb): nb=3(l=5.0R): 0.1228  nb=5(l=3.0R): 0.1030  nb=6(l=2.5R): 0.0788  nb=10(l=1.5R): 0.0858  nb=15(l=1.0R): 0.0826  nb=30(l=0.5R): 0.0705
+  2-D check: S2D at (n,m)=(0,1),(1,0),(1,1),(1,-1) / (L_th L_z) = 9.672e-03, 2.067e-02, 2.985e-02, 1.558e-03 -> sigma1(first ring) = 0.1242
+
+== case D (Re_tau 1972.0, T u_tau/R 45.10, grid 3072 x 3072, sha256 e02310ffab43cf65...)
+  shell y+ = (1-r)Re_tau = 8.8730 (README 8.87); nearest profile row y+ = 8.8729 (rel diff 1.2e-05)
+  snapshot shell mean U+ = 7.74033   profile U+ = 7.77663   diff -0.03630
+  snapshot variance v1 = 7.17004   profile <uz uz>+ = 7.04703   diff d = 0.12300 (1.745 %)
+  profile height matching snapshot U: y+ = 8.8195 ; matching snapshot variance: y+ = 9.1427 (shell 8.8730)
+  flatness of u_z' = 2.669 ; theta-duplicate max diff 0.0e+00
+  near-wall peak (3-pt quad, profile) y+ = 14.784, P = 8.38672
+  low axial modes: lambda_z/R, S_hat(m)/L_z (= single-snapshot sigma^2 if S flat):
+   m1: 15.00 9.273e-03  m2: 7.50 1.444e-03  m3: 5.00 1.031e-02  m4: 3.75 5.991e-03  m5: 3.00 6.566e-04  m6: 2.50 1.132e-02  m7: 2.14 1.815e-03  m8: 1.88 2.904e-03
+  M= 1: sigma1 = 0.0963  (chi2 95% [0.0501, 0.6052])  rel 1.343 %  -> time-avg bound sigma_P <= sigma1
+  M= 2: sigma1 = 0.0732  (chi2 95% [0.0439, 0.2104])  rel 1.021 %  -> time-avg bound sigma_P <= sigma1
+  M= 4: sigma1 = 0.0822  (chi2 95% [0.0555, 0.1574])  rel 1.146 %  -> time-avg bound sigma_P <= sigma1
+  M= 8: sigma1 = 0.0739  (chi2 95% [0.0551, 0.1125])  rel 1.031 %  -> time-avg bound sigma_P <= sigma1
+  M=16: sigma1 = 0.0613  (chi2 95% [0.0493, 0.0811])  rel 0.855 %  -> time-avg bound sigma_P <= sigma1
+  block estimator sqrt(var(block means)/nb): nb=3(l=5.0R): 0.1095  nb=5(l=3.0R): 0.1035  nb=6(l=2.5R): 0.0952  nb=10(l=1.5R): 0.0770  nb=15(l=1.0R): 0.0782  nb=30(l=0.5R): 0.0598
+  2-D check: S2D at (n,m)=(0,1),(1,0),(1,1),(1,-1) / (L_th L_z) = 9.273e-03, 1.300e-02, 9.283e-03, 8.698e-03 -> sigma1(first ring) = 0.1003
+
+== case E (Re_tau 3026.8, T u_tau/R 26.90, grid 4608 x 4608, sha256 cb3cc91f235129fb...)
+  shell y+ = (1-r)Re_tau = 9.0594 (README 9.06); nearest profile row y+ = 9.0609 (rel diff 1.7e-04)
+  snapshot shell mean U+ = 7.86682   profile U+ = 7.87927   diff -0.01245
+  snapshot variance v1 = 7.23405   profile <uz uz>+ = 7.41741   diff d = -0.18337 (-2.472 %)
+  profile height matching snapshot U: y+ = 9.0406 ; matching snapshot variance: y+ = 8.7923 (shell 9.0594)
+  flatness of u_z' = 2.628 ; theta-duplicate max diff 0.0e+00
+  near-wall peak (3-pt quad, profile) y+ = 14.916, P = 8.69968
+  low axial modes: lambda_z/R, S_hat(m)/L_z (= single-snapshot sigma^2 if S flat):
+   m1: 15.00 4.492e-03  m2: 7.50 8.894e-04  m3: 5.00 1.997e-03  m4: 3.75 4.972e-03  m5: 3.00 1.926e-03  m6: 2.50 6.721e-04  m7: 2.14 3.658e-04  m8: 1.88 7.369e-03
+  M= 1: sigma1 = 0.0670  (chi2 95% [0.0349, 0.4212])  rel 0.927 %  -> time-avg bound sigma_P <= sigma1
+  M= 2: sigma1 = 0.0519  (chi2 95% [0.0311, 0.1491])  rel 0.717 %  -> time-avg bound sigma_P <= sigma1
+  M= 4: sigma1 = 0.0556  (chi2 95% [0.0375, 0.1065])  rel 0.768 %  -> time-avg bound sigma_P <= sigma1
+  M= 8: sigma1 = 0.0532  (chi2 95% [0.0397, 0.0810])  rel 0.736 %  -> time-avg bound sigma_P <= sigma1
+  M=16: sigma1 = 0.0486  (chi2 95% [0.0391, 0.0642])  rel 0.671 %  -> time-avg bound sigma_P <= sigma1
+  block estimator sqrt(var(block means)/nb): nb=3(l=5.0R): 0.0442  nb=5(l=3.0R): 0.0499  nb=6(l=2.5R): 0.0530  nb=10(l=1.5R): 0.0473  nb=15(l=1.0R): 0.0523  nb=30(l=0.5R): 0.0471
+  2-D check: S2D at (n,m)=(0,1),(1,0),(1,1),(1,-1) / (L_th L_z) = 4.492e-03, 7.685e-03, 1.647e-03, 6.466e-03 -> sigma1(first ring) = 0.0712
+
+== case F (Re_tau 6006.4, T u_tau/R 18.20, grid 9216 x 9216, sha256 4a86244b23c4f5ca...)
+  shell y+ = (1-r)Re_tau = 8.9904 (README 9.00); nearest profile row y+ = 8.9989 (rel diff 9.5e-04)
+  snapshot shell mean U+ = 7.88340   profile U+ = 7.82590   diff 0.05750
+  snapshot variance v1 = 7.69143   profile <uz uz>+ = 7.68785   diff d = 0.00357 (0.046 %)
+  profile height matching snapshot U: y+ = 9.0904 ; matching snapshot variance: y+ = 8.9953 (shell 8.9904)
+  flatness of u_z' = 2.689 ; theta-duplicate max diff 0.0e+00
+  near-wall peak (3-pt quad, profile) y+ = 15.063, P = 9.09203
+  low axial modes: lambda_z/R, S_hat(m)/L_z (= single-snapshot sigma^2 if S flat):
+   m1: 15.00 6.871e-03  m2: 7.50 9.079e-03  m3: 5.00 5.865e-03  m4: 3.75 1.679e-03  m5: 3.00 2.074e-03  m6: 2.50 2.003e-03  m7: 2.14 8.223e-03  m8: 1.88 6.097e-03
+  M= 1: sigma1 = 0.0829  (chi2 95% [0.0432, 0.5210])  rel 1.078 %  -> time-avg bound sigma_P <= sigma1
+  M= 2: sigma1 = 0.0893  (chi2 95% [0.0535, 0.2566])  rel 1.161 %  -> time-avg bound sigma_P <= sigma1
+  M= 4: sigma1 = 0.0766  (chi2 95% [0.0518, 0.1468])  rel 0.996 %  -> time-avg bound sigma_P <= sigma1
+  M= 8: sigma1 = 0.0724  (chi2 95% [0.0539, 0.1101])  rel 0.941 %  -> time-avg bound sigma_P <= sigma1
+  M=16: sigma1 = 0.0575  (chi2 95% [0.0463, 0.0761])  rel 0.748 %  -> time-avg bound sigma_P <= sigma1
+  block estimator sqrt(var(block means)/nb): nb=3(l=5.0R): 0.0655  nb=5(l=3.0R): 0.1041  nb=6(l=2.5R): 0.0508  nb=10(l=1.5R): 0.0756  nb=15(l=1.0R): 0.0704  nb=30(l=0.5R): 0.0562
+  2-D check: S2D at (n,m)=(0,1),(1,0),(1,1),(1,-1) / (L_th L_z) = 6.871e-03, 2.497e-02, 6.577e-03, 8.357e-04 -> sigma1(first ring) = 0.0991
+
+== case G (Re_tau 12054.5, T u_tau/R 6.99, grid 18432 x 18432, sha256 478eb586ea69a3f3...)
+  shell y+ = (1-r)Re_tau = 7.7715 (README 7.77); nearest profile row y+ = 7.7716 (rel diff 4.6e-06)
+  snapshot shell mean U+ = 6.99219   profile U+ = 7.01420   diff -0.02201
+  snapshot variance v1 = 7.00523   profile <uz uz>+ = 7.06620   diff d = -0.06097 (-0.863 %)
+  profile height matching snapshot U: y+ = 7.7417 ; matching snapshot variance: y+ = 7.7070 (shell 7.7715)
+  flatness of u_z' = 2.971 ; theta-duplicate max diff 0.0e+00
+  near-wall peak (3-pt quad, profile) y+ = 15.126, P = 9.40401
+  low axial modes: lambda_z/R, S_hat(m)/L_z (= single-snapshot sigma^2 if S flat):
+   m1: 15.00 2.119e-03  m2: 7.50 1.091e-02  m3: 5.00 7.522e-03  m4: 3.75 3.373e-03  m5: 3.00 2.462e-03  m6: 2.50 9.340e-03  m7: 2.14 3.720e-04  m8: 1.88 3.340e-03
+  M= 1: sigma1 = 0.0460  (chi2 95% [0.0240, 0.2893])  rel 0.657 %  -> time-avg bound sigma_P <= sigma1
+  M= 2: sigma1 = 0.0807  (chi2 95% [0.0484, 0.2320])  rel 1.152 %  -> time-avg bound sigma_P <= sigma1
+  M= 4: sigma1 = 0.0773  (chi2 95% [0.0522, 0.1482])  rel 1.104 %  -> time-avg bound sigma_P <= sigma1
+  M= 8: sigma1 = 0.0702  (chi2 95% [0.0523, 0.1069])  rel 1.002 %  -> time-avg bound sigma_P <= sigma1
+  M=16: sigma1 = 0.0540  (chi2 95% [0.0434, 0.0714])  rel 0.771 %  -> time-avg bound sigma_P <= sigma1
+  block estimator sqrt(var(block means)/nb): nb=3(l=5.0R): 0.0992  nb=5(l=3.0R): 0.1037  nb=6(l=2.5R): 0.0923  nb=10(l=1.5R): 0.0844  nb=15(l=1.0R): 0.0722  nb=30(l=0.5R): 0.0539
+  2-D check: S2D at (n,m)=(0,1),(1,0),(1,1),(1,-1) / (L_th L_z) = 2.119e-03, 1.105e-02, 5.263e-03, 9.303e-03 -> sigma1(first ring) = 0.0833
+
+== Summary (M = 4 spectral estimate; z = d / sigma1)
+case  Re_tau   v1-vprof   sigma1(M=4) [95%]          z     sigma1/v1   S2(793e)  S1(793e)  0.6%*P
+B     495.6  +0.09157   0.1037 [0.0700, 0.1986]   +0.88   1.659 %    0.0098    0.0060    0.0445
+C    1132.2  +0.02857   0.0893 [0.0603, 0.1711]   +0.32   1.327 %    0.0181    0.0097    0.0478
+D    1972.0  +0.12300   0.0822 [0.0555, 0.1574]   +1.50   1.146 %    0.0190    0.0101    0.0503
+E    3026.8  -0.18337   0.0556 [0.0375, 0.1065]   -3.30   0.768 %    0.0244    0.0127    0.0522
+F    6006.4  +0.00357   0.0766 [0.0518, 0.1468]   +0.05   0.996 %    0.0296    0.0152    0.0546
+G   12054.5  -0.06097   0.0773 [0.0522, 0.1482]   -0.79   1.104 %    0.0474    0.0240    0.0564
+implied number of effectively independent snapshots N_eff = (sigma1/sigma_P)^2 if sigma_P were S2 / S1 / 0.6%*P:
+  B: 110.8 / 296.4 / 5.4   (per unit T u_tau/R: 0.57 / 1.54)
+  C: 24.5 / 85.4 / 3.5   (per unit T u_tau/R: 0.49 / 1.69)
+  D: 18.6 / 65.8 / 2.7   (per unit T u_tau/R: 0.41 / 1.46)
+  E: 5.2 / 19.2 / 1.1   (per unit T u_tau/R: 0.19 / 0.71)
+  F: 6.7 / 25.5 / 2.0   (per unit T u_tau/R: 0.37 / 1.40)
+  G: 2.7 / 10.4 / 1.9   (per unit T u_tau/R: 0.38 / 1.49)
+direct (model-free) single-snapshot spread, relative d/vprof: rms over 6 cases = 0.01432, chi2_6 95% [0.00923, 0.03153]
+direct (model-free) single-snapshot spread, absolute d: rms over 6 cases = 0.10139, chi2_6 95% [0.06534, 0.22327]
+sum z^2 = 14.64 over 6 cases (chi2_6 central 95%: 1.24-14.45; upper-tail p = 0.0233)
+  M= 1: z = +0.71 +0.29 +1.28 -2.74 +0.04 -1.32, sum z^2 = 11.46
+  M= 2: z = +0.90 +0.41 +1.68 -3.53 +0.04 -0.76, sum z^2 = 16.86
+  M= 4: z = +0.88 +0.32 +1.50 -3.30 +0.05 -0.79, sum z^2 = 14.64
+  M= 8: z = +0.81 +0.33 +1.66 -3.44 +0.05 -0.87, sum z^2 = 16.16
+  M=16: z = +0.98 +0.40 +2.01 -3.78 +0.06 -1.13, sum z^2 = 20.67
+
+== Controls for the spectral estimator (synthetic periodic AR(1)-type series, N=4096 on L=15, 2000 realisations, seed 1)
+  ell=0.2R, extra k=0 variance = 0.0 x S(0)/L: mean est sigma1^2 / true Var(mean) = 0.964
+  ell=1.0R, extra k=0 variance = 0.0 x S(0)/L: mean est sigma1^2 / true Var(mean) = 0.527
+  ell=3.0R, extra k=0 variance = 0.0 x S(0)/L: mean est sigma1^2 / true Var(mean) = 0.156
+  ell=1.0R, extra k=0 variance = 1.0 x S(0)/L: mean est sigma1^2 / true Var(mean) = 0.264
+
+== Case G cross-section (one snapshot, sha256 67e283de07536c3b...): height transfer of large-scale q fluctuations
+  y+=7.772: ring var 7.4197 (profile 7.0662), flatness 2.883, sum_{n=1..8}|q_n|^2 = 9.4880e-01, rel = 1.7235e-02
+  y+=9.191: ring var 8.4062 (profile 8.0649), flatness 2.662, sum_{n=1..8}|q_n|^2 = 9.3016e-01, rel = 1.3163e-02
+  y+=12.488: ring var 9.4468 (profile 9.2168), flatness 2.434, sum_{n=1..8}|q_n|^2 = 6.3693e-01, rel = 7.1371e-03
+  y+=14.372: ring var 9.6118 (profile 9.3887), flatness 2.426, sum_{n=1..8}|q_n|^2 = 5.8067e-01, rel = 6.2852e-03
+  y+=20.976: ring var 9.3542 (profile 8.9378), flatness 2.527, sum_{n=1..8}|q_n|^2 = 7.8662e-01, rel = 8.9898e-03
+  shell-radius ring: j = 1008, r/R = 0.9993553 (shell file r = 0.9993553)
+  best-matching shell row k=1: row mean 7.0791108041 vs ring 7.0791108041; row var 7.4197029074 vs ring 7.4197029074
+  |q-mode| ring vs row (n=1..4): 7999.66/7999.66, 368.035/368.035, 6394.52/6394.52, 10762.4/10762.4
+  n=1.. 4: ratio of absolute q-mode energy (y+15/y+7.8) = 0.642 (sqrt 0.801); relative (/var^2) = 0.383 (sqrt 0.619)
+  n=1.. 8: ratio of absolute q-mode energy (y+15/y+7.8) = 0.612 (sqrt 0.782); relative (/var^2) = 0.365 (sqrt 0.604)
+  n=1..16: ratio of absolute q-mode energy (y+15/y+7.8) = 0.892 (sqrt 0.945); relative (/var^2) = 0.532 (sqrt 0.729)
+  n=1..32: ratio of absolute q-mode energy (y+15/y+7.8) = 1.133 (sqrt 1.064); relative (/var^2) = 0.675 (sqrt 0.822)
