@@ -39,9 +39,9 @@ python3 tools/hub.py assist --minutes 30
 
 ## Try a solution · 15 min
 
-- [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · UknownPerson
-  - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · UknownPerson
+  - Test a proposed approach or seek a counterexample for one case of the open call.
+- [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - ["Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its …](../../problems/paper-check/pages/elastic-table-means-sample.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.

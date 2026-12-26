@@ -33,6 +33,7 @@ Check junction compatibility and the volume constraint for each cell. A positive
 ## Cited by
 
 - [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-decreasing direction in any finite supercell](kelvin-bloch-band.md)
+- [Under stated geometric and spectral assumptions, small changes of shape and lattice cannot reduce the area of a curved Weaire–Phelan foam at any period](kelvin-moving-lattice.md)
 
 ## Participate
 

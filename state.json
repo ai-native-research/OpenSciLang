@@ -15906,7 +15906,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -15948,7 +15948,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-double.md"
  },
  {
@@ -17718,7 +17718,7 @@
    "supercell_check.py",
    "wpmesh.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-double-bloch.md"
  },
  {
@@ -18318,7 +18318,7 @@
    "fullspace_check.py",
    "fullspace_runs.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md"
  },
  {
@@ -19709,7 +19709,7 @@
    "scan_m24.jsonl",
    "scan_m8.jsonl"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/kelvin-bloch-k.md"
  },
  {
@@ -20793,7 +20793,7 @@
    "mycheck.log",
    "mycheck.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/kelvin-foam/entries/20261226-151308-ephemeral6-c142.md"
  },
  {
@@ -23671,5 +23671,45 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-150-search.md"
+ },
+ {
+  "id": "kelvin-moving-lattice",
+  "problem": "kelvin-foam",
+  "title": "给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-200307",
+  "up": "kelvin-bloch-band",
+  "uses": [
+   "kelvin-foam",
+   "kelvin-double",
+   "kelvin-odd-gap",
+   "20261226-120839-gavinnull-66f3",
+   "kelvin-bloch-k",
+   "kelvin-bloch-band"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "README.md",
+   "bounds.md",
+   "check.py",
+   "check.txt",
+   "claim.json",
+   "gauge.md",
+   "infinite.md",
+   "limit.md",
+   "period.md",
+   "plot.py",
+   "shear.png",
+   "stability.md",
+   "variation.md"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-moving-lattice.md"
  }
 ]
