@@ -1,0 +1,46 @@
+== python mycheck.py 1 2 1 1
+FD check dA -0.2505621949921988 -0.2505621966340471  dV maxerr 4.972763312238726e-10
+m=1 rep=(2, 1, 1) cells=16 dofs=384  |gA - J^T p_ls|=1.4e-15  vol dev 8.9e-16
+gL consistency 2.3245294578089215e-16
+rank J=15  H asym 5.6e-10  #neg eig of Z^T H Z (mass-free)=0  min 6.532e-04
+lowest constrained eigenvalues (lumped mass): [0.00254 0.00254 0.00254 0.4592  0.4592  0.52673 0.52673 1.53803 1.53803
+ 1.53803 1.58427 1.58427 1.58427 1.64505]
+time 1.4
+== python mycheck.py 2 2 1 1
+FD check dA 0.06881725056473442 0.0688172560944216  dV maxerr 1.0612855039227043e-09
+m=2 rep=(2, 1, 1) cells=16 dofs=1304  |gA - J^T p_ls|=2.1e-15  vol dev 2.0e-15
+gL consistency 1.5005358067199381e-16
+rank J=15  H asym 2.6e-09  #neg eig of Z^T H Z (mass-free)=0  min 3.892e-04
+lowest constrained eigenvalues (lumped mass): [0.00758 0.00758 0.00758 0.68248 0.68248 0.79626 0.79626 2.3638  2.3638
+ 2.3638  2.38344 2.38344 2.38344 2.61104]
+time 13.1
+== python mycheck.py 1 2 2 2
+FD check dA -0.08378734150937817 -0.08378734734723647  dV maxerr 9.665803712977095e-10
+m=1 rep=(2, 2, 2) cells=64 dofs=1536  |gA - J^T p_ls|=2.0e-15  vol dev 1.1e-15
+gL consistency 2.629323395101222e-16
+rank J=63  H asym 5.6e-10  #neg eig of Z^T H Z (mass-free)=0  min 6.532e-04
+lowest constrained eigenvalues (lumped mass): [0.00254 0.00254 0.00254 0.4592  0.4592  0.4592  0.4592  0.4592  0.4592
+ 0.52673 0.52673 0.52673 0.52673 0.52673]
+time 21.6
+== python mycheck.py 3 2 1 1 ; 2 2 2 2 ; 4 2 1 1 (in this order)
+FD check dA 0.0013538326015805069 0.0013538282465924921  dV maxerr 2.0149984458761594e-09
+m=3 rep=(2, 1, 1) cells=16 dofs=2776  |gA - J^T p_ls|=6.4e-13  vol dev 3.6e-15
+gL consistency 8.304988641238964e-17
+rank J=15  H asym 6.0e-09  #neg eig of Z^T H Z (mass-free)=0  min 1.195e-04
+lowest constrained eigenvalues (lumped mass): [0.00573 0.00573 0.00573 0.78458 0.78458 0.92476 0.92476 2.71692 2.71692
+ 2.71692 2.78095 2.78095 2.78095 3.03611]
+time 89.5
+FD check dA -0.1450340647579651 -0.14503406391525087  dV maxerr 4.61914584359846e-09
+m=2 rep=(2, 2, 2) cells=64 dofs=5216  |gA - J^T p_ls|=2.6e-15  vol dev 1.6e-14
+gL consistency 1.636626694954372e-16
+rank J=63  H asym 2.6e-09  #neg eig of Z^T H Z (mass-free)=0  min 3.892e-04
+lowest constrained eigenvalues (lumped mass): [0.00758 0.00758 0.00758 0.68248 0.68248 0.68248 0.68248 0.68248 0.68248
+ 0.79626 0.79626 0.79626 0.79626 0.79626]
+time 276.8
+FD check dA -0.14726211716720172 -0.14726211808736622  dV maxerr 1.0557117402498761e-09
+m=4 rep=(2, 1, 1) cells=16 dofs=4800  |gA - J^T p_ls|=3.5e-13  vol dev 3.2e-15
+gL consistency 6.722053469410127e-17
+rank J=15  H asym 1.2e-08  #neg eig of Z^T H Z (mass-free)=0  min 5.304e-05
+lowest constrained eigenvalues (lumped mass): [0.00474 0.00474 0.00474 0.843   0.843   1.00006 1.00006 2.91704 2.91704
+ 2.91704 3.00676 3.00676 3.00676 3.2742 ]
+time 184.7
