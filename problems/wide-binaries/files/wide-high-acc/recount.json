@@ -1,0 +1,20 @@
+{
+  "main": {
+    "compared": 4762,
+    "final": 4762,
+    "flow_cells": 57,
+    "flow_matches": true,
+    "max_abs_s_au_vs_csv": 4.996991265215911e-09,
+    "max_abs_u_vs_csv": 3.586074770467462e-10,
+    "mismatched_tail_rows": 0,
+    "outside_cells": 3,
+    "rows": 1817594
+  },
+  "shift": {
+    "final": 0,
+    "flow_cells": 57,
+    "flow_matches": true,
+    "outside_cells": 3,
+    "rows": 517993
+  }
+}
