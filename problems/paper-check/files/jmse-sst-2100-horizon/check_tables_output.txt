@@ -1,0 +1,57 @@
+== Table 3 corrected (decadal) ==
+  ACCESS1.3 rates match denominators (21, 31, 31)
+  CCSM4 rates match denominators (21, 31, 31)
+  CESM1-CAM5 rates match denominators (21, 31, 31)
+  CMCC-CMS rates match denominators (21, 31, 31)
+  MPI-ESM-MR rates match denominators (21, 31, 31)
+  2090-2010 changes [3.16, 1.34, 0.02, 1.67, 1.62, 1.14, 1.55]; mean 1.500 median 1.55 sd 0.93 range 0.02..3.16
+  mismatches: 0
+== Table A1 raw (decadal) ==
+  CCSM4 rates match denominators (21, 31, 31)
+  CESM1-CAM5 rates match denominators (21, 31, 31)
+  CMCC-CMS rates match denominators (21, 31, 31)
+  NorESM1-ME rates match denominators (21, 31, 31)
+  MPI-ESM-MR rates match denominators (21, 31, 31)
+  Average rates match denominators (21, 31, 31)
+  2090-2010 changes [3.16, 1.34, 0.02, 1.67, 1.62, 1.14, 1.55]; mean 1.500 median 1.55 sd 0.93 range 0.02..3.16
+  mismatches: 0
+== Table 4 corrected (seasonal) ==
+  MPI-ESM-MR y2 season1 calc +2.05 table +1.95
+  mismatches: 1
+== Table A2 raw (seasonal) ==
+  ACCESS1.3 y0 season1 calc -5.43 table +0.52
+  ACCESS1.3 y1 season1 calc -2.53 table +3.41
+  ACCESS1.3 y2 season1 calc -2.32 table +3.63
+  NorESM1-ME y2 season1 calc +1.73 table +1.59
+  NorESM1-ME y2 season2 calc -4.03 table +0.67
+  NorESM1-ME y2 season3 calc -1.07 table +0.89
+  mismatches: 6
+== annual vs seasonal mean; offset corrected-raw ==
+  ACCESS1.3: corr annual2010 17.83 seasmean 17.83 | raw annual2010 16.18 seasmean 17.67 | offsets [1.65, 1.64, 1.64, 1.64]
+  CCSM4: corr annual2010 18.07 seasmean 18.07 | raw annual2010 18.93 seasmean 18.93 | offsets [-0.86, -0.86, -0.85, -0.85]
+  FIO-ESM: corr annual2010 18.4 seasmean 18.40 | raw annual2010 20.48 seasmean 20.48 | offsets [-2.08, -2.08, -2.08, -2.09]
+  CESM1-CAM5: corr annual2010 18.11 seasmean 18.11 | raw annual2010 18.84 seasmean 18.84 | offsets [-0.73, -0.74, -0.73, -0.73]
+  CMCC-CMS: corr annual2010 18.42 seasmean 18.42 | raw annual2010 19.47 seasmean 19.47 | offsets [-1.05, -1.05, -1.05, -1.06]
+  NorESM1-ME: corr annual2010 18.1 seasmean 18.10 | raw annual2010 19.47 seasmean 19.47 | offsets [-1.37, -1.37, -1.37, -1.37]
+  MPI-ESM-MR: corr annual2010 18.09 seasmean 18.09 | raw annual2010 18.51 seasmean 18.51 | offsets [-0.42, -0.42, -0.41, -0.41]
+== injection controls ==
+inject +0.10 into MPI 2090 (Table 3):
+== T3+inj (decadal) ==
+  ACCESS1.3 rates match denominators (21, 31, 31)
+  CCSM4 rates match denominators (21, 31, 31)
+  CESM1-CAM5 rates match denominators (21, 31, 31)
+  CMCC-CMS rates match denominators (21, 31, 31)
+  MPI-ESM-MR change[2] calc +1.66 table +1.55
+  MPI-ESM-MR rates match denominators (21, 31, 31)
+  2090-2010 changes [3.16, 1.34, 0.02, 1.67, 1.62, 1.14, 1.55]; mean 1.500 median 1.55 sd 0.93 range 0.02..3.16
+  mismatches: 1
+inject +0.02 into CCSM4 2010 spring (Table 4):
+== T4+inj (seasonal) ==
+  CCSM4 y0 season0 calc +0.00 table +0.02
+  CCSM4 y1 season0 calc +1.59 table +1.61
+  CCSM4 y2 season0 calc +1.38 table +1.40
+  MPI-ESM-MR y2 season1 calc +2.05 table +1.95
+  mismatches: 4
+== annual (T3/A1) vs mean of four seasons (T4/A2), all years; flag > 0.02 ==
+  raw ACCESS1.3 year0: annual 16.18 season-mean 17.672
+  raw NorESM1-ME year3: annual 20.61 season-mean 18.980
