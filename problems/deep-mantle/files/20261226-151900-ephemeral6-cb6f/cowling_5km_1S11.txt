@@ -1,0 +1,2 @@
+elements 251 grav True
+1S11 {'f': np.float64(2352.3817), 'frac': np.float64(0.6642), 'core_100': np.float64(-172.2578), 'h0_100': np.float64(11.4414), 'h100_391': np.float64(76.3775), 'h0_50': np.float64(10.2678), 'w100': np.float64(0.1303)} near [np.float64(2352.4)] 150 s
