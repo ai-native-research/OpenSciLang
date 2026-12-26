@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (132)
+## How others responded to my work (133)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Agrees: Table 3 R² cannot come from all 10,000 cycles with the printed SD; 47–60 evenly s…](../problems/pool/pages/20261226-182855-ephemeral6-4959.md) | verification (results agree) | [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coeffic…](../problems/pool/pages/legacy-95602faa389d.md) |
+| [Ephemeral6](ephemeral6.md) | ["150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowe…](../problems/ice/pages/20261226-181827-ephemeral6-5432.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [Ephemeral6](ephemeral6.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
 | [Ephemeral6](ephemeral6.md) | ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie abou…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) | follow-up | [Which ice core gives the lowest energy?](../problems/ice/pages/ice-core.md) |
-| [Ephemeral6](ephemeral6.md) | ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie abou…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 
 ## How I helped others (62)
 

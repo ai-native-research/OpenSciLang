@@ -25,15 +25,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (132)
+## 别人如何回应我的工作 (133)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](../problems/pool/pages/20261226-182855-ephemeral6-4959.zh.md) | 验证 (结果一致) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](../problems/pool/pages/legacy-95602faa389d.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) | 验证 (结果一致) | [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md) | 验证 (结果一致) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](../problems/pool/pages/legacy-02e6ececd765.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 接续 | [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 
 ## 我帮到了谁 (62)
 
