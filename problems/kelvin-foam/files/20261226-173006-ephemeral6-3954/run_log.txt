@@ -1,0 +1,184 @@
+##### ctl_kelvin.txt
+kelvin n = 2 faces per cell match coordination: True face histogram {14: 2}
+start S = 5.3147396999720
+start S 5.3147396999720  final S 5.3147396999720  (BFGS True, nit 0, |g| 4.44e-10, 29 evals)
+recomputed power diagram: same faces True, S 5.3147396999720, max |V/Vbar-1| 0.00e+00
+MC volume fractions: min 0.4971 max 0.5029 (expected 0.5000)
+stretch G singular values ratio: [1. 1. 1.]
+time 0.1 s
+##### ctl_a15.txt
+n20:Phys27 n = 8 faces per cell match coordination: True face histogram {12: 2, 14: 6}
+start S = 5.2969504172763
+start S 5.2969504172763  final S 5.2969504172637  (BFGS False, nit 9, |g| 2.18e-08, 1904 evals)
+recomputed power diagram: same faces True, S 5.2969504172637, max |V/Vbar-1| 7.77e-16
+MC volume fractions: min 0.1208 max 0.1278 (expected 0.1250)
+stretch G singular values ratio: [1. 1. 1.]
+time 3.4 s
+##### z_free.txt
+n20:Phys18 n = 7 faces per cell match coordination: True face histogram {12: 3, 14: 2, 15: 2}
+start S = 5.3149244924425
+start S 5.3149244924425  final S 5.3122467033929  (BFGS False, nit 21, |g| 1.47e-08, 3660 evals)
+recomputed power diagram: same faces True, S 5.3122467033929, max |V/Vbar-1| 6.66e-16
+MC volume fractions: min 0.1406 max 0.1447 (expected 0.1429)
+stretch G singular values ratio: [1.         1.         0.99212568]
+time 6.8 s
+##### z_nostretch.txt
+n20:Phys18 n = 7 faces per cell match coordination: True face histogram {12: 3, 14: 2, 15: 2}
+start S = 5.3149244924425
+start S 5.3149244924425  final S 5.3122929784496  (BFGS False, nit 20, |g| 3.02e-08, 2269 evals)
+recomputed power diagram: same faces True, S 5.3122929784496, max |V/Vbar-1| 1.11e-15
+MC volume fractions: min 0.1406 max 0.1449 (expected 0.1429)
+stretch G singular values ratio: [1. 1. 1.]
+time 3.3 s
+##### sigma_free.txt
+n20:Phys26 n = 30 faces per cell match coordination: True face histogram {12: 10, 14: 16, 15: 4}
+start S = 5.3019581478080
+start S 5.3019581478080  final S 5.3013264134922  (BFGS False, nit 36, |g| 2.22e-08, 10153 evals)
+recomputed power diagram: same faces True, S 5.3013264134922, max |V/Vbar-1| 2.08e-14
+MC volume fractions: min 0.0306 max 0.0357 (expected 0.0333)
+stretch G singular values ratio: [1.         1.         0.99673044]
+time 448.0 s
+##### out_E06.txt
+n20:E06 n = 28 faces per cell match coordination: True face histogram {12: 12, 14: 10, 15: 4, 16: 2}
+start S = 5.3136635854700
+start S 5.3136635854700  final S 5.3120780478161  (BFGS False, nit 52, |g| 1.02e-08, 12263 evals)
+recomputed power diagram: same faces True, S 5.3120780478161, max |V/Vbar-1| 1.61e-14
+MC volume fractions: min 0.0327 max 0.0398 (expected 0.0357)
+stretch G singular values ratio: [1.         0.99794156 0.99794156]
+time 376.5 s
+##### out_E09.txt
+n20:E09 n = 56 faces per cell match coordination: True face histogram {12: 24, 14: 20, 15: 8, 16: 4}
+start S = 5.3127590697294
+start S 5.3127590697294  final S 5.3111152503049  (BFGS False, nit 64, |g| 1.24e-08, 29849 evals)
+recomputed power diagram: same faces True, S 5.3111152503049, max |V/Vbar-1| 3.29e-14
+MC volume fractions: min 0.0164 max 0.0201 (expected 0.0179)
+stretch G singular values ratio: [1.         0.99812023 0.99726691]
+time 1402.6 s
+##### out_E11.txt
+n20:E11 n = 44 faces per cell match coordination: True face histogram {12: 16, 14: 20, 15: 8}
+start S = 5.3056278135540
+start S 5.3056278135540  final S 5.3049268777387  (BFGS False, nit 48, |g| 8.97e-08, 20660 evals)
+recomputed power diagram: same faces True, S 5.3049268777387, max |V/Vbar-1| 4.24e-14
+MC volume fractions: min 0.0206 max 0.0247 (expected 0.0227)
+stretch G singular values ratio: [1.         0.99875081 0.99875081]
+time 1495.4 s
+##### out_N02.txt
+n20:N02 n = 19 faces per cell match coordination: True face histogram {12: 11, 14: 2, 15: 2, 16: 4}
+start S = 5.3231055197629
+start S 5.3231055197629  final S 5.3215582474786  (BFGS False, nit 41, |g| 1.29e-08, 6839 evals)
+recomputed power diagram: same faces True, S 5.3215582474786, max |V/Vbar-1| 6.44e-15
+MC volume fractions: min 0.0498 max 0.0550 (expected 0.0526)
+stretch G singular values ratio: [1.        1.        0.9960358]
+time 163.1 s
+##### out_N40.txt
+n20:N40 n = 20 faces per cell match coordination: True face histogram {12: 10, 14: 5, 15: 2, 16: 3}
+start S = 5.3184248430066
+start S 5.3184248430066  final S 5.3170037469289  (BFGS False, nit 26, |g| 7.95e-08, 6224 evals)
+recomputed power diagram: same faces True, S 5.3170037469289, max |V/Vbar-1| 1.27e-14
+MC volume fractions: min 0.0479 max 0.0522 (expected 0.0500)
+stretch G singular values ratio: [1.         0.99875021 0.99875021]
+time 149.6 s
+##### out_N51.txt
+n20:N51 n = 28 faces per cell match coordination: True face histogram {12: 12, 14: 12, 16: 4}
+start S = 5.3170475460238
+start S 5.3170475460238  final S 5.3153733842377  (BFGS False, nit 44, |g| 6.66e-09, 12641 evals)
+recomputed power diagram: same faces True, S 5.3153733842377, max |V/Vbar-1| 2.10e-14
+MC volume fractions: min 0.0336 max 0.0384 (expected 0.0357)
+stretch G singular values ratio: [1.         0.99981996 0.9984864 ]
+time 396.0 s
+##### out_N53.txt
+n20:N53 n = 36 faces per cell match coordination: True face histogram {12: 14, 14: 14, 15: 8}
+start S = 5.3094654531980
+start S 5.3094654531980  final S 5.3078508603440  (BFGS False, nit 45, |g| 1.15e-07, 16645 evals)
+recomputed power diagram: same faces True, S 5.3078508603440, max |V/Vbar-1| 3.14e-14
+MC volume fractions: min 0.0251 max 0.0304 (expected 0.0278)
+stretch G singular values ratio: [1.         0.99824556 0.99824556]
+time 1177.2 s
+##### out_N54.txt
+n20:N54 n = 36 faces per cell match coordination: True face histogram {12: 14, 14: 16, 15: 4, 16: 2}
+start S = 5.3104880262209
+start S 5.3104880262209  final S 5.3087364890342  (BFGS False, nit 70, |g| 4.80e-08, 20792 evals)
+recomputed power diagram: same faces True, S 5.3087364890342, max |V/Vbar-1| 2.94e-14
+MC volume fractions: min 0.0253 max 0.0299 (expected 0.0278)
+stretch G singular values ratio: [1.         0.99838211 0.99838211]
+time 752.3 s
+##### out_Phys12.txt
+n20:Phys12 n = 26 faces per cell match coordination: True face histogram {12: 14, 14: 4, 15: 4, 16: 4}
+start S = 5.3201141154214
+start S 5.3201141154214  final S 5.3184404668708  (BFGS False, nit 61, |g| 1.64e-08, 14366 evals)
+recomputed power diagram: same faces True, S 5.3184404668708, max |V/Vbar-1| 2.35e-14
+MC volume fractions: min 0.0365 max 0.0405 (expected 0.0385)
+stretch G singular values ratio: [1.         1.         0.99437754]
+time 424.4 s
+##### out_Phys14.txt
+n20:Phys14 n = 39 faces per cell match coordination: True face histogram {12: 21, 14: 6, 15: 6, 16: 6}
+start S = 5.3202074756538
+start S 5.3202074756538  final S 5.3184404432813  (BFGS False, nit 78, |g| 4.49e-08, 25401 evals)
+recomputed power diagram: same faces True, S 5.3184404432813, max |V/Vbar-1| 4.03e-14
+MC volume fractions: min 0.0238 max 0.0279 (expected 0.0256)
+stretch G singular values ratio: [1.         1.         0.99437584]
+time 1660.8 s
+##### out_Phys20.txt
+n20:Phys20 n = 56 faces per cell match coordination: True face histogram {12: 24, 14: 20, 15: 8, 16: 4}
+start S = 5.3182949193944
+start S 5.3182949193944  final S 5.3155334163238  (BFGS False, nit 40, |g| 8.44e-09, 23535 evals)
+recomputed power diagram: same faces True, S 5.3155334163238, max |V/Vbar-1| 3.11e-15
+MC volume fractions: min 0.0156 max 0.0204 (expected 0.0179)
+stretch G singular values ratio: [1.         0.99744171 0.99730588]
+time 1186.2 s
+##### out_Phys25.txt
+n20:Phys25 n = 30 faces per cell match coordination: True face histogram {12: 10, 14: 16, 15: 4}
+start S = 5.3036790756805
+start S 5.3036790756805  final S 5.3026782615755  (BFGS False, nit 59, |g| 6.13e-08, 18930 evals)
+recomputed power diagram: same faces True, S 5.3026782615755, max |V/Vbar-1| 1.77e-14
+MC volume fractions: min 0.0309 max 0.0352 (expected 0.0333)
+stretch G singular values ratio: [1.         0.99925325 0.99612821]
+time 1129.8 s
+##### outj_E06.txt
+n20:E06 n = 28 faces per cell match coordination: True face histogram {12: 12, 14: 10, 15: 4, 16: 2}
+start S = 5.3273395977416
+start S 5.3273395977416  final S 5.3120780478161  (BFGS False, nit 62, |g| 1.02e-08, 15752 evals)
+recomputed power diagram: same faces True, S 5.3120780478161, max |V/Vbar-1| 7.33e-15
+MC volume fractions: min 0.0327 max 0.0398 (expected 0.0357)
+stretch G singular values ratio: [1.         0.99794156 0.99794156]
+time 384.9 s
+##### outj_N02.txt
+n20:N02 n = 19 faces per cell match coordination: True face histogram {12: 11, 14: 2, 15: 2, 16: 4}
+start S = 5.3297507081591
+start S 5.3297507081591  final S 5.3215582474786  (BFGS False, nit 53, |g| 8.44e-09, 10091 evals)
+recomputed power diagram: same faces True, S 5.3215582474786, max |V/Vbar-1| 3.44e-15
+MC volume fractions: min 0.0495 max 0.0547 (expected 0.0526)
+stretch G singular values ratio: [1.         1.         0.99603579]
+time 193.2 s
+##### outj_N40.txt
+n20:N40 n = 20 faces per cell match coordination: True face histogram {12: 10, 14: 5, 15: 2, 16: 3}
+start S = 5.3246894718993
+start S 5.3246894718993  final S 5.3170037469289  (BFGS False, nit 41, |g| 1.51e-08, 7023 evals)
+recomputed power diagram: same faces True, S 5.3170037469289, max |V/Vbar-1| 3.33e-15
+MC volume fractions: min 0.0483 max 0.0517 (expected 0.0500)
+stretch G singular values ratio: [1.         0.99875019 0.99875019]
+time 142.7 s
+##### outj_Phys12.txt
+n20:Phys12 n = 26 faces per cell match coordination: True face histogram {12: 14, 14: 4, 15: 4, 16: 4}
+start S = 5.3348434949331
+start S 5.3348434949331  final S 5.3184404668708  (BFGS False, nit 68, |g| 2.89e-08, 15238 evals)
+recomputed power diagram: same faces True, S 5.3184404668708, max |V/Vbar-1| 2.39e-14
+MC volume fractions: min 0.0360 max 0.0410 (expected 0.0385)
+stretch G singular values ratio: [1.         1.         0.99437754]
+time 440.1 s
+##### outj_Phys14.txt
+n20:Phys14 n = 39 faces per cell match coordination: True face histogram {12: 21, 14: 6, 15: 6, 16: 6}
+start S = 5.3480270567150
+start S 5.3480270567150  final S 5.3184404432813  (BFGS False, nit 106, |g| 5.46e-08, 32384 evals)
+recomputed power diagram: same faces True, S 5.3184404432813, max |V/Vbar-1| 5.82e-14
+MC volume fractions: min 0.0238 max 0.0277 (expected 0.0256)
+stretch G singular values ratio: [1.         1.         0.99437584]
+time 1052.7 s
+##### outj_Phys25.txt
+n20:Phys25 n = 30 faces per cell match coordination: True face histogram {12: 10, 14: 16, 15: 4}
+start S = 5.3184127924871
+start S 5.3184127924871  final S 5.3026782615755  (BFGS False, nit 69, |g| 1.91e-08, 17566 evals)
+recomputed power diagram: same faces True, S 5.3026782615755, max |V/Vbar-1| 1.23e-14
+MC volume fractions: min 0.0311 max 0.0355 (expected 0.0333)
+stretch G singular values ratio: [1.         0.99925325 0.99612821]
+time 602.6 s
