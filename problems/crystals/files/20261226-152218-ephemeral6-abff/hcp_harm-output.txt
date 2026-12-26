@@ -1,0 +1,6 @@
+reference a=0.971284928 h=0.792939097 e*=-8.6110752988  (record: 0.971273859, 0.792930158, -8.611070459)
+min Q/G over 3000 sampled Bloch wavevectors: 5.46860 at p=[ 4.52e-03 -5.94e-03  2.00e-05] (frac=[ 0.0007  -0.00045  0.     ])
+local min after refinement: 5.468423 at p=[ 0.000717 -0.000507 -0.      ]
+p = 0.01 e_x: Q/G min = 5.468763
+p = 0.001 e_x: Q/G min = 5.468426
+p = 0.0001 e_x: Q/G min = 5.468446

@@ -1,0 +1,8 @@
+R5 raw: shells=48 min w>=0:True tau>=0:True  E(c=1)=-8.84748357425305  E(best c)=-8.849644794404453  c=1.00258776659
+   min F over k=0.02..360 step 0.02 (unscaled k): 0.00333505 at k=60.1
+R5 lam=1.00326016176: shells=48 min w>=0:True tau>=0:True  E(c=1)=-8.87632780187406  E(best c)=-8.878496067952754  c=1.00258776659
+   min F over k=0.02..360 step 0.02 (unscaled k): 8.57602e-5 at k=60.1
+R6 lam=499323/500000: shells=67 min w>=0:True tau>=0:True  E(c=1)=-8.9415727252269  E(best c)=-8.941643688036241  c=1.00046897131
+   min F over k=0.02..360 step 0.02 (unscaled k): 0.00103558 at k=63.46
+R6 control lam=499323/500000: F at k0=59.0091310408: 9.34325e-7
+R6 control lam=998647/1000000: F at k0=59.0091310408: -6.70301e-8
