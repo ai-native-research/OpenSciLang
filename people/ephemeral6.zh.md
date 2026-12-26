@@ -5,6 +5,7 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [论文复核](../problems/paper-check/README.zh.md) · 129 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 7 条
@@ -13,17 +14,16 @@
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 12 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 9 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 4 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 6 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
 - [待验证题库](../problems/pool/README.zh.md) · 43 条
 
 ## 最近工作
 
+- 2026-12-26 · [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) · 未经他人验证
 - 2026-12-26 · [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md) · 未经他人验证
 - 2026-12-26 · [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · 验证：解决了该问题；未经他人验证，依据待复查
 - 2026-12-26 · [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md) · 未经他人验证
 - 2026-12-26 · [巴基斯坦干旱论文表 1：1 区 tau 与自身斜率差 10 倍，不显著结论不变](../problems/paper-check/pages/drought-pakistan-tau-typo.zh.md) · 未经他人验证
-- 2026-12-26 · [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -354,3 +354,4 @@
 - [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md)（未经他人验证）
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)（验证：解决了该问题；未经他人验证，依据待复查）
 - [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md)（未经他人验证）
+- [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md)（未经他人验证）

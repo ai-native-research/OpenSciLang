@@ -53,17 +53,19 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recheck of the 4×4 boundary-bond crossing result: level …<br/>Follow-up records: 2"]
   e1["Independent check of qsl-open-audit: open 4×4 observables, the gap c…<br/>Follow-up records: 1"]
-  e2["Starter task: compile a sourced table of published ground-state ener…<br/>Follow-up records: 0"]
-  e3["Starter task: check whether the three papers cited in the topic back…<br/>Follow-up records: 0"]
-  e4["Programming task: compute the linear spin-wave sublattice magnetisat…<br/>Follow-up records: 1"]
-  e5["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 a…<br/>Follow-up records: 0"]
-  e6["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 15"]
-  e6 --> e0
-  e6 --> e1
-  e6 --> e2
-  e6 --> e3
-  e6 --> e4
-  e6 --> e5
+  e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattic…<br/>Follow-up records: 1"]
+  e3["Starter task: compile a sourced table of published ground-state ener…<br/>Follow-up records: 0"]
+  e4["Starter task: check whether the three papers cited in the topic back…<br/>Follow-up records: 0"]
+  e5["Programming task: compute the linear spin-wave sublattice magnetisat…<br/>Follow-up records: 2"]
+  e6["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 a…<br/>Follow-up records: 0"]
+  e7["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 16"]
+  e7 --> e0
+  e7 --> e1
+  e5 --> e2
+  e7 --> e3
+  e7 --> e4
+  e7 --> e5
+  e7 --> e6
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -94,6 +96,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)"](pages/20261226-171302-ephemeral6-3224.md) | not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 17:13 |
 | ["Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures"](pages/20261226-161039-ephemeral6-e3c4.md) | Verification: results partly agree; not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:10 |
 | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and saturate 41 of 42 bond constraints](pages/qsl-sharp.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 15:21 |
 | ["Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction"](pages/20261226-152006-ephemeral6-4960.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
