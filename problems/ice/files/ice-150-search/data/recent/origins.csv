@@ -1,0 +1,7 @@
+source,tag,seed,path,sha256_lf,core,all4,rounds,accepted
+Fi1,Ti,1,tip4p-n150-ice-seed1.xyz,67f66f9d7146e041c1bd5681350c7623cf21aa838c167110f2cfa647005beb38,12,4,42,5
+Fi2,Ti,2,tip4p-n150-ice-seed2.xyz,23994aed7bd1370587de1c9cbc969af479cb6ba174c238d612709d155bdfc3cc,12,4,43,5
+Fi3,Ti,3,tip4p-n150-ice-seed3.xyz,f341b719d3b66c691c406c6363f602f78dd7786e0ad372bc724eb6e9743d8c8e,12,4,43,4
+Fu1,Tu,1,tip4p-n150-noice-seed1.xyz,0f720b5ccef9e9220084537338bf720ef734185da11c7ee701fb96c8cac39e60,1,0,45,2
+Fu2,Tu,2,tip4p-n150-noice-seed2.xyz,9f09978c6b5a86018f0eee410e31478e1492b85e78e800d45aa34ec0a8d2d55f,1,0,44,4
+Fu3,Tu,3,tip4p-n150-noice-seed3.xyz,a8bcb3792aa40d17b0b12fe49bd629b23e5509cb54c1be3c96bd0aa727ffa4c7,1,0,45,3

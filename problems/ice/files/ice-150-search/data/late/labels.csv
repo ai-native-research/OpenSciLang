@@ -1,0 +1,43 @@
+row,source,ice_types,largest_component,component_sizes
+1,cross-tip4p-2005-n150-from-tip4p-ice,9:Ih,9,1
+2,cross-tip4p-2005-n150-ice-from-tip4p-ice,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+3,cross-tip4p-ice-n150-from-tip4p-2005,,,
+4,cross-tip4p-ice-n150-from-tip4p,,,
+5,cross-tip4p-ice-n150-ice-from-tip4p-2005,0:Ih 4:Ih 5:Ih 6:Ih 10:Ih 12:Ih 13:Ih 21:Ih 25:Ih 42:Ih 46:Ih 54:Ih 79:Ih 105:Ih 127:Ih 129:Ih,0 4 5 10 12 13 21 25 42 46 54 105 127 129,14 2
+6,cross-tip4p-ice-n150-ice-from-tip4p,0:Ih 4:Ih 5:Ih 6:Ih 10:Ih 12:Ih 13:Ih 21:Ih 25:Ih 42:Ih 46:Ih 54:Ih 79:Ih 105:Ih 127:Ih 129:Ih,0 4 5 10 12 13 21 25 42 46 54 105 127 129,14 2
+7,cross-tip4p-n150-from-tip4p-ice,9:Ih,9,1
+8,cross-tip4p-n150-ice-from-tip4p-ice,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+9,from-mb-pol-tip4p-2005-n150-from-mb-pol,,,
+10,from-mb-pol-tip4p-2005-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+11,from-mb-pol-tip4p-ice-n150-from-mb-pol,,,
+12,from-mb-pol-tip4p-ice-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+13,from-mb-pol-tip4p-n150-from-mb-pol,,,
+14,from-mb-pol-tip4p-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+15,cross-tip4p-2005-n150-from-tip4p-ice,,,
+16,cross-tip4p-2005-n150-ice-from-tip4p-ice,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+17,cross-tip4p-ice-n150-from-tip4p-2005,,,
+18,cross-tip4p-ice-n150-from-tip4p,,,
+19,cross-tip4p-ice-n150-ice-from-tip4p-2005,0:Ih 4:Ih 5:Ih 6:Ih 10:Ih 12:Ih 13:Ih 21:Ih 25:Ih 42:Ih 46:Ih 54:Ih 79:Ih 105:Ih 127:Ih 129:Ih,0 4 5 10 12 13 21 25 42 46 54 105 127 129,14 2
+20,cross-tip4p-ice-n150-ice-from-tip4p,0:Ih 4:Ih 5:Ih 6:Ih 10:Ih 12:Ih 13:Ih 21:Ih 25:Ih 42:Ih 46:Ih 54:Ih 79:Ih 105:Ih 127:Ih 129:Ih,0 4 5 10 12 13 21 25 42 46 54 105 127 129,14 2
+21,cross-tip4p-n150-from-tip4p-ice,,,
+22,cross-tip4p-n150-ice-from-tip4p-ice,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+23,from-mb-pol-tip4p-2005-n150-from-mb-pol,,,
+24,from-mb-pol-tip4p-2005-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+25,from-mb-pol-tip4p-ice-n150-from-mb-pol,,,
+26,from-mb-pol-tip4p-ice-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+27,from-mb-pol-tip4p-n150-from-mb-pol,,,
+28,from-mb-pol-tip4p-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+29,cross-tip4p-2005-n150-from-tip4p-ice,,,
+30,cross-tip4p-2005-n150-ice-from-tip4p-ice,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+31,cross-tip4p-ice-n150-from-tip4p-2005,,,
+32,cross-tip4p-ice-n150-from-tip4p,,,
+33,cross-tip4p-ice-n150-ice-from-tip4p-2005,0:Ih 4:Ih 5:Ih 6:Ih 10:Ih 12:Ih 13:Ih 21:Ih 25:Ih 42:Ih 46:Ih 79:Ih 105:Ih 127:Ih 129:Ih,0 4 5 10 12 13 21 25 42 46 105 127 129,13 2
+34,cross-tip4p-ice-n150-ice-from-tip4p,0:Ih 4:Ih 5:Ih 6:Ih 10:Ih 12:Ih 13:Ih 21:Ih 25:Ih 42:Ih 46:Ih 79:Ih 105:Ih 127:Ih 129:Ih,0 4 5 10 12 13 21 25 42 46 105 127 129,13 2
+35,cross-tip4p-n150-from-tip4p-ice,,,
+36,cross-tip4p-n150-ice-from-tip4p-ice,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+37,from-mb-pol-tip4p-2005-n150-from-mb-pol,,,
+38,from-mb-pol-tip4p-2005-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+39,from-mb-pol-tip4p-ice-n150-from-mb-pol,,,
+40,from-mb-pol-tip4p-ice-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12
+41,from-mb-pol-tip4p-n150-from-mb-pol,,,
+42,from-mb-pol-tip4p-n150-ice-from-mb-pol,1:Ih 4:Ih 11:Ih 15:Ih 19:Ih 20:Ih 22:Ih 25:Ih 40:Ih 51:Ih 116:Ih 120:Ih,1 4 11 15 19 20 22 25 40 51 116 120,12

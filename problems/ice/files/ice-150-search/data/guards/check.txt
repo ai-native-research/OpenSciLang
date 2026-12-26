@@ -1,0 +1,3 @@
+problems/ice/files/ice-150-search/data/guards/checked.xyz: tip4p  n = 150  E = -7408.2222 kJ/mol  per molecule -49.3881  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-150-search/data/guards/checked.xyz: tip4p  n = 150  E = -7391.5200 kJ/mol  per molecule -49.2768  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-150-search/data/guards/checked.xyz: tip4p  n = 150  E = -7372.4027 kJ/mol  per molecule -49.1494  hydrogen bonds 278  Ih 20  Ic 1  largest group 21  ice core: yes

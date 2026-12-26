@@ -1,0 +1,55 @@
+row,source,ice_types,largest_component,component_sizes
+1,n150-ice-A-s2,4:Ih 11:Ih 17:Ih 19:Ih 20:Ih 24:Ih 32:Ih 39:Ih 69:Ih 70:Ih 81:Ih 102:Ih 134:Ih,4 11 17 19 20 24 32 39 69 70 81 102 134,13
+2,n150-ice-B-s2,0:Ih 1:Ih 6:Ih 10:Ih 11:Ih 20:Ih 57:Ih 58:Ih 78:Ih 82:Ih 94:Ih,0 1 6 10 11 20 57 58 78 82 94,11
+3,n150-ice-C-s2,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 26:Ih 28:Ih 32:Ih 51:Ih 84:Ih,3 9 12 14 16 18 26 32 51 84,10 1
+4,n150-ice-D-s2,0:Ih 1:Ih 2:Ih 16:Ih 17:Ih 18:Ih 22:Ih 25:Ih 26:Ih 35:Ih 49:Ih 50:Ih 52:Ih 54:Ih 71:Ih 79:Ih,0 1 2 16 22 25 26 35 49 50 52 54 79,13 1 1 1
+5,n150-noice-A-s2,117:Ih,117,1
+6,n150-noice-B-s2,3:Ih,3,1
+7,n150-noice-C-s2,,,
+8,n150-noice-D-s2,,,
+9,tip4p-2005-n150-ice-from-tip4p,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+10,tip4p-2005-n150-noice-from-tip4p,7:Ih,7,1
+11,tip4p-ice-n150-ice-from-tip4p,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+12,tip4p-ice-n150-noice-from-tip4p,7:Ih,7,1
+13,tip4p-n150-ice,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+14,tip4p-n150-noice,7:Ih,7,1
+15,P1i,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 23:Ih 26:Ih 32:Ih 51:Ih 84:Ih,3 9 12 14 16 18 23 26 32 51 84,11
+16,P1u,,,
+17,P2i,0:Ih 1:Ih 6:Ih 10:Ih 11:Ih 57:Ih 58:Ih 78:Ih 82:Ih 94:Ih,0 1 6 10 11 57 58 78 82 94,10
+18,P2u,,,
+19,n150-ice-A-s2,4:Ih 11:Ih 17:Ih 19:Ih 24:Ih 32:Ih 39:Ih 69:Ih 70:Ih 81:Ih 102:Ih 134:Ih,4 11 17 19 24 32 39 69 70 81 102 134,12
+20,n150-ice-B-s2,0:Ih 1:Ih 6:Ih 10:Ih 11:Ih 20:Ih 57:Ih 58:Ih 78:Ih 82:Ih 94:Ih,0 1 6 10 11 20 57 58 78 82 94,11
+21,n150-ice-C-s2,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 26:Ih 28:Ih 32:Ih 51:Ih 84:Ih,3 9 12 14 16 18 26 32 51 84,10 1
+22,n150-ice-D-s2,0:Ih 1:Ih 2:Ih 16:Ih 17:Ih 18:Ih 22:Ih 25:Ih 26:Ih 35:Ih 49:Ih 50:Ih 52:Ih 54:Ih 71:Ih 79:Ih,0 1 2 16 22 25 26 35 49 50 52 54 79,13 1 1 1
+23,n150-noice-A-s2,117:Ih,117,1
+24,n150-noice-B-s2,3:Ih,3,1
+25,n150-noice-C-s2,,,
+26,n150-noice-D-s2,,,
+27,tip4p-2005-n150-ice-from-tip4p,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+28,tip4p-2005-n150-noice-from-tip4p,7:Ih,7,1
+29,tip4p-ice-n150-ice-from-tip4p,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+30,tip4p-ice-n150-noice-from-tip4p,7:Ih,7,1
+31,tip4p-n150-ice,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+32,tip4p-n150-noice,7:Ih,7,1
+33,P1i,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 23:Ih 26:Ih 32:Ih 51:Ih 84:Ih,3 9 12 14 16 18 23 26 32 51 84,11
+34,P1u,,,
+35,P2i,1:Ih 6:Ih 10:Ih 11:Ih 57:Ih 58:Ih 82:Ih 94:Ih,6 11 57 58,4 3 1
+36,P2u,,,
+37,n150-ice-A-s2,4:Ih 11:Ih 17:Ih 19:Ih 24:Ih 32:Ih 39:Ih 69:Ih 70:Ih 81:Ih 102:Ih 134:Ih,4 11 17 19 24 32 39 69 70 81 102 134,12
+38,n150-ice-B-s2,0:Ih 1:Ih 6:Ih 10:Ih 11:Ih 20:Ih 57:Ih 58:Ih 78:Ih 82:Ih 94:Ih,0 1 6 10 11 20 57 58 78 82 94,11
+39,n150-ice-C-s2,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 26:Ih 28:Ih 32:Ih 51:Ih 84:Ih,3 9 12 14 16 18 26 32 51 84,10 1
+40,n150-ice-D-s2,0:Ih 1:Ih 2:Ih 16:Ih 17:Ih 22:Ih 25:Ih 26:Ih 35:Ih 49:Ih 50:Ih 52:Ih 54:Ih 71:Ih 79:Ih,0 1 2 16 22 25 26 35 49 50 52 54 79,13 1 1
+41,n150-noice-A-s2,117:Ih,117,1
+42,n150-noice-B-s2,3:Ih,3,1
+43,n150-noice-C-s2,,,
+44,n150-noice-D-s2,,,
+45,tip4p-2005-n150-ice-from-tip4p,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+46,tip4p-2005-n150-noice-from-tip4p,7:Ih,7,1
+47,tip4p-ice-n150-ice-from-tip4p,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+48,tip4p-ice-n150-noice-from-tip4p,7:Ih,7,1
+49,tip4p-n150-ice,0:Ih 1:Ih 2:Ih 4:Ih 6:Ih 18:Ih 19:Ih 22:Ih 25:Ih 28:Ih 34:Ih 38:Ih 59:Ih 65:Ih 89:Ih 91:Ih 111:Ih,0 2 4 6 22 25 28 38 59 65 89 91 111,13 3 1
+50,tip4p-n150-noice,7:Ih,7,1
+51,P1i,3:Ih 9:Ih 12:Ih 14:Ih 16:Ih 18:Ih 23:Ih 26:Ih 32:Ih 51:Ih 84:Ih,3 9 12 14 16 18 23 26 32 51 84,11
+52,P1u,,,
+53,P2i,1:Ih 6:Ih 10:Ih 11:Ih 57:Ih 58:Ih 82:Ih 94:Ih,6 11 57 58,4 3 1
+54,P2u,,,

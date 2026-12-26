@@ -1,0 +1,10 @@
+stage,wall_s,parent_cpu_s,children_cpu_s
+choose,1.915,1.848,0.0
+extract,5.627,0.018,4.476
+relax,4.256,1.438,2.356
+analyze,18.075,15.181,2.673
+local,69.828,68.79,0.0
+bind,0.101,0.092,0.0
+strict,0.862,0.85,0.0
+pools,0.067,0.066,0.0
+harmonic,2.911,0.004,2.513

@@ -1,0 +1,23 @@
+python3 problems/ice/tools/water.py check --model tip4p problems/ice/files/ice-150-search/raw/H5u.xyz problems/ice/files/ice-150-search/raw/H7i.xyz problems/ice/files/ice-150-search/tip4p-n150-u.xyz problems/ice/files/ice-150-search/tip4p-n150-i.xyz
+problems/ice/files/ice-150-search/raw/H5u.xyz: tip4p  n = 150  E = -7430.4113 kJ/mol  per molecule -49.5361  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-150-search/raw/H7i.xyz: tip4p  n = 150  E = -7433.5768 kJ/mol  per molecule -49.5572  hydrogen bonds 280  Ih 23  Ic 0  largest group 20  ice core: yes
+problems/ice/files/ice-150-search/tip4p-n150-u.xyz: tip4p  n = 150  E = -7437.1616 kJ/mol  per molecule -49.5811  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-150-search/tip4p-n150-i.xyz: tip4p  n = 150  E = -7444.7201 kJ/mol  per molecule -49.6315  hydrogen bonds 280  Ih 23  Ic 0  largest group 21  ice core: yes
+python3 problems/ice/tools/water.py check --model tip4p-2005 problems/ice/files/ice-150-search/raw/H5u.xyz problems/ice/files/ice-150-search/raw/H7i.xyz problems/ice/files/ice-150-search/tip4p-n150-u.xyz problems/ice/files/ice-150-search/tip4p-n150-i.xyz
+problems/ice/files/ice-150-search/raw/H5u.xyz: tip4p-2005  n = 150  E = -8194.9987 kJ/mol  per molecule -54.6333  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 7.01. Use water.py relax
+problems/ice/files/ice-150-search/raw/H7i.xyz: tip4p-2005  n = 150  E = -8193.1264 kJ/mol  per molecule -54.6208  hydrogen bonds 280  Ih 23  Ic 0  largest group 20  ice core: yes
+  not relaxed: largest force 6.89. Use water.py relax
+problems/ice/files/ice-150-search/tip4p-n150-u.xyz: tip4p-2005  n = 150  E = -8202.0509 kJ/mol  per molecule -54.6803  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.04. Use water.py relax
+problems/ice/files/ice-150-search/tip4p-n150-i.xyz: tip4p-2005  n = 150  E = -8205.5011 kJ/mol  per molecule -54.7033  hydrogen bonds 280  Ih 23  Ic 0  largest group 21  ice core: yes
+  not relaxed: largest force 6.7. Use water.py relax
+python3 problems/ice/tools/water.py check --model tip4p-ice problems/ice/files/ice-150-search/raw/H5u.xyz problems/ice/files/ice-150-search/raw/H7i.xyz problems/ice/files/ice-150-search/tip4p-n150-u.xyz problems/ice/files/ice-150-search/tip4p-n150-i.xyz
+problems/ice/files/ice-150-search/raw/H5u.xyz: tip4p-ice  n = 150  E = -8932.7405 kJ/mol  per molecule -59.5516  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 13.8. Use water.py relax
+problems/ice/files/ice-150-search/raw/H7i.xyz: tip4p-ice  n = 150  E = -8927.4563 kJ/mol  per molecule -59.5164  hydrogen bonds 280  Ih 23  Ic 0  largest group 20  ice core: yes
+  not relaxed: largest force 13.6. Use water.py relax
+problems/ice/files/ice-150-search/tip4p-n150-u.xyz: tip4p-ice  n = 150  E = -8940.1322 kJ/mol  per molecule -59.6009  hydrogen bonds 283  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15.8. Use water.py relax
+problems/ice/files/ice-150-search/tip4p-n150-i.xyz: tip4p-ice  n = 150  E = -8940.9759 kJ/mol  per molecule -59.6065  hydrogen bonds 280  Ih 23  Ic 0  largest group 21  ice core: yes
+  not relaxed: largest force 13.2. Use water.py relax
