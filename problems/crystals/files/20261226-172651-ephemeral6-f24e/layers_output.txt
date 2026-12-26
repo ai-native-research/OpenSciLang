@@ -1,0 +1,1 @@
+best6_01.json: n=6, period along normal 4.757739, layers ABABCA, spacings/a = [0.816399 0.816399 0.816431 0.816461 0.81643 ], a = 0.971260437

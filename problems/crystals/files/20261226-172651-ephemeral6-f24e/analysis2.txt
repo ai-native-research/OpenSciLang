@@ -1,0 +1,8 @@
+N=2: 300 endpoints
+#0: count=74 fam=21/30/23 cn=(12, 12) anti=(3, 3) E=-8.6110704591 polished=-8.611070459387 (-1.591e-11) seed=200197
+#1: count=223 fam=78/70/75 cn=(12, 12) anti=(6, 6) E=-8.6102001567 polished=-8.610200156653 (+8.703e-04) seed=200133
+#2: count=1 fam=0/0/1 cn=(12, 12) anti=(6, 6) E=-8.6097553390 polished=-8.610200156652 (+8.703e-04) seed=200285
+#3: count=1 fam=1/0/0 cn=(12, 12) anti=(6, 6) E=-8.6087177228 polished=-8.610200156652 (+8.703e-04) seed=200055
+#4: count=1 fam=0/0/1 cn=(12, 12) anti=(6, 6) E=-8.6084791726 polished=-8.610200156652 (+8.703e-04) seed=200213
+5 groups; lowest unpolished Ewald energy -8.611070459102 (seed 200197), minus HCP +2.696e-10
+endpoints with all coordination numbers 12: 300

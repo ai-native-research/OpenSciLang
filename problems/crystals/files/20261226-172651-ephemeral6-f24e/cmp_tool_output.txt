@@ -1,0 +1,7 @@
+best6_00.json: crystal.py -8.611070459349  own -8.611070459365  diff -1.7e-11
+best6_01.json: crystal.py -8.610780086625  own -8.610780086595  diff +2.9e-11
+best6_06.json: crystal.py -8.610489985805  own -8.610489985741  diff +6.4e-11
+best6_07.json: crystal.py -8.610200156704  own -8.610200156653  diff +5.1e-11
+best5_00.json: crystal.py -8.610896103678  own -8.610896103691  diff -1.4e-11
+best2_00.json: crystal.py -8.611070459371  own -8.611070459387  diff -1.7e-11
+best2_01.json: crystal.py -8.610200156704  own -8.610200156653  diff +5.1e-11

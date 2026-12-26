@@ -1,0 +1,6 @@
+hcp: search energy with cutoff 4.0 plus continuum tail -8.60781191
+hcp: search energy with cutoff 8.0 plus continuum tail -8.61121591
+hcp: Ewald -8.6110704594; hard cutoff 6 without tail -8.58102804
+fcc: search energy with cutoff 4.0 plus continuum tail -8.60209028
+fcc: search energy with cutoff 8.0 plus continuum tail -8.61022716
+fcc: Ewald -8.6102001567; hard cutoff 6 without tail -8.58106991

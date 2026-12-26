@@ -1,0 +1,12 @@
+n=2: max |grad - numeric| = 1.57e-09, max |grad| = 1.32e-01
+n=6: max |grad - numeric| = 9.86e-10, max |grad| = 4.62e-01
+hcp rc=4.0: E = -8.6128755639 at scale 0.97014785
+hcp rc=6.0: E = -8.6109699878 at scale 0.97141557
+hcp rc=8.0: E = -8.6112170183 at scale 0.97133185
+hcp rc=10.0: E = -8.6111330502 at scale 0.97128672
+hcp rc=14.0: E = -8.6110752988 at scale 0.97128489
+fcc rc=4.0: E = -8.6130159601 at scale 0.68599434
+fcc rc=6.0: E = -8.6110105827 at scale 0.68686007
+fcc rc=8.0: E = -8.6102283084 at scale 0.68680772
+fcc rc=10.0: E = -8.6102669232 at scale 0.68678698
+fcc rc=14.0: E = -8.6102066143 at scale 0.68677372
