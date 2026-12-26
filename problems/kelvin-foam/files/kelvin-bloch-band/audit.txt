@@ -1,0 +1,818 @@
+===== fetch.py ROOT (four preloaded JSON files) =====
+research_v2/goal_b/goal_b_coercivity_cert.json 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+research_v2/cert/c1_bulk_cert.json 0c46e5d6aabd46614c5e718fbf1e7e2b7926b4a54f9b23042e37d78f8f444996
+research_v2/cert/c1_curves_cert.json 801fb09b99a09224eefe4b2658b4423237345094bc652559a6536bf8b399b626
+structures/certificates/s20v2_a15_rect48_y3reg_surrogate.json 939d10af763d04fef49ff9c1b53ee2f033e8602c091069dff6e02dd1dc6375b4
+
+===== check_limits.py =====
+Transfer rows including exterior, min exterior slack 25 2.9760629437615168e-05
+Independent moment and site checks 0.5974635029718666 0.7278833412018901 1.609637931362582 3.03394012151988 0.11907019215
+Acoustic inequalities, mixed-shear determinant 4.890167692930975e-06
+Axial energy, upper at X, ratio at m=9 0.5890431034760026 1.728275845332346 0.5928320373407976
+Shear brackets (off, diagonal, body) 0.33185377331984195 0.586913378869876 0.3555328034595788 0.6452712804399701 0.3668588096123219 0.6141364091822022
+Characters counted, 3<=m<=30, skew count 216216 500
+Skew periods checked (incl. h=2 control), characters 134 295856
+Rectangles reversed rational pivots 0.0648 1.9912082095899777 0.530244 0.0458238916030477 0.05433433859045387 0.01312205573148515
+Negative control for the same polynomial at K=.36 -3077.54230714806
+Rectangular periods m>=12, gap multiplier 1/20
+PASS: secondary scalar inequalities, conditional on the stated inputs
+
+===== check_moments.py ROOT =====
+48 regular, tails, rows 17325 2 60
+24 regular, tails, rows 17265 2 40
+12 regular, tails, rows 12766 1 40
+tail a0, b0 in grid units -74.86058964421281 50368.56879728046
+PASS: 980 intervals, 140 costs. Both negative controls fail on all 140 rows
+
+===== audit_patch.py ROOT =====
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Eight sites and three deck generators, walk lengths <= 2
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+PASS: bundled arc segments imply the integral table for the assumed tail bound
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+elements 2400
+Patches: min a, max c/a, max edge loss 0.16318048628325874 0.0006439435825771119 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.9588853339335965e-08 S44 -0.005455531179904938
+  patch 2 n- <= 1 LDL margin 5.959359275576908e-08 S44 -0.002229897305369377
+  patch 3 n- <= 0 LDL margin 5.9573838122152086e-08 S44 -0.0023904088884592056
+alpha 3/5 lambda 5/4 P None lower-triangle nonzero 17104 maximum Schur difference 4.623895710764714e-10
+Patches: min a, max c/a, max edge loss 0.23318063062325875 0.0005470156089498973 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.932385078600089e-08 S44 -0.004565040580928326
+  patch 2 n- <= 1 LDL margin 5.9581896773786736e-08 S44 -0.001887948252260685
+  patch 3 n- <= 0 LDL margin 5.9236947180930184e-08 S44 -0.002007470466196537
+alpha 53/100 lambda 29/25 P None lower-triangle nonzero 17104 maximum Schur difference 4.65428140472568e-10
+Patches: min a, max c/a, max edge loss 0.03318021822325874 0.0017874520870067479 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.9581179492937014e-08 S44 -0.008212069980800152
+  patch 2 n- <= 1 LDL margin 5.959386470793119e-08 S44 -0.0032778820022940636
+  patch 3 n- <= 0 LDL margin 5.9554277437983165e-08 S44 -0.0036050304770469666
+alpha 73/100 lambda 71/100 P None lower-triangle nonzero 17104 maximum Schur difference 4.600072267546551e-10
+Patches: min a, max c/a, max edge loss 0.03318021822325874 0.0017874520870067479 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.959146990626167e-08 S44 -0.008490429259836674
+  patch 2 n- <= 1 LDL margin 5.9545362427020806e-08 S44 -0.003342004492878914
+  patch 3 n- <= 0 LDL margin 5.9480851244748235e-08 S44 -0.0036887340247631073
+alpha 73/100 lambda 5/4 P None lower-triangle nonzero 17104 maximum Schur difference 4.6423012396018537e-10
+Patches: min a, max c/a, max edge loss 0.03318021822325874 0.0017874520870067479 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.957244358609773e-08 S44 -0.008247020654380322
+  patch 2 n- <= 1 LDL margin 5.951768689604728e-08 S44 -0.0032860366627573967
+  patch 3 n- <= 0 LDL margin 5.953080581495776e-08 S44 -0.0036156466230750084
+alpha 73/100 lambda 39/50 P None lower-triangle nonzero 17104 maximum Schur difference 4.455475988152102e-10
+Patches: min a, max c/a, max edge loss 0.10318036256325874 0.0007592606273815842 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.9596778985955294e-08 S44 -0.006373468786478043
+  patch 2 n- <= 1 LDL margin 5.9575840722834715e-08 S44 -0.0025961194187402725
+  patch 3 n- <= 0 LDL margin 5.956470997639067e-08 S44 -0.002804843708872795
+alpha 33/50 lambda 147/200 P None lower-triangle nonzero 17104 maximum Schur difference 4.5682080340725406e-10
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+  patch 1 n- <= 1 LDL margin 5.953775833681695e-08 S44 -0.04743331763893366
+  patch 2 n- <= 1 LDL margin 5.9525068983790924e-08 S44 -0.03238876909017563
+  patch 3 n- <= 0 LDL margin 5.9544593770271567e-08 S44 -0.029820622876286507
+alpha 0 lambda 1989/20000 P 47/10 lower-triangle nonzero 17104 maximum Schur difference 4.566178546383526e-10
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+  patch 1 n- <= 1 LDL margin 5.840435956306942e-08 S44 -0.037597863003611565
+  patch 2 n- <= 1 LDL margin 5.906495630253017e-08 S44 -0.02556043304502964
+  patch 3 n- <= 0 LDL margin 5.6445915861672e-08 S44 -0.023555442690849304
+alpha 0 lambda 43/1000 P 6 lower-triangle nonzero 17104 maximum Schur difference 4.500215755598447e-10
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+  patch 1 n- <= 1 LDL margin 5.945748473283651e-08 S44 -0.01990123838186264
+  patch 2 n- <= 1 LDL margin 5.949621752570799e-08 S44 -0.013239524327218533
+  patch 3 n- <= 0 LDL margin 5.748370412168158e-08 S44 -0.01225510984659195
+alpha 0 lambda 261/100 P 12 lower-triangle nonzero 17104 maximum Schur difference 4.4293844286835693e-10
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+  patch 1 n- <= 1 LDL margin 5.936283680895561e-08 S44 -0.002141479402780533
+  patch 2 n- <= 1 LDL margin 5.946045578851598e-08 S44 -0.0009013116359710693
+  patch 3 n- <= 0 LDL margin 5.8742110379243365e-08 S44 -0.000935516320168972
+alpha 0 lambda 78/25 P None lower-triangle nonzero 17104 maximum Schur difference 4.5435899487245024e-10
+ASSEMBLY CHECK PASSED
+
+===== audit_symbol.py ROOT =====
+lift 120 directed links 480 edge gauges 296 cycle shifts 15
+direct Gamma 1 all traces, pressures, negatives 148 8 8 dominance 0.004929573293371519
+direct Gamma -1 all traces, pressures, negatives 148 8 11 dominance 0.010753088881694574
+direct Gamma 1 all traces, pressures, negatives 148 8 8 dominance 0.0002932780187806907
+direct Gamma 1 xyz+ traces, pressures, negatives 37 8 8 dominance 0.001213613306225108
+direct Gamma 1 xy traces, pressures, negatives 18 0 0 dominance 0.00027779560606245994
+direct Gamma -1 all traces, pressures, negatives 148 8 11 dominance 0.0005820768934144058
+direct Gamma 1 all traces, pressures, negatives 148 8 8 dominance 0.04229507558178342
+direct Gamma -1 all traces, pressures, negatives 148 8 11 dominance 0.0021509398493538404
+point (1, 0, 0) 1 1.9300903659313917e-05
+point (1, 1, 0) 1 1.912890002131462e-05
+point (1, 1, 1) 1 1.933169551193714e-05
+point (2, 0, 0) 3 1.568300649523735e-05
+point (2, 2, 0) 3 1.452528522349894e-05
+point (2, 2, 2) 3 1.4530349289998412e-05
+independent negative (1, 0, 0) -0.007189235765217293
+point (2, 2, 0) 2 lift 0 worst 1.9264320144429803e-05
+point (2, 0, 0) 2 lift 4 worst 1.9161408999934793e-05
+point (2, 0, 0) 3 lift 2 worst 1.434449222870171e-05
+point (2, 2, 0) 3 lift 0 worst 1.434449222870171e-05
+point (2, 2, 2) 3 lift 0 worst 1.434449222870171e-05
+point (2, 0, 0) 4 lift 2 worst 1.4423130778595805e-05
+point (2, 2, 0) 4 lift 0 worst 1.4423130778595805e-05
+point (2, 2, 2) 4 lift 0 worst 1.4423130778595805e-05
+point (2, 0, 0) 5 lift 2 worst 1.4315708540380001e-05
+point (2, 2, 0) 5 lift 0 worst 1.4315708540380001e-05
+point (2, 2, 2) 5 lift 0 worst 1.4315708540380001e-05
+point (2, 0, 0) 6 lift 2 worst 1.430092379450798e-05
+point (2, 2, 0) 6 lift 0 worst 1.430092379450798e-05
+point (2, 2, 2) 6 lift 0 worst 1.430092379450798e-05
+point (2, 2, 0) 7 lift 0 worst 1.449347473680973e-05
+point (2, 2, 2) 7 lift 0 worst 1.4457327779382467e-05
+point (2, 2, 0) 8 lift 0 worst 1.4631426893174648e-05
+point (2, 2, 2) 8 lift 0 worst 1.4486606232821941e-05
+point (2, 0, 0) 5 lift 0 worst 1.5636207535862923e-05
+point (2, 0, 0) 6 lift 0 worst 1.5691242879256606e-05
+point (2, 2, 2) 10 lift 0 worst 1.4559802366420627e-05
+point (2, 2, 2) 12 lift 0 worst 1.4498888049274683e-05
+independent negative (0, 0, 0) -0.0058040436790005034
+cover r2 0.0729 required 354059 not covered 0 accepted [(4, 13), (8, 29), (16, 41), (32, 53), (64, 154), (128, 543)] tried/pass/used/unique pass 2431 2254 2254 1636 worst 1.432854332961142e-05 loss 0.8065093511728341 err 2.2567440851606335e-06 seconds 26.9
+cover r2 0.09 required 45119 not covered 0 accepted [(4, 13), (8, 28), (16, 41), (32, 67), (64, 277)] tried/pass/used/unique pass 1205 1120 1120 836 worst 1.4309684047475457e-05 loss 0.8066550826185774 err 2.2567340500767585e-06 seconds 13.8
+cover r2 0.1296 required 44653 not covered 0 accepted [(4, 13), (8, 26), (16, 43), (32, 125)] tried/pass/used/unique pass 620 579 579 446 worst 1.4330842532217503e-05 loss 0.8069559327738232 err 2.256713333981253e-06 seconds 6.8
+cover r2 0.2209 required 43319 not covered 0 accepted [(4, 10), (8, 39), (16, 69), (32, 21)] tried/pass/used/unique pass 468 438 438 350 worst 1.4352583093568683e-05 loss 0.8076501345759082 err 2.256665637023758e-06 seconds 5.2
+cover r2 0.4225 required 39344 not covered 0 accepted [(4, 8), (8, 41), (16, 91)] tried/pass/used/unique pass 439 413 413 310 worst 1.4362245565280318e-05 loss 0.8092282440247932 err 2.256557648960822e-06 seconds 5.4
+cover r2 0.8649 required 27073 not covered 0 accepted [(4, 4), (8, 53), (16, 8)] tried/pass/used/unique pass 246 230 230 178 worst 1.4366698451340199e-05 loss 0.812376643729095 err 2.256344090900697e-06 seconds 2.9
+cover r2 1.7161 required 5016 not covered 0 accepted [(4, 2), (8, 15)] tried/pass/used/unique pass 71 67 67 62 worst 1.4455668861046433e-05 loss 0.8167931088428726 err 2.256048665882915e-06 seconds 0.8
+Laurent arrays compared entrywise 26 integer coefficients 1919840
+PASS: alternative assembly, Gamma, points and continuous cover
+
+===== sensitivity.py ROOT =====
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Eight sites and three deck generators, walk lengths <= 2
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+PASS: bundled arc segments imply the integral table for the assumed tail bound
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+discarded alpha=.71 lambda=.83 ph=.73. Hessian bounds 23/100 23/100
+Patches: min a, max c/a, max edge loss 0.053180259463258744 0.0011152267948500328 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.928773388254318e-08 S44 -0.007633453235030174
+  patch 2 n- <= 1 LDL margin 5.9589234562195434e-08 S44 -0.003060408867895603
+  patch 3 n- <= 0 LDL margin 5.957484641799231e-08 S44 -0.003347158432006836
+  negative dimension >= 8 scaled dominance 0.05428944637235823
+discarded alpha=.71 lambda=.83 ph=.73. Hessian bounds 23/100 1121/5000
+Patches: min a, max c/a, max edge loss 0.053180259463258744 0.0011152267948500328 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.928773388254318e-08 S44 -0.007633453235030174
+  patch 2 n- <= 1 LDL margin 5.958900666093388e-08 S44 -0.0030585061758756638
+  patch 3 n- <= 0 LDL margin 5.957484641799231e-08 S44 -0.003347158432006836
+  negative dimension >= 8 scaled dominance 0.04858983883843927
+discarded alpha=.71 lambda=.83 ph=.73. Hessian bounds 1481/10000 23/100
+Patches: min a, max c/a, max edge loss 0.053180259463258744 0.0011152267948500328 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.958784549742534e-08 S44 -0.007549411617219448
+  patch 2 n- <= 1 LDL margin 5.9589234562195434e-08 S44 -0.003060408867895603
+  patch 3 n- <= 0 LDL margin 5.957484641799231e-08 S44 -0.003347158432006836
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.95996484139197e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.016288708636294325 0.8105843550115703
+discarded alpha=.71 lambda=.83 ph=.73. Hessian bounds 1481/10000 1121/5000
+Patches: min a, max c/a, max edge loss 0.053180259463258744 0.0011152267948500328 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.958784549742534e-08 S44 -0.007549411617219448
+  patch 2 n- <= 1 LDL margin 5.958900666093388e-08 S44 -0.0030585061758756638
+  patch 3 n- <= 0 LDL margin 5.957484641799231e-08 S44 -0.003347158432006836
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.960178812386198e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.016288708636294325 0.8105843550115703
+PASS: the discarded reduction depends on the F1 input in these four tests
+
+===== verify_band.py ROOT --coarse-control ATTACHMENTS =====
+Welded reference Hessian inputs (Fraction(23, 100), Fraction(23, 100), Fraction(0, 1))
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Eight sites and three deck generators, walk lengths <= 2
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+PASS: bundled arc segments imply the integral table for the assumed tail bound
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+Coarser .02 terminal control, changed rows [('12', 19), ('flat12', 19), ('24', 0), ('24', 19), ('flat24', 0), ('flat24', 19), ('a', 0), ('a', 19), ('b', 0), ('b', 19), ('2', 0), ('2', 19)]
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489999,-109920152]*1e-9 [329381072,329734660]*1e-9 [-877972576,-876849751]*1e-9
+Face budgets (true): [17975679,19137735]*1e-9 [30910713,31639723]*1e-9 [-1132697,1133309]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.16318048628325874 0.0006439435825771119 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.957186931425417e-08 S44 -0.005455555394291878
+  patch 2 n- <= 1 LDL margin 5.954339781609695e-08 S44 -0.002229904755949974
+  patch 3 n- <= 0 LDL margin 5.956097822340219e-08 S44 -0.0023904191330075264
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.960083555156502e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.04129281263969424 1.2041508062657906
+  On the volume kernel beta_* 1.2424049881307198
+Patches: min a, max c/a, max edge loss 0.23318063062325875 0.0005470156089498973 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.9318916653759275e-08 S44 -0.004565057344734669
+  patch 2 n- <= 1 LDL margin 5.958298436767494e-08 S44 -0.001887952908873558
+  patch 3 n- <= 0 LDL margin 5.931371616926544e-08 S44 -0.002007477916777134
+  Gamma inversion -1 all dim 151 LDL negatives 6 margin 5.82431149231219e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.04098964847034122 1.1153506829427409
+  On the volume kernel beta_* 1.153303354082579
+Patches: min a, max c/a, max edge loss 0.03318021822325874 0.0017874520870067479 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.953470800459937e-08 S44 -0.008212137967348099
+  patch 2 n- <= 1 LDL margin 5.959546542205518e-08 S44 -0.003277895972132683
+  patch 3 n- <= 0 LDL margin 5.949609599241159e-08 S44 -0.003605061210691929
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.953139474325926e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.01141389617680536 0.6951301583700302
+  patch 1 n- <= 1 LDL margin 5.9597524948346574e-08 S44 -0.008490502834320068
+  patch 2 n- <= 1 LDL margin 5.946547043558138e-08 S44 -0.0033420193940401077
+  patch 3 n- <= 0 LDL margin 5.9499248497956636e-08 S44 -0.0036887656897306442
+  Gamma inversion 1 xyz+ dim 153 LDL negatives 5 margin 5.944419007956301e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.04524028676403133 1.1943074273242416
+  patch 1 n- <= 1 LDL margin 5.9567914153109206e-08 S44 -0.008247088640928268
+  patch 2 n- <= 1 LDL margin 5.9489811711122965e-08 S44 -0.003286050632596016
+  patch 3 n- <= 0 LDL margin 5.953407255660639e-08 S44 -0.0036156773567199707
+  Gamma inversion 1 xy dim 148 LDL negatives 0 margin 5.959734765623715e-08
+  No pressure, beta_* 0.7777034246013647
+Patches: min a, max c/a, max edge loss 0.10318036256325874 0.0007592606273815842 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.9576149546627665e-08 S44 -0.006373504176735878
+  patch 2 n- <= 1 LDL margin 5.9593036195119043e-08 S44 -0.0025961287319660187
+  patch 3 n- <= 0 LDL margin 5.957320902793789e-08 S44 -0.0028048595413565636
+  Gamma inversion -1 all dim 151 LDL negatives 6 margin 5.958176002212922e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.023039765729571334 0.709725770510045
+Z14 trace, transverse, shared 3.03394012151988 1.37882281075994 0.11907019215
+Divergence deficit, squared angular error 0.04066222612827143 0.003473137462486782
+Site second moment <= 1.609637931362581 fourth moment in 0.5974635029718746 0.7278833412018825
+Gamma pressure contrast, quotient <= 1.7990055506158464
+Long wave: x,y,z,det,det(.265) 0.034686274509803924 0.023906501867850857 0.67359299054099 0.0032949869333400916 0.0032734057861399783
+k,L,flux,third 0.425 0.3342371001462633 0.26437781882012107 0.5608335006135868
+k,L,flux,third 0.494 0.3968101308461693 0.3760355632481535 0.34164130727299935
+All directions .35 x,y,z,xu,yu,xz-xu^2,det 0.011259105144601801 0.009738393385198708 0.4519301742071165 0.06472602739726027 0.0 0.0008988707267852459 8.753556739874194e-06
+All directions .425 x,y,z,xu,yu,xz-xu^2,det 0.019651734329303394 0.0030562367359721824 0.3366247298866571 0.07859589041095891 0.0 0.0004379457709146403 1.3384659534329815e-06
+All directions .472 x,y,z,xu,yu,xz-xu^2,det 0.033264372879902186 0.007677799135418903 0.2509486374915833 0.08728767123287672 0.0 0.0007285115019646557 5.5933649799269605e-06
+Diagonal shear x,y,z,xu,yu,xz-xu^2,det 0.016335965913248766 0.01836096372038835 0.6279213839890411 0.09135616438356164 0.0 0.0019117535541686285 3.5101637650413673e-05
+Off-diagonal shear x,y,z,xu,yu,xz-xu^2,det 0.007173662231594352 0.012515068544 0.5320032477636453 0.05664082191780822 0.01947880555609248 0.0006082288980427306 4.890167692930975e-06
+Transverse trial M/Z, Robin/Z, gradient residual, limiting upper 0.027096924873792144 0.022728301962355105 0.010937383300071537 0.5890431034760022
+Axial k, correction, coefficient, absolute upper 1.571 0.07974410526204063 0.6999108698266779 1.727408723077904
+Axial k, correction, coefficient, absolute upper 1.0473333333333332 0.06505193293343417 0.6278619502261539 0.6887062379991586
+Axial k, correction, coefficient, absolute upper 0.6284 0.059444441295270045 0.6015850646523142 0.23755785672792995
+Axial k, correction, coefficient, absolute upper 0.3491111111111111 0.057516359931976326 0.5927653593968976 0.07224539310475449
+Axial k, correction, coefficient, absolute upper 0.35 0.05752060667406447 0.5927846650631274 0.07261612147023311
+Axial k, correction, coefficient, absolute upper 1.0473333333333332 0.06505193293343417 0.6278619502261539 0.6887062379991586
+Axial k, correction, coefficient, absolute upper 0.7855 0.06111120616460116 0.609298988028949 0.3759437209284889
+Axial k, correction, coefficient, absolute upper 0.6284 0.059444441295270045 0.6015850646523142 0.23755785672792995
+Axial k, correction, coefficient, absolute upper 0.5236666666666666 0.058576590176946865 0.5976015663567984 0.16387835193697767
+Axial k, correction, coefficient, absolute upper 0.44885714285714284 0.05806544259063562 0.5952658525266481 0.11992983917842621
+Axial k, correction, coefficient, absolute upper 0.39275 0.05773843512351511 0.5937756160439313 0.0915914103247925
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002655352351246922 0.3368076525167413
+  patch 1 n- <= 1 LDL margin 5.92519640984186e-08 S44 -0.002141481265425682
+  patch 2 n- <= 1 LDL margin 5.9396472973947655e-08 S44 -0.0009013116359710693
+  patch 3 n- <= 0 LDL margin 5.8261820350159395e-08 S44 -0.000935516320168972
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.9571363694296394e-08
+  Gamma inversion -1 all dim 151 LDL negatives 6 margin 5.958174312083352e-08
+  Gamma mass with flux penalty 1.30, beta_* 3.0762443723240054
+  Gamma restricted mass: G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.008458883429816464 3.1051646129687507
+  patch 1 n- <= 1 LDL margin 5.9388237913658536e-08 S44 -0.037597864866256714
+  patch 2 n- <= 1 LDL margin 5.9578399691898774e-08 S44 -0.02556043304502964
+  patch 3 n- <= 0 LDL margin 5.7501432528404417e-08 S44 -0.02355544362217188
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 0.03501554656728712
+  harmonics 73840 D 1.8046975135803223
+  row loss on unit cube <= 0.7656876485548755 rounding <= 6.352615979365872e-07
+  real cyclic cover 3 omitted pressure / all shifts / reversed phase -3135618235633026582738 270015016498717721677758 -28563806714637976261884
+  real cyclic cover 4 omitted pressure / all shifts / reversed phase -725613613366174635240 102480087077256625178132 52342421083674329353288
+  real cyclic cover 2 omitted pressure / all shifts / reversed phase -107100415673060062256 126974114200805285963168 0
+  negative control, phase and integer Rayleigh quotient (0, 0, 0) -12080564610754332399441855188 / 2080674943934572667631933849600
+  cover r^2 >= 729/10000 slope 3/40 boxes by denominator [(4, 13), (8, 29), (16, 42), (32, 47), (64, 155), (128, 535)] certified node tests 2234 min margin 2.8890324213923235e-05 seconds 61.14
+  boxes, attempted, passed, used, phases, grid, covered 821 2409 2234 2234 1621 128 354059
+  patch 1 n- <= 1 LDL margin 5.797208887137262e-08 S44 -0.03759834170341492
+  patch 2 n- <= 1 LDL margin 5.946279540629439e-08 S44 -0.025560565292835236
+  patch 3 n- <= 0 LDL margin 5.906886246786661e-08 S44 -0.023555590771138668
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 0.051015067398330345
+  harmonics 73840 D 1.804720401763916
+  row loss on unit cube <= 0.7658280859892004 rounding <= 6.352549044019717e-07
+  cover r^2 >= 9/100 slope 3/40 boxes by denominator [(4, 13), (8, 28), (16, 41), (32, 67), (64, 277)] certified node tests 1120 min margin 2.890384997253359e-05 seconds 29.42
+  boxes, attempted, passed, used, phases, grid, covered 426 1205 1120 1120 836 64 45119
+  patch 1 n- <= 1 LDL margin 5.9088320014374886e-08 S44 -0.03759932704269886
+  patch 2 n- <= 1 LDL margin 5.9564201032077446e-08 S44 -0.025560838170349598
+  patch 3 n- <= 0 LDL margin 5.848529803746123e-08 S44 -0.023555893450975418
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 0.08401363705034917
+  harmonics 73840 D 1.8047676980495453
+  row loss on unit cube <= 0.7661179848280458 rounding <= 6.352410960863697e-07
+  cover r^2 >= 81/625 slope 7/100 boxes by denominator [(4, 13), (8, 26), (16, 43), (32, 125)] certified node tests 579 min margin 2.8895789153743356e-05 seconds 17.06
+  boxes, attempted, passed, used, phases, grid, covered 207 620 579 579 446 64 44653
+  patch 1 n- <= 1 LDL margin 5.9236448161892116e-08 S44 -0.03760159946978092
+  patch 2 n- <= 1 LDL margin 5.9156555502434995e-08 S44 -0.02556146588176489
+  patch 3 n- <= 0 LDL margin 5.921547592868439e-08 S44 -0.023556592874228954
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 0.1600080782795325
+  harmonics 73840 D 1.8048767745494843
+  row loss on unit cube <= 0.7667869396212333 rounding <= 6.352092943862075e-07
+  cover r^2 >= 2209/10000 slope 67/1000 boxes by denominator [(4, 11), (8, 34), (16, 64), (32, 15)] certified node tests 407 min margin 2.8935366449100997e-05 seconds 11.85
+  boxes, attempted, passed, used, phases, grid, covered 124 434 407 407 322 64 43319
+  patch 1 n- <= 1 LDL margin 5.907825529303979e-08 S44 -0.037606763653457165
+  patch 2 n- <= 1 LDL margin 5.8646550061057825e-08 S44 -0.025562891736626625
+  patch 3 n- <= 0 LDL margin 5.94931330255796e-08 S44 -0.023558178916573524
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 0.3319838377277555
+  harmonics 73840 D 1.805124655365944
+  row loss on unit cube <= 0.7683076300091081 rounding <= 6.351373045831998e-07
+  cover r^2 >= 169/400 slope 3/50 boxes by denominator [(4, 8), (8, 41), (16, 91)] certified node tests 413 min margin 2.8905607909870956e-05 seconds 12.96
+  boxes, attempted, passed, used, phases, grid, covered 140 439 413 413 310 64 39344
+  patch 1 n- <= 1 LDL margin 5.94754310503059e-08 S44 -0.037617054767906666
+  patch 2 n- <= 1 LDL margin 5.872305201367364e-08 S44 -0.02556572575122118
+  patch 3 n- <= 0 LDL margin 5.875428167134889e-08 S44 -0.023561332374811172
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 0.6718883425930268
+  harmonics 73840 D 1.80561862885952
+  row loss on unit cube <= 0.7713414721861844 rounding <= 6.349949317752124e-07
+  cover r^2 >= 8649/10000 slope 1/20 boxes by denominator [(4, 5), (8, 47), (16, 8)] certified node tests 224 min margin 2.8930639775465172e-05 seconds 6.51
+  boxes, attempted, passed, used, phases, grid, covered 60 239 224 224 171 64 27073
+  patch 1 n- <= 1 LDL margin 5.6171576706633284e-08 S44 -0.03763146698474884
+  patch 2 n- <= 1 LDL margin 5.927221320394687e-08 S44 -0.0255696764215827
+  patch 3 n- <= 0 LDL margin 5.664611367751522e-08 S44 -0.023565730080008507
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028763364528341915 0.006774875721637861 1.1416523135089311
+  harmonics 73840 D 1.8063104152679443
+  row loss on unit cube <= 0.7755972094513203 rounding <= 6.347979791543334e-07
+  cover r^2 >= 17161/10000 slope 1/25 boxes by denominator [(4, 2), (8, 15)] certified node tests 67 min margin 2.8964732843084207e-05 seconds 1.98
+  boxes, attempted, passed, used, phases, grid, covered 17 71 67 67 62 64 5016
+Group sums: boxes, tried, passed, used, phases, covered 1795 5417 5044 5044 3768 558583
+  patch 1 n- <= 1 LDL margin 5.8542920447987134e-08 S44 -0.019846424460411072
+  patch 2 n- <= 1 LDL margin 5.9453175053913855e-08 S44 -0.013224629685282707
+  patch 3 n- <= 0 LDL margin 5.857778032587075e-08 S44 -0.012238524854183197
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.8550262864837516
+  harmonics 73840 D 0.9526283740997314
+  row loss on unit cube <= 1.0207385825006163 rounding <= 6.373501632572776e-07
+  point (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.977703147107047e-05
+  patch 1 n- <= 1 LDL margin 5.9475065804693727e-08 S44 -0.019873442128300667
+  patch 2 n- <= 1 LDL margin 5.9063194258719834e-08 S44 -0.013232005760073662
+  patch 3 n- <= 0 LDL margin 5.717883965987578e-08 S44 -0.012246737256646156
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 1.7243851057714243
+  harmonics 73840 D 0.953925222158432
+  row loss on unit cube <= 1.0323335565678604 rounding <= 6.370071649053344e-07
+  point (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9763363617679728e-05
+  patch 1 n- <= 1 LDL margin 5.916457031810877e-08 S44 -0.01990124024450779
+  patch 2 n- <= 1 LDL margin 5.945699722904171e-08 S44 -0.013239525258541107
+  patch 3 n- <= 0 LDL margin 5.775938835335119e-08 S44 -0.012255110777914524
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 2.5933180500190947
+  harmonics 73840 D 0.9552595317363739
+  row loss on unit cube <= 1.0442983550305862 rounding <= 6.366640761534814e-07
+  point (Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)) negative index <= 0 margin >= 2.9786425668434924e-05
+  patch 1 n- <= 1 LDL margin 5.7835141022945795e-08 S44 -0.01983244251459837
+  patch 2 n- <= 1 LDL margin 5.955763098522494e-08 S44 -0.013220785185694695
+  patch 3 n- <= 0 LDL margin 5.8915168897143995e-08 S44 -0.012234246358275414
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.395193078142631
+  harmonics 73840 D 0.9519572407007217
+  row loss on unit cube <= 1.0147517149098622 rounding <= 6.375314676732025e-07
+  point (Fraction(2, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.917105252125962e-05
+  patch 1 n- <= 1 LDL margin 5.955605291094186e-08 S44 -0.019844895228743553
+  patch 2 n- <= 1 LDL margin 5.9333876320630645e-08 S44 -0.013224209658801556
+  patch 3 n- <= 0 LDL margin 5.948068686774616e-08 S44 -0.01223805733025074
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.8050501883153406
+  harmonics 73840 D 0.9525549709796906
+  row loss on unit cube <= 1.0200830836450652 rounding <= 6.373698719919219e-07
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(0, 1)) negative index <= 0 margin >= 2.903090174950773e-05
+  patch 1 n- <= 1 LDL margin 5.8353290846021014e-08 S44 -0.01985751185566187
+  patch 2 n- <= 1 LDL margin 5.8812753476695335e-08 S44 -0.013227664865553379
+  patch 3 n- <= 0 LDL margin 5.782800735551823e-08 S44 -0.012241903692483902
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 1.2148126423098546
+  harmonics 73840 D 0.9531605690717697
+  row loss on unit cube <= 1.0254927341078395 rounding <= 6.372082469452423e-07
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(2, 3)) negative index <= 0 margin >= 2.902470404747559e-05
+Cubic period 2 lambda 1.75 goal 1.734 P 12
+  patch 1 n- <= 1 LDL margin 5.948671285187993e-08 S44 -0.01987375784665346
+  patch 2 n- <= 1 LDL margin 5.793859090923699e-08 S44 -0.013232091441750526
+  patch 3 n- <= 0 LDL margin 5.838778596052728e-08 S44 -0.012246832251548767
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 1.7343752595880693
+  harmonics 73840 D 0.9539403766393661
+  row loss on unit cube <= 1.0324689347595932 rounding <= 6.370032215874399e-07
+  point (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9735320144899657e-05
+Cubic period 2 lambda 2.35 goal 2.33 P 12
+  patch 1 n- <= 1 LDL margin 5.95006033045004e-08 S44 -0.019892849028110504
+  patch 2 n- <= 1 LDL margin 5.9557946096832964e-08 S44 -0.013237263076007366
+  patch 3 n- <= 0 LDL margin 5.947754678856955e-08 S44 -0.01225259155035019
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 2.3336815403467157
+  harmonics 73840 D 0.9548567533493042
+  row loss on unit cube <= 1.0406828967922617 rounding <= 6.36766615880191e-07
+  point (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) negative index <= 4 margin >= 2.9758600312915218e-05
+Cubic period 3 lambda .816 goal .80 P 12
+  patch 1 n- <= 1 LDL margin 5.727417739008962e-08 S44 -0.019844772294163704
+  patch 2 n- <= 1 LDL margin 5.955700937594622e-08 S44 -0.01322417613118887
+  patch 3 n- <= 0 LDL margin 5.934023660887329e-08 S44 -0.012238020077347755
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.8010520396484552
+  harmonics 73840 D 0.9525490701198578
+  row loss on unit cube <= 1.0200307107079574 rounding <= 6.373714487861726e-07
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(0, 1)) negative index <= 0 margin >= 2.9099819976105556e-05
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(2, 3)) negative index <= 0 margin >= 2.903283429087078e-05
+  point (Fraction(2, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9032606571152697e-05
+Cubic period 4 lambda .426 goal .41 P 12
+  patch 1 n- <= 1 LDL margin 5.857866434043569e-08 S44 -0.019832925871014595
+  patch 2 n- <= 1 LDL margin 5.922939329635794e-08 S44 -0.013220918364822865
+  patch 3 n- <= 0 LDL margin 5.806449827652608e-08 S44 -0.012234394438564777
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.41118927722997545
+  harmonics 73840 D 0.9519804418087006
+  row loss on unit cube <= 1.0149583134797915 rounding <= 6.37525161578667e-07
+  point (Fraction(1, 2), Fraction(1, 2), Fraction(0, 1)) negative index <= 0 margin >= 2.909778640851346e-05
+  point (Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)) negative index <= 0 margin >= 2.901909938961278e-05
+  point (Fraction(1, 2), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9017105458231662e-05
+Cubic period 5 lambda .266 goal .25 P 12
+  patch 1 n- <= 1 LDL margin 5.951984951431706e-08 S44 -0.01982810813933611
+  patch 2 n- <= 1 LDL margin 5.924077573862899e-08 S44 -0.013219589367508888
+  patch 3 n- <= 0 LDL margin 5.870894334884327e-08 S44 -0.012232915498316288
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.2512207970264974
+  harmonics 73840 D 0.9517491906881332
+  row loss on unit cube <= 1.012897478876493 rounding <= 6.375882148634826e-07
+  point (Fraction(2, 5), Fraction(2, 5), Fraction(0, 1)) negative index <= 0 margin >= 2.9075137003967133e-05
+  point (Fraction(2, 5), Fraction(2, 5), Fraction(2, 5)) negative index <= 0 margin >= 2.8992843606967522e-05
+  point (Fraction(2, 5), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9029524766022163e-05
+Cubic period 6 lambda .186 goal .17 P 12
+  patch 1 n- <= 1 LDL margin 5.895835976507215e-08 S44 -0.0198257090523839
+  patch 2 n- <= 1 LDL margin 5.938984069241101e-08 S44 -0.013218926265835762
+  patch 3 n- <= 0 LDL margin 5.949471116158282e-08 S44 -0.012232177890837193
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.1712311488084615
+  harmonics 73840 D 0.9516340345144272
+  row loss on unit cube <= 1.0118713974378284 rounding <= 6.376197394519778e-07
+  point (Fraction(1, 3), Fraction(1, 3), Fraction(0, 1)) negative index <= 0 margin >= 2.903368558951347e-05
+  point (Fraction(1, 3), Fraction(1, 3), Fraction(1, 3)) negative index <= 0 margin >= 2.9074588854316463e-05
+  point (Fraction(1, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9002107501036045e-05
+Cubic period 7 lambda .131 goal .124 P 4.7
+  patch 1 n- <= 1 LDL margin 5.92239534392038e-08 S44 -0.04743426293134689
+  patch 2 n- <= 1 LDL margin 5.9548191823603814e-08 S44 -0.032389030791819096
+  patch 3 n- <= 0 LDL margin 5.881184546338219e-08 S44 -0.029820913448929787
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.022531302213867833 0.005306985981949658 0.1244790956194609
+  harmonics 73840 D 2.276844620704651
+  row loss on unit cube <= 0.7098864047590255 rounding <= 6.346660670064619e-07
+  point (Fraction(2, 7), Fraction(2, 7), Fraction(0, 1)) negative index <= 0 margin >= 2.9064634285758117e-05
+  point (Fraction(2, 7), Fraction(2, 7), Fraction(2, 7)) negative index <= 0 margin >= 2.9044364186520122e-05
+Cubic period 8 lambda .09945 goal .0929 P 4.7
+  patch 1 n- <= 1 LDL margin 5.939907637722956e-08 S44 -0.04743331950157881
+  patch 2 n- <= 1 LDL margin 5.951577258697345e-08 S44 -0.0323887700214982
+  patch 3 n- <= 0 LDL margin 5.9401006843587355e-08 S44 -0.02982062380760908
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.022531302213867833 0.005306985981949658 0.09293113570663121
+  harmonics 73840 D 2.2767993360757828
+  row loss on unit cube <= 0.709639438005215 rounding <= 6.346794626244101e-07
+  point (Fraction(1, 4), Fraction(1, 4), Fraction(0, 1)) negative index <= 0 margin >= 2.9024192698970386e-05
+  point (Fraction(1, 4), Fraction(1, 4), Fraction(1, 4)) negative index <= 0 margin >= 2.9027489559893538e-05
+Cubic period 5 lambda .115 goal .100 P 12
+  patch 1 n- <= 1 LDL margin 5.9472757788652873e-08 S44 -0.019823583774268627
+  patch 2 n- <= 1 LDL margin 5.955910998994949e-08 S44 -0.013218339532613754
+  patch 3 n- <= 0 LDL margin 5.839210498409422e-08 S44 -0.012231525033712387
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.1002373159370891
+  harmonics 73840 D 0.9515320211648941
+  row loss on unit cube <= 1.0109631898767493 rounding <= 6.376477162117755e-07
+  point (Fraction(2, 5), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9111811360865714e-05
+Cubic period 6 lambda .084 goal .069 P 12
+  patch 1 n- <= 1 LDL margin 5.954117340778561e-08 S44 -0.01982265803962946
+  patch 2 n- <= 1 LDL margin 5.953750925490938e-08 S44 -0.013218083418905735
+  patch 3 n- <= 0 LDL margin 5.777954281713858e-08 S44 -0.012231240049004555
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.05752672905668383 0.013549751443275722 0.0692391178541897
+  harmonics 73840 D 0.951487585902214
+  row loss on unit cube <= 1.0105673443556122 rounding <= 6.376599313850928e-07
+  point (Fraction(1, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9126039732818576e-05
+Cubic period 10 lambda .070 goal .063 P 4.7
+  patch 1 n- <= 1 LDL margin 5.9467410091532224e-08 S44 -0.04743244033306837
+  patch 2 n- <= 1 LDL margin 5.926716573688769e-08 S44 -0.03238852694630623
+  patch 3 n- <= 0 LDL margin 5.944189363201324e-08 S44 -0.029820352792739868
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.022531302213867833 0.005306985981949658 0.06348255202794717
+  harmonics 73840 D 2.276757135987282
+  row loss on unit cube <= 0.7094091585385012 rounding <= 6.346919648458904e-07
+  point (Fraction(1, 5), Fraction(1, 5), Fraction(1, 5)) negative index <= 0 margin >= 2.904443155161973e-05
+Cubic period 12 lambda .049 goal .042 P 4.7
+  patch 1 n- <= 1 LDL margin 5.947359650937802e-08 S44 -0.047431813552975655
+  patch 2 n- <= 1 LDL margin 5.953980584901404e-08 S44 -0.032388352788984776
+  patch 3 n- <= 0 LDL margin 5.9361229661171275e-08 S44 -0.029820160008966923
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.022531302213867833 0.005306985981949658 0.04248327418016855
+  harmonics 73840 D 2.2767270505428314
+  row loss on unit cube <= 0.7092451017566797 rounding <= 6.347008793261555e-07
+  point (Fraction(1, 6), Fraction(1, 6), Fraction(1, 6)) negative index <= 0 margin >= 2.906928594499647e-05
+Cubic m>=3: multiplicity 12, next >= .602 (pi/m)^2
+  patch 1 n- <= 1 LDL margin 5.872624064654132e-08 S44 -0.01985041331499815
+  patch 2 n- <= 1 LDL margin 5.8757103315608934e-08 S44 -0.013225723057985306
+  patch 3 n- <= 0 LDL margin 5.853351545701309e-08 S44 -0.01223974209278822
+  harmonics 73840 D 0.9528198391199112
+  row loss on unit cube <= 1.0224483223344387 rounding <= 6.372989176106625e-07
+  negative control, phase and integer Rayleigh quotient (1, 0, 0) -7899814752973925874949009766 / 1098526484938760778826716807168
+PASS: conditional bound 3/8 times squared reduced wave number
+
+===== verify_band.py ROOT --by-type =====
+Welded reference Hessian inputs (Fraction(1481, 10000), Fraction(1121, 5000), Fraction(0, 1))
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Eight sites and three deck generators, walk lengths <= 2
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+PASS: bundled arc segments imply the integral table for the assumed tail bound
+Material Lb, Le, gradient, mass upper x 10^13 1909500 23117694 106238802 12088492689
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+Patches: min a, max c/a, max edge loss 0.16318048628325874 0.0006392637286080533 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.957974213795978e-08 S44 -0.005414130166172981
+  patch 2 n- <= 1 LDL margin 5.93885830751794e-08 S44 -0.0022288747131824493
+  patch 3 n- <= 0 LDL margin 5.9573838122152086e-08 S44 -0.0023904088884592056
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.96003435961033e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.04127807234204631 1.204189790921537
+  On the volume kernel beta_* 1.242429312361577
+Patches: min a, max c/a, max edge loss 0.23318063062325875 0.0005436348715018096 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.9471721214951516e-08 S44 -0.004536561667919159
+  patch 2 n- <= 1 LDL margin 5.95868487849442e-08 S44 -0.001887214370071888
+  patch 3 n- <= 0 LDL margin 5.9236947180930184e-08 S44 -0.002007470466196537
+  Gamma inversion -1 all dim 151 LDL negatives 6 margin 5.9557909753433144e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.040979154768683274 1.1153762765794608
+  On the volume kernel beta_* 1.153318511655279
+Patches: min a, max c/a, max edge loss 0.03318021822325874 0.0017874520870067479 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.959595151795864e-08 S44 -0.008113875985145569
+  patch 2 n- <= 1 LDL margin 5.9562236659144446e-08 S44 -0.0032757073640823364
+  patch 3 n- <= 0 LDL margin 5.9554277437983165e-08 S44 -0.0036050304770469666
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.958432237495099e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.01141389617680536 0.6951301583700302
+  patch 1 n- <= 1 LDL margin 5.9587081738480406e-08 S44 -0.008384010754525661
+  patch 2 n- <= 1 LDL margin 5.959116010812028e-08 S44 -0.0033397236838936806
+  patch 3 n- <= 0 LDL margin 5.9480851244748235e-08 S44 -0.0036887340247631073
+  Gamma inversion 1 xyz+ dim 153 LDL negatives 5 margin 5.948556544766696e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.04524028676403133 1.1943074273242416
+  patch 1 n- <= 1 LDL margin 5.947479441588024e-08 S44 -0.008147815242409706
+  patch 2 n- <= 1 LDL margin 5.959154183611529e-08 S44 -0.003283848986029625
+  patch 3 n- <= 0 LDL margin 5.953080581495776e-08 S44 -0.0036156466230750084
+  Gamma inversion 1 xy dim 148 LDL negatives 0 margin 5.9598837045917697e-08
+  No pressure, beta_* 0.7777034246013647
+Patches: min a, max c/a, max edge loss 0.10318036256325874 0.0007527630183930341 0.23680765251674127
+  patch 1 n- <= 1 LDL margin 5.950178740750654e-08 S44 -0.0063163479790091515
+  patch 2 n- <= 1 LDL margin 5.9579576160763265e-08 S44 -0.0025947466492652893
+  patch 3 n- <= 0 LDL margin 5.956470997639067e-08 S44 -0.002804843708872795
+  Gamma inversion -1 all dim 151 LDL negatives 6 margin 5.9051597700383465e-08
+  raw flux G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.023032332177036183 0.7097419551258076
+Z14 trace, transverse, shared 3.03394012151988 1.37882281075994 0.11907019215
+Divergence deficit, squared angular error 0.04066222612827143 0.003473137462486782
+Site second moment <= 1.609637931362581 fourth moment in 0.5974635029718746 0.7278833412018825
+Gamma pressure contrast, quotient <= 1.7990055506158464
+Long wave: x,y,z,det,det(.265) 0.034686274509803924 0.023906501867850857 0.67359299054099 0.0032949869333400916 0.0032734057861399783
+k,L,flux,third 0.425 0.3342371001462633 0.26437781882012107 0.5608335006135868
+k,L,flux,third 0.494 0.3968101308461693 0.3760355632481535 0.34164130727299935
+All directions .35 x,y,z,xu,yu,xz-xu^2,det 0.011259105144601801 0.009738393385198708 0.4519301742071165 0.06472602739726027 0.0 0.0008988707267852459 8.753556739874194e-06
+All directions .425 x,y,z,xu,yu,xz-xu^2,det 0.019651734329303394 0.0030562367359721824 0.3366247298866571 0.07859589041095891 0.0 0.0004379457709146403 1.3384659534329815e-06
+All directions .472 x,y,z,xu,yu,xz-xu^2,det 0.033264372879902186 0.007677799135418903 0.2509486374915833 0.08728767123287672 0.0 0.0007285115019646557 5.5933649799269605e-06
+Diagonal shear x,y,z,xu,yu,xz-xu^2,det 0.016335965913248766 0.01836096372038835 0.6279213839890411 0.09135616438356164 0.0 0.0019117535541686285 3.5101637650413673e-05
+Off-diagonal shear x,y,z,xu,yu,xz-xu^2,det 0.007173662231594352 0.012515068544 0.5320032477636453 0.05664082191780822 0.01947880555609248 0.0006082288980427306 4.890167692930975e-06
+Transverse trial M/Z, Robin/Z, gradient residual, limiting upper 0.027096924873792144 0.022728301962355105 0.010937383300071537 0.5890431034760022
+Axial k, correction, coefficient, absolute upper 1.571 0.07974410526204063 0.6999108698266779 1.727408723077904
+Axial k, correction, coefficient, absolute upper 1.0473333333333332 0.06505193293343417 0.6278619502261539 0.6887062379991586
+Axial k, correction, coefficient, absolute upper 0.6284 0.059444441295270045 0.6015850646523142 0.23755785672792995
+Axial k, correction, coefficient, absolute upper 0.3491111111111111 0.057516359931976326 0.5927653593968976 0.07224539310475449
+Axial k, correction, coefficient, absolute upper 0.35 0.05752060667406447 0.5927846650631274 0.07261612147023311
+Axial k, correction, coefficient, absolute upper 1.0473333333333332 0.06505193293343417 0.6278619502261539 0.6887062379991586
+Axial k, correction, coefficient, absolute upper 0.7855 0.06111120616460116 0.609298988028949 0.3759437209284889
+Axial k, correction, coefficient, absolute upper 0.6284 0.059444441295270045 0.6015850646523142 0.23755785672792995
+Axial k, correction, coefficient, absolute upper 0.5236666666666666 0.058576590176946865 0.5976015663567984 0.16387835193697767
+Axial k, correction, coefficient, absolute upper 0.44885714285714284 0.05806544259063562 0.5952658525266481 0.11992983917842621
+Axial k, correction, coefficient, absolute upper 0.39275 0.05773843512351511 0.5937756160439313 0.0915914103247925
+Patches: min a, max c/a, max edge loss 0.6631817234832588 0.0002588962135552097 0.3368076525167413
+  patch 1 n- <= 1 LDL margin 5.954814326153227e-08 S44 -0.0021280506625771523
+  patch 2 n- <= 1 LDL margin 5.949615961962226e-08 S44 -0.0009009446948766708
+  patch 3 n- <= 0 LDL margin 5.8742110379243365e-08 S44 -0.000935516320168972
+  Gamma inversion 1 all dim 153 LDL negatives 5 margin 5.951155085809196e-08
+  Gamma inversion -1 all dim 151 LDL negatives 6 margin 5.958623186077817e-08
+  Gamma mass with flux penalty 1.30, beta_* 3.0763971862757096
+  Gamma restricted mass: G, B^2, loss, beta_* 10.878645409374206 0.008410013691368757 0.00845765464685367 3.1052946733257523
+  patch 1 n- <= 1 LDL margin 5.85880998692413e-08 S44 -0.03758585266768932
+  patch 2 n- <= 1 LDL margin 5.951034797015899e-08 S44 -0.025560093112289906
+  patch 3 n- <= 0 LDL margin 5.6445915861672e-08 S44 -0.023555442690849304
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 0.03501555957073283
+  harmonics 73840 D 1.8041209280490875
+  row loss on unit cube <= 0.7694632965369362 rounding <= 6.352821653454743e-07
+  real cyclic cover 3 omitted pressure / all shifts / reversed phase -3129271665449184495594 270375476745863583845262 -30188451997240639457256
+  real cyclic cover 4 omitted pressure / all shifts / reversed phase -724740489928316313484 102293003874119949374436 51757266289137760525480
+  real cyclic cover 2 omitted pressure / all shifts / reversed phase -107224368966402331432 127652472147098856072376 0
+  negative control, phase and integer Rayleigh quotient (0, 0, 0) -11692033253831422250273842124 / 2080008128873819512955140571136
+  cover r^2 >= 729/10000 slope 3/40 boxes by denominator [(4, 13), (8, 29), (16, 42), (32, 52), (64, 219)] certified node tests 960 min margin 2.8906946427223468e-05 seconds 24.56
+  boxes, attempted, passed, used, phases, grid, covered 355 1032 960 960 723 64 45287
+  patch 1 n- <= 1 LDL margin 5.938566808023395e-08 S44 -0.037586322985589504
+  patch 2 n- <= 1 LDL margin 5.950396996214662e-08 S44 -0.0255602253600955
+  patch 3 n- <= 0 LDL margin 5.879319925934199e-08 S44 -0.023555589839816093
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 0.05101509187891639
+  harmonics 73840 D 1.8041435033082962
+  row loss on unit cube <= 0.7696035456791133 rounding <= 6.352754731153709e-07
+  cover r^2 >= 9/100 slope 3/40 boxes by denominator [(4, 13), (8, 28), (16, 42), (32, 98), (64, 40)] certified node tests 656 min margin 2.8930587450071155e-05 seconds 17.59
+  boxes, attempted, passed, used, phases, grid, covered 221 705 656 656 523 64 45119
+  patch 1 n- <= 1 LDL margin 5.8975848079360716e-08 S44 -0.03758729435503483
+  patch 2 n- <= 1 LDL margin 5.915527063252592e-08 S44 -0.02556049730628729
+  patch 3 n- <= 0 LDL margin 5.7974138450961345e-08 S44 -0.023555892519652843
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 0.08401369657347174
+  harmonics 73840 D 1.8041901290416718
+  row loss on unit cube <= 0.7698930607937118 rounding <= 6.352616687965718e-07
+  cover r^2 >= 81/625 slope 7/100 boxes by denominator [(4, 13), (8, 27), (16, 37), (32, 111)] certified node tests 539 min margin 2.8942243521429267e-05 seconds 15.55
+  boxes, attempted, passed, used, phases, grid, covered 188 577 539 539 417 64 44653
+  patch 1 n- <= 1 LDL margin 5.943123858757646e-08 S44 -0.03758953418582678
+  patch 2 n- <= 1 LDL margin 5.958075678629e-08 S44 -0.02556112501770258
+  patch 3 n- <= 0 LDL margin 5.937378066026394e-08 S44 -0.02355659194290638
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 0.1600082767568126
+  harmonics 73840 D 1.8042976409196854
+  row loss on unit cube <= 0.770561125809801 rounding <= 6.352298736189699e-07
+  cover r^2 >= 2209/10000 slope 67/1000 boxes by denominator [(4, 12), (8, 28), (16, 71)] certified node tests 327 min margin 2.8924474834587932e-05 seconds 9.92
+  boxes, attempted, passed, used, phases, grid, covered 111 346 327 327 256 64 43319
+  patch 1 n- <= 1 LDL margin 5.9501312160887084e-08 S44 -0.03759462386369705
+  patch 2 n- <= 1 LDL margin 5.939373943233601e-08 S44 -0.025562549009919167
+  patch 3 n- <= 0 LDL margin 5.9493520261846785e-08 S44 -0.02355817798525095
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 0.3319846505765266
+  harmonics 73840 D 1.8045419454574585
+  row loss on unit cube <= 0.7720797395818337 rounding <= 6.351579009966635e-07
+  cover r^2 >= 169/400 slope 3/50 boxes by denominator [(4, 8), (8, 41), (16, 91)] certified node tests 413 min margin 2.8943816784032794e-05 seconds 12.0
+  boxes, attempted, passed, used, phases, grid, covered 140 439 413 413 310 64 39344
+  patch 1 n- <= 1 LDL margin 5.9580260048667276e-08 S44 -0.037604767829179764
+  patch 2 n- <= 1 LDL margin 5.9244423542337875e-08 S44 -0.025565380230545998
+  patch 3 n- <= 0 LDL margin 5.864599104382852e-08 S44 -0.023561331443488598
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 0.6718915933915509
+  harmonics 73840 D 1.8050288558006287
+  row loss on unit cube <= 0.7751091950611977 rounding <= 6.350155630774346e-07
+  cover r^2 >= 8649/10000 slope 1/20 boxes by denominator [(4, 5), (8, 49), (16, 4)] certified node tests 207 min margin 2.8905417286992363e-05 seconds 5.89
+  boxes, attempted, passed, used, phases, grid, covered 58 220 207 207 157 64 27073
+  patch 1 n- <= 1 LDL margin 5.8997481677984335e-08 S44 -0.037618971429765224
+  patch 2 n- <= 1 LDL margin 5.957588268558683e-08 S44 -0.025569327175617218
+  patch 3 n- <= 0 LDL margin 5.7527050194421285e-08 S44 -0.023565730080008507
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.028044211014026283 0.006774875721637861 1.1416616086879923
+  harmonics 73840 D 1.8057106286287308
+  row loss on unit cube <= 0.7793582794796525 rounding <= 6.348186577798121e-07
+  cover r^2 >= 17161/10000 slope 1/25 boxes by denominator [(4, 2), (8, 15)] certified node tests 67 min margin 2.8955431848082247e-05 seconds 1.9
+  boxes, attempted, passed, used, phases, grid, covered 17 71 67 67 62 64 5016
+Group sums: boxes, tried, passed, used, phases, covered 1090 3390 3169 3169 2448 249811
+  patch 1 n- <= 1 LDL margin 5.953140747790313e-08 S44 -0.019834053702652454
+  patch 2 n- <= 1 LDL margin 5.84631536036268e-08 S44 -0.013224282301962376
+  patch 3 n- <= 0 LDL margin 5.7771780742366845e-08 S44 -0.012238523922860622
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.8550319323589478
+  harmonics 73840 D 0.9520345777273178
+  row loss on unit cube <= 1.0245565035184159 rounding <= 6.373735693676608e-07
+  point (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9778714525738326e-05
+  patch 1 n- <= 1 LDL margin 5.945012706218513e-08 S44 -0.019860676489770412
+  patch 2 n- <= 1 LDL margin 5.957138592014598e-08 S44 -0.013231651857495308
+  patch 3 n- <= 0 LDL margin 5.786448254741921e-08 S44 -0.012246736325323582
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 1.7244076783542663
+  harmonics 73840 D 0.9533124715089798
+  row loss on unit cube <= 1.0361231460931817 rounding <= 6.37030697803187e-07
+  point (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9781919457280703e-05
+  patch 1 n- <= 1 LDL margin 5.941445792834966e-08 S44 -0.01988806016743183
+  patch 2 n- <= 1 LDL margin 5.9538230470832324e-08 S44 -0.013239162974059582
+  patch 3 n- <= 0 LDL margin 5.748370412168158e-08 S44 -0.01225510984659195
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 2.5933688137829276
+  harmonics 73840 D 0.9546268880367279
+  row loss on unit cube <= 1.0480558382377845 rounding <= 6.366877340902022e-07
+  point (Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)) negative index <= 0 margin >= 2.9797300383715974e-05
+  patch 1 n- <= 1 LDL margin 5.9512065436055726e-08 S44 -0.019820273853838444
+  patch 2 n- <= 1 LDL margin 5.8893609884732665e-08 S44 -0.013220441527664661
+  patch 3 n- <= 0 LDL margin 5.8013973965088066e-08 S44 -0.012234245426952839
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.39519433235633555
+  harmonics 73840 D 0.9513731449842453
+  row loss on unit cube <= 1.018583182560339 rounding <= 6.375548074200044e-07
+  point (Fraction(2, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.91466219233677e-05
+  patch 1 n- <= 1 LDL margin 5.9521609804655736e-08 S44 -0.019832545891404152
+  patch 2 n- <= 1 LDL margin 5.8781464246589374e-08 S44 -0.013223863206803799
+  patch 3 n- <= 0 LDL margin 5.927380489194575e-08 S44 -0.012238056398928165
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.805055204026795
+  harmonics 73840 D 0.9519622027873993
+  row loss on unit cube <= 1.0239025443216332 rounding <= 6.373932712466779e-07
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(0, 1)) negative index <= 0 margin >= 2.9061022582696494e-05
+  patch 1 n- <= 1 LDL margin 5.9437454439704726e-08 S44 -0.019844979979097843
+  patch 2 n- <= 1 LDL margin 5.9241926364725986e-08 S44 -0.013227314688265324
+  patch 3 n- <= 0 LDL margin 5.69271163225234e-08 S44 -0.012241902761161327
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 1.2148239250889374
+  harmonics 73840 D 0.9525590389966965
+  row loss on unit cube <= 1.0292993627787854 rounding <= 6.372317049307963e-07
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(2, 3)) negative index <= 0 margin >= 2.9003401380345295e-05
+Cubic period 2 lambda 1.75 goal 1.734 P 12
+  patch 1 n- <= 1 LDL margin 5.93395747499344e-08 S44 -0.01986098662018776
+  patch 2 n- <= 1 LDL margin 5.8911508656867036e-08 S44 -0.013231737539172173
+  patch 3 n- <= 0 LDL margin 5.8292051016547606e-08 S44 -0.012246831320226192
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 1.734398092244553
+  harmonics 73840 D 0.9533273577690125
+  row loss on unit cube <= 1.036258192137387 rounding <= 6.370267556787823e-07
+  point (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9745969589198284e-05
+Cubic period 2 lambda 2.35 goal 2.33 P 12
+  patch 1 n- <= 1 LDL margin 5.792156038604789e-08 S44 -0.01987979467958212
+  patch 2 n- <= 1 LDL margin 5.871816544252416e-08 S44 -0.01323690265417099
+  patch 3 n- <= 0 LDL margin 5.9263359263659557e-08 S44 -0.012252590619027615
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 2.333722699958116
+  harmonics 73840 D 0.9542301446199417
+  row loss on unit cube <= 1.044450393808846 rounding <= 6.367902361248401e-07
+  point (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) negative index <= 4 margin >= 2.975563435719808e-05
+Cubic period 3 lambda .816 goal .80 P 12
+  patch 1 n- <= 1 LDL margin 5.92416196098869e-08 S44 -0.019832425750792027
+  patch 2 n- <= 1 LDL margin 5.9232823170931975e-08 S44 -0.013223829679191113
+  patch 3 n- <= 0 LDL margin 5.93123311499013e-08 S44 -0.01223801914602518
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.8010570065565342
+  harmonics 73840 D 0.9519564360380173
+  row loss on unit cube <= 1.0238502644698593 rounding <= 6.373948468751944e-07
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(0, 1)) negative index <= 0 margin >= 2.904434046988036e-05
+  point (Fraction(2, 3), Fraction(2, 3), Fraction(2, 3)) negative index <= 0 margin >= 2.9029485402551347e-05
+  point (Fraction(2, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9032965135261657e-05
+Cubic period 4 lambda .426 goal .41 P 12
+  patch 1 n- <= 1 LDL margin 5.955817839999738e-08 S44 -0.019820749759674072
+  patch 2 n- <= 1 LDL margin 5.947458468888596e-08 S44 -0.013220574706792831
+  patch 3 n- <= 0 LDL margin 5.734728651998169e-08 S44 -0.012234393507242203
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.41119063123153166
+  harmonics 73840 D 0.9513959884643555
+  row loss on unit cube <= 1.0187893333289613 rounding <= 6.375485039900042e-07
+  point (Fraction(1, 2), Fraction(1, 2), Fraction(0, 1)) negative index <= 0 margin >= 2.9137058702208285e-05
+  point (Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)) negative index <= 0 margin >= 2.90540211996676e-05
+  point (Fraction(1, 2), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9017401248609964e-05
+Cubic period 5 lambda .266 goal .25 P 12
+  patch 1 n- <= 1 LDL margin 5.774083389116452e-08 S44 -0.019816000945866108
+  patch 2 n- <= 1 LDL margin 5.929077013096421e-08 S44 -0.013219247572124004
+  patch 3 n- <= 0 LDL margin 5.8746660669913356e-08 S44 -0.012232914566993713
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.251221324987532
+  harmonics 73840 D 0.9511680454015732
+  row loss on unit cube <= 1.0167330120099174 rounding <= 6.376115344874922e-07
+  point (Fraction(2, 5), Fraction(2, 5), Fraction(0, 1)) negative index <= 0 margin >= 2.905257350027668e-05
+  point (Fraction(2, 5), Fraction(2, 5), Fraction(2, 5)) negative index <= 0 margin >= 2.902181959781036e-05
+  point (Fraction(2, 5), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.9003814855113608e-05
+Cubic period 6 lambda .186 goal .17 P 12
+  patch 1 n- <= 1 LDL margin 5.844387712908375e-08 S44 -0.019813635386526585
+  patch 2 n- <= 1 LDL margin 5.8862994754409895e-08 S44 -0.013218585401773453
+  patch 3 n- <= 0 LDL margin 5.9148832913402414e-08 S44 -0.012232177890837193
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.1712314069654008
+  harmonics 73840 D 0.9510544985532761
+  row loss on unit cube <= 1.015709156913217 rounding <= 6.376430472243566e-07
+  point (Fraction(1, 3), Fraction(1, 3), Fraction(0, 1)) negative index <= 0 margin >= 2.904476938386802e-05
+  point (Fraction(1, 3), Fraction(1, 3), Fraction(1, 3)) negative index <= 0 margin >= 2.898842569912241e-05
+  point (Fraction(1, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 2 margin >= 2.902805575411005e-05
+Cubic period 7 lambda .131 goal .124 P 4.7
+  patch 1 n- <= 1 LDL margin 5.902483234140076e-08 S44 -0.047422212548553944
+  patch 2 n- <= 1 LDL margin 5.9573231958003175e-08 S44 -0.032388689927756786
+  patch 3 n- <= 0 LDL margin 5.876675382937056e-08 S44 -0.029820912517607212
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.021967965294320588 0.005306985981949658 0.12447921478737074
+  harmonics 73840 D 2.2762662023305893
+  row loss on unit cube <= 0.71366611655992 rounding <= 6.34686210809754e-07
+  point (Fraction(2, 7), Fraction(2, 7), Fraction(0, 1)) negative index <= 0 margin >= 2.905926314432372e-05
+  point (Fraction(2, 7), Fraction(2, 7), Fraction(2, 7)) negative index <= 0 margin >= 2.9046092584708583e-05
+Cubic period 8 lambda .09945 goal .0929 P 4.7
+  patch 1 n- <= 1 LDL margin 5.791228633509856e-08 S44 -0.04742128308862448
+  patch 2 n- <= 1 LDL margin 5.8779536163447996e-08 S44 -0.032388429157435894
+  patch 3 n- <= 0 LDL margin 5.9544593770271567e-08 S44 -0.029820622876286507
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.021967965294320588 0.005306985981949658 0.09293120438716387
+  harmonics 73840 D 2.276221588253975
+  row loss on unit cube <= 0.7134193724937516 rounding <= 6.346996027639662e-07
+  point (Fraction(1, 4), Fraction(1, 4), Fraction(0, 1)) negative index <= 0 margin >= 2.9108418621665022e-05
+  point (Fraction(1, 4), Fraction(1, 4), Fraction(1, 4)) negative index <= 0 margin >= 2.8993977493715906e-05
+Cubic period 5 lambda .115 goal .100 P 12
+  patch 1 n- <= 1 LDL margin 5.794129064334648e-08 S44 -0.019811540842056274
+  patch 2 n- <= 1 LDL margin 5.942640166068475e-08 S44 -0.013217998668551445
+  patch 3 n- <= 0 LDL margin 5.8268873854353714e-08 S44 -0.012231524102389812
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.10023741462654166
+  harmonics 73840 D 0.9509539604187012
+  row loss on unit cube <= 1.0148028757673513 rounding <= 6.376710142974584e-07
+  point (Fraction(2, 5), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.9117668801648122e-05
+Cubic period 6 lambda .084 goal .069 P 12
+  patch 1 n- <= 1 LDL margin 5.9498179484856365e-08 S44 -0.01981062814593315
+  patch 2 n- <= 1 LDL margin 5.9528568652984433e-08 S44 -0.013217742554843426
+  patch 3 n- <= 0 LDL margin 5.7362915762215215e-08 S44 -0.01223123911768198
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.056088422028052566 0.013549751443275722 0.06923917050937153
+  harmonics 73840 D 0.9509101510047913
+  row loss on unit cube <= 1.0144078754478418 rounding <= 6.376832243082386e-07
+  point (Fraction(1, 3), Fraction(0, 1), Fraction(0, 1)) negative index <= 0 margin >= 2.915840086158139e-05
+Cubic period 10 lambda .070 goal .063 P 4.7
+  patch 1 n- <= 1 LDL margin 5.9362006561266644e-08 S44 -0.04742041602730751
+  patch 2 n- <= 1 LDL margin 5.957196935777226e-08 S44 -0.03238818608224392
+  patch 3 n- <= 0 LDL margin 5.9380544980265685e-08 S44 -0.029820351861417294
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.021967965294320588 0.005306985981949658 0.06348258605521033
+  harmonics 73840 D 2.2761799693107605
+  row loss on unit cube <= 0.7131893027093017 rounding <= 6.347121028482672e-07
+  point (Fraction(1, 5), Fraction(1, 5), Fraction(1, 5)) negative index <= 0 margin >= 2.9038567406977633e-05
+Cubic period 12 lambda .049 goal .042 P 4.7
+  patch 1 n- <= 1 LDL margin 5.8994546360015625e-08 S44 -0.04741979856044054
+  patch 2 n- <= 1 LDL margin 5.949813413011979e-08 S44 -0.03238801285624504
+  patch 3 n- <= 0 LDL margin 5.879824864459917e-08 S44 -0.029820159077644348
+  graph flux G, B^2, f, d, mu_* 1.0619824888899738 0.0010627256033941743 0.021967965294320588 0.005306985981949658 0.0424832908537153
+  harmonics 73840 D 2.276150330901146
+  row loss on unit cube <= 0.7130253910252279 rounding <= 6.347210158852423e-07
+  point (Fraction(1, 6), Fraction(1, 6), Fraction(1, 6)) negative index <= 0 margin >= 2.9035226470935926e-05
+Cubic m>=3: multiplicity 12, next >= .602 (pi/m)^2
+  patch 1 n- <= 1 LDL margin 5.8932492095385796e-08 S44 -0.019837984815239906
+  patch 2 n- <= 1 LDL margin 5.9565521823625054e-08 S44 -0.0132253747433424
+  patch 3 n- <= 0 LDL margin 5.8625127717015376e-08 S44 -0.012239741161465645
+  harmonics 73840 D 0.9522232711315155
+  row loss on unit cube <= 1.0262622415903941 rounding <= 6.373223433442377e-07
+  negative control, phase and integer Rayleigh quotient (1, 0, 0) -6724554684093799323088617598 / 1097837092004431695511598137344
+PASS: conditional bound 3/8 times squared reduced wave number
+
+===== compare_logs.py KELVIN_FOAM_FILES =====
+mesh 36: X, M, R (observed) [('1.0356931', '2'), ('1.9942356', '1'), ('2.9951205', '6')]
+mesh, rows, distinct, duplicate lines 8 219 216 [[3, 167], [16, 207], [70, 214]]
+mesh, rows, distinct, duplicate lines 12 219 216 [[3, 167], [16, 207], [70, 214]]
+mesh, rows, distinct, duplicate lines 16 75 75 []
+mesh, rows, distinct, duplicate lines 24 75 75 []
+mesh 24, mean mass, Gamma line 7.34797002919844283333333333333333333333333 2
+line, branch, C, 8C/7.05112 38 1 0.426860311390747802361405507537946499021706 0.484303556190503412066628288882272886034226
+line, branch, C, 8C/7.05112 42 2 0.445071981157944846844890751631040455565158 0.504965998205045265824312451503920461504167
+explicit runs: mesh, cells, rank, negatives [(1, 16, 15, 0), (1, 64, 63, 0), (2, 16, 15, 0), (2, 64, 63, 0), (3, 16, 15, 0), (4, 16, 15, 0)]
+PASS: log comparison only
