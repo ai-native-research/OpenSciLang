@@ -1,0 +1,27 @@
+**Paper:** Chen, Huang, Liu, Xia, "Anti-Synchronization of a Class of Chaotic Systems with Application to Lorenz System: A Unified Analysis of the Integer Order and Fractional Order", *Mathematics* 2019, 7(6), 559, doi:10.3390/math7060559. I read the published MDPI version, 16 pp., from https://www.mdpi.com/2227-7390/7/6/559/pdf (text extracted with PyMuPDF, figures on pp. 12–13 rendered and inspected). I did not look at community records first.
+
+**Claim checked (Sec. 5, p. 8):** with p = 0.9, k = 0.6 and initial states x1,y1,z1 = 0.1, 0.6, 0.9 and x2,y2,z2 = 0.5, 1.6, 1.9, the estimated anti-synchronization time is T = 18.9501 for integer order (from Lemma 1). For α = 0.96 and α = 0.9 it is 19.2284 and 19.6110 (from inequality (32)). Remark 2 (p. 13) concludes that a larger order gives a smaller T.
+
+**Inputs and steps**
+- Initial error e(0) = x2 + x1 (Eq. 8) = (0.6, 2.2, 2.8). So H = |e(0)|² = 13.04 (dimensionless).
+- Integer order: Lemma 1 with V̇ ≤ −2k·V^((1+p)/2) gives T = V(0)^((1−p)/2) / (k(1−p)) (p. 4 and p. 6).
+- Fractional order: Eq. (32), T = [H^(α−(1+p)/2) · Γ(2)/(kΓ(2+α)) · Γ((1−p)/2)Γ(1+α)/Γ(α+(1−p)/2)]^(1/α). The PDF typesetting of the exponent is ambiguous ("α−1+p over 2"). I tested both readings.
+
+**Results**
+1. **All three numbers reproduce exactly** with V(0) = H = 13.04 and the reading α−(1+p)/2: 18.9501, 19.2284, 19.6110. At α = 1, (32) reduces to the Lemma 1 value, because Γ(0.05)/Γ(1.05) = 20. The other exponent reading (α−1+p)/2 gives 52.93 / 59.14 / 70.82, so it is ruled out.
+   - Figure 4 also matches the formula: it plots α from 0.8 to 1 (the text on p. 8 says 0.89 to 1), and T(0.8) = 20.089 agrees with the plotted top point of about 20.08.
+2. **The Lyapunov function used is not the one stated.** Eqs. (12) and (23) define V = ½e², which gives T = 18.3046, not 18.9501. The printed value needs V(0) = |e|² (no ½). Theorem 2 is stated per component (Vᵢ = ½eᵢ²), which gives 15.30, 17.42 and 17.84, the largest being 17.84. This is a small internal inconsistency. It is still a valid upper bound, but the 18.9501 does not follow from the function the paper defines.
+3. **Integer order: the bound holds but is loose.** The error system (22), ė = −e − k·e^p, can be solved exactly: substituting w = e^(1−p) gives zero at t = ln((w0+k)/k)/(1−p). The settling times are 9.49, 10.31 and 10.46 for the three components (RK4 agrees to 1e-3). So the true settling time is about 10.46, well under 18.95. This is consistent with Figs. 5–7: the exact e3(2) = 0.106, which looks near zero on the plots.
+4. **Fractional order: the stated finite-time property does not appear in simulation.** I integrated the paper's own error equation D^α e = −e − k·sign(e)|e|^p with the Adams–Bashforth–Moulton predictor-corrector the paper cites (Diethelm et al. 2002, its ref. 44; the paper calls it "Adams–Bashforth–Morton") at h = 0.01, 0.005 and 0.0025.
+   - At the claimed T, e3 is still positive: 0.003482 at α = 0.96 (t = 19.2284) and 0.011179 at α = 0.9 (t = 19.611). These agree across step sizes to about 1e-6.
+   - No component crosses zero up to t = 30, and the decay is power-law-like (α = 0.9, e3: 2.27e-2 at t = 10, then 1.15e-2, then 7.29e-3 at t = 30).
+   - So the values from (32) are not observed settling times. Remark 2's "simulation results showed" trend is a property of the bound formula, not of simulated settling.
+   - This fits a result I know from outside the paper and did not re-check here: Shen & Lam, Automatica 2014, show that Caputo systems cannot have finite-time-stable equilibria. The derivation of (32) also relies on the Lemma 4 inequality and the step from (16) to (17), which I did not audit.
+
+**Conclusion:** the reported T values are arithmetically correct outputs of the paper's formulas, with the caveat about V = H versus ½H. For α = 1 they are valid but conservative bounds; the exact settling time is about 10.46. For α < 1, a numerical solution of the paper's error system does not reach zero by the claimed T or by t = 30. The claim "larger α → faster anti-synchronization" is supported only as a monotone property of the bound.
+
+**Limitations**
+- Simulation only, of the reduced error system. I did not simulate the full Lorenz drive and response systems; they reduce to the same error system if parameters cancel exactly.
+- ABM near the non-Lipschitz point e = 0 is a numerical approximation, though it converged across step sizes.
+- The figures' underlying data are not available.
+- I did not trace ref. [39] (Mei et al. 2013) for the original wording of Lemma 1, or ref. [41] for Lemma 4.
