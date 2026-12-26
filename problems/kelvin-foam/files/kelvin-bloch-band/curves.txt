@@ -1,0 +1,62 @@
+48 0 [1, 0, 0, 0] 0 time 0.2
+48 250 [1, 250, 250, 1554] 42557702 time 163.8
+48 500 [1, 500, 500, 3100] 42557702 time 387.7
+48 750 [1, 750, 771, 4388] 42557702 time 621.5
+48 1000 [1, 1000, 1056, 11072] 42557702 time 1200.1
+48 1250 [1, 1250, 1362, 13311] 42557702 time 1383.6
+48 1500 [1, 1500, 1612, 14826] 42557702 time 1411.5
+48 1750 [1, 1750, 1862, 16371] 42557702 time 1437.6
+48 1904 [2, 1903, 2015, 17325] 42557702 time 1454.0
+48 cap gaps, units 2^-44 {'2@0': 5360883791, 'b@0': 742169, 'a@0': 63377040253, '2@1': 10257028, 'b@1': 8503602288, 'a@1': 8472696592}
+48 weld 1st/2nd partial upper, units 2^-80 {'b': (44368633, 4321148377), '2': (184482270, 18634122386), 'a': (82446298, 14858987490)}
+48 full length, units 2^-40 531473422114 531477337866
+48 40f0c4f3505ce500d9c8a6b53d415c9d399bcbf716a1970c448a95d91ea45103
+24 0 [1, 0, 0, 0] 0 time 0.0
+24 250 [1, 250, 250, 1554] 314 time 6.4
+24 500 [1, 500, 500, 3100] 314 time 13.5
+24 750 [1, 750, 754, 4429] 314 time 25.7
+24 1000 [1, 1000, 1009, 12044] 314 time 104.8
+24 1250 [1, 1250, 1266, 13602] 314 time 158.1
+24 1500 [1, 1500, 1516, 15141] 314 time 199.9
+24 1750 [1, 1750, 1766, 16691] 314 time 237.5
+24 1843 [2, 1842, 1858, 17265] 460 time 251.4
+24 cap gaps, units 2^-44 {'24@0': 62582690321, 'flat24@0': 41976099294, '24@1': 11248075638, 'flat24@1': 588261171}
+24 full length, units 2^-40 457146083041 457155027566
+24 e1a576018d295691893c9c1c3386bcb10b31383ac3ed7957e80fe4e871047de8
+12 0 [0, 1, 1, 87] 0 time 0.4
+12 250 [0, 251, 257, 8494] 1 time 86.8
+12 500 [0, 501, 509, 9915] 1 time 127.9
+12 750 [0, 751, 759, 11463] 1 time 166.5
+12 961 [1, 961, 969, 12766] 7303172 time 197.4
+12 cap gaps, units 2^-44 {'12@1': 19962809037, 'flat12@1': 14457561276}
+12 full length, units 2^-40 644993226626 644993590518
+12 4f7e3e4c2310adbf6d7a7a0ca4aa57beac79327c7d8ad170aedac60d09d56e67
+seam 48 0 original amplitudes x 1e12 [(27577184443, 27577184444), (-26296, -26295)]
+ weighted graph Hessian b upper x 1e9 117629144
+ weighted graph Hessian a upper x 1e9 3586
+ weighted graph Hessian 2 upper x 1e9 117503824
+ density 48 0 upper x 1e9 3235106
+seam 48 1 original amplitudes x 1e12 [(-26239, -26238), (-26240, -26239)]
+ weighted graph Hessian b upper x 1e9 1395
+ weighted graph Hessian a upper x 1e9 5422
+ weighted graph Hessian 2 upper x 1e9 1692
+ density 48 1 upper x 1e9 149
+seam 24 0 original amplitudes x 1e12 [(-29704796451, -29704796450)]
+ weighted graph Hessian 24 upper x 1e9 171046422
+ density 24 0 upper x 1e9 4218708
+seam 24 1 original amplitudes x 1e12 [(22363097091, 22363097092)]
+ weighted graph Hessian 24 upper x 1e9 117658869
+ density 24 1 upper x 1e9 2978843
+seam 12 1 original amplitudes x 1e12 [(-12177414570, -12177414569)]
+ weighted graph Hessian 12 upper x 1e9 117358418
+ density 12 1 upper x 1e9 2348497
+PASS: five terminal bounds, straight rays excluded at the seams
+Integrated 12 12766 pieces plus 1 power tails
+Integrated 24 17265 pieces plus 2 power tails
+Integrated 48 17325 pieces plus 2 power tails
+True face Robin positive part below .127 .332 .0065
+Sum of squared curvature: [1195967272,1195968785]*1e-9
+Robin integrals (welded): [-110489998,-109920153]*1e-9 [329381073,329734660]*1e-9 [-877972575,-876849751]*1e-9
+Face budgets (true): [17975680,19137733]*1e-9 [30910714,31639722]*1e-9 [-1132696,1133307]*1e-9
+Welded half-patch upper bounds: 0.009460806846618652 0.015819966793060303 0.0
+PASS: published integral enclosures
