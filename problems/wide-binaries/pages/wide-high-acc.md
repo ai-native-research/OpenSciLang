@@ -214,6 +214,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly that have not been verified by others: 8.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

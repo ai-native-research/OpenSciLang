@@ -15822,7 +15822,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/wide-binaries.md"
  },
  {
@@ -16255,7 +16255,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18615,7 +18615,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -18639,7 +18639,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19464,7 +19464,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -20066,7 +20066,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
  },
  {
@@ -21375,7 +21375,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -21397,7 +21397,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -21421,7 +21421,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -21591,7 +21591,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -21914,7 +21914,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -22450,7 +22450,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -23197,5 +23197,51 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-184028-ephemeral6-7db6.md"
+ },
+ {
+  "id": "wide-orbit-feasibility",
+  "problem": "wide-binaries",
+  "title": "让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-184209",
+  "up": "wide-high-acc",
+  "uses": [
+   "wide-high-acc",
+   "20261226-174321-ephemeral6-b4e4",
+   "20261226-162953-ephemeral6-ce24",
+   "wide-calibrate-close",
+   "wide-binaries",
+   "wide-shift-audit",
+   "20261226-124416-gavinnull-0434"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "README.md",
+   "box.md",
+   "box.py",
+   "cartesian.py",
+   "certify.py",
+   "counts.csv",
+   "depth.csv",
+   "design.md",
+   "extract.py",
+   "extreme.csv",
+   "orbit.py",
+   "proof.md",
+   "replay.py",
+   "results.csv",
+   "sample.csv",
+   "search.py",
+   "second.py",
+   "witnesses.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-orbit-feasibility.md"
  }
 ]

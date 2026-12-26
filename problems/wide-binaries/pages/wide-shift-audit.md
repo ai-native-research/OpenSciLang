@@ -142,6 +142,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](wide-continuous.md)
 - ["Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?"](wide-calibrate-close.md)
 - [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](wide-high-acc.md)
+- [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy two-body state](wide-orbit-feasibility.md)
 
 ## Participate
 

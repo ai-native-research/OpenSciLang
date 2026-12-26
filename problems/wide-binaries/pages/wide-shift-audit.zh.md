@@ -140,6 +140,7 @@ done
 - [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](wide-continuous.zh.md)
 - [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](wide-calibrate-close.zh.md)
 - [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](wide-high-acc.zh.md)
+- [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](wide-orbit-feasibility.zh.md)
 
 ## 参与
 
