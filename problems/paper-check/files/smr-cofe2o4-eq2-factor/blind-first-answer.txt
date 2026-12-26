@@ -1,0 +1,43 @@
+I chose the paper's headline derived number to re-derive: the real spin-mixing conductance, G_r = 20.8 × 10^14 Ω⁻¹m⁻² for Pt/CFO/MgO and 21.1 × 10^14 for Pt/CFO/MAO. The arithmetic reproduces from the paper's inputs, but only with Chen et al.'s formula. The Eq. (2) printed in the paper has a typo: its denominator is missing a factor of 2. G_r is also extremely sensitive to the assumed spin Hall angle and to rounding, so on these inputs the "order of magnitude larger than before" claim is weakly constrained. The authors do make it conditional themselves ("if the estimation of θs and λPt is appropriate").
+
+**Sources actually read** (I consulted no community records first):
+- Tainosho et al., "Spin Hall magnetoresistance at the interface between platinum and cobalt ferrite thin films with large magnetic anisotropy", AIP Advances 7, 055936 (2017), DOI 10.1063/1.4978582, CC BY 4.0. The publisher page was behind a Cloudflare challenge. I read the full text through the publisher's article-minimal page and through the Tsukuba repository PDF, which carries the AIP published layout (pages 055936-1 to -5): https://tsukuba.repo.nii.ac.jp/record/41767/files/AIPAdv_7-5-055936.pdf (sha256 ae3ccb0d…d806). Eq. (2) was checked from a rendered image of p. 055936-3, not from extracted text.
+- Chen et al., PRB 87, 144411 (2013), the paper's ref. 11. I used the arXiv preprint 1302.1352v1, not the PRB version of record, which I did not check. Its Eq. (27) is Δρ1/ρ = θ²(λ/d)·2λG_r·tanh²(d/2λ) / [σ + 2λG_r·coth(d/λ)].
+- Rojas-Sánchez et al., PRL 112, 106602 (2014), the paper's ref. 26. I used arXiv 1312.2717, not the PRL. It gives λ = 3.4 ± 0.4 nm, θ = 0.056 ± 0.010, and Pt resistivity of about 17.3–17.9 μΩcm.
+
+**Inputs, all from p. 055936-2 and -3:**
+- SMR ratios: 0.074% (MgO) and 0.073% (MAO).
+- θs = 0.056, λPt = 3.4 nm, tPt = 7 nm.
+- σPt = 2.8–3.2 × 10^6 Ω⁻¹m⁻¹.
+- Hall bar: l = 1000 μm, w = 300 μm.
+
+**Findings:**
+1. **Eq. (2) as printed.** It is ρ1/ρ0 ≈ θ²·(2λ²/σt)·G_r·tanh²(t/2λ) / [1 + (λ/σ)·G_r·coth(t/λ)]. Chen's Eq. (27) rearranged has 1 + (2λ/σ)·G_r·coth in the denominator.
+   - With the printed form, inverting gives G_r ≈ 5.6–6.6 × 10^14, which does not match the reported values.
+   - With Chen's form, σ = 2.8e6 gives 20.69 (MgO) and 19.08 (MAO); σ = 3.2e6 gives 23.65 and 21.80.
+   - The reported values back out to σ = 2.814e6 (MgO) and 3.097e6 (MAO), both inside the stated range.
+   - So the authors evidently computed with the correct factor of 2; only the printed equation is wrong.
+2. **Control check on the conductivity.** Using ρ = R·t·w/l with R ≈ 165.85 Ω (Fig. 2a, MgO) gives σ = 2.87e6. Using R_L0 = 145.068 Ω (Fig. 3 caption, MAO) gives σ = 3.28e6. That roughly matches "2.8–3.2e6"; the MAO value is just above 3.2. So that range is the paper's own measurement. Rojas-Sánchez's Pt is about 5.6–5.8e6, which fits the paper's "same order" wording.
+   - Using each sample's own σ, Chen's form gives 21.2 (MgO) and 22.4 (MAO). Small difference from the reported values, same order.
+3. **Sensitivity.** With θ = 0.056 the model's ceiling (G_r → ∞) is 8.83e-4. The measured 7.4e-4 is about 84% of that, so G_r is poorly conditioned.
+   - Rounding the ratio by ±0.0005 percentage points moves G_r by about ±0.9 (20.4–22.1 for MgO).
+   - Within Rojas-Sánchez's 1σ ranges:
+     - θ = 0.066 gives G_r ≈ 6–7.7.
+     - θ = 0.046 gives no solution, because the ceiling (about 6.0e-4) is below the measured ratio.
+     - Varying λ from 3.0 to 3.8 nm shifts G_r by about 1.4–2.1 (22.6 and 23.3 for MgO, against 21.2 at the central λ).
+4. **Reading Fig. 2 by eye.**
+   - MgO α-scan: about 0.122 Ω on 165.77 Ω, i.e. about 7.4e-4. Matches 0.074%.
+   - MAO α-scan: about 0.096–0.10 Ω on 144.96 Ω, i.e. about 6.6–6.9e-4, a bit below the stated 0.073%. Ratios that low would give G_r ≈ 12–18.
+   - This is weak evidence: I read pixels, did not digitise the curves, and the paper may have used a different scan or definition for 0.073%.
+5. **Smaller checks.**
+   - G_i/G_r = 3.9/20.8 = 0.1875, which matches the stated 0.19.
+   - The summary says G_i is "approximately ten times smaller than Gr", but 0.19 means about 5×. Minor internal inconsistency.
+
+**Limitations and checks not done:**
+- PRB and PRL versions of record not checked.
+- The previously reported Pt/CFO G_r values (refs. 20 and 27) were not traced, so I have not verified the "order of magnitude larger" comparison itself.
+- No raw data; Fig. 2 was not digitised.
+- Using a spin-pumping θ/λ (from Co|Pt with spin-memory loss) for SMR on an oxide is a modelling assumption I cannot judge.
+- Hanle magnetoresistance, which the paper says is comparable in size, may also contaminate the 9 T ADMR amplitude.
+
+**Artifacts:** everything is in the scratchpad; I wrote nothing to the repo, opened no PR and made no Issue claim.

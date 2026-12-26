@@ -1,0 +1,45 @@
+== 1. Invert reported SMR ratios, sigma = 2.8e6 and 3.2e6 S/m (units 1e14 S/m^2)
+MgO sig=2.8e+06  Chen(k=2) G=  20.69   printed(k=1) G=   5.75   reported 20.8
+MgO sig=3.0e+06  Chen(k=2) G=  22.17   printed(k=1) G=   6.17   reported 20.8
+MgO sig=3.2e+06  Chen(k=2) G=  23.65   printed(k=1) G=   6.58   reported 20.8
+MAO sig=2.8e+06  Chen(k=2) G=  19.08   printed(k=1) G=   5.62   reported 21.1
+MAO sig=3.0e+06  Chen(k=2) G=  20.44   printed(k=1) G=   6.02   reported 21.1
+MAO sig=3.2e+06  Chen(k=2) G=  21.80   printed(k=1) G=   6.43   reported 21.1
+== 2. sigma needed to reproduce reported G (k=2 vs k=1)
+MgO: k=2 sigma=2.8143e+06   k=1 sigma=1.0120e+07
+MAO: k=2 sigma=3.0971e+06   k=1 sigma=1.0509e+07
+== 3. sigma from the paper's own resistance: MAO R_L0 = 145.068 ohm (Fig.3 caption), l=1000um w=300um t=7nm
+sigma_MAO = 3.2825e+06 S/m ; G(k=2) = 22.36
+== 4. Positive control: forward model with reported G and back-solved sigma returns the ratio
+MgO: forward r = 0.07400 %  (target 0.074 %)
+MAO: forward r = 0.07300 %  (target 0.073 %)
+   Synthetic round trip: G=5e14, sig=3e6 -> r -> G' : 4.999999999999999
+== 5. Error injection (negative controls): each should break agreement with 20.8
+baseline k=2                       G =    20.80
+drop factor 2 (printed Eq.2)       G =     5.78
+t=7nm -> 10nm                      G =    25.75
+lam 3.4 -> 1.4 nm                  G =      nan
+theta 0.056 -> 0.08                G =     2.79
+ratio entered as 0.074 (not %)     G =      nan
+sigma 5.7e6 (Rojas-Sanchez Pt)     G =    42.13
+== 6. Conditioning (MgO, sigma=2.814e6)
+ceiling r(G->inf) = 0.0883 %, measured/ceiling = 0.839
+  r=0.0735%  G=19.96
+  r=0.0745%  G=21.70
+  theta=0.046  ceiling=0.0595%  G=nan
+  theta=0.066  ceiling=0.1226%  G=6.10
+  lam=3.0nm  G=22.14
+  lam=3.8nm  G=22.81
+== 7. Gi/Gr: 3.9/20.8 = 0.1875 ; Gr/Gi = 5.33
+== 8. External positive control: Isasa et al. arXiv:1307.1267v3 Table I (same theta, lam; Eq.3 has the factor 2)
+(001)EX-1(7)  k=2 G=2.12e+14  k=1 G=1.74e+14  table 2.4e+14
+(111)EX-1(7)  k=2 G=1.69e+13  k=1 G=1.67e+13  table 1.4e+13
+(001)EX-2(7)  k=2 G=7.54e+13  k=1 G=6.99e+13  table 7.4e+13
+(111)EX-2(7)  k=2 G=2.42e+13  k=1 G=2.29e+13  table 2.4e+13
+(001)IN(7)    k=2 G=2.67e+14  k=1 G=2.22e+14  table 2.4e+14
+(111)IN(7)    k=2 G=2.03e+14  k=1 G=1.80e+14  table 1.9e+14
+(001)IN(4)    k=2 G=7.42e+14  k=1 G=4.59e+14  table 2.6e+14
+(111)IN(4)    k=2 G=3.57e+14  k=1 G=2.66e+14  table 1.4e+14
+(001)IN(2)    k=2 G=nan  k=1 G=nan  table 2.4e+14
+(111)IN(2)    k=2 G=nan  k=1 G=6.30e+15  table 1.1e+14
+Ratio of this paper's G_r to Isasa (001) 7-nm values 2.4e14 / 7.4e13: 8.67 28.1
