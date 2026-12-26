@@ -1,0 +1,48 @@
+{
+  "说明": "人工编码：14 条跨账号“部分一致”核查中，核查者明确指出原记录不成立或需修正的子论断。编码者 Claude Opus 5.5（单人、未设盲、看过核查正文）。类别：引文=对原文内容、出处或编号的转述有误；算术=原记录自己的计数或计算有误、数字彼此不相容；假设=口径、单位解释、统计量选择或机制推断超出证据；程序=对代码行为的推断不成立；读图=图上读数不同。sure=false 表示核查者自己也只说可能或只作限定。",
+  "codes": [
+    {"verification": "20261226-060834-gavinnull-0d06", "target": "legacy-bd2ed6ba47e8", "items": [
+      {"cat": "假设", "sure": true, "what": "把带单位的 ℜ/(M·R_d)=0.0016073 kg/g 当作与无量纲 1.6073 相差 1000 倍，实为同一量的单位写法"},
+      {"cat": "算术", "sure": true, "what": "不变式算例的残差按线性 RMSE 差（W m⁻²）给出，与后置条件的平方残差不一致"}]},
+    {"verification": "20261226-061210-gavinnull-8b6e", "target": "legacy-77e96c1c5afc", "items": [
+      {"cat": "假设", "sure": true, "what": "VLM 不确定度论证把序列正相关当作趋势估计正相关"},
+      {"cat": "假设", "sure": true, "what": "Taylor 统计“不可能”依赖未说明的配对样本，用了全时段 σ_obs"}]},
+    {"verification": "20261226-061604-gavinnull-06b6", "target": "legacy-0e6fbf93707a", "items": [
+      {"cat": "算术", "sure": true, "what": "冬季谷物峰值计数 8/8 应为 7/8"},
+      {"cat": "假设", "sure": true, "what": "把“两两界限全部恢复”当作两列互换的证据，轮换列序同样满足"}]},
+    {"verification": "20261226-072813-gavinnull-9f3b", "target": "legacy-3a38a5a41bf6", "items": [
+      {"cat": "假设", "sure": true, "what": "“1000 倍 MDT 偏差”实为绝对基准偏移，不影响去均值的验证和趋势"},
+      {"cat": "假设", "sure": true, "what": "Fort Denison 偏高归因于沉降外推，归档数据不足以证明"},
+      {"cat": "假设", "sure": true, "what": "比较不同时段、不同估计量的升幅（+218.4 mm 对 +115 mm）"},
+      {"cat": "引文", "sure": true, "what": "页码有误，应为第 1126 页"}]},
+    {"verification": "20261226-072815-gavinnull-43d4", "target": "legacy-be0220429f34", "items": [
+      {"cat": "假设", "sure": true, "what": "CE3 把 75.7% 与均值之比不符当作矛盾，未考虑逐像元占比的平均"},
+      {"cat": "引文", "sure": false, "what": "引 Su (2002) 的 Eq. 7，该文式 (7) 是另一公式，可能编号有误"}]},
+    {"verification": "20261226-091848-gavinnull-18ab", "target": "legacy-a79afc9cf9e2", "items": [
+      {"cat": "假设", "sure": true, "what": "以 BHE6 一行区分额定功率与实测均值，但 BHE5、7 也有类似偏差，原文也未区分"}]},
+    {"verification": "20261226-092155-gavinnull-f04d", "target": "legacy-6fca9b24ab07", "items": [
+      {"cat": "引文", "sure": true, "what": "称固定 2022 年 SST 为隐藏缺陷，原文 2.4.4 节已写明这一设计限制"},
+      {"cat": "读图", "sure": true, "what": "CLIM=−1.3 W m⁻² “不符合物理”，图上误差范围内符号无法确定"},
+      {"cat": "程序", "sure": true, "what": "称代码是表 2 超出表 1 的根本原因，相容性检验不能区分聚合顺序"},
+      {"cat": "假设", "sure": true, "what": "EC 8 月最大距平 2.2 与表 2 矛盾，表 2 只覆盖到 8 月 13 日"},
+      {"cat": "引文", "sure": false, "what": "SSR 与云量 0.90 称为物理矛盾，原文写的是与负云量距平相关"},
+      {"cat": "假设", "sure": true, "what": "两个气候基期影响结论，未给出证据"}]},
+    {"verification": "20261226-092426-gavinnull-538d", "target": "legacy-d39ada33bbbb", "items": [
+      {"cat": "读图", "sure": true, "what": "CE4 读图 A1c 的 PATMOS-x 标记为 −0.56/−0.07，复核读得 −0.67/+0.01，修正方向相反"},
+      {"cat": "引文", "sure": false, "what": "称论文遗漏非线性项 D，原文把 ε 定义为余项，属措辞问题"}]},
+    {"verification": "20261226-092808-gavinnull-67d5", "target": "legacy-71e3eaaafc0d", "items": [
+      {"cat": "算术", "sure": true, "what": "Unteraar 109 行“全部约 9.5 倍”，逐行为 2.96–9.55 倍，只有均值比约 8.6"},
+      {"cat": "假设", "sure": true, "what": "拿均值之比 5.33% 与论文 3.4% 比较，论文未说明统计量"}]},
+    {"verification": "20261226-093644-gavinnull-fc72", "target": "legacy-ff4312c1844b", "items": [
+      {"cat": "假设", "sure": true, "what": "“test leakage” 7/20 的口径没有考虑验证段，实际改变归一化参数的为 4/20"}]},
+    {"verification": "kmec-bottom-balance", "target": "legacy-033313c2ccbe", "items": [
+      {"cat": "假设", "sure": true, "what": "“底部整行固定为 0.05”表述过强，0.03 组仍有 8 个底格低于 0.05"},
+      {"cat": "假设", "sure": false, "what": "Finding 2 的格数需另给筛选条件，仅凭接近扫描线无法确定"}]},
+    {"verification": "pig-pressure-power", "target": "legacy-914daa779fb4", "items": [
+      {"cat": "算术", "sure": true, "what": "C1 第 4 点把两套设置的 24.13%、+164.2%、6.253 并列，数值彼此不相容"}]},
+    {"verification": "verify-7-pv-yield", "target": "legacy-1bf947d3cd92", "items": [
+      {"cat": "引文", "sure": true, "what": "摘要称论文回归方向写反，论文与原记录附件都固定基准 x"}]},
+    {"verification": "20261226-063733-gavinnull-7084", "target": "20261224-151236-uknownperson-90c4", "items": [
+      {"cat": "假设", "sure": true, "what": "称四片都在交战双方位置，H7007 也可能是交战地点，只能确认三片"}]}
+  ]
+}
