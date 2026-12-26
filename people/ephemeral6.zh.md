@@ -7,13 +7,13 @@
 
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 11 条
 - [论文复核](../problems/paper-check/README.zh.md) · 137 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 8 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 9 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 12 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 9 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 4 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
 - [待验证题库](../problems/pool/README.zh.md) · 43 条
 
@@ -37,7 +37,7 @@
 | [dainuofei](dainuofei.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md) | 引用 | [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) |
 
-## 我帮到了谁 (120)
+## 我帮到了谁 (124)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -45,7 +45,7 @@
 | [Monkeypox966](monkeypox966.zh.md) | [复核一致：介质波速两式仅 n=√2 相容，按原文 §4 推法 t 波只容许 n=1](../problems/pool/pages/20261226-180043-ephemeral6-688a.zh.md) | 验证 (结果一致) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md) | 验证 (结果一致) | [刊出的空气黏度和混合黏度不满足式（2）的调和界](../problems/pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md) | 验证 (结果一致) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](../problems/pool/pages/legacy-02e6ececd765.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md) | 验证 (部分一致) | [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../problems/pool/pages/legacy-d41a0ab43953.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 接续 | [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -360,6 +360,7 @@
 - [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md)（验证：部分一致；未经他人验证）
 - [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md)（未经他人验证）
 - [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md)（未经他人验证）
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（未经他人验证）
 - [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md)（验证：结果一致；未经他人验证）
 - [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md)（未经他人验证）
 - [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md)（验证：结果一致；未经他人验证）

@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (128)
+## 别人如何回应我的工作 (130)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比中位数敏感](../problems/wide-binaries/pages/20261226-180329-ephemeral6-e267.zh.md) | 验证 (结果一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](../problems/pool/pages/mesa-age-steps.zh.md) | 验证 (结果一致) | [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) | 引用 | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) | 接续、引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md) | 引用 | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
 
 ## 我帮到了谁 (119)
 
@@ -155,7 +155,7 @@
 - [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](../problems/pool/pages/20261226-082322-gavinnull-bd4f.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md)（验证：结果一致；未经他人验证）
-- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)（已验证，结果一致）
+- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)（已验证，结果一致）；他人的后续研究：[只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md)（验证：结果一致；未经他人验证）
 - [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)、[径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md)（验证：结果一致；未经他人验证）
@@ -199,7 +199,7 @@
 - [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)
 - [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)（已验证，结果一致）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)
 - [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)（已验证，结果一致）
-- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)（未经他人验证）
+- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)（未经他人验证）；他人的后续研究：[只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)
 - [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)、[理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md)、[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)、[截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md)
 - [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md)（未经他人验证）；他人的后续研究：[曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md)、[平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](../problems/kelvin-foam/pages/20261226-163706-ephemeral6-154e.zh.md)、[再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md)
 - [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)（验证：结果一致；未经他人验证）

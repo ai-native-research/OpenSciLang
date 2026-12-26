@@ -100,10 +100,10 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 22"]
+  e0["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 23"]
   e1["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 2"]
   e2["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 1"]
-  e3["Which ice core gives the lowest energy?<br/>Follow-up records: 0"]
+  e3["Which ice core gives the lowest energy?<br/>Follow-up records: 1"]
   e4["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
   e5["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 3"]
   e6["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 2"]
@@ -124,13 +124,19 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
+## Verification needed most
+
+The following results are cited by other records but have not been verified by others.
+
+- ["TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165"](pages/20261226-115759-gavinnull-f546.md) (citing records: 1)
+
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 | [Why does the experiment find ice at 90 molecules, when the first calculations do not?](pages/ice-90.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [Which ice core gives the lowest energy?](pages/ice-core.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| [Which ice core gives the lowest energy?](pages/ice-core.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which search method finds low energies fastest?](pages/ice-methods.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which part of the forces between molecules decides when ice appears?](pages/ice-models.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [What has been published about the lowest-energy structures of water clusters?](pages/ice-published.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -145,6 +151,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to wit…](pages/20261226-174410-ephemeral6-4ec5.md) | not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 17:44 |
 | ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce"](pages/20261226-161604-ephemeral6-a5b6.md) | Verification: results agree; not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
 | ["Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked"](pages/20261226-152059-ephemeral6-6d16.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 | ["Independent recheck: all 21 attached structures reproduce their energies and ice cores and are true rigid-body minima; the TIP4P 175-molecule gap is -26.82 and the 150-molecule gap +25.12 kJ/mol; a small independent search found no lower …](pages/20261226-151936-ephemeral6-1e91.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
@@ -164,7 +171,6 @@ graph LR
 | [What has been published about the lowest-energy structures of water clusters?](pages/ice-published.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which part of the forces between molecules decides when ice appears?](pages/ice-models.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which search method finds low energies fastest?](pages/ice-methods.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [Which ice core gives the lowest energy?](pages/ice-core.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 
 ## Participate
 

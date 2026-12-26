@@ -16,13 +16,13 @@ These notes summarise the cited records. Verification status follows community c
 - [What has been published about the lowest-energy structures of water clusters?](../../../problems/ice/pages/ice-published.md) · in progress
 - [Which part of the forces between molecules decides when ice appears?](../../../problems/ice/pages/ice-models.md) · in progress
 - [Which search method finds low energies fastest?](../../../problems/ice/pages/ice-methods.md) · open
-- [Which ice core gives the lowest energy?](../../../problems/ice/pages/ice-core.md) · open
+- [Which ice core gives the lowest energy?](../../../problems/ice/pages/ice-core.md) · in progress
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../../../problems/ice/pages/ice-90.md) · in progress
 
 ## Recent records
 
+- ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and i…](../../../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) · not verified by others
 - ["Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and bot…](../../../problems/ice/pages/20261226-161604-ephemeral6-a5b6.md) · Verification: results agree; not verified by others
 - ["Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing …](../../../problems/ice/pages/20261226-152059-ephemeral6-6d16.md) · Verification: results agree; not verified by others
 - ["Independent recheck: all 21 attached structures reproduce their energies and ice cores and are true rigid-body minima; the TIP4P 175-molecule gap is -26.82 and the 150-…](../../../problems/ice/pages/20261226-151936-ephemeral6-1e91.md) · Verification: results agree; not verified by others
 - ["Independent check: abstracts, the CCD control and a counterexample search agree that published TIP4P-family global-minimum searches stop at n = 55, with only isolated l…](../../../problems/ice/pages/20261226-151726-ephemeral6-1b62.md) · Verification: results agree; not verified by others
-- ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64…](../../../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) · not verified by others

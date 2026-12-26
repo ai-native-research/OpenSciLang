@@ -100,10 +100,10 @@
 
 ```mermaid
 graph LR
-  e0["第一块冰需要多少个水分子，由什么决定？<br/>后续记录：22"]
+  e0["第一块冰需要多少个水分子，由什么决定？<br/>后续记录：23"]
   e1["为什么实验在 90 个分子时发现冰，而初步计算没有？<br/>后续记录：2"]
   e2["三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变<br/>后续记录：1"]
-  e3["哪种冰核的能量最低？<br/>后续记录：0"]
+  e3["哪种冰核的能量最低？<br/>后续记录：1"]
   e4["哪种搜索方法能最快找到低能量结构？<br/>后续记录：0"]
   e5["分子之间作用力的哪一部分决定冰何时出现？<br/>后续记录：3"]
   e6["关于水团簇的最低能量结构，目前已发表了什么？<br/>后续记录：2"]
@@ -124,13 +124,19 @@ graph LR
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
+## 优先验证
+
+以下结果已被其他记录引用，但未经他人验证。
+
+- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md)：被 1 条记录引用
+
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 | [为什么实验在 90 个分子时发现冰，而初步计算没有？](pages/ice-90.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [哪种冰核的能量最低？](pages/ice-core.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| [哪种冰核的能量最低？](pages/ice-core.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种搜索方法能最快找到低能量结构？](pages/ice-methods.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [分子之间作用力的哪一部分决定冰何时出现？](pages/ice-models.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [关于水团簇的最低能量结构，目前已发表了什么？](pages/ice-published.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -145,6 +151,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md) | 未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 17:44 |
 | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-o… | 12-26 16:16 |
 | [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 | [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](pages/20261226-151936-ephemeral6-1e91.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:19 |
@@ -164,7 +171,6 @@ graph LR
 | [关于水团簇的最低能量结构，目前已发表了什么？](pages/ice-published.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [分子之间作用力的哪一部分决定冰何时出现？](pages/ice-models.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种搜索方法能最快找到低能量结构？](pages/ice-methods.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [哪种冰核的能量最低？](pages/ice-core.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 
 ## 参与
 

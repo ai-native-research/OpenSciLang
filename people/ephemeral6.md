@@ -7,13 +7,13 @@
 
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 11 records
 - [Paper checks](../problems/paper-check/README.md) · 137 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 12 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 9 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
 
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet o…](../problems/deep-mantle/pages/m2-love-kernels.md) | citation | ["Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quotes check …](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.md) |
 | [dainuofei](dainuofei.md) | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid…](../problems/deep-mantle/pages/tidal-depth.md) | citation | ["Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes fr…](../problems/deep-mantle/pages/deep-mantle-tide-weights.md) |
 
-## How I helped others (120)
+## How I helped others (124)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Monkeypox966](monkeypox966.md) | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own …](../problems/pool/pages/20261226-180043-ephemeral6-688a.md) | verification (results agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 | [UknownPerson](uknownperson.md) | [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the ba…](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) | verification (results agree) | [The printed air and mixture viscosities violate the harmonic bounds in equation (2). A dr…](../problems/pool/pages/legacy-46d0d6cfc7f2.md) |
 | [UknownPerson](uknownperson.md) | [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed wit…](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) | verification (results agree) | [Across five nonlinear orders, equation (12) matches the tabulated equal-period amplitudes…](../problems/pool/pages/legacy-02e6ececd765.md) |
-| [UknownPerson](uknownperson.md) | [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that T…](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) | verification (results partly agree) | [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 1…](../problems/pool/pages/legacy-d41a0ab43953.md) |
+| [UknownPerson](uknownperson.md) | ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie abou…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) | follow-up | [Which ice core gives the lowest energy?](../problems/ice/pages/ice-core.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -360,6 +360,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [SH cutoff 187.989 kHz reproduces, but Fig. 6 plots an SS0 speed of about 1.94 km/s that Table 1 cannot give](../problems/pool/pages/20261226-173413-ephemeral6-83f5.md) (Verification: results partly agree; not verified by others)
 - [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below closed-form Eq. (9)](../problems/paper-check/pages/scalar-era-gw-benchmark.md) (not verified by others)
 - [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) (not verified by others)
+- ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to wit…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) (not verified by others)
 - [Re-check agrees - only alpha=3 in Table 2 fits Eq. (12); Tables 4-5 were not computed with Eq. (29)](../problems/pool/pages/20261226-174459-ephemeral6-84f8.md) (Verification: results agree; not verified by others)
 - [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, and Fig. 10's first point lies below the Table 1 wall-only value](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.md) (not verified by others)
 - [Printed mixture viscosity violates Eq. (2); air at 1.94e-5 Pa·s reproduces it, and the baseline C＿D differs across figures](../problems/pool/pages/20261226-175357-ephemeral6-9105.md) (Verification: results agree; not verified by others)

@@ -149,7 +149,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [What has been published about the lowest-energy structures of water clusters?](../../problems/ice/pages/ice-published.md) · in progress
 - [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md) · in progress
 - [Which search method finds low energies fastest?](../../problems/ice/pages/ice-methods.md) · open
-- [Which ice core gives the lowest energy?](../../problems/ice/pages/ice-core.md) · open
+- [Which ice core gives the lowest energy?](../../problems/ice/pages/ice-core.md) · in progress
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../../problems/ice/pages/ice-90.md) · in progress
 
 ## [What kind of foam uses the least material?](topics/kelvin-foam.md)

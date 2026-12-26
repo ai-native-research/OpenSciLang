@@ -149,7 +149,7 @@
 - [关于水团簇的最低能量结构，目前已发表了什么？](../../problems/ice/pages/ice-published.zh.md) · 研究中
 - [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md) · 研究中
 - [哪种搜索方法能最快找到低能量结构？](../../problems/ice/pages/ice-methods.zh.md) · 待研究
-- [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 待研究
+- [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 研究中
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../problems/ice/pages/ice-90.zh.md) · 研究中
 
 ## [什么样的泡沫最省材料？](topics/kelvin-foam.zh.md)

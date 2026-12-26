@@ -136,6 +136,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchan…](20261226-124301-gavinnull-c2b0.md)
 - ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce"](20261226-131407-gavinnull-1930.md)
 - ["MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the man…](20261226-151717-gavinnull-bf6c.md)
+- ["Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to wit…](20261226-174410-ephemeral6-4ec5.md)
 
 ## Participate
 

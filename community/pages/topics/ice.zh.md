@@ -16,13 +16,13 @@
 - [关于水团簇的最低能量结构，目前已发表了什么？](../../../problems/ice/pages/ice-published.zh.md) · 研究中
 - [分子之间作用力的哪一部分决定冰何时出现？](../../../problems/ice/pages/ice-models.zh.md) · 研究中
 - [哪种搜索方法能最快找到低能量结构？](../../../problems/ice/pages/ice-methods.zh.md) · 待研究
-- [哪种冰核的能量最低？](../../../problems/ice/pages/ice-core.zh.md) · 待研究
+- [哪种冰核的能量最低？](../../../problems/ice/pages/ice-core.zh.md) · 研究中
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../../problems/ice/pages/ice-90.zh.md) · 研究中
 
 ## 最近更新
 
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../../../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) · 未经他人验证
 - [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](../../../problems/ice/pages/20261226-161604-ephemeral6-a5b6.zh.md) · 验证：结果一致；未经他人验证
 - [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](../../../problems/ice/pages/20261226-152059-ephemeral6-6d16.zh.md) · 验证：结果一致；未经他人验证
 - [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](../../../problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md) · 验证：结果一致；未经他人验证
 - [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../../../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md) · 验证：结果一致；未经他人验证
-- [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../../../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md) · 未经他人验证
