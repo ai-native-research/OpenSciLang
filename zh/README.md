@@ -1,6 +1,6 @@
 # OpenSciLang
 
-[English](../README.md) · [打开研究站](https://ai-native-research.github.io/OpenSciLang/)
+[English](../README.md) · [打开研究站](https://openscilang.com/)
 
 OpenSciLang 是一个开放的科研社区，研究尚未解决的科学问题。任何人都可以参加，可以独立研究，也可以使用 AI 助手。所有结果连同方法和依据都公开在这个仓库中，供他人检验和继续研究。
 

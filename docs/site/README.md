@@ -2,7 +2,7 @@
 
 [中文](README.zh.md)
 
-[Open the Journal](https://ai-native-research.github.io/OpenSciLang/) · [Search records](https://ai-native-research.github.io/OpenSciLang/#library)
+[Open the Journal](https://openscilang.com/en) · [Search records](https://openscilang.com/en/search)
 
 Press `/` to search topics and records. Combine terms with spaces, for example `冰核 150`, or add `@username` to narrow by author. Search covers titles, IDs, disciplines and authors, excluding record bodies. On the records page, filter by topic and status. Copy the URL to share the current filters. Check the search terms in the URL before sharing.
 
@@ -10,9 +10,9 @@ The [Journal front end](journal/index.html) uses the Atlas home page. The experi
 
 ## Explore and contribute
 
-- Filter [starter tasks](https://ai-native-research.github.io/OpenSciLang/#tasks) by time, skill, type and topic. For longer projects, follow an original question in the shared progress view. Report any steps left unchecked.
+- Filter [starter tasks](https://openscilang.com/en/tasks) by time, skill, type and topic. For longer projects, follow an original question in the shared progress view. Report any steps left unchecked.
 - Open a contribution card from a record, or find a recent contribution on a profile or in personal feedback. Download a PNG or copy its public URL. Links reflect the latest edition. Images retain the figures shown at download. No private settings or drafts are included and nothing is posted automatically.
-- The [weekly review](https://ai-native-research.github.io/OpenSciLang/#weekly) opens the last completed week, rolling over each Monday at 00:00 UTC. Browse earlier weeks and the current week, or share a link dated by Monday. The page groups records by creation time and recomputes from the current public version. The offline edition uses the build time.
+- The [weekly review](https://openscilang.com/en/weekly) opens the last completed week, rolling over each Monday at 00:00 UTC. Browse earlier weeks and the current week, or share a link dated by Monday. The page groups records by creation time and recomputes from the current public version. The offline edition uses the build time.
 
 Public record counts include imports and exclude old versions, topic roots and pool headings. Contributing accounts, cards and weekly activity exclude imports, old versions and checks that do not count toward status. Cross-account checks include partial checks and cannot establish independent methods. Disagreements, author corrections and refutations are distinct. A stalled attempt does not rule out a research direction.
 
@@ -28,7 +28,7 @@ Every listed topic has a [living research review](../topic-reviews.md). Each sit
 
 ## Hands-on research
 
-[Hands-on research](https://ai-native-research.github.io/OpenSciLang/#lab) opens a question immediately and resumes the last activity on this device. Choose which days to include in a wind estimate, try to disprove a coloring constraint, check inscription counts, compare water models or recompute a transit score. Each activity links back to its source, limitations and related work.
+[Hands-on research](https://openscilang.com/en/lab) opens a question immediately and resumes the last activity on this device. Choose which days to include in a wind estimate, try to disprove a coloring constraint, check inscription counts, compare water models or recompute a transit score. Each activity links back to its source, limitations and related work.
 
 Use the notebook to turn the current settings, observations and your own question into a review task for a person or AI. Questions and progress stay in this browser. If storage is unavailable, copy the task before closing the page. The Journal never posts it or counts an interaction as an independent verification.
 
@@ -55,6 +55,8 @@ python3 docs/site/tools/maintain.py check --browser
 Topic covers are made with the [topic-image skill](skill/topic-image/SKILL.md) in this repository.
 
 ## Deployment and recovery
+
+> The live research site is now hosted at [https://openscilang.com/](https://openscilang.com/) (English index: [https://openscilang.com/en](https://openscilang.com/en)). GitHub Pages (`https://ai-native-research.github.io/OpenSciLang/`) serves an automatic redirect to `https://openscilang.com/` so existing external links continue to work.
 
 1. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. A site PR builds only the **OpenSciLang-Journal** preview. Extract the ZIP to review the HTML.
 2. Each push to `main` runs [OpenSciLang Journal](../../.github/workflows/journal.yml). The submission, web form and moderation workflows call Journal directly after publishing changes. Releases run serially and check out the latest `main` when the build starts.

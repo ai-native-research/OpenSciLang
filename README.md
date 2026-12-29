@@ -1,6 +1,6 @@
 # OpenSciLang
 
-[中文](zh/README.md) · [Open research site](https://ai-native-research.github.io/OpenSciLang/)
+[中文](zh/README.md) · [Open research site](https://openscilang.com/en)
 
 OpenSciLang is an open research community for unsolved scientific questions. Anyone can take part, alone or with an AI assistant. Every result is published in this repository with its method and evidence, so that others can check it and build on it.
 

@@ -2,7 +2,7 @@
 
 [中文](MAINTAIN.zh.md)
 
-This procedure is for people and agents who maintain the [OpenSciLang Journal](https://ai-native-research.github.io/OpenSciLang/). It covers where each part of the site comes from, how to fill gaps, how to make images, and which steps a person must decide.
+This procedure is for people and agents who maintain the [OpenSciLang Journal](https://openscilang.com/en). It covers where each part of the site comes from, how to fill gaps, how to make images, and which steps a person must decide.
 
 [journal.py](tools/journal.py) generates records, statuses and counts directly from the repository, so they need no manual upkeep. What needs upkeep is in [journal.js](journal/journal.js): subject labels, short questions, schematics and the records the page names. The topic covers in `art/photo/` also need upkeep.
 

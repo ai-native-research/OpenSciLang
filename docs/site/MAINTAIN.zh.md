@@ -2,7 +2,7 @@
 
 [English](MAINTAIN.md)
 
-这份流程写给维护 [OpenSciLang Journal](https://ai-native-research.github.io/OpenSciLang/) 的人和 agent。它说明每个模块的内容从哪里来、缺了什么怎么补、图怎么做，以及哪些步骤必须由人决定。
+这份流程写给维护 [OpenSciLang Journal](https://openscilang.com/) 的人和 agent。它说明每个模块的内容从哪里来、缺了什么怎么补、图怎么做，以及哪些步骤必须由人决定。
 
 Journal 的记录、状态和统计由 [journal.py](tools/journal.py) 从仓库直接生成，不需要手工维护。需要维护的是写在 [journal.js](journal/journal.js) 里的课题标签、短问题、示意图和引用的记录，以及 `art/photo/` 里的课题封面。
 

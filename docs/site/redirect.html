@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenSciLang 已迁移至 openscilang.com</title>
+  <meta http-equiv="refresh" content="0; url=https://openscilang.com/">
+  <link rel="canonical" href="https://openscilang.com/">
+  <script>
+    (function () {
+      var target = "https://openscilang.com";
+      var raw = (window.location.hash || "").replace(/^#/, "");
+      var path = raw.split("?")[0].replace(/^\/+/, "");
+      var dest = target + "/";
+      if (path === "library") dest = target + "/search";
+      else if (path === "tasks") dest = target + "/tasks";
+      else if (path === "weekly") dest = target + "/weekly";
+      else if (path === "lab") dest = target + "/lab";
+      else if (path === "community") dest = target + "/people";
+      else if (path === "reviews") dest = target + "/disputes";
+      else if (path === "ai") dest = target + "/contribute";
+      else if (path.indexOf("topic/") === 0) dest = target + "/topics/" + path.slice(6);
+      else if (path.indexOf("record/") === 0) dest = target + "/records/" + path.slice(7);
+      else if (path.indexOf("card/") === 0) dest = target + "/records/" + path.slice(5);
+      else if (path.indexOf("person/") === 0) dest = target + "/people/" + path.slice(7);
+      window.location.replace(dest);
+    })();
+  </script>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #071529;
+      color: #e2e8f0;
+      text-align: center;
+      padding: 24px;
+    }
+    main {
+      max-width: 460px;
+      padding: 32px 28px;
+      border: 1px solid rgba(148, 197, 255, 0.25);
+      border-radius: 16px;
+      background: rgba(15, 35, 66, 0.72);
+    }
+    h1 { font-size: 20px; margin: 0 0 12px; color: #ffffff; }
+    p { font-size: 14px; line-height: 1.6; margin: 0 0 18px; color: #cbd5e1; }
+    a { color: #7dd3fc; text-decoration: none; font-weight: 600; margin: 0 10px; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>OpenSciLang 已迁移至新站点</h1>
+    <p>正在自动跳转至正式站 <strong>openscilang.com</strong>……<br>Redirecting to <strong>openscilang.com</strong>…</p>
+    <div>
+      <a href="https://openscilang.com/">中文站 →</a>
+      <a href="https://openscilang.com/en">English →</a>
+    </div>
+  </main>
+</body>
+</html>
