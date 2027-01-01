@@ -1,0 +1,13 @@
+source,predictor,mode,n,wins,ties,mean_delta,nonfinite_scores,nonfinite_deltas
+YY,green,mirrored,27,25,0,0.10967454869500708,0,0
+YY,green,direct,27,16,0,0.03282791198115697,0,0
+YY,dark,mirrored,27,19,0,0.0602029937517401,0,0
+YY,dark,direct,27,18,0,0.015198733026896784,0,0
+YY,red,mirrored,27,15,0,0.016141215605769605,0,0
+YY,red,direct,27,16,0,0.018779146156461604,0,0
+DD,green,mirrored,27,17,0,0.037683564028514284,0,0
+DD,green,direct,27,13,0,-0.0048256964056831555,0,0
+DD,dark,mirrored,27,17,0,0.030659064339348032,0,0
+DD,dark,direct,27,12,0,-0.01846254905118545,0,0
+DD,red,mirrored,27,12,0,0.005223835561909882,0,0
+DD,red,direct,27,14,0,-0.01508807152145459,0,0
