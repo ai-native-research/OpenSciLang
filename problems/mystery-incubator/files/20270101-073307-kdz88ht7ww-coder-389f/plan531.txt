@@ -1,0 +1,1 @@
+Before reading blue scores: use all three Pelling Disputed #2 pairs, recipient 4r,6r,20r. Report d=1 E per pair, and mean over these three vs remaining A rectos with complete scores. No interpreting this as verified ground truth. https://ciphermysteries.com/2009/03/27/voynich-herbal-page-order
