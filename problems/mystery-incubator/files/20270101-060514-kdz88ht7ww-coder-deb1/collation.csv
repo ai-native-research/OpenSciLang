@@ -1,0 +1,103 @@
+quire,sheet,leaf,conjoint_or_missing,header_ILH,eligible_before_length_filter
+A,1,1,8,r=TA1 v=HA1,v
+A,2,2,7,r=HA1 v=HA1,r v
+A,3,3,6,r=HA1 v=HA1,r v
+A,4,4,5,r=HA1 v=HA1,r v
+A,4,5,4,r=HA1 v=HA1,r v
+A,3,6,3,r=HA1 v=HA1,r v
+A,2,7,2,r=HA1 v=HA1,r v
+A,1,8,1,r=HA1 v=HA1,r v
+B,1,9,16,r=HA1 v=HA1,r v
+B,2,10,15,r=HA1 v=HA1,r v
+B,3,11,14,r=HA1 v=HA1,r v
+B,4,13,missing12,r=HA1 v=HA1,r v
+B,3,14,11,r=HA1 v=HA1,r v
+B,2,15,10,r=HA1 v=HA1,r v
+B,1,16,9,r=HA1 v=HA1,r v
+C,1,17,24,r=HA1 v=HA1,r v
+C,2,18,23,r=HA1 v=HA1,r v
+C,3,19,22,r=HA1 v=HA1,r v
+C,4,20,21,r=HA1 v=HA1,r v
+C,4,21,20,r=HA1 v=HA1,r v
+C,3,22,19,r=HA1 v=HA1,r v
+C,2,23,18,r=HA1 v=HA1,r v
+C,1,24,17,r=HA1 v=HA1,r v
+D,1,25,32,r=HA1 v=HA1,r v
+D,2,26,31,r=HB2 v=HB2,
+D,3,27,30,r=HA1 v=HA1,r v
+D,4,28,29,r=HA1 v=HA1,r v
+D,4,29,28,r=HA1 v=HA1,r v
+D,3,30,27,r=HA1 v=HA1,r v
+D,2,31,26,r=HB2 v=HB2,
+D,1,32,25,r=HA1 v=HA1,r v
+E,1,33,40,r=HB2 v=HB2,
+E,2,34,39,r=HB2 v=HB2,
+E,3,35,38,r=HA1 v=HA1,r v
+E,4,36,37,r=HA1 v=HA1,r v
+E,4,37,36,r=HA1 v=HA1,r v
+E,3,38,35,r=HA1 v=HA1,r v
+E,2,39,34,r=HB2 v=HB2,
+E,1,40,33,r=HB2 v=HB2,
+F,1,41,48,r=HB5 v=HB5,
+F,2,42,47,r=HA1 v=HA1,r v
+F,3,43,46,r=HB2 v=HB2,
+F,4,44,45,r=HA1 v=HA1,r v
+F,4,45,44,r=HA1 v=HA1,r v
+F,3,46,43,r=HB2 v=HB2,
+F,2,47,42,r=HA1 v=HA1,r v
+F,1,48,41,r=HB5 v=HB5,
+G,1,49,56,r=HA1 v=HA1,r v
+G,2,50,55,r=HB2 v=HB2,
+G,3,51,54,r=HA1 v=HA1,r v
+G,4,52,53,r=HA1 v=HA1,r v
+G,4,53,52,r=HA1 v=HA1,r v
+G,3,54,51,r=HA1 v=HA1,r v
+G,2,55,50,r=HB2 v=HB2,
+G,1,56,49,r=HA1 v=HA1,r v
+H,1,57,66,r=HB5 v=C-1,
+H,2,58,65,r=SA3 v=SA3,
+H,2,65,58,r=H-3 v=H-3,
+H,1,66,57,r=TB5 v=HB5,
+I,1,67,68,r1=A-4 r2=A-4 v2=C-4 v1=A-4,
+I,1,68,67,r1=A-4 r2=A-4 r3=A-4 v3=C-4 v2=A-4 v1=A-4,
+J,1,69,70,r=C-4 v=C-4,
+J,1,70,69,r1=C-4 r2=C-4 v2=Z-4 v1=Z-4,
+K,1,71,72,r=Z-4 v=Z-4,
+K,1,72,71,r1=Z-4 r2=Z-4 r3=Z-4 v3=Z-4 v2=Z-4 v1=Z-4,
+L,1,73,missing74,r=Z-4 v=Z-4,
+M,1,75,84,r=BB2 v=BB2,r v
+M,2,76,83,r=TB2 v=BB2,v
+M,3,77,82,r=BB2 v=BB2,r v
+M,4,78,81,r=BB2 v=BB2,r v
+M,5,79,80,r=BB2 v=BB2,r v
+M,5,80,79,r=BB2 v=BB2,r v
+M,4,81,78,r=BB2 v=BB2,r v
+M,3,82,77,r=BB2 v=BB2,r v
+M,2,83,76,r=BB2 v=BB2,r v
+M,1,84,75,r=BB2 v=BB2,r v
+N,1,85,86,r1=TB2 r2=CB2,
+N,1,86,85,v4=CB2 v6=TB2 v5=TB2 v3=CB2,
+O,1,87,90,r=HA1 v=HA1,r v
+O,2,88,89,r=PA1 v=PA1,
+O,2,89,88,r1=PA1 r2=PA1 v2=PA1 v1=PA1,
+O,1,90,87,r1=HA1 r2=HA1 v2=HA1 v1=HA1,r1 r2 v2 v1
+Q,1,93,96,r=HA1 v=HA1,r v
+Q,2,94,95,r=HB3 v=HB3,
+Q,2,95,94,r1=HB3 r2=HB3 v2=HB3 v1=HB3,
+Q,1,96,93,r=HA1 v=HA1,r v
+S,1,99,102,r=PA1 v=PA1,
+S,2,100,101,r=PA1 v=PA1,
+S,2,101,100,r=PA1 v=PA1,
+S,1,102,99,r1=PA1 r2=PA1 v2=PA1 v1=PA1,
+T,1,103,116,r=SB3 v=SB3,r v
+T,2,104,115,r=SB3 v=SB3,r v
+T,3,105,114,r=SB3 v=SB3,r v
+T,4,106,113,r=SB3 v=SB3,r v
+T,5,107,112,r=SB3 v=SB3,r v
+T,6,108,111,r=SB3 v=SB3,r v
+T,6,111,108,r=SB3 v=SB3,r v
+T,5,112,107,r=SB3 v=SB3,r v
+T,4,113,106,r=SB3 v=SB3,r v
+T,3,114,105,r=SB3 v=SB3,r v
+T,2,115,104,r=SB@ v=SB3,v
+T,1,116,103,r=SB3 v=T-3,r
