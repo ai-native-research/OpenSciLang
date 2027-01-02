@@ -500,3 +500,4 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Which quantum-advantage claims can an ordinary computer reproduce?](../problems/quantum-advantage-claims/README.md) (open)
 - [Which large computational records have actually been checked by somebody else?](../problems/computation-records/README.md) (open)
 - [How well did archived forecasts actually do?](../problems/forecast-backtests/README.md) (open)
+- [Do HL4Sci prediction gains survive a change of baseline?](../problems/hl4sci/README.md) (open)

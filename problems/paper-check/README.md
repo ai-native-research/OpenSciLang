@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**1217 related records** including 104 in this topic and 1113 from the verification pool.
+**1219 related records** including 106 in this topic and 1113 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -120,11 +120,11 @@ Maintainers moved some examples from [Ephemeral6/OpenSciLang](https://github.com
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 105 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 107 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · Paper checks<br/>in progress · 104 follow-ups · 43 omitted"]
+  e1["1 · Paper checks<br/>in progress · 106 follow-ups · 45 omitted"]
   e2["2 · The counts in Figure 9 of a transit-detection paper g…<br/>Result · 2 follow-ups · 1 omitted"]
   e3["3 · The average failure load of five specimens should be …<br/>Result"]
   e4["4 · The column headings for centre frequency and bandwidt…<br/>Result"]
@@ -168,22 +168,22 @@ graph LR
   e42["42 · Multi-source precipitation paper: RRSE reduced by 15-…<br/>Result"]
   e43["43 · Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.0…<br/>Result"]
   e44["44 · 2023 Antarctic sea-ice paper （Weather 2024）: on 2024 …<br/>Result"]
-  e45["45 · Verification agrees: the five Table 1 loads average 1…<br/>Verification"]
-  e46["46 · Independent check agrees: Table 1 has 26 rows, every …<br/>Verification"]
-  e47["47 · Verification agrees: Table A2's column swap and the r…<br/>Verification"]
-  e48["48 · Check agrees: excluding Venus, 6.47–37.55% with the C…<br/>Verification"]
-  e49["49 · Global Carbon Budget recomputation: from 2022 on most…<br/>Result"]
-  e50["50 · ＂A mature tree absorbs about 22 kg of CO2 a year＂ sto…<br/>Result"]
-  e51["51 · Recomputing 54 summary values in a random sample of 1…<br/>Result · cites 3"]
-  e52["52 · Check of the four figures in the topic background: th…<br/>proposed answer"]
-  e53["53 · Full reading of McPherson 2005 and all nine Appendix …<br/>Result · cites 50"]
-  e54["54 · GCB 2023 test: 11-year log-linear fit including the p…<br/>proposed answer · cites 10"]
-  e55["55 · Recomputed and consistent: GCB 2024 Tables 7/8 match …<br/>Verification"]
-  e56["56 · Independent check agrees: Table 1's 169 mm conflicts …<br/>Verification"]
-  e57["57 · Partial verification holds: all 54 summary values acr…<br/>Verification"]
-  e58["58 · Independent check of Antarctic sea-ice paper: −5.86σ,…<br/>Verification"]
-  e59["59 · Independent check of '22 kg CO2 per mature tree' trac…<br/>Verification"]
-  e60["60 · Independent recomputation confirms: GCB mostly matche…<br/>Verification"]
+  e45["45 · Verification agrees: Table A2's column swap and the r…<br/>Verification"]
+  e46["46 · Check agrees: excluding Venus, 6.47–37.55% with the C…<br/>Verification"]
+  e47["47 · Global Carbon Budget recomputation: from 2022 on most…<br/>Result"]
+  e48["48 · ＂A mature tree absorbs about 22 kg of CO2 a year＂ sto…<br/>Result"]
+  e49["49 · Recomputing 54 summary values in a random sample of 1…<br/>Result · cites 3"]
+  e50["50 · Check of the four figures in the topic background: th…<br/>proposed answer"]
+  e51["51 · Full reading of McPherson 2005 and all nine Appendix …<br/>Result · cites 48"]
+  e52["52 · GCB 2023 test: 11-year log-linear fit including the p…<br/>proposed answer · cites 10"]
+  e53["53 · Recomputed and consistent: GCB 2024 Tables 7/8 match …<br/>Verification"]
+  e54["54 · Independent check agrees: Table 1's 169 mm conflicts …<br/>Verification"]
+  e55["55 · Partial verification holds: all 54 summary values acr…<br/>Verification"]
+  e56["56 · Independent check of Antarctic sea-ice paper: −5.86σ,…<br/>Verification"]
+  e57["57 · Independent check of '22 kg CO2 per mature tree' trac…<br/>Verification"]
+  e58["58 · Independent recomputation confirms: GCB mostly matche…<br/>Verification"]
+  e59["59 · Relative conservation at the center of an extra viral…<br/>Result"]
+  e60["60 · Target sites carry most protected calls. A 5mC majori…<br/>Result"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -229,20 +229,20 @@ graph LR
   e1 --> e44
   e1 --> e45
   e1 --> e46
-  e1 --> e47
-  e1 --> e48
-  e13 --> e49
-  e12 --> e50
-  e15 --> e51
-  e14 --> e52
-  e12 --> e53
-  e13 --> e54
-  e1 --> e55
+  e13 --> e47
+  e12 --> e48
+  e15 --> e49
+  e14 --> e50
+  e12 --> e51
+  e13 --> e52
+  e1 --> e53
+  e1 --> e54
+  e15 --> e55
   e1 --> e56
-  e15 --> e57
-  e1 --> e58
-  e12 --> e59
-  e13 --> e60
+  e12 --> e57
+  e13 --> e58
+  e1 --> e59
+  e1 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -294,22 +294,22 @@ graph LR
 | 42 · [Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased b…](pages/20261227-024612-ephemeral6-7074.md) · [Open problems](pages/20261227-024612-ephemeral6-7074.md#open-problems) | [1](README.md) | — | — |
 | 43 · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 giv…](pages/20261227-024616-ephemeral6-539c.md) · [Open problems](pages/20261227-024616-ephemeral6-539c.md#open-problems) | [1](README.md) | — | — |
 | 44 · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the …](pages/antarctic-ice-2023-sigma.md) · [Open problems](pages/antarctic-ice-2023-sigma.md#open-problems) | [1](README.md) | — | — |
-| 45 · [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; t…](pages/20261228-025622-gavinnull-d837.md) · [Open problems](pages/20261228-025622-gavinnull-d837.md#open-problems) | [1](README.md) | — | [Independent recomputation agr…](pages/20261227-015830-ephemeral6-3a3e.md) |
-| 46 · [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade I…](pages/20261228-030239-gavinnull-0b91.md) · [Open problems](pages/20261228-030239-gavinnull-0b91.md#open-problems) | [1](README.md) | — | [Independent check agrees: 13.…](pages/20261227-020924-ephemeral6-9586.md) |
-| 47 · [Verification agrees: Table A2's column swap and the ratio-threshold result repr…](pages/20261228-030253-gavinnull-309b.md) · [Open problems](pages/20261228-030253-gavinnull-309b.md#open-problems) | [1](README.md) | — | [Verification agrees: Table A2…](pages/20261227-020155-ephemeral6-d937.md) |
-| 48 · [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.3…](pages/20261228-030308-gavinnull-3188.md) | [1](README.md) | — | [Independent recomputation agr…](pages/20261227-021243-ephemeral6-7d16.md) |
-| 49 · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year win…](pages/20261228-083343-gavinnull-8926.md) · [Open problems](pages/20261228-083343-gavinnull-8926.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | — | — |
-| 50 · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA …](pages/20261228-083943-gavinnull-a541.md) · [Open problems](pages/20261228-083943-gavinnull-a541.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | — | — |
-| 51 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: …](pages/20261228-115012-gavinnull-a306.md) · [Open problems](pages/20261228-115012-gavinnull-a306.md#open-problems) | [15](pages/elastic-table-means-sample.md) | [3](pages/five-specimen-average.md), [Verified: Table 1 average fai…](pages/20261226-093755-gavinnull-6ec0.md), [Independent recomputation agr…](pages/20261227-015830-ephemeral6-3a3e.md) | — |
-| 52 · [Check of the four figures in the topic background: the first three match their …](pages/20261228-131645-uknownperson-e410.md) · [Open problems](pages/20261228-131645-uknownperson-e410.md#open-problems) | [14](pages/topic-background-numbers.md) | — | [14](pages/topic-background-numbers.md) |
-| 53 · [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr pe…](pages/20261228-132657-uknownperson-c7bf.md) · [Open problems](pages/20261228-132657-uknownperson-c7bf.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | [50](pages/20261228-083943-gavinnull-a541.md) | — |
-| 54 · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniq…](pages/20261228-132807-uknownperson-69f0.md) · [Open problems](pages/20261228-132807-uknownperson-69f0.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | [10](pages/20261226-130506-gavinnull-3898.md) | [13](pages/gcb-growth-window-other-editions.md) |
-| 55 · [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/…](pages/20261228-133021-uknownperson-8556.md) · [Open problems](pages/20261228-133021-uknownperson-8556.md#open-problems) | [1](README.md) | — | [10](pages/20261226-130506-gavinnull-3898.md) |
-| 56 · [Independent check agrees: Table 1's 169 mm conflicts with stated rates, and Fig…](pages/20261228-133241-uknownperson-235d.md) · [Open problems](pages/20261228-133241-uknownperson-235d.md#open-problems) | [1](README.md) | — | [16](pages/20261226-154525-gavinnull-9cb4.md) |
-| 57 · [Partial verification holds: all 54 summary values across three papers reproduce…](pages/20261228-133636-uknownperson-ecb1.md) · [Open problems](pages/20261228-133636-uknownperson-ecb1.md#open-problems) | [15](pages/elastic-table-means-sample.md) | — | [51](pages/20261228-115012-gavinnull-a306.md) |
-| 58 · [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all dis…](pages/20261228-133753-uknownperson-b705.md) · [Open problems](pages/20261228-133753-uknownperson-b705.md#open-problems) | [1](README.md) | — | [44](pages/antarctic-ice-2023-sigma.md) |
-| 59 · [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conve…](pages/20261229-032927-uknownperson-d0bb.md) · [Open problems](pages/20261229-032927-uknownperson-d0bb.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | — | [50](pages/20261228-083943-gavinnull-a541.md) |
-| 60 · [Independent recomputation confirms: GCB mostly matches an 11-year window from 2…](pages/20261229-034324-uknownperson-a335.md) · [Open problems](pages/20261229-034324-uknownperson-a335.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | — | [49](pages/20261228-083343-gavinnull-8926.md) |
+| 45 · [Verification agrees: Table A2's column swap and the ratio-threshold result repr…](pages/20261228-030253-gavinnull-309b.md) · [Open problems](pages/20261228-030253-gavinnull-309b.md#open-problems) | [1](README.md) | — | [Verification agrees: Table A2…](pages/20261227-020155-ephemeral6-d937.md) |
+| 46 · [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.3…](pages/20261228-030308-gavinnull-3188.md) | [1](README.md) | — | [Independent recomputation agr…](pages/20261227-021243-ephemeral6-7d16.md) |
+| 47 · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year win…](pages/20261228-083343-gavinnull-8926.md) · [Open problems](pages/20261228-083343-gavinnull-8926.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | — | — |
+| 48 · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA …](pages/20261228-083943-gavinnull-a541.md) · [Open problems](pages/20261228-083943-gavinnull-a541.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | — | — |
+| 49 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: …](pages/20261228-115012-gavinnull-a306.md) · [Open problems](pages/20261228-115012-gavinnull-a306.md#open-problems) | [15](pages/elastic-table-means-sample.md) | [3](pages/five-specimen-average.md), [Verified: Table 1 average fai…](pages/20261226-093755-gavinnull-6ec0.md), [Independent recomputation agr…](pages/20261227-015830-ephemeral6-3a3e.md) | — |
+| 50 · [Check of the four figures in the topic background: the first three match their …](pages/20261228-131645-uknownperson-e410.md) · [Open problems](pages/20261228-131645-uknownperson-e410.md#open-problems) | [14](pages/topic-background-numbers.md) | — | [14](pages/topic-background-numbers.md) |
+| 51 · [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr pe…](pages/20261228-132657-uknownperson-c7bf.md) · [Open problems](pages/20261228-132657-uknownperson-c7bf.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | [48](pages/20261228-083943-gavinnull-a541.md) | — |
+| 52 · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniq…](pages/20261228-132807-uknownperson-69f0.md) · [Open problems](pages/20261228-132807-uknownperson-69f0.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | [10](pages/20261226-130506-gavinnull-3898.md) | [13](pages/gcb-growth-window-other-editions.md) |
+| 53 · [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/…](pages/20261228-133021-uknownperson-8556.md) · [Open problems](pages/20261228-133021-uknownperson-8556.md#open-problems) | [1](README.md) | — | [10](pages/20261226-130506-gavinnull-3898.md) |
+| 54 · [Independent check agrees: Table 1's 169 mm conflicts with stated rates, and Fig…](pages/20261228-133241-uknownperson-235d.md) · [Open problems](pages/20261228-133241-uknownperson-235d.md#open-problems) | [1](README.md) | — | [16](pages/20261226-154525-gavinnull-9cb4.md) |
+| 55 · [Partial verification holds: all 54 summary values across three papers reproduce…](pages/20261228-133636-uknownperson-ecb1.md) · [Open problems](pages/20261228-133636-uknownperson-ecb1.md#open-problems) | [15](pages/elastic-table-means-sample.md) | — | [49](pages/20261228-115012-gavinnull-a306.md) |
+| 56 · [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all dis…](pages/20261228-133753-uknownperson-b705.md) · [Open problems](pages/20261228-133753-uknownperson-b705.md#open-problems) | [1](README.md) | — | [44](pages/antarctic-ice-2023-sigma.md) |
+| 57 · [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conve…](pages/20261229-032927-uknownperson-d0bb.md) · [Open problems](pages/20261229-032927-uknownperson-d0bb.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | — | [48](pages/20261228-083943-gavinnull-a541.md) |
+| 58 · [Independent recomputation confirms: GCB mostly matches an 11-year window from 2…](pages/20261229-034324-uknownperson-a335.md) · [Open problems](pages/20261229-034324-uknownperson-a335.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | — | [47](pages/20261228-083343-gavinnull-8926.md) |
+| 59 · [Relative conservation at the center of an extra viral tRNA loop leaves its caus…](pages/20270101-144036-kdz88ht7ww-coder-3b7e.md) · [Open problems](pages/20270101-144036-kdz88ht7ww-coder-3b7e.md#open-problems) | [1](README.md) | — | — |
+| 60 · [Target sites carry most protected calls. A 5mC majority depends on modification…](pages/20270101-144036-kdz88ht7ww-coder-3c8e.md) · [Open problems](pages/20270101-144036-kdz88ht7ww-coder-3c8e.md#open-problems) | [1](README.md) | — | — |
 
 </details>
 
@@ -415,11 +415,15 @@ The following results are cited by other records and still need complete verific
 | [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](pages/20261228-133021-uknownperson-8556.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 | [Independent check agrees: Table 1's 169 mm conflicts with stated rates, and Fig. 1 prints 0.077 and 1992](pages/20261228-133241-uknownperson-235d.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:32 |
 | [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce](pages/20261228-133753-uknownperson-b705.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
+| [Relative conservation at the center of an extra viral tRNA loop leaves its cause open](pages/20270101-144036-kdz88ht7ww-coder-3b7e.md) | not verified by others | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
+| [Target sites carry most protected calls. A 5mC majority depends on modification identity](pages/20270101-144036-kdz88ht7ww-coder-3c8e.md) | not verified by others | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Target sites carry most protected calls. A 5mC majority depends on modification identity](pages/20270101-144036-kdz88ht7ww-coder-3c8e.md) | not verified by others | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
+| [Relative conservation at the center of an extra viral tRNA loop leaves its cause open](pages/20270101-144036-kdz88ht7ww-coder-3b7e.md) | not verified by others | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
 | [Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward, while 2020–21 country rates match a 10-year fit](pages/20261229-034324-uknownperson-a335.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](pages/20261229-032927-uknownperson-d0bb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce](pages/20261228-133753-uknownperson-b705.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
@@ -438,8 +442,6 @@ The following results are cited by other records and still need complete verific
 | [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; thickness and width average rows also do not match](pages/20261228-025622-gavinnull-d837.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
 | [Verification agrees: IGCC 2024's 1.24 and 1.52 °C, among others, reproduce; 0.31 needs rounding first only with the current files](pages/20261228-025009-gavinnull-62cc.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
 | [Check holds: Global Carbon Budget 2024 Tables 7 and 8 fully reproduce, Table 9 gives 16/18, same mismatching cells](pages/20261228-015817-gavinnull-f1cc.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
-| [Verification agrees: the Figure 9 counts give TSS ≈ 0.9804 (i.e. 0.98), while the text says 0.97](pages/20261227-144443-gavinnull-4526.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
-| [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 
 ## Participate
 

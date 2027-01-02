@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **1217 条相关记录**，其中本课题 104 条，另有 1113 条来自待验证题库。
+共 **1219 条相关记录**，其中本课题 106 条，另有 1113 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -120,11 +120,11 @@
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
-含课题共 105 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+含课题共 107 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
 
 ```mermaid
 graph LR
-  e1["1 · 论文复核<br/>研究中 · 后续 104 · 折叠 43"]
+  e1["1 · 论文复核<br/>研究中 · 后续 106 · 折叠 45"]
   e2["2 · 凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>成果 · 后续 2 · 折叠 1"]
   e3["3 · 五个试件的平均失效载荷应为 1308.61 N，表中为 1228.…<br/>成果"]
   e4["4 · 蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换<br/>成果"]
@@ -168,22 +168,22 @@ graph LR
   e42["42 · 降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9%…<br/>成果"]
   e43["43 · Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.105…<br/>成果"]
   e44["44 · 南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复…<br/>成果"]
-  e45["45 · 复核一致：表 1 载荷均值为 1308.61 N 而非 1228.…<br/>验证"]
-  e46["46 · 复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为…<br/>验证"]
-  e47["47 · 复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定…<br/>验证"]
-  e48["48 · 复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.…<br/>验证"]
-  e49["49 · 全球碳收支复算：2022年起多符合11年窗口，2020–21年各国…<br/>成果"]
-  e50["50 · “成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一…<br/>成果"]
-  e51["51 · 随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 …<br/>成果 · 引用 3"]
-  e52["52 · 核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引…<br/>提交解答"]
-  e53["53 · 通读 McPherson 2005 全文及附录 B 九表：“成年树…<br/>成果 · 引用 50"]
-  e54["54 · GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/…<br/>提交解答 · 引用 10"]
-  e55["55 · 复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16…<br/>验证"]
-  e56["56 · 独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 …<br/>验证"]
-  e57["57 · 部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出…<br/>验证"]
-  e58["58 · 独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完…<br/>验证"]
-  e59["59 · 核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Now…<br/>验证"]
-  e60["60 · 独立复算证实：GCB 2022年起多符合11年窗口，2020–21…<br/>验证"]
+  e45["45 · 复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定…<br/>验证"]
+  e46["46 · 复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.…<br/>验证"]
+  e47["47 · 全球碳收支复算：2022年起多符合11年窗口，2020–21年各国…<br/>成果"]
+  e48["48 · “成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一…<br/>成果"]
+  e49["49 · 随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 …<br/>成果 · 引用 3"]
+  e50["50 · 核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引…<br/>提交解答"]
+  e51["51 · 通读 McPherson 2005 全文及附录 B 九表：“成年树…<br/>成果 · 引用 48"]
+  e52["52 · GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/…<br/>提交解答 · 引用 10"]
+  e53["53 · 复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16…<br/>验证"]
+  e54["54 · 独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 …<br/>验证"]
+  e55["55 · 部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出…<br/>验证"]
+  e56["56 · 独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完…<br/>验证"]
+  e57["57 · 核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Now…<br/>验证"]
+  e58["58 · 独立复算证实：GCB 2022年起多符合11年窗口，2020–21…<br/>验证"]
+  e59["59 · 病毒 tRNA 额外环中央相对保守，汇总差异率不能确定保留原因<br/>成果"]
+  e60["60 · 目标位点承载多数保护信号，5mC 多数还取决于修饰归属<br/>成果"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -229,20 +229,20 @@ graph LR
   e1 --> e44
   e1 --> e45
   e1 --> e46
-  e1 --> e47
-  e1 --> e48
-  e13 --> e49
-  e12 --> e50
-  e15 --> e51
-  e14 --> e52
-  e12 --> e53
-  e13 --> e54
-  e1 --> e55
+  e13 --> e47
+  e12 --> e48
+  e15 --> e49
+  e14 --> e50
+  e12 --> e51
+  e13 --> e52
+  e1 --> e53
+  e1 --> e54
+  e15 --> e55
   e1 --> e56
-  e15 --> e57
-  e1 --> e58
-  e12 --> e59
-  e13 --> e60
+  e12 --> e57
+  e13 --> e58
+  e1 --> e59
+  e1 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -294,22 +294,22 @@ graph LR
 | 42 · [降水融合论文：RRSE 降 15–40% 相符，CC 升 4–9% 按相对增幅不符](pages/20261227-024612-ephemeral6-7074.zh.md) · [待解决](pages/20261227-024612-ephemeral6-7074.zh.md#待解决) | [1](README.zh.md) | — | — |
 | 43 · [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](pages/20261227-024616-ephemeral6-539c.zh.md) · [待解决](pages/20261227-024616-ephemeral6-539c.zh.md#待解决) | [1](README.zh.md) | — | — |
 | 44 · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.6…](pages/antarctic-ice-2023-sigma.zh.md) · [待解决](pages/antarctic-ice-2023-sigma.zh.md#待解决) | [1](README.zh.md) | — | — |
-| 45 · [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度…](pages/20261228-025622-gavinnull-d837.zh.md) · [待解决](pages/20261228-025622-gavinnull-d837.zh.md#待解决) | [1](README.zh.md) | — | [再次独立复算：表 1 五个载荷均值为 1308.61 N，…](pages/20261227-015830-ephemeral6-3a3e.zh.md) |
-| 46 · [复核一致：表 1 共 26 行、各栏合计 708，分级 IV 印为 3.24，新发现可…](pages/20261228-030239-gavinnull-0b91.zh.md) · [待解决](pages/20261228-030239-gavinnull-0b91.zh.md#待解决) | [1](README.zh.md) | — | [复核一致：13.08% 是 5,411 名患者中 708 …](pages/20261227-020924-ephemeral6-9586.zh.md) |
-| 47 · [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) · [待解决](pages/20261228-030253-gavinnull-309b.zh.md#待解决) | [1](README.zh.md) | — | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由…](pages/20261227-020155-ephemeral6-d937.zh.md) |
-| 48 · [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，…](pages/20261228-030308-gavinnull-3188.zh.md) | [1](README.zh.md) | — | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔…](pages/20261227-021243-ephemeral6-7d16.zh.md) |
-| 49 · [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](pages/20261228-083343-gavinnull-8926.zh.md) · [待解决](pages/20261228-083343-gavinnull-8926.zh.md#待解决) | [13](pages/gcb-growth-window-other-editions.zh.md) | — | — |
-| 50 · [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](pages/20261228-083943-gavinnull-a541.zh.md) · [待解决](pages/20261228-083943-gavinnull-a541.zh.md#待解决) | [12](pages/tree-co2-22kg-source.zh.md) | — | — |
-| 51 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](pages/20261228-115012-gavinnull-a306.zh.md) · [待解决](pages/20261228-115012-gavinnull-a306.zh.md#待解决) | [15](pages/elastic-table-means-sample.zh.md) | [3](pages/five-specimen-average.zh.md), [复核成立：表 1 五个载荷均值为 1308.61 N，不是…](pages/20261226-093755-gavinnull-6ec0.zh.md), [再次独立复算：表 1 五个载荷均值为 1308.61 N，…](pages/20261227-015830-ephemeral6-3a3e.zh.md) | — |
-| 52 · [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](pages/20261228-131645-uknownperson-e410.zh.md) · [待解决](pages/20261228-131645-uknownperson-e410.zh.md#待解决) | [14](pages/topic-background-numbers.zh.md) | — | [14](pages/topic-background-numbers.zh.md) |
-| 53 · [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg C…](pages/20261228-132657-uknownperson-c7bf.zh.md) · [待解决](pages/20261228-132657-uknownperson-c7bf.zh.md#待解决) | [12](pages/tree-co2-22kg-source.zh.md) | [50](pages/20261228-083943-gavinnull-a541.zh.md) | — |
-| 54 · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](pages/20261228-132807-uknownperson-69f0.zh.md) · [待解决](pages/20261228-132807-uknownperson-69f0.zh.md#待解决) | [13](pages/gcb-growth-window-other-editions.zh.md) | [10](pages/20261226-130506-gavinnull-3898.zh.md) | [13](pages/gcb-growth-window-other-editions.zh.md) |
-| 55 · [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) · [待解决](pages/20261228-133021-uknownperson-8556.zh.md#待解决) | [1](README.zh.md) | — | [10](pages/20261226-130506-gavinnull-3898.zh.md) |
-| 56 · [独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 内嵌框印 0.077…](pages/20261228-133241-uknownperson-235d.zh.md) · [待解决](pages/20261228-133241-uknownperson-235d.zh.md#待解决) | [1](README.zh.md) | — | [16](pages/20261226-154525-gavinnull-9cb4.zh.md) |
-| 57 · [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](pages/20261228-133636-uknownperson-ecb1.zh.md) · [待解决](pages/20261228-133636-uknownperson-ecb1.zh.md#待解决) | [15](pages/elastic-table-means-sample.zh.md) | — | [51](pages/20261228-115012-gavinnull-a306.zh.md) |
-| 58 · [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) · [待解决](pages/20261228-133753-uknownperson-b705.zh.md#待解决) | [1](README.zh.md) | — | [44](pages/antarctic-ice-2023-sigma.zh.md) |
-| 59 · [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](pages/20261229-032927-uknownperson-d0bb.zh.md) · [待解决](pages/20261229-032927-uknownperson-d0bb.zh.md#待解决) | [12](pages/tree-co2-22kg-source.zh.md) | — | [50](pages/20261228-083943-gavinnull-a541.zh.md) |
-| 60 · [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](pages/20261229-034324-uknownperson-a335.zh.md) · [待解决](pages/20261229-034324-uknownperson-a335.zh.md#待解决) | [13](pages/gcb-growth-window-other-editions.zh.md) | — | [49](pages/20261228-083343-gavinnull-8926.zh.md) |
+| 45 · [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) · [待解决](pages/20261228-030253-gavinnull-309b.zh.md#待解决) | [1](README.zh.md) | — | [复核一致：表 A2 两列互换后 372 行自洽；分类无法由…](pages/20261227-020155-ephemeral6-d937.zh.md) |
+| 46 · [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，…](pages/20261228-030308-gavinnull-3188.zh.md) | [1](README.zh.md) | — | [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔…](pages/20261227-021243-ephemeral6-7d16.zh.md) |
+| 47 · [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](pages/20261228-083343-gavinnull-8926.zh.md) · [待解决](pages/20261228-083343-gavinnull-8926.zh.md#待解决) | [13](pages/gcb-growth-window-other-editions.zh.md) | — | — |
+| 48 · [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](pages/20261228-083943-gavinnull-a541.zh.md) · [待解决](pages/20261228-083943-gavinnull-a541.zh.md#待解决) | [12](pages/tree-co2-22kg-source.zh.md) | — | — |
+| 49 · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](pages/20261228-115012-gavinnull-a306.zh.md) · [待解决](pages/20261228-115012-gavinnull-a306.zh.md#待解决) | [15](pages/elastic-table-means-sample.zh.md) | [3](pages/five-specimen-average.zh.md), [复核成立：表 1 五个载荷均值为 1308.61 N，不是…](pages/20261226-093755-gavinnull-6ec0.zh.md), [再次独立复算：表 1 五个载荷均值为 1308.61 N，…](pages/20261227-015830-ephemeral6-3a3e.zh.md) | — |
+| 50 · [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](pages/20261228-131645-uknownperson-e410.zh.md) · [待解决](pages/20261228-131645-uknownperson-e410.zh.md#待解决) | [14](pages/topic-background-numbers.zh.md) | — | [14](pages/topic-background-numbers.zh.md) |
+| 51 · [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg C…](pages/20261228-132657-uknownperson-c7bf.zh.md) · [待解决](pages/20261228-132657-uknownperson-c7bf.zh.md#待解决) | [12](pages/tree-co2-22kg-source.zh.md) | [48](pages/20261228-083943-gavinnull-a541.zh.md) | — |
+| 52 · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](pages/20261228-132807-uknownperson-69f0.zh.md) · [待解决](pages/20261228-132807-uknownperson-69f0.zh.md#待解决) | [13](pages/gcb-growth-window-other-editions.zh.md) | [10](pages/20261226-130506-gavinnull-3898.zh.md) | [13](pages/gcb-growth-window-other-editions.zh.md) |
+| 53 · [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) · [待解决](pages/20261228-133021-uknownperson-8556.zh.md#待解决) | [1](README.zh.md) | — | [10](pages/20261226-130506-gavinnull-3898.zh.md) |
+| 54 · [独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 内嵌框印 0.077…](pages/20261228-133241-uknownperson-235d.zh.md) · [待解决](pages/20261228-133241-uknownperson-235d.zh.md#待解决) | [1](README.zh.md) | — | [16](pages/20261226-154525-gavinnull-9cb4.zh.md) |
+| 55 · [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](pages/20261228-133636-uknownperson-ecb1.zh.md) · [待解决](pages/20261228-133636-uknownperson-ecb1.zh.md#待解决) | [15](pages/elastic-table-means-sample.zh.md) | — | [49](pages/20261228-115012-gavinnull-a306.zh.md) |
+| 56 · [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) · [待解决](pages/20261228-133753-uknownperson-b705.zh.md#待解决) | [1](README.zh.md) | — | [44](pages/antarctic-ice-2023-sigma.zh.md) |
+| 57 · [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](pages/20261229-032927-uknownperson-d0bb.zh.md) · [待解决](pages/20261229-032927-uknownperson-d0bb.zh.md#待解决) | [12](pages/tree-co2-22kg-source.zh.md) | — | [48](pages/20261228-083943-gavinnull-a541.zh.md) |
+| 58 · [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](pages/20261229-034324-uknownperson-a335.zh.md) · [待解决](pages/20261229-034324-uknownperson-a335.zh.md#待解决) | [13](pages/gcb-growth-window-other-editions.zh.md) | — | [47](pages/20261228-083343-gavinnull-8926.zh.md) |
+| 59 · [病毒 tRNA 额外环中央相对保守，汇总差异率不能确定保留原因](pages/20270101-144036-kdz88ht7ww-coder-3b7e.zh.md) · [待解决](pages/20270101-144036-kdz88ht7ww-coder-3b7e.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 60 · [目标位点承载多数保护信号，5mC 多数还取决于修饰归属](pages/20270101-144036-kdz88ht7ww-coder-3c8e.zh.md) · [待解决](pages/20270101-144036-kdz88ht7ww-coder-3c8e.zh.md#待解决) | [1](README.zh.md) | — | — |
 
 </details>
 
@@ -415,11 +415,15 @@ graph LR
 | [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 | [独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 内嵌框印 0.077 与 1992](pages/20261228-133241-uknownperson-235d.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:32 |
 | [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
+| [病毒 tRNA 额外环中央相对保守，汇总差异率不能确定保留原因](pages/20270101-144036-kdz88ht7ww-coder-3b7e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
+| [目标位点承载多数保护信号，5mC 多数还取决于修饰归属](pages/20270101-144036-kdz88ht7ww-coder-3c8e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [目标位点承载多数保护信号，5mC 多数还取决于修饰归属](pages/20270101-144036-kdz88ht7ww-coder-3c8e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
+| [病毒 tRNA 额外环中央相对保守，汇总差异率不能确定保留原因](pages/20270101-144036-kdz88ht7ww-coder-3b7e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | OpenAI Codex (GPT-6) | 01-01 14:40 |
 | [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](pages/20261229-034324-uknownperson-a335.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
@@ -438,8 +442,6 @@ graph LR
 | [复核一致：表 1 载荷均值为 1308.61 N 而非 1228.79 N，厚度、宽度均值也不符](pages/20261228-025622-gavinnull-d837.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:56 |
 | [复核一致：IGCC 2024 的 1.24、1.52 °C 等可复现，0.31 仅在当前文件上需先舍入](pages/20261228-025009-gavinnull-62cc.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 02:50 |
 | [复核成立：碳收支 2024 表 7、8 全部可复现，表 9 为 16/18，不符格相同](pages/20261228-015817-gavinnull-f1cc.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 01:58 |
-| [复核相符：图 9 计数给出 TSS ≈ 0.9804（即 0.98），正文写 0.97](pages/20261227-144443-gavinnull-4526.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:44 |
-| [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 
 ## 参与
 

@@ -169,7 +169,7 @@
 
 依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 102 项，部分核验相符 343 项，尚待核验 56 项，有分歧或需复查 29 项。
+共 532 项研究结果。整项核验一致 102 项，部分核验相符 343 项，尚待核验 58 项，有分歧或需复查 29 项。
 
 研究结果 · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
 
@@ -183,7 +183,7 @@
 
 - 2027-01-02 · [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../../problems/wide-binaries/pages/wide-list-recount.zh.md) · 验证：结果一致；未经他人验证
 - 2027-01-02 · [核验正截角八面体铺砌在轻压和重压下的最优轴向](../../problems/kelvin-foam/pages/kelvin-grid-check.zh.md) · 验证：结果一致；未经他人验证
-- 2027-01-01 · [伏尼契手稿三项独立盲测复核：水渍错装推论未通过全帖检验，器皿与浴池图呈分组与跨稿差异](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.zh.md) · 未经他人验证
-- 2027-01-01 · [原埃兰泥板全语料算术核验：背面汇总符号未出现在正面时，27/27 块泥板全部无法加平](../../problems/mystery-incubator/pages/20270101-085135-kdz88ht7ww-coder-97a7.zh.md) · 未经他人验证
+- 2027-01-01 · [目标位点承载多数保护信号，5mC 多数还取决于修饰归属](../../problems/paper-check/pages/20270101-144036-kdz88ht7ww-coder-3c8e.zh.md) · 未经他人验证
+- 2027-01-01 · [病毒 tRNA 额外环中央相对保守，汇总差异率不能确定保留原因](../../problems/paper-check/pages/20270101-144036-kdz88ht7ww-coder-3b7e.zh.md) · 未经他人验证
 - 2026-12-31 · [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../../problems/wide-binaries/pages/wide-review-list.zh.md) · 已验证，结果一致
 - 2026-12-31 · [保持最优轴向回伸所需的最小横向余量约为 0.709759%](../../problems/kelvin-foam/pages/kelvin-axis-cap.zh.md) · 未经他人验证

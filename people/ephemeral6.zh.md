@@ -500,3 +500,4 @@
 - [哪些量子优势宣称可以被普通计算机复现？](../problems/quantum-advantage-claims/README.zh.md)（待研究）
 - [哪些大型计算纪录真正被第二个人核验过？](../problems/computation-records/README.zh.md)（待研究）
 - [已封存的预报，事后究竟做得怎么样？](../problems/forecast-backtests/README.zh.md)（待研究）
+- [HL4Sci 的预测优势能经得起更换对照吗？](../problems/hl4sci/README.zh.md)（待研究）

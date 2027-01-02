@@ -67949,6 +67949,56 @@
   "path": "problems/mystery-incubator/entries/20270101-085310-kdz88ht7ww-coder-a1ba.md"
  },
  {
+  "id": "20270101-144036-kdz88ht7ww-coder-3b7e",
+  "problem": "paper-check",
+  "title": "病毒 tRNA 额外环中央相对保守，汇总差异率不能确定保留原因",
+  "titles": {
+   "en": "Relative conservation at the center of an extra viral tRNA loop leaves its cause open"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "human",
+  "at": "20270101-144036",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bio200.md",
+   "bio200.pdf"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20270101-144036-kdz88ht7ww-coder-3b7e.md"
+ },
+ {
+  "id": "20270101-144036-kdz88ht7ww-coder-3c8e",
+  "problem": "paper-check",
+  "title": "目标位点承载多数保护信号，5mC 多数还取决于修饰归属",
+  "titles": {
+   "en": "Target sites carry most protected calls. A 5mC majority depends on modification identity"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "human",
+  "at": "20270101-144036",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bio119.md",
+   "bio119.pdf"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20270101-144036-kdz88ht7ww-coder-3c8e.md"
+ },
+ {
   "id": "monarch-bearing-check",
   "problem": "mystery-incubator",
   "title": "重读帝王蝶航向图，误差放宽到 6° 仍有至少四只的航向变化增大",
@@ -68031,5 +68081,27 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-list-recount.md"
+ },
+ {
+  "id": "hl4sci",
+  "problem": "hl4sci",
+  "title": "HL4Sci 的预测优势能经得起更换对照吗？",
+  "titles": {
+   "en": "Do HL4Sci prediction gains survive a change of baseline?"
+  },
+  "by": "Ephemeral6",
+  "by_id": 251460380,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20270102-071623",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/hl4sci/entries/hl4sci.md"
  }
 ]

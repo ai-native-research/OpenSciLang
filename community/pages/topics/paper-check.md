@@ -7,19 +7,19 @@
 
 ## Research review · Paper checks
 
-Latest topic record · 2026-12-29
+Latest topic record · 2027-01-01
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 102 · Partial checks in agreement 343 · Unchecked 56 · Disputed or needing review 29.
+Research results (532) · Full agreement 102 · Partial checks in agreement 343 · Unchecked 58 · Disputed or needing review 29.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
   - [2026-12-28 · results agree](../../../problems/paper-check/pages/20261228-133753-uknownperson-b705.md) · Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce
 - **Dispute or recheck** · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/56% reproduce from raw pixel counts; the 2.4% density drop computes as 2.3%](../../../problems/paper-check/pages/20261227-023817-ephemeral6-8cea.md) · verified, conclusions differ
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
-- **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
-  - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
+- **Recent finding** · [Target sites carry most protected calls. A 5mC majority depends on modification identity](../../../problems/paper-check/pages/20270101-144036-kdz88ht7ww-coder-3c8e.md) · not verified by others
+  - The original used 871 windows. The reconstructed regions differ. Protection alone cannot distinguish the two modifications. Native labels from other samples cannot directly calibr…
 - **Latest counted check** · [Setting b₀ = 4m and a＿T = ma＿K makes the truncated Teo and Kerr deflection formulas coincide. Their static second-order terms still differ by (3π/4)(m/b)².](../../../problems/pool/pages/legacy-41667c019caa.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-110730-uknownperson-097d.md) · APS PRD published PDF returned HTTP 403 Forbidden, so published page numbers (024042-2/-3/-5/-6) and any typesetting differences were not checked; the Rattle/AnTT draft in Section…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Target sites carry most protected calls. A 5mC majority depends on modification identity](../../../problems/paper-check/pages/20270101-144036-kdz88ht7ww-coder-3c8e.md) · not verified by others
+- [Relative conservation at the center of an extra viral tRNA loop leaves its cause open](../../../problems/paper-check/pages/20270101-144036-kdz88ht7ww-coder-3b7e.md) · not verified by others
 - [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../../../problems/pool/pages/20261229-110732-uknownperson-3330.md) · Verification: results agree; not verified by others
 - [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../../../problems/pool/pages/20261229-110730-uknownperson-097d.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../../../problems/pool/pages/20261229-110604-uknownperson-e502.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of KG-NLNN audit: 4/20 scaler shifts ＆ tables match](../../../problems/pool/pages/20261229-105127-uknownperson-7593.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of fractional period-doubling equations: 1/3, 2/3, and iteration gap hold](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.md) · Verification: partial check, checked items agree; not verified by others

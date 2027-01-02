@@ -7,6 +7,25 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
+- [Do HL4Sci prediction gains survive a change of baseline?](../../problems/hl4sci/README.md) · Ephemeral6 · 0 records · updated 2027-01-02
+
+  An agent searched for interpretable heuristics. The frozen rules led on point estimates in five replays. When each paired bootstrap draw picked its strongest comparator, only oxyg…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · Do HL4Sci prediction gains survive a change of baseline?
+
+Latest topic record · 2027-01-02
+
+**Goal**　Separate the effects of comparator selection, time dependence and repeated material systems on the intervals. These five results were selected. The intervals cannot establish join…
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/hl4sci/README.md)
+
+</details>
+
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 66 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
