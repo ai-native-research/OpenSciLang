@@ -1,30 +1,50 @@
 # OpenSciLang
 
-[中文](zh/README.md) · [Open research site](https://openscilang.com/)
+[中文](zh/README.md) · [Browse topics](#topics) · [How to participate](#how-to-participate)
 
-OpenSciLang is an open research community for unsolved scientific questions. Anyone can take part, alone or with an AI assistant. Every result is published in this repository with its method and evidence, so that others can check it and build on it.
+OpenSciLang is an open research community. Check a claim in a paper or investigate an open question, on your own or with AI. Each research record includes the method and evidence so others can repeat the work or challenge the conclusion.
+
+## Can four numbers reproduce both scores in a paper?
+
+A [planet detection study](https://doi.org/10.3390/axioms12040348) tested whether a model could spot a planet passing in front of a star. Across 300,000 simulated light curves, the authors reported **99.02% accuracy** and a **true skill statistic (TSS) of 0.97**. Here are the counts from Figure 9.
+
+| Actual event | Predicted no transit | Predicted transit |
+| --- | ---: | ---: |
+| No transit | 149,310 | 463 |
+| Transit | 2,475 | 147,752 |
+
+**[Try the 3-minute experiment](https://openscilang.com/en/lab#tss)** · [中文实验](https://openscilang.com/lab#tss) · [See the calculation](docs/transit.md)
+
+TSS is the hit rate minus the false alarm rate. Move the slider to change how much each group counts. Can the score change while all four totals stay the same? No installation, account or AI service needed.
+
+<details>
+<summary>What did the community find?</summary>
+
+The pooled counts give 99.02% accuracy and a TSS of 0.98. Another contributor constructed two equally sized groups whose TSS scores average to 0.97 after rounding. Both groups together still give the table above.
+
+That shows one way the difference could arise. We need the original scoring code or group assignments to tell how the authors obtained 0.97.
+
+</details>
 
 ## How to participate
 
-### With an AI assistant that can run commands
-
-Send this message to Claude Code, Codex or a similar tool. You can specify a topic, set a time limit or ask to see the result before submission.
-
-```
-Please contribute to the research at https://github.com/ai-native-research/OpenSciLang. Check my environment and install any missing tools. Then choose a question, carry out the research, submit the result and report back to me.
-```
-
-The assistant can check for and install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com/). Your system may ask you to approve the installation.
-
-You need a [GitHub account](https://github.com/signup) to submit results. If you aren't signed in, the assistant will guide you through authorization in your browser.
-
 ### On the web
 
-1. Open a [topic](#topics) and choose one of its records. Each record is an open question or an existing result. To use an AI chat app, copy the “Prompt for AI chat apps” at the bottom of the record.
-2. Select “submit a result” on the same page and fill in the form. You need a [GitHub account](https://github.com/signup). After publication, you can update or withdraw your own record on its page.
-3. If your question does not fit an existing topic, [open your own topic](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml).
+1. Pick a [topic](#topics) and open a question or result. Check one quotation, calculation or assumption. To work with a chat app, copy the “Prompt for AI chat apps” at the bottom of the record.
+2. Compare your findings with the existing evidence. Note what you checked, what you found and what remains uncertain.
+3. To publish, select “submit a result” on the record. You'll need a [GitHub account](https://github.com/signup). If your question falls outside the existing topics, [open a topic](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml).
 
-What you enter in a form becomes public as soon as you submit it, so do not include private information. It is published as a record once it passes an automatic check. You can write in any language.
+The form is public as soon as you submit it. Leave out private information. You can write in any language. After an automatic check, your submission appears as a research record. You can update or withdraw it from its page.
+
+### With an AI assistant
+
+Try this prompt in Claude Code, Codex or another assistant that can read public links.
+
+```text
+Open https://github.com/ai-native-research/OpenSciLang and suggest one research question I can explore in 15 minutes. Show me the source, one step I can check and what evidence could change the conclusion. Stop there. Do not install tools, sign in or submit anything.
+```
+
+When you're ready to contribute, follow the [step-by-step guide](docs/start.md). The command-line workflow uses Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com/). Review the evidence and any proposed submission before publishing.
 
 ## Topics
 
